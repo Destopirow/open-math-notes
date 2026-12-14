@@ -19,6 +19,10 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 - **[Diameters five and six in $A_n$](root-lattice-anticodes/COLLISION56.md).** All ranks, exact cardinalities and extremizers, with a collision argument and exact certificates. The diameter-five extremizers are ℓ¹ sections; this does not assert the general diameter conjecture.
 
+## Probability on trees
+
+- **[Exact hard-core spectral threshold on arbitrary trees](tree-hardcore-threshold/README.md).** Uniform spectral independence and the optimal single-site heat-bath gap hold exactly below $\lambda_*=15.67367648\ldots$, with sharp critical orders for spectral independence and size variance. Independent audit and exact interval replays included.
+
 ## Additive number theory
 
 - **[Shortest progression windows for cyclic triples](cyclic-triple-windows/README.md).** Proves Kadlec's universal upper bound for all moduli and gives an exact arithmetic test and affine-orbit characterization in the remaining semiprime range, with independent audit and replays.
