@@ -164,3 +164,5 @@ where the last inequality follows from $r=\ell(\ell-1)$ and $s=md>8m\ell$. Becau
 This excludes every $B=10$ case and completes the theorem.
 
 **Reproduction.** Run `node verify-pip-nine-point-bound.js` to reproduce the exact finite modular table in §3. It tests 36 quadratic pairs and 66 unit inputs supported by the resultants. All other cases are treated in the text.
+
+**Separate construction.** [The seven-boundary families](INFINITE-SEVEN.md) show that the missing boundary count in the known unbounded-denominator triangle constructions is realized with unbounded denominators by both quadrilaterals and pentagons.
