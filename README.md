@@ -61,6 +61,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[A mesoscopic tail constant for consecutive-generator Frobenius quotients](frobenius-quotient-tail/README.md).** Under uniform residue sampling, proves the tail equivalent $3p/(\pi^2 X^2)$ between scales $\sqrt p$ and $p$, and the critical second moment $3p\log p/\pi^2$.
+
 - **[Exact mod-six asymptotics for maximal weakly sum-free interval sets](maximal-weak-sum-free/MOD-SIX-CONSTANTS.md).** The normalized count at $N=6n+\rho$ has a positive finite limit after division by $3^n$, with a convergent finite-boundary formula. Distinct-summand variant; not a new numerical WS(5) bound.
 
 - **[Exact single-valley Erdős rank sums for $q=3,4$](primitive-polynomials-over-finite-fields/SINGLE-VALLEY-Q3-Q4.md).** Every adjacent comparison is strict: the unique turns are at ranks 6 and 9 respectively. Two independent integer enclosures and an analytic tail; not an immediate-monotonicity claim for $q=2$.
