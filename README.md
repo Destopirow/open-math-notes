@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 - **[Diameter-four anticodes in the root lattice A_n](root-lattice-anticodes/README.md).** The diameter-four case of Kovačević's Conjecture 7.1 holds in every rank. The unique extremizers up to translation are radius-two balls. The proof uses root compression, ordered signatures, finite certificates, and a separate equality-lifting lemma.
 
+- **[Diameters five and six in $A_n$](root-lattice-anticodes/COLLISION56.md).** All ranks, exact cardinalities and extremizers, with a collision argument and exact certificates. The diameter-five extremizers are ℓ¹ sections; this does not assert the general diameter conjecture.
+
 ## Additive number theory
 
 - **[A lower rank threshold for Davenport counterexamples](davenport-homocyclic/README.md).** For $n=PQ$ with coprime factors greater than one, failure of the classical basis formula is guaranteed at rank $6(n-\min(P,Q)+1)+1$. The new general construction improves the threshold of Gao–Geroldinger–Wang–Zeng and retains their stronger specialized bounds where applicable. It does not determine the first failure rank or the exact constant.

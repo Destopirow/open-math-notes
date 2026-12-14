@@ -32,3 +32,7 @@ g++ -std=c++17 -O3 verify-root-anticode-small4-audit.cpp -o verify-small4
 Run with assertions enabled. The finite checks certify specified signatures and small cases, not an extrapolation from numerical agreement.
 
 **Keywords:** root lattice A_n, anticode, diameter four, isodiametric theorem, graph distance, radius-two ball, integer point sets, Kovačević Conjecture 7.1, discrete compression.
+
+## Supplement: diameters five and six
+
+[The collision proof](COLLISION56.md) proves the exact maximum and classifies all extremizers at diameters five and six, in every rank. At diameter six they are translates of the radius-three graph-metric ball. At diameter five they are balanced ℓ¹ sections about integer centers one unit off the coordinate-sum-zero hyperplane, not balls centered in the root lattice. The [Python replay](collision56.py) and [independent C++ replay](verify-root-anticode-collision56-audit.cpp) are included.
