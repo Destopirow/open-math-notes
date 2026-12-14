@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[Density zero for arbitrary-center radius-one perfect codes in root lattices](root-lattice-anticodes/PRIMARY-DENSITY.md).** A finite translational tile has a pure prime-power mask zero for each prime divisor of its size, even without a periodic complement; a norm obstruction and two finite sieves then give density zero for the admissible ranks of $A_n$. Not the full prime-power conjecture.
+
 - **[No radius-one perfect code in the root lattice $A_{18}$](root-lattice-anticodes/UNIT-BALL-RANK18-NONTILING.md).** Resolves rank 18 of Kovačević’s arbitrary-center question, extending the classical exclusion for lattice centers. No claim about general projective planes or other ranks.
 
 - **[All unit-ball translational tilings of the root lattice $A_{11}$](root-lattice-anticodes/UNIT-TILING-RANK11.md).** Excludes nonlattice centers without assuming periodicity. The 159,667,200 linear kernels form one coordinate-permutation orbit, consistent with classical cyclic projective-plane classification.
