@@ -1,5 +1,7 @@
 # Diameter-four anticodes in every rank of the root lattice A_n
 
+**New all-diameter range:** [Linear rank threshold](LINEAR-RANK.md) proves the optimum and equality classification for $D\ge3$ and $n\ge2D-1$. [One overlapping coordinate](ONE-OVERLAP.md) extends this to $n\ge2D-2$ for $D\ge4$. These uniform analytic results do not treat all lower ranks.
+
 Research note, 14 December 2026 · Discrete geometry and coding theory
 
 **Theorem.** In $A_n=\{x\in\mathbb Z^{n+1}:\sum_i x_i=0\}$ with distance $\tfrac12\|x-y\|_1$, the largest set of diameter at most four is a radius-two ball. Writing $m=n+1$, its size is
