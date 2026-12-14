@@ -65,6 +65,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Counting product-free subsets at the square-root boundary](product-free-square-boundary/README.md).** Matches Cameron–Erdős’s historical lower bound with $\Theta(2^{N-\lfloor\sqrt N\rfloor})$, gives explicit boundary expansions and proves infinitely many subsequential limits. Separates OEIS A326489, A326117 and distinct pairs only.
+
 - **[Exact parity asymptotics for all weakly sum-free interval subsets](weak-sum-free-parity/README.md).** Counts OEIS A085489 (distinct summands), gives convergent series for both leading constants, and proves an $O(2^{N/2-N/1000})$ error. Separate from maximal weak sets and from WS(5).
 
 - **[The square-root-scale limit of consecutive-generator Frobenius quotients](frobenius-quotient-tail/TYPICAL-LIMIT.md).** Proves convergence of the prime-quadratic residue lattices to Haar, hence convergence to Pattison's known triangular void law and all positive moments below order two.
