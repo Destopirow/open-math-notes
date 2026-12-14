@@ -63,6 +63,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[The square-root-scale limit of consecutive-generator Frobenius quotients](frobenius-quotient-tail/TYPICAL-LIMIT.md).** Proves convergence of the prime-quadratic residue lattices to Haar, hence convergence to Pattison's known triangular void law and all positive moments below order two.
+
 - **[A mesoscopic tail constant for consecutive-generator Frobenius quotients](frobenius-quotient-tail/README.md).** Under uniform residue sampling, proves the tail equivalent $3p/(\pi^2 X^2)$ between scales $\sqrt p$ and $p$, and the critical second moment $3p\log p/\pi^2$.
 
 - **[Exact mod-six asymptotics for maximal weakly sum-free interval sets](maximal-weak-sum-free/MOD-SIX-CONSTANTS.md).** The normalized count at $N=6n+\rho$ has a positive finite limit after division by $3^n$, with a convergent finite-boundary formula. Distinct-summand variant; not a new numerical WS(5) bound.
@@ -88,3 +90,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 - **[Exact Davenport constant $D(C_6^4)=21$](davenport-rank-four-exponent-six/README.md).** Unconditional computer-assisted proof with two exact replays; also determines the remaining rank-four exponent-six cases, giving 9, 13, 17, and 21. This is distinct from the high-rank counterexample construction.
 
 - **[A lower rank threshold for Davenport counterexamples](davenport-homocyclic/README.md).** For $n=PQ$ with coprime factors greater than one, failure of the classical basis formula is guaranteed at rank $6(n-\min(P,Q)+1)+1$. The new general construction improves the threshold of Gao–Geroldinger–Wang–Zeng and retains their stronger specialized bounds where applicable. It does not determine the first failure rank or the exact constant.
+
+
+## Graph density and traversals
+
+- **[The $C_5$-factor traversal threshold is asymptotically one half](transversal-c5-factors/README.md).** Resolves the five-cycle case of McGuigan's Question 7.2 via a weighted local coverage proof and her existing local-to-factor lemma; no finite-order exactness claim.
