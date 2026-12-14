@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[The nine-point bound for pseudo-integral polygons with one interior lattice point](pseudo-integral-nine-point-bound/README.md).** Answers Bohnert Remark 5.9’s unrestricted upper-bound question, for arbitrary convex rational polygons. All nine finite realizations are prior; exact arithmetic replay included.
+
 - **[All unit-ball translational tilings of the root lattice $A_9$](root-lattice-anticodes/UNIT-TILING-RANK9.md).** Excludes nonlattice center sets without assuming periodicity. The 604,800 linear kernels form one coordinate-permutation orbit, already consistent with the classical cyclic projective-plane classification.
 
 - **[Aperiodic full-rank projective tilings in dimension six](projective-tilings/README.md).** For every finite field with $q>2$, both factors are projective and full rank, with no nonzero additive periods. Gives a six-dimensional case of the question raised by Krotov below dimension ten; no minimum-dimension claim.
