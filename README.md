@@ -35,6 +35,10 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 - **[Diameters five and six in $A_n$](root-lattice-anticodes/COLLISION56.md).** All ranks, exact cardinalities and extremizers, with a collision argument and exact certificates. The diameter-five extremizers are ℓ¹ sections; this does not assert the general diameter conjecture.
 
+## Probability and majorization
+
+- **[A doubly stochastic proof of normalized entropy-vector majorization](entropy-vector-majorization/README.md).** Answers MathOverflow 476966 and extends the result to all nonnegative concave transforms with $f(0)=0$, without assuming monotonicity or using numerical tests.
+
 ## Exact random generation
 
 - **[The double-exponential Bernoulli factory (PD)](bernoulli-factory-double-exponential/README.md).** An integer-only construction for Occil's question, with uniform expected budgets for unknown-bias tosses and auxiliary fair bits.
