@@ -1,0 +1,23 @@
+# Nine-dimensional binary Fourier sparsity and six exact Davenport constants
+
+For a function from $\mathbb F_2^d$ to $\mathbb F_3$ whose only zero is the origin, let $\nu(d)$ be the minimum number of nonzero Fourier coefficients, including the constant coefficient. We prove $\nu(9)\in\{41,44\}$. An explicit 44-term signed spectrum comes from a five-piece spread lift; the 38-term case is excluded by integer character identities, binary codes, and a modulo-four inverse Walsh argument.
+
+Using the selection-kernel transfer in [Chao Liu, *Davenport constants with growing binary rank*, arXiv:2610.38447v1](https://arxiv.org/abs/2610.38447v1), this determines $D(C_3\oplus C_2^r)$ at six additional ranks beyond the relevant intervals in Liu v1:
+
+| Binary rank $r$ | 28 | 29 | 30 | 34 | 35 | 36 |
+|---|---:|---:|---:|---:|---:|---:|
+| $D(C_3\oplus C_2^r)$ | 37 | 38 | 39 | 44 | 45 | 46 |
+
+The exact value of $\nu(9)$, and thus the three intermediate Davenport values at ranks 31–33, remain open in this note. Liu's method, original threshold and earlier exact ranks are credited in the proofs. The results were generated and independently audited using AI; this is a research note, not a peer-reviewed paper. The novelty comparison is scoped to the sources located, not an absolute priority claim.
+
+- [Signed spread construction of the 44-term witness, with an odd-dimensional family](signed-spread-construction.md)
+- [Excluding 38 terms](lower-bound.md)
+- [Davenport transfer and scope](davenport-corollaries.md)
+
+## Reproduce
+
+Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.
+
+中文摘要：九维二元空间上取值于三元域、仅在原点为零的函数，其最小傅里叶谱大小只能是 41 或 44。给出 44 项的有符号构造，并证明 38 项不可能。由此确定 $C_3\oplus C_2^r$ 在 $r=28,29,30,34,35,36$ 的 Davenport 常数。九维谱的精确值和 $r=31,32,33$ 尚未确定。
+
+Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique zero; Walsh transform; finite-field spread; binary linear code; Chao Liu; abelian groups; 达文波特常数；零和序列；傅里叶稀疏度。
