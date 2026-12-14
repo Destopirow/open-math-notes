@@ -41,6 +41,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Probability and majorization
 
+- **[An exact birthday bound at fixed $k$-fold coincidence probability](birthday-fixed-multicollision/README.md).** For fixed $q=\sum_i p_i^k$ and $k\ge3$, the least probability of a $k$-hit is the binomial tail with success probability $q^{1/k}$. The exact extremizer is one atom plus nonatomic mass; no fixed-alphabet optimizer is asserted.
+
 - **[Same-stratum strict ascent for singular binary projective Shannon information](singular-projective-information/README.md).** Answers the Shannon case of Salazar's Question 12.2 at zero-likelihood boundaries: every nonglobal ambient-critical basis has a positive-curvature two-vector escape preserving the zero pattern.
 
 - **[The seven-input Hilbert-space Tomaszewski constant is 3/16](vector-tomaszewski-n7/README.md).** Sharp bounds for both inclusive tails in unrestricted dimension. Fano coset geometry and 54 independently checked integer certificates, with the five-input upper witness credited to Eriksson.
