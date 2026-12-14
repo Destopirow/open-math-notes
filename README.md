@@ -53,6 +53,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[An elementary proof of the Erdős primitive-set inequality over finite fields](primitive-polynomials-over-finite-fields/README.md).** For every finite field (and arbitrary allowed irreducible factors), the irreducibles uniquely attain the maximum. Independent analytic proof, with prior work and earlier unsubmitted-proof report credited.
+
 - **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
 
 - **[Nine-dimensional Fourier sparsity and six exact Davenport constants](davenport-fourier-dimension-nine/README.md).** Constructs a 44-term signed spectrum, excludes 38 terms, and determines $D(C_3\oplus C_2^r)$ for $r=28,29,30,34,35,36$. The exact dimension-nine minimum is still either 41 or 44.
