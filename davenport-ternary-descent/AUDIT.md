@@ -8,3 +8,5 @@ The statement here is $D(C_2\oplus C_{2\cdot3^a}\oplus C_{2\cdot3^b}\oplus C_{2\
 - **Induction.** Only ternary rank three is grouped down. The 12-direction checks force ternary rank three; in the 8-direction case, the affine functional and zero total exclude ranks one and two. Rank zero is the elementary binary case. The basis sequence supplies the matched lower bound.
 
 Previous work is credited in the [proof](README.md). The exact replay does not certify novelty; the literature comparison distinguishes the arithmetic family from the earlier rank-three transfer and higher-rank counterexamples.
+
+The [separate detailed audit report](INDEPENDENT-REPORT.md) includes an independently generated complete H12 tensor-and-tuple enumeration, not only witness checks. Run it with `node verify-three-slot-h12-audit.js`; the full search is slower than the short supplemental replays.
