@@ -65,6 +65,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Frobenius quotient laws uniform over every generator gap modulo a prime](frobenius-quotient-tail/UNIFORM-ALL-GAPS-TYPICAL.md).** The integer branch has the same affine Haar limit and subcritical moments for all $1\le d<p$; the [second moment](frobenius-quotient-tail/UNIFORM-ALL-GAPS-MOMENT.md) has the uniform constant $3/\pi^2$. No transfer to nonuniform coprime or positive relative-gap sampling is claimed.
+
 - **[Counting product-free subsets at the square-root boundary](product-free-square-boundary/README.md).** Matches Cameron–Erdős’s historical lower bound with $\Theta(2^{N-\lfloor\sqrt N\rfloor})$, gives explicit boundary expansions and proves infinitely many subsequential limits. Separates OEIS A326489, A326117 and distinct pairs only.
 
 - **[Exact parity asymptotics for all weakly sum-free interval subsets](weak-sum-free-parity/README.md).** Counts OEIS A085489 (distinct summands), gives convergent series for both leading constants, and proves an $O(2^{N/2-N/1000})$ error. Separate from maximal weak sets and from WS(5).

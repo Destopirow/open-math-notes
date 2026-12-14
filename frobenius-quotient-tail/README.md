@@ -1,5 +1,7 @@
 # A mesoscopic tail constant for consecutive-generator Frobenius quotients
 
+**Related extensions.** The [consecutive-generator typical limit](TYPICAL-LIMIT.md) and the [all-gap uniform typical limit](UNIFORM-ALL-GAPS-TYPICAL.md) treat the square-root scale. The [all-gap critical moment](UNIFORM-ALL-GAPS-MOMENT.md) treats the strict integer branch with uniform residue sampling; its exact tail equivalent is stated only in fixed power-saving windows.
+
 For a prime $p$ and a uniform residue $r\in\mathbb F_p$, let $M_p(r)$ be the smallest positive integer $x$ for which some integer $1\le y\le x$ satisfies $rx+y=r^2\pmod p$. Always $M_p(r)\le p$. We prove
 $$
 \Pr(M_p>X)\sim\frac{3}{\pi^2}\frac p{X^2}
