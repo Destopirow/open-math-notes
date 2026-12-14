@@ -55,6 +55,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Small-field Erdős rank sums: eventual increase and a cubic correction at $q=2$](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-ASYMPTOTICS.md).** Proves the eventual behavior for $q=2,3,4$ from the 2021 experiments; the $q=2$ deficit is of order $k^3 2^{-k}$, not $O(2^{-k})$.
+
 - **[An elementary proof of the Erdős primitive-set inequality over finite fields](primitive-polynomials-over-finite-fields/README.md).** For every finite field (and arbitrary allowed irreducible factors), the irreducibles uniquely attain the maximum. Independent analytic proof, with prior work and earlier unsubmitted-proof report credited.
 
 - **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
