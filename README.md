@@ -41,6 +41,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Probability and majorization
 
+- **[The seven-input Hilbert-space Tomaszewski constant is 3/16](vector-tomaszewski-n7/README.md).** Sharp bounds for both inclusive tails in unrestricted dimension. Fano coset geometry and 54 independently checked integer certificates, with the five-input upper witness credited to Eriksson.
+
 - **[Two equal stakes are optimal in an explicit wedge of Csóka's conjecture](csoka-simultaneous-bets/README.md).** For $0.499999\le q<1/2$ and $q\le t\le1/2$, the maximum success probability is $2q-q^2$, including countable summable stakes. An analytic coupling proves optimality below the previously known $t=1/2$ boundary.
 
 - **[A doubly stochastic proof of normalized entropy-vector majorization](entropy-vector-majorization/README.md).** Answers MathOverflow 476966 and extends the result to all nonnegative concave transforms with $f(0)=0$, without assuming monotonicity or using numerical tests.
