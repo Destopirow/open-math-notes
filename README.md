@@ -61,6 +61,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Exact single-valley Erdős rank sums for $q=3,4$](primitive-polynomials-over-finite-fields/SINGLE-VALLEY-Q3-Q4.md).** Every adjacent comparison is strict: the unique turns are at ranks 6 and 9 respectively. Two independent integer enclosures and an analytic tail; not an immediate-monotonicity claim for $q=2$.
+
 - **[Maximal weakly sum-free subsets of an interval](maximal-weak-sum-free/README.md).** The number is $3^{N/6+o(N)}$ and the dominant anchor-and-triangle structure is stable at exponential precision. This is the distinct-summand variant, not the known strong interval count or a new numerical bound on WS(5).
 
 - **[Unique global minima of small-field Erdős rank sums](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-MINIMA.md).** The predicted minima are at ranks 4, 6, and 9 for $q=2,3,4$, respectively. New analytic tail bound plus 192 independent exact integer enclosures; no claim about the starting rank of strict increase.
