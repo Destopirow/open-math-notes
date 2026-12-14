@@ -39,6 +39,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
+
 - **[Nine-dimensional Fourier sparsity and six exact Davenport constants](davenport-fourier-dimension-nine/README.md).** Constructs a 44-term signed spectrum, excludes 38 terms, and determines $D(C_3\oplus C_2^r)$ for $r=28,29,30,34,35,36$. The exact dimension-nine minimum is still either 41 or 44.
 
 - **[Exact Davenport constants for a ternary rank-four family](davenport-ternary-descent/README.md).** Gives the basis-formula value for one $C_2$ factor and three independently varying factors of order twice a power of three. The descent uses finite, independently checked calculations. It does not cover arbitrary rank-four groups.
