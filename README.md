@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[Joint realization of Ehrhart coefficient periods and McMullen face indices](convex-ehrhart-periods/JOINT-PERIODS-AND-INDICES.md).** Characterizes all compatible pairs of sequences in convex rational polytopes, controlling periods and affine-face lattice indices simultaneously.
+
 - **[Arbitrary Ehrhart coefficient periods in convex rational polytopes, in every dimension](convex-ehrhart-periods/ALL-DIMENSIONS.md).** Resolves McAllister's Remark 5.1: all least coefficient periods below the leading coefficient can be prescribed independently, with a geometric scaffold and exact arithmetic replays.
 
 - **[A single specified Ehrhart coefficient period in any dimension](convex-ehrhart-periods/one-arbitrary-coefficient-all-dimensions.md).** Constructs convex rational polytopes with any prescribed least period in one chosen nonleading coefficient and all other coefficients constant. Does not prescribe multiple periods simultaneously in higher dimensions.
