@@ -33,6 +33,10 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 - **[Diameters five and six in $A_n$](root-lattice-anticodes/COLLISION56.md).** All ranks, exact cardinalities and extremizers, with a collision argument and exact certificates. The diameter-five extremizers are ℓ¹ sections; this does not assert the general diameter conjecture.
 
+## Exact random generation
+
+- **[The double-exponential Bernoulli factory (PD)](bernoulli-factory-double-exponential/README.md).** An integer-only construction for Occil's question, with uniform expected budgets for unknown-bias tosses and auxiliary fair bits.
+
 ## Probability on trees
 
 - **[Sharp reconstruction threshold in the hard-core broadcast, branching degrees 2–5](hardcore-tree-reconstruction/README.md).** Reconstruction holds precisely above Kesten–Stigum and fails at equality. This is distinct from the optimal heat-bath spectral gap.
