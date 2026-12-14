@@ -1,0 +1,36 @@
+Orbits 25
+type 1 495 2025 0
+type 3 432 2070 0
+type 4 468 2052 0
+type 10 585 2424 0
+type 11 495 2019 0
+type 90 459 2046 0
+type 91 495 2061 0
+type 92 495 2085 0
+type 108 528 2290 0
+type 109 528 2269 0
+type 243 431 1986 0
+type 244 476 1967 0
+type 271 485 1997 0
+type 810 458 2112 0
+type 811 494 2085 0
+type 2197 530 2161 0
+type 2215 576 2399 0
+type 2216 531 2269 0
+type 2217 512 2105 0
+type 2218 518 2105 0
+type 2219 503 2042 0
+hit 2220 1 1 8 8 12 12 21 21 25 25 16 16 
+hit 2220 1 1 8 8 16 16 25 25 21 21 12 12 
+hit 2220 12 12 21 21 1 1 8 8 25 25 16 16 
+hit 2220 12 12 21 21 16 16 25 25 8 8 1 1 
+hit 2220 16 16 25 25 1 1 8 8 21 21 12 12 
+hit 2220 16 16 25 25 12 12 21 21 8 8 1 1 
+type 2220 512 2140 6
+type 2937 455 1977 0
+type 2938 495 2022 0
+type 2939 521 2094 0
+H12: 25 tensor orbits, 6 hits, possible residues [(2, 2, 2, 2, 2, 2)]
+H8: centered pair residues and possible plane labels {(0, 0, 0, 0, 2, 2, 0, 2, 2): {0, 1, 2, 3, 6}, (0, 0, 1, 1, 2, 2, 2, 2, 1): {0}, (1, 0, 0, 1, 2, 2, 1, 2, 2): {1, 2}}
+H8: singleton exchanges verified
+H8: 78125 spectra, 15960 retained, 11 multisets, all partition

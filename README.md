@@ -31,6 +31,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Exact Davenport constants for a ternary rank-four family](davenport-ternary-descent/README.md).** Gives the basis-formula value for one $C_2$ factor and three independently varying factors of order twice a power of three. The descent uses finite, independently checked calculations. It does not cover arbitrary rank-four groups.
+
 - **[Shortest progression windows for cyclic triples](cyclic-triple-windows/README.md).** Proves Kadlec's universal upper bound for all moduli and gives an exact arithmetic test and affine-orbit characterization in the remaining semiprime range, with independent audit and replays.
 
 - **[Exact Davenport constant $D(C_6^4)=21$](davenport-rank-four-exponent-six/README.md).** Unconditional computer-assisted proof with two exact replays; also determines the remaining rank-four exponent-six cases, giving 9, 13, 17, and 21. This is distinct from the high-rank counterexample construction.
