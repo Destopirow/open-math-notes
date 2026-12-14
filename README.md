@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[All unit-ball translational tilings of the root lattices $A_5$ and $A_8$](root-lattice-anticodes/UNIT-TILING-RANKS-5-8.md).** No assumed periodicity; every center set is a sublattice coset, with exactly 240 or 40,320 classes under lattice translation.
+
 - **[Joint realization of Ehrhart coefficient periods and McMullen face indices](convex-ehrhart-periods/JOINT-PERIODS-AND-INDICES.md).** Characterizes all compatible pairs of sequences in convex rational polytopes, controlling periods and affine-face lattice indices simultaneously.
 
 - **[Arbitrary Ehrhart coefficient periods in convex rational polytopes, in every dimension](convex-ehrhart-periods/ALL-DIMENSIONS.md).** Resolves McAllister's Remark 5.1: all least coefficient periods below the leading coefficient can be prescribed independently, with a geometric scaffold and exact arithmetic replays.
