@@ -115,3 +115,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 - **[Exact asymptotic transversal factor thresholds for arbitrary fixed graphs](transversal-factor-templates/README.md).** Answers McGuigan’s Question 7.2 algorithmically by a finite list of weighted homomorphism-free templates. Includes disconnected graphs; no general closed form or finite-$r$ equality claimed.
 
 - **[The $C_5$-factor traversal threshold is asymptotically one half](transversal-c5-factors/README.md).** Resolves the five-cycle case of McGuigan's Question 7.2 via a weighted local coverage proof and her existing local-to-factor lemma; no finite-order exactness claim.
+
+## Mathematical physics
+
+- **[Explicit finite spectral-zeta data for quantum graphs](quantum-graph-finite-zeta/README.md).** Finitely many exact positive integer ζ-values determine the entire Kirchhoff spectrum with multiplicities; gives explicit sufficient counts with improvements for trees and equilateral graphs, not topology recovery or stability.
+
