@@ -63,6 +63,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Exact parity asymptotics for all weakly sum-free interval subsets](weak-sum-free-parity/README.md).** Counts OEIS A085489 (distinct summands), gives convergent series for both leading constants, and proves an $O(2^{N/2-N/1000})$ error. Separate from maximal weak sets and from WS(5).
+
 - **[The square-root-scale limit of consecutive-generator Frobenius quotients](frobenius-quotient-tail/TYPICAL-LIMIT.md).** Proves convergence of the prime-quadratic residue lattices to Haar, hence convergence to Pattison's known triangular void law and all positive moments below order two.
 
 - **[A mesoscopic tail constant for consecutive-generator Frobenius quotients](frobenius-quotient-tail/README.md).** Under uniform residue sampling, proves the tail equivalent $3p/(\pi^2 X^2)$ between scales $\sqrt p$ and $p$, and the critical second moment $3p\log p/\pi^2$.
@@ -93,5 +95,7 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 
 ## Graph density and traversals
+
+- **[Exact asymptotic transversal factor thresholds for arbitrary fixed graphs](transversal-factor-templates/README.md).** Answers McGuigan’s Question 7.2 algorithmically by a finite list of weighted homomorphism-free templates. Includes disconnected graphs; no general closed form or finite-$r$ equality claimed.
 
 - **[The $C_5$-factor traversal threshold is asymptotically one half](transversal-c5-factors/README.md).** Resolves the five-cycle case of McGuigan's Question 7.2 via a weighted local coverage proof and her existing local-to-factor lemma; no finite-order exactness claim.
