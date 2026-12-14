@@ -126,3 +126,5 @@ The menu makes the degree-zero period exactly r, the degree-one period exactly s
 The proof establishes the full $(r,s,p,1)$ convex three-dimensional classification with no search or computational assumption. `node verify-divisor-cap-weights.js` checks the exact finite rational/whole-number cancellation recipe for s from 2 through 60 (1,829 residues) as regression only. The scaffold argument is geometric in dimension three and the cap arithmetic uses the specific quadratic Ehrhart degree of a planar base. Neither is asserted to settle higher-dimensional arbitrary convex period sequences.
 
 See [the audit overview](AUDIT.md) for proof scope and exact regression commands.
+
+The [separate all-dimensional construction](one-arbitrary-coefficient-all-dimensions.md) realizes one prescribed nonleading period with every other coefficient constant. It does not settle simultaneous arbitrary periods above dimension three.

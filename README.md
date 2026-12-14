@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[A single specified Ehrhart coefficient period in any dimension](convex-ehrhart-periods/one-arbitrary-coefficient-all-dimensions.md).** Constructs convex rational polytopes with any prescribed least period in one chosen nonleading coefficient and all other coefficients constant. Does not prescribe multiple periods simultaneously in higher dimensions.
+
 - **[Arbitrary Ehrhart period sequences for convex rational 3-polytopes](convex-ehrhart-periods/README.md).** Constructs a convex rational three-polytope with least coefficient periods $(r,s,p,1)$ for any positive integers $r,s,p$. Resolves the three-dimensional convex-period-sequence question, with no claim for higher dimensions or prescribed quasi-polynomials.
 
 - **[Maximum anticodes in rank five at every diameter](root-lattice-anticodes/RANK5.md).** Proves Kovačević's formula and characterizes all extremizers in $A_5$, for every integer diameter. Includes the finite profile reduction and exact integer checks of the polynomial tails.
