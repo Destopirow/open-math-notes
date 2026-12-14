@@ -98,6 +98,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Graph density and traversals
 
+- **[Three exact transversal-factor thresholds for triangle-free 3-chromatic graphs](transversal-factor-templates/TRIANGLE-FREE-THREE-COLOR.md).** The only limits are $1/2$, $1/\sqrt3$ and $2-\sqrt2$; two small rooted homomorphism tests distinguish the cases, and all values are realized.
+
 - **[Exact asymptotic transversal factor thresholds for arbitrary fixed graphs](transversal-factor-templates/README.md).** Answers McGuigan’s Question 7.2 algorithmically by a finite list of weighted homomorphism-free templates. Includes disconnected graphs; no general closed form or finite-$r$ equality claimed.
 
 - **[The $C_5$-factor traversal threshold is asymptotically one half](transversal-c5-factors/README.md).** Resolves the five-cycle case of McGuigan's Question 7.2 via a weighted local coverage proof and her existing local-to-factor lemma; no finite-order exactness claim.
