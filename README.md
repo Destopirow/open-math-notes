@@ -19,4 +19,6 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Exact Davenport constant $D(C_6^4)=21$](davenport-rank-four-exponent-six/README.md).** Unconditional computer-assisted proof with two exact replays; also determines the remaining rank-four exponent-six cases, giving 9, 13, 17, and 21. This is distinct from the high-rank counterexample construction.
+
 - **[A lower rank threshold for Davenport counterexamples](davenport-homocyclic/README.md).** For $n=PQ$ with coprime factors greater than one, failure of the classical basis formula is guaranteed at rank $6(n-\min(P,Q)+1)+1$. The new general construction improves the threshold of Gao–Geroldinger–Wang–Zeng and retains their stronger specialized bounds where applicable. It does not determine the first failure rank or the exact constant.
