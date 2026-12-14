@@ -23,6 +23,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Probability on trees
 
+- **[Sharp reconstruction threshold in the hard-core broadcast, branching degrees 2–5](hardcore-tree-reconstruction/README.md).** Reconstruction holds precisely above Kesten–Stigum and fails at equality. This is distinct from the optimal heat-bath spectral gap.
+
 - **[Exact hard-core spectral threshold on arbitrary trees](tree-hardcore-threshold/README.md).** Uniform spectral independence and the optimal single-site heat-bath gap hold exactly below $\lambda_*=15.67367648\ldots$, with sharp critical orders for spectral independence and size variance. Independent audit and exact interval replays included.
 
 ## Additive number theory
