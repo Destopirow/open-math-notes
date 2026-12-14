@@ -8,6 +8,9 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 中文索引：多格铺砌、非负函数、支撑直径、傅里叶零点、有符号相消。每篇笔记单独标明问题、前人结果和证明范围。
 
+- **[Signed convolution roots and Question 2](multi-lattice-tilings/QUESTION-2.md).** Counterexamples in the stated unrestricted $L^1$ setting, not for the general compact-factor formulation. Fractional B-splines are credited to Unser–Blu.
+- **[Sparse nonnegative common tiles and Question 3](multi-lattice-tilings/QUESTION-3.md).** For any finite family, the volume of the nonzero set can be bounded by the sum of covolumes; the closed essential support is bounded by this sum plus any positive error. This answers the sublinear-in-$N^d$ question for $d\ge2$, not the one-dimensional version.
+
 ## Discrete geometry
 
 - **[Diameter-four anticodes in the root lattice A_n](root-lattice-anticodes/README.md).** The diameter-four case of Kovačević's Conjecture 7.1 holds in every rank. The unique extremizers up to translation are radius-two balls. The proof uses root compression, ordered signatures, finite certificates, and a separate equality-lifting lemma.

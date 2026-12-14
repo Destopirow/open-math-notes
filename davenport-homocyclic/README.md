@@ -79,3 +79,5 @@ No computer output or unproved hypothesis is used in this proof. An optional scr
 ### Replay and independent verification
 
 Run `python3 -B verify-circular.py` with Python 3 and its standard library. It checks all 10,600 local cases across 200 pairs of coprime factors and constructs six example matrices. Run with two coprime integers to emit the corresponding matrix. The exact zero-sum-free conclusion for each matrix follows from the symbolic proof, not exhaustive enumeration of its subsequences. The symbolic circular propagation, arithmetic switches, and insertion step were independently checked.
+
+The [independent matrix audit](verify-matrix-independent.py) uses a literal CRT lookup rather than the generator’s arithmetic and checks 2,372,347 coefficients and 260 usable substitution axes in nine cases, including interchanging the factors. Run `python3 -B verify-matrix-independent.py verify-circular.py` with assertions enabled.
