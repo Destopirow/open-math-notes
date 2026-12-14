@@ -1,5 +1,7 @@
 # Diameter-four anticodes in every rank of the root lattice A_n
 
+**All diameters in rank four:** [the exact A₄ theorem](RANK4.md) determines the maximum and every extremizer for all $D\ge0$. [Independent proof audit](rank4-audit.md) and exact replay included. This is complementary to the results at high rank relative to diameter below.
+
 **New all-diameter range:** [Linear rank threshold](LINEAR-RANK.md) proves the optimum and equality classification for $D\ge3$ and $n\ge2D-1$. [One overlapping coordinate](ONE-OVERLAP.md) extends this to $n\ge2D-2$ for $D\ge4$. These uniform analytic results do not treat all lower ranks.
 
 Research note, 14 December 2026 · Discrete geometry and coding theory

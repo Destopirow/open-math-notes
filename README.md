@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[Maximum anticodes in rank four at every diameter](root-lattice-anticodes/RANK4.md).** Proves the rank-four case of Kovačević's isodiametric conjecture for every integer diameter, including all equality cases. Includes an independent exact verifier for 5,366 parameter profiles and their polynomial tails.
+
 - **[Linear rank threshold for optimal root-lattice anticodes](root-lattice-anticodes/LINEAR-RANK.md).** The balanced sections are the only maximizers for every diameter $D\ge3$ in rank $n\ge2D-1$, and for $D\ge4$ in rank $n\ge2D-2$ by the [one-overlap refinement](root-lattice-anticodes/ONE-OVERLAP.md). The proof uses no exhaustive search; lower ranks at general diameters are not settled here.
 
 - **[Diameter-four anticodes in the root lattice A_n](root-lattice-anticodes/README.md).** The diameter-four case of Kovačević's Conjecture 7.1 holds in every rank. The unique extremizers up to translation are radius-two balls. The proof uses root compression, ordered signatures, finite certificates, and a separate equality-lifting lemma.
