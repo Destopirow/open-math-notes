@@ -120,5 +120,7 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Mathematical physics
 
+- **[An XS-stabilizer state with no single Pauli counterpart across all cuts](xs-entanglement-21/README.md).** A 21-qubit counterexample to Ni–Buerschaper–Van den Nest Eq. (119). The explicit XS encoding lifts the cyclic-four-level witness of Song and Cao; exact grouped Schmidt ranks and a binary symplectic obstruction give the separation. No claim of minimum size.
+
 - **[Explicit finite spectral-zeta data for quantum graphs](quantum-graph-finite-zeta/README.md).** Finitely many exact positive integer ζ-values determine the entire Kirchhoff spectrum with multiplicities; gives explicit sufficient counts with improvements for trees and equilateral graphs, not topology recovery or stability.
 
