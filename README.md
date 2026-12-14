@@ -43,6 +43,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Probability and majorization
 
+- **[Exact finite-alphabet birthday multicollision bound](birthday-fixed-multicollision/FIXED-ALPHABET.md).** At a fixed $k$th power sum, one heavy atom and equal remaining atoms uniquely minimize the chance of any $k$-fold hit, for every nontrivial sample size with $k\ge3$. Ordinary majorization and known norm endpoints are credited.
+
 - **[An exact birthday bound at fixed $k$-fold coincidence probability](birthday-fixed-multicollision/README.md).** For fixed $q=\sum_i p_i^k$ and $k\ge3$, the least probability of a $k$-hit is the binomial tail with success probability $q^{1/k}$. The exact extremizer is one atom plus nonatomic mass; no fixed-alphabet optimizer is asserted.
 
 - **[Same-stratum strict ascent for singular binary projective Shannon information](singular-projective-information/README.md).** Answers the Shannon case of Salazar's Question 12.2 at zero-likelihood boundaries: every nonglobal ambient-critical basis has a positive-curvature two-vector escape preserving the zero pattern.
