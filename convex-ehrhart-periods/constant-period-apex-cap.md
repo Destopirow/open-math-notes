@@ -1,0 +1,25 @@
+# Attaching a constant-period cap: the convex period sequences $(r,1,p,1)$
+
+For positive integers r,p there is a convex rational three-polytope with period sequence $(r,1,p,1)$. This extends the companion construction with sequence $(1,1,p,1)$, and addresses another sector of [T. B. McAllister, Remark 5.1, DOI 10.1016/j.cam.2020.113155](https://doi.org/10.1016/j.cam.2020.113155). McAllister's arbitrary-sequence theorem is for not-necessarily-convex polytopes. Earlier convex constructions include all divisibility chains and $(r,s,1,1)$; these cover p=1 already. The new use of a cap is for p>1. The cap formula below is elementary lattice-pyramid summation, closely related to the [Beck–Sam–Woods simplex mechanism](https://doi.org/10.1016/j.jcta.2007.05.009); it is not claimed as novel on its own.
+
+## 1. The needed lattice facet and a convex attachment
+
+Let H be the companion $(1,1,p,1)$ polytope, $q=p^2-p+1,\ L=2q+2$, for $p\ge2$. The face $F$ on $x+y=q$ is an integral facet: in its lattice coordinates $(y,z)$ it is $0\le z\le L,\ -z/L\le y\le1$, with vertices $(0,0),(1,0),(1,L),(-1,L)$. These coordinates are lattice coordinates because the equation $x+y=q$ is primitive. The facet description follows directly from the other two halfwidth bounds in (1) of the companion; the upper cap line equals the $x+y=q$ line at y=1 and is stricter above it. For $p=1$ one can start with a lattice cube and one of its facets.
+
+Scale H by a large positive integer N with $\gcd(N,p)=1$; for example choose $N=kp+1$ large. The scaling preserves all periods in $(1,1,p,1)$ because it replaces $E_H(n)$ by $E_H(Nn)$, multiplying the coefficients by constants and permuting the residue classes of the sole nonconstant one. Move to integer affine coordinates where $F_N=NF$ lies in the plane $z=0$ and $NH$ lies in $z\le0$. Such a system exists since the supporting plane is primitive integral. Choose any fixed point c in the relative interior of the original facet and a lattice point $c_N$ of the facet plane at bounded distance from $Nc$ (in the horizontal lattice, round the coordinates). After putting the plane at $z=0$, this gives distance at least $\delta N$ to the boundary of $F_N$ for all sufficiently large N and a fixed $\delta>0$. Equivalently it has an order-N positive slack for each other supporting facet of the scaled original polytope. Let $C=\operatorname{conv}(F_N,(c_N,1/r))$.
+
+The union $NH\cup C$ is convex for large N. To prove it, let $a\cdot x\le b$ be any horizontal facet inequality of $F_N$ (use fixed normal a as N varies). The corresponding nonbase facet of C has inequality
+$$
+ a\cdot x\le b+r z(a\cdot c_N-b).
+$$
+At every scaled vertex of $NH$ off the base, $z\le-c_1 N$ for some $c_1>0$, while $b-a\cdot c_N\ge c_2N$; thus the right side's additional slack grows quadratically in N, and the vertex satisfies the inequality because its coordinates and b grow only linearly. Vertices in the base already satisfy it. Hence a line segment from a point of $NH$ to a point of C crosses $z=0$ in $F_N$, by the side inequalities, and its two pieces belong to the two convex pieces respectively. This proves convexity; the intersection is precisely the integral facet $F_N$. The cap top also satisfies the other original facet inequalities for large N because it is a fixed height above a point with order-N slack, though this fact is not needed for the crossing argument.
+
+## 2. Exact period of the cap
+
+Write $\operatorname{Ehr}_{F_N}(z)=\sum_{n\ge0}E_{F_N}(n)z^n$ for the **series**, and reserve $E$ for the lattice-count function. At integer height j in $nC$, the horizontal slice is a lattice translate of $(n-rj)F_N$ (the translation is $rj\,c_N$); $0\le j\le\lfloor n/r\rfloor$. Thus
+$$
+ \operatorname{Ehr}_C(z)=\frac{\operatorname{Ehr}_{F_N}(z)}{1-z^r}.
+$$
+The base is a lattice polygon, so the numerator series has no poles other than 1. Consequently C has no nonconstant coefficient functions above degree zero. If $r=1$ the construction is lattice and contributes only a polynomial (it can also be omitted).
+
+For $r\ge2$, take N sufficiently large that the lattice boundary count $B$ of $F_N$ exceeds 4; write I for its interior count. Its series numerator over $(1-z)^3$ is $h^*(z)=1+(B+I-3)z+Iz^2$, from Pick's theorem. At $r=2$ its value at $-1$ is $4-B\ne0$. If $r=3,4,6$, vanishing at a primitive r-root would force the numerator to be respectively $\Phi_3=z^2+z+1$, $\Phi_4=z^2+1$, or $\Phi_6=z^2-z+1$ because its constant term is 1 and its degree is at most 2. In the first case this would give $I=1,B=3$; in the other two it would give a nonpositive linear coefficient. All contradict $B>4$. For other $r>2$, $\varphi(r)>2$ excludes vanishing by degree. Thus C has a genuine simple pole at every primitive r-th root and its constant coefficient has least period r (poles of the generating function of a period-r sequence are among the r-th roots, and a primitive root cannot occur at a strictly smaller period). Inclusion-exclusion subtracts just the lattice facet when attaching C, so it changes only degree zero in the periodic parts of $E_{NH}$. This yields $(r,1,p,1)$ as asserted.
