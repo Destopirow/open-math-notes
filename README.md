@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[All unit-ball translational tilings of the root lattice $A_{11}$](root-lattice-anticodes/UNIT-TILING-RANK11.md).** Excludes nonlattice centers without assuming periodicity. The 159,667,200 linear kernels form one coordinate-permutation orbit, consistent with classical cyclic projective-plane classification.
+
 - **[Infinite seven-boundary pseudo-integral polygons and chiral families](pseudo-integral-nine-point-bound/INFINITE-SEVEN.md).** Unbounded denominators in fixed quadrilateral and pentagon families; finite determinant-one scissors obstructions for the seven-point pentagons and a separate nine-point quadrilateral family.
 
 - **[The nine-point bound for pseudo-integral polygons with one interior lattice point](pseudo-integral-nine-point-bound/README.md).** Answers Bohnert Remark 5.9’s unrestricted upper-bound question, for arbitrary convex rational polygons. All nine finite realizations are prior; exact arithmetic replay included.
