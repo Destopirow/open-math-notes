@@ -181,3 +181,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Minimum dimension of a globally shifted cross-distance table](cross-distance-dimension/README.md).** A strict feasibility criterion for the one-extra-dimension case, sharp two-extra-dimension examples, and an independent audit.
 
 - **[Targeted probes for two missing finite directions](two-slice-sparse-probes/README.md).** Equality structure of finite ghosts, a known-total probe design criterion by graph cuts, and an exact Wigner parity setting application. Earlier finite-Radon minimum sizes are credited.
+
+- **[Reserve-basis consensus](reserve-basis-consensus/README.md).** Exact vector balance with few amplified conversions in the low-rank, high-amplification regime. Includes signed inputs, an independent audit, and exact rational checks.
