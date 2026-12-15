@@ -199,3 +199,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Exact threshold for projecting three-point multisets](three-point-projection-threshold/README.md).** Generic 2k directions recover every three-point multiset in dimension k, matching the prior lower bound. Includes the ordinary/skipped-degree moment-curve distinction and independent review.
 
 - **[Frattini matroid pinning for structured matching graphs](frattini-matroid-pinning/README.md).** A logarithmic colour budget guarantees mutually colour-disjoint pinned trees for regular nilpotent translations and commuting permutation actions, but not arbitrary matching graphs.
+
+- **[The centered toroidal radius in complex order four](centered-toroidal-core-four/README.md).** Answers Eriksson §8 Question 1 with the uniform constant √3/2 and tetrahedral SIC uniqueness. Distinct from the PSD phase-gap result; known SIC attainment and exact toroidal membership are credited.
