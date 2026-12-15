@@ -221,6 +221,10 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
 
+## Discrete geometry
+
+- **[Sublinear defect for noncongruent convex hexagon partitions](taeuber-arp-sublinear-defect/README.md).** Answers Roldán Question 10.3 with an explicit all-large-integer bound; the separate strip-model lower bounds are not unrestricted.
+
 ## Metric geometry
 
 - **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
