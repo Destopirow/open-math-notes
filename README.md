@@ -150,3 +150,4 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Explicit finite spectral-zeta data for quantum graphs](quantum-graph-finite-zeta/README.md).** Finitely many exact positive integer ζ-values determine the entire Kirchhoff spectrum with multiplicities; gives explicit sufficient counts with improvements for trees and equilateral graphs, not topology recovery or stability.
 
+- **[Cyclic phase gluing and two-label deck reconstruction](cyclic-phase-gluing/README.md).** Pair-sum orbits and cross-correlations recover the joint orbit for complex signals on cyclic groups. At the same order `k ≥ 2`, binary reconstruction transfers to arbitrary labels without patterns using three or more labels. Includes an exact noncyclic obstruction and two independent replays.
