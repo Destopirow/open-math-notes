@@ -213,3 +213,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Maximally entangled normal form for perfect rank-one hedging](amr-pure-rank-one-normal-form/README.md).** Preserves all upward-closed certainty events under changed tests. The noncommuting pure case reduces to the two generalized spectral extrema; an unrestricted mixed-tester support observation is separate.
 
 - **[Exact adversarial resistance noise radius](exact-resistance-noise-radius/README.md).** For n≥4, the sharp uniform graph-completion noise radius is 1/[n(n−2)]. Crediting the earlier convex recovery algorithm, this establishes identifiability rather than optimal-radius efficient decoding.
+
+## Directed graphs and inverse eigenvalue problems
+
+- **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
