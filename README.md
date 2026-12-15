@@ -283,3 +283,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Flag vectors and decision complexity
 
 - **[Fixed-dimensional affine flag feasibility](fixed-dimensional-flag-feasibility/README.md).** Small arithmetic certificates in every fixed dimension and polynomial-time algorithms through dimension five, as a partial answer to Nevo Problem 6.6.
+
+## Quantum spectra and direct matrix inequalities
+
+- **[Minimum direct pencil size for absolute PPT](absolute-ppt-minimum-direct-pencil/README.md).** Sharp lower bounds for arbitrary direct pencils, with separate unordered, closed sorted, and promised sorted conventions; no claims about lifts.
