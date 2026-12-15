@@ -191,3 +191,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Convex polygon ray-support reconstruction is NP-hard](convex-polygon-ray-support-hardness/README.md).** Binary-rational complexity result for the polar pair in Baumann et al. §4.8, with exact reduction, independent audit, and interval replays.
 
 - **[Paired side-data polygon reconstruction is NP-hard](convex-polygon-side-support-hardness/README.md).** An independent binary-rational reduction for Baumann et al. §4.9, using exact radial return and angle closure. Includes independent audit and interval replays.
+
+- **[Even cone-volume reconstruction with bit bounds](even-cone-volume-bit-algorithm/README.md).** Fixed-dimensional exact feasibility and bit-polynomial rational residual output. The higher-dimensional result uses the published symmetric log-Brunn–Minkowski theorem. Includes independent audit and exact regressions.
