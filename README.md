@@ -271,3 +271,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Nonlinear networks
 
 - **[Sharp sparsification by reweighting three-terminal power stars](three-terminal-power-star-sparsification/README.md).** Optimal cubic rate for retaining and rescaling original star profiles, with a separate exact quadratic case and explicit limits on broader topologies.
+
+## Graphon processes: conditional laws
+
+- **[Realized-host variance at the connectivity window](graphon-quenched-connectivity-variance/README.md).** An L² degree product approximation for the conditional law, its exact asymptotic variance, and a criterion for self-averaging.
