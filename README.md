@@ -165,3 +165,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Ordered quantile shear and the Wigner entropy transfer](ordered-quantile-shear/README.md).** A sharp one-dimensional total-variation bound for weighted averages of uniform samples on arbitrary measurable sets, plus a quantitative Wigner entropy application. He’s earlier strict floor and explicit estimate are credited; no optimal entropy value is claimed.
 
 - **[Box-cell compression and persistence](box-cell-compression/README.md).** Sharp duplicate-coordinate compression for induced finite product-cell complexes, with natural filtration maps and a fixed-star, small-list encoding. Includes independent audit and exact replays.
+
+- **[Sharp first-size PSD phase gaps](first-psd-phase-gaps/README.md).** Weighted simplex-facet rounding gives sharp ratios and equality classifications for all complex order-four and quaternionic order-six PSD objectives. The classical real triangle is included as a consistency case; gives independent proof audit and exact replays.
