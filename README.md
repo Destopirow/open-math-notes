@@ -171,3 +171,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[One calibrated spectrum as a coded probe](one-spectrum-coded-probe/README.md).** Exact one-spectrum reconstruction of labelled metric multigraphs under prescribed vertex coupling, a transfer to reciprocal delay networks, and a quantified distinction for Pistol’s degree-count conjecture. Includes independent audit and exact replays.
 
 - **[Sweep barriers and sparse amplification](sweep-barrier-tool/README.md).** A bounded-degree signed Ising family has a constant unrestricted barrier versus linear monotone barrier, with a precise [208] endpoint-box test in weak Schur colourings. Includes independent audit and exact replays.
+
+- **[Sharp distortion of common-direction sorted transport](sharp-slice-distortion/README.md).** For equal-weight point clouds, even the best common linear projection can incur Θ(N³) squared-cost distortion. Includes planar lower bound, dimension-independent upper bound, and independent audit.
