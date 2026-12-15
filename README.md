@@ -287,3 +287,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Quantum spectra and direct matrix inequalities
 
 - **[Minimum direct pencil size for absolute PPT](absolute-ppt-minimum-direct-pencil/README.md).** Sharp lower bounds for arbitrary direct pencils, with separate unordered, closed sorted, and promised sorted conventions; no claims about lifts.
+
+## Benchmark deductions with explicit dependencies
+
+- **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** A common eventual bound from three pinned public OpenAI results. The local deduction was independently checked; the upstream proofs were not independently checked here.
