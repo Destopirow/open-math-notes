@@ -161,3 +161,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Layered difference codes and three-projection hardness](layered-difference-codes/README.md).** Exact tier cuts and factorization-free bounded-distance decoding for heterogeneous cyclic phases. With three projections of a pair of bits, minimum distance is NP-complete even on identifiable simple unweighted graphs. Includes independent exact replay.
 
 - **[Rank-gap transfer for modular kernels and shared fading](rank-gap-transfer/README.md).** One block-rank calculation gives modular pole orders, Gram inverse moments, and interior outage power and logarithms, with explicit bad-reduction corrections. Includes independent proof review, exact replays, and a prior-work crosswalk.
+
+- **[Ordered quantile shear and the Wigner entropy transfer](ordered-quantile-shear/README.md).** A sharp one-dimensional total-variation bound for weighted averages of uniform samples on arbitrary measurable sets, plus a quantitative Wigner entropy application. He’s earlier strict floor and explicit estimate are credited; no optimal entropy value is claimed.
