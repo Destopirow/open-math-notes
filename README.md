@@ -1,6 +1,10 @@
 # Open mathematics notes
 
-Independently checked proofs, precise scopes, and reproducible certificates for open problems in harmonic analysis, combinatorics, and number theory. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
+Independently checked proofs, precise scopes, and reproducible certificates in mathematics and theoretical physics. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
+
+## Information theory
+
+- **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
 
 ## Harmonic analysis
 
