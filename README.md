@@ -193,3 +193,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Paired side-data polygon reconstruction is NP-hard](convex-polygon-side-support-hardness/README.md).** An independent binary-rational reduction for Baumann et al. §4.9, using exact radial return and angle closure. Includes independent audit and interval replays.
 
 - **[Even cone-volume reconstruction with bit bounds](even-cone-volume-bit-algorithm/README.md).** Fixed-dimensional exact feasibility and bit-polynomial rational residual output. The higher-dimensional result uses the published symmetric log-Brunn–Minkowski theorem. Includes independent audit and exact regressions.
+
+- **[Rigidity under unknown directional scales](projective-scale-rigidity/README.md).** Compact-law classification for independently rescaled oriented projections, finite sparse observation bounds, and noncompact ambiguity examples. Includes independent audit and replays.
