@@ -237,3 +237,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Projective geometry
 
 - **[Quantitative rigidity for large standard skew-line layers](large-standard-skew-line-rigidity/README.md).** A cutoff of 15 forces all finite-group extensions onto the same quadric. Qualitative large-size rigidity already follows from Laczkovich; the small cases remain open here.
+
+## Mathematical physics: finite-size phase coexistence
+
+- **[Complete-graph quantum interchange critical window](quantum-interchange-critical-window/README.md).** An explicit finite-volume well ratio and `log(n)/n` shift for fixed d ≥ 3; the thermodynamic landscape and general multiplicity-shift mechanism are credited as prior.
