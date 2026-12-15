@@ -21,6 +21,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Discrete geometry
 
+- **[Exact multiplicities of minimum-surface integer boxes](integer-box-optimum-multiplicity/README.md).** Exponent-tag composition yields exactly 2^⌊k/3⌋ minimizers infinitely often at fixed dimension k, with new multiplicities from k=6.
+
 - **[Radical annihilators for arbitrary finite alphabets](radical-configuration-annihilators/FINITE-ALPHABET.md).** Answers the finite-range Kari–Szabados conjecture in every dimension, with arbitrary complex colors and a torsion-flat decomposition; radicality also holds in abstract Abelian group rings. [Shorter integer proof](radical-configuration-annihilators/README.md). Not Nivat’s conjecture.
 
 - **[Integer convolution: periodic solutions and decidability in every rank](integer-convolution-periodicity/README.md).** Affirmative answers to Greenfeld–Tao Questions 1.11 and 1.12 for bounded integer solutions to translation equations with periodic integer data. One shared scalar unknown; no prescribed-range or indicator restriction. Includes independent audit and examples.
