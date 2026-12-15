@@ -1,5 +1,7 @@
 # Explicit finite spectral-zeta data determine the spectrum of a quantum graph
 
+**HKMP Conjecture 4.3:** [Fully supported eigenfunctions in every prescribed basis](FULL-SUPPORT-RECURRENT-CLUSTERS.md), with independent audit and a recurrence proof for degenerate clusters.
+
 **Kurasov Problem 36:** [One simple graph, two isospectral metrics with different shortest edges](SIMPLE-SHORTEST-EDGE.md). Proof, audit and two exact checks.
 
 **中文摘要。** 对边数至多为 $E$ 的紧致连通 Kirchhoff 量子图，前有限个正整数处的谱 ζ 值已足以唯一确定完整拉普拉斯谱与重数。给出显式上界，并对树与等边图改进。这是精确数据下的理想模型定理，不声称从近似数据稳定恢复，也不声称确定任意图的拓扑。

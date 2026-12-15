@@ -126,6 +126,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Mathematical physics
 
+- **[Fully supported eigenfunctions in every prescribed basis](quantum-graph-finite-zeta/FULL-SUPPORT-RECURRENT-CLUSTERS.md).** Answers the published HKMP Conjecture 4.3: for each connected compact standard quantum graph, every real or complex orthonormal eigenbasis has fully supported members with bounded frequency gaps. The nodal-count corollary is only for real bases.
+
 - **[The shortest edge cannot be heard, even on one simple graph](quantum-graph-finite-zeta/SIMPLE-SHORTEST-EDGE.md).** Negative answer to Kurasov’s Problem 36. Two metrics on the same ten-edge graph have identical standard-Laplacian spectra, including multiplicities, with shortest lengths 2 and 1. Includes an independent exact determinant replay.
 
 - **[An XS-stabilizer state with no single Pauli counterpart across all cuts](xs-entanglement-21/README.md).** A 21-qubit counterexample to Ni–Buerschaper–Van den Nest Eq. (119). The explicit XS encoding lifts the cyclic-four-level witness of Song and Cao; exact grouped Schmidt ranks and a binary symplectic obstruction give the separation. No claim of minimum size.
