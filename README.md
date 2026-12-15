@@ -291,3 +291,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Benchmark deductions with explicit dependencies
 
 - **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** A common eventual bound from three pinned public OpenAI results. The local deduction was independently checked; the upstream proofs were not independently checked here.
+
+## Planar random-walk cover times
+
+- **[Counterexamples to three proposed planar cover-time constants](planar-cover-time-degree-counterexamples/README.md).** Independently checked constructions below the stated DPRZ constants for maximum degrees 3, 4 and 6.
