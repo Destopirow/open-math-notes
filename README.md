@@ -275,3 +275,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Graphon processes: conditional laws
 
 - **[Realized-host variance at the connectivity window](graphon-quenched-connectivity-variance/README.md).** An L² degree product approximation for the conditional law, its exact asymptotic variance, and a criterion for self-averaging.
+
+## Symbolic dynamics and marginal sets
+
+- **[Nonsemialgebraic nearest-neighbor marginals at 133 symbols](nearest-neighbor-marginals-133/README.md).** A two-layer tiling construction improving the earlier 2947-symbol bound without claiming minimality.
