@@ -263,3 +263,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Random topology: robust connectivity
 
 - **[Critical-window resilience against adversarial top-face deletions](homological-hitting-adversarial-resilience/README.md).** A simultaneous rational cohomology criterion and exact first robust step for separately specified local and total budgets.
+
+## Graphon processes
+
+- **[Laplace criterion for a sharp connectivity window](graphon-laplace-connectivity-window/README.md).** An exact discrete hitting law and an if-and-only-if sharp-window criterion under the original paper's fixed-graphon assumptions.
