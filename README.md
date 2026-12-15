@@ -205,3 +205,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Coprime affine and Hall colour pinning](coprime-affine-pinning/README.md).** Logarithmic colour bounds beyond regular nilpotent actions via common-set matroid packing, with precise action-degree restrictions, earlier generation criteria, and independent replays.
 
 - **[Colour-disjoint pinning for coprime Hall towers](rado-hall-tower-pinning/README.md).** Logarithmic group-order budget and one-colour representative selection beyond abelian complements, with qualified scope and independent exact replay.
+
+- **[Exact AMR two-win threshold](amr-exact-two-win-threshold/README.md).** Full parameter criterion for arbitrary joint channels to guarantee at least two wins in the original rank-one model. Includes independent audit and a critical-point diagonal unitary; does not settle every k.
