@@ -175,3 +175,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Sharp distortion of common-direction sorted transport](sharp-slice-distortion/README.md).** For equal-weight point clouds, even the best common linear projection can incur Θ(N³) squared-cost distortion. Includes planar lower bound, dimension-independent upper bound, and independent audit.
 
 - **[Corner-flow fineness and its exact boundaries](corner-flow-fineness/README.md).** Pointwise finite rational ℓ₁ filling implies fineness with bounded attaching length and finite edge incidence; answers a question of Martínez–Pedroza. Includes counterexamples without perimeter control or for ℓₚ norms with p>1, and independent audit.
+
+- **[Ordered QR and rare cells in Haar frames](ordered-qr-rare-cells/README.md).** Simultaneous relative approximation of dependent Haar coordinate probabilities with arbitrarily small weights, and the resulting full-coverage threshold crossover under fixed-basis sampling.
