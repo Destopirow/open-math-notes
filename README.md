@@ -77,6 +77,10 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[The double-exponential Bernoulli factory (PD)](bernoulli-factory-double-exponential/README.md).** An integer-only construction for Occil's question, with uniform expected budgets for unknown-bias tosses and auxiliary fair bits.
 
+## Markov chains and statistical mechanics
+
+- **[Exact one-tag spectral reduction for binary spin chains](one-tag-spectral-gap/README.md).** For reversible block-exchangeable single-bit flips, counts plus one tagged bit per block separately suffice for the exact gap, even with missing ranks. Includes a uniform antiferromagnetic parity law and limits for weighted larger alphabets and binary long jumps.
+
 ## Probability on trees
 
 - **[Sharp reconstruction threshold in the hard-core broadcast, branching degrees 2–5](hardcore-tree-reconstruction/README.md).** Reconstruction holds precisely above Kesten–Stigum and fails at equality. This is distinct from the optimal heat-bath spectral gap.
