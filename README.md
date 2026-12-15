@@ -177,3 +177,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Corner-flow fineness and its exact boundaries](corner-flow-fineness/README.md).** Pointwise finite rational ℓ₁ filling implies fineness with bounded attaching length and finite edge incidence; answers a question of Martínez–Pedroza. Includes counterexamples without perimeter control or for ℓₚ norms with p>1, and independent audit.
 
 - **[Ordered QR and rare cells in Haar frames](ordered-qr-rare-cells/README.md).** Simultaneous relative approximation of dependent Haar coordinate probabilities with arbitrarily small weights, and the resulting full-coverage threshold crossover under fixed-basis sampling.
+
+- **[Minimum dimension of a globally shifted cross-distance table](cross-distance-dimension/README.md).** A strict feasibility criterion for the one-extra-dimension case, sharp two-extra-dimension examples, and an independent audit.
