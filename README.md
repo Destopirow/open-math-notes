@@ -267,3 +267,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Graphon processes
 
 - **[Laplace criterion for a sharp connectivity window](graphon-laplace-connectivity-window/README.md).** An exact discrete hitting law and an if-and-only-if sharp-window criterion under the original paper's fixed-graphon assumptions.
+
+## Nonlinear networks
+
+- **[Sharp sparsification by reweighting three-terminal power stars](three-terminal-power-star-sparsification/README.md).** Optimal cubic rate for retaining and rescaling original star profiles, with a separate exact quadratic case and explicit limits on broader topologies.
