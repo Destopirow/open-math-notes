@@ -255,3 +255,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Quantum information: measurement landscapes
 
 - **[Singular qutrit projective trap](singular-qutrit-projective-trap/README.md).** A nonglobal local maximum on the complete complex three-outcome flag, refuting the stratified reading of Salazar Question 12.2 for the stated generator.
+
+## Random networks: site reliability
+
+- **[Degree-profile and power-law site-fault window](degree-profile-site-fault-window/README.md).** Full-connectivity and typical-graph reliability for specified logarithmic degree profiles; rigorous γ>5 subcase with a separate ensemble definition and rounding-sensitive window.
