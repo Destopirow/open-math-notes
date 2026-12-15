@@ -251,3 +251,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Algebraic geometry: branched covers
 
 - **[Binary inertia and the Kodaira threshold](binary-inertia-kodaira-threshold/README.md).** An explicit linear-span criterion at the critical hyperplane count, including a non-Fano test with the same branch arrangement and label counts.
+
+## Quantum information: measurement landscapes
+
+- **[Singular qutrit projective trap](singular-qutrit-projective-trap/README.md).** A nonglobal local maximum on the complete complex three-outcome flag, refuting the stratified reading of Salazar Question 12.2 for the stated generator.
