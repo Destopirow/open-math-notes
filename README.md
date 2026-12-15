@@ -228,3 +228,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Metric geometry
 
 - **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
+
+## Projective geometry
+
+- **[Quantitative rigidity for large standard skew-line layers](large-standard-skew-line-rigidity/README.md).** A cutoff of 15 forces all finite-group extensions onto the same quadric. Qualitative large-size rigidity already follows from Laczkovich; the small cases remain open here.
