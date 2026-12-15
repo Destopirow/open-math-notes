@@ -167,3 +167,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Box-cell compression and persistence](box-cell-compression/README.md).** Sharp duplicate-coordinate compression for induced finite product-cell complexes, with natural filtration maps and a fixed-star, small-list encoding. Includes independent audit and exact replays.
 
 - **[Sharp first-size PSD phase gaps](first-psd-phase-gaps/README.md).** Weighted simplex-facet rounding gives sharp ratios and equality classifications for all complex order-four and quaternionic order-six PSD objectives. The classical real triangle is included as a consistency case; gives independent proof audit and exact replays.
+
+- **[One calibrated spectrum as a coded probe](one-spectrum-coded-probe/README.md).** Exact one-spectrum reconstruction of labelled metric multigraphs under prescribed vertex coupling, a transfer to reciprocal delay networks, and a quantified distinction for Pistol’s degree-count conjecture. Includes independent audit and exact replays.
