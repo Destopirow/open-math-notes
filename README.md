@@ -159,3 +159,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[AMR rank-one qubit grouping is not optimal](amr-partition-counterexample/README.md).** An exact five-trial, two-win counterexample to the grouping-optimality question in AMR §5, in their original rank-one model. Every proper independent partition fails; a separate audit proves minimality for k>1.
 
 - **[Layered difference codes and three-projection hardness](layered-difference-codes/README.md).** Exact tier cuts and factorization-free bounded-distance decoding for heterogeneous cyclic phases. With three projections of a pair of bits, minimum distance is NP-complete even on identifiable simple unweighted graphs. Includes independent exact replay.
+
+- **[Rank-gap transfer for modular kernels and shared fading](rank-gap-transfer/README.md).** One block-rank calculation gives modular pole orders, Gram inverse moments, and interior outage power and logarithms, with explicit bad-reduction corrections. Includes independent proof review, exact replays, and a prior-work crosswalk.
