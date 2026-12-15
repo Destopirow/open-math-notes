@@ -81,6 +81,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Additive number theory
 
+- **[Same cyclic-subfield index, different invariant factors](cyclic-subfield-invariant-factors/README.md).** Tame and wild abelian number fields over the rationals with the same Galois group and de Smit index can have quotient exponents whose ratio is unbounded. Includes the smallest-degree contrast, in degree eight, and two exact checks.
+
 - **[Frobenius quotient laws uniform over every generator gap modulo a prime](frobenius-quotient-tail/UNIFORM-ALL-GAPS-TYPICAL.md).** The integer branch has the same affine Haar limit and subcritical moments for all $1\le d<p$; the [second moment](frobenius-quotient-tail/UNIFORM-ALL-GAPS-MOMENT.md) has the uniform constant $3/\pi^2$. No transfer to nonuniform coprime or positive relative-gap sampling is claimed.
 
 - **[Counting product-free subsets at the square-root boundary](product-free-square-boundary/README.md).** Matches Cameron–Erdős’s historical lower bound with $\Theta(2^{N-\lfloor\sqrt N\rfloor})$, gives explicit boundary expansions and proves infinitely many subsequential limits. Separates OEIS A326489, A326117 and distinct pairs only.
