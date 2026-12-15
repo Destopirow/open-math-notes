@@ -220,6 +220,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Directed graphs and inverse eigenvalue problems
 
 - **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
+- **[Fixed-sign spectral-angle cells for arbitrary directed graphs](signed-spectral-angle-cells/README.md).** Uniform finite Farey partition for independent free magnitudes, with a separate bounded-frequency delay result; fixed-point and common-anchor precedents credited.
 
 ## Discrete geometry
 
