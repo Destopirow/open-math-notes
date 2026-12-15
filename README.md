@@ -214,6 +214,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Full classification of AMR one-win grouping](amr-one-win-grouping-classification/README.md).** The prescribed grouping is optimal for one win or at least half the rounds, and strictly suboptimal for every intermediate pair. This does not compute the general joint threshold or rule out all proper partitions.
 - **[Maximally entangled normal form for perfect rank-one hedging](amr-pure-rank-one-normal-form/README.md).** Preserves all upward-closed certainty events under changed tests. The noncommuting pure case reduces to the two generalized spectral extrema; an unrestricted mixed-tester support observation is separate.
 - **[Certified additive approximation of AMR certainty thresholds](amr-rational-harmonic-sdp/README.md).** Explicit rational semidefinite formulation plus a problem-specific gap for bit-polynomial approximation; no polynomial-time exact boundary claim.
+- **[Exact cosine families for odd-qubit Elegant Joint Measurements](odd-cosine-elegant-joint-measurements/README.md).** Every odd n≥5 has an explicit entire measurement-basis path from the specified Pauwels–Gisin EJM, with fixed local directions and cosine radius.
 
 - **[Exact adversarial resistance noise radius](exact-resistance-noise-radius/README.md).** For n≥4, the sharp uniform graph-completion noise radius is 1/[n(n−2)]. Crediting the earlier convex recovery algorithm, this establishes identifiability rather than optimal-radius efficient decoding.
 
