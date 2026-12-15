@@ -1,0 +1,30 @@
+# Sibling deficit phase laws for growing album indices and rate mixtures
+Independently checked partial answer to [Christopher D. Long, §7](https://arxiv.org/html/2606.29635v1#S7), concerning growing album indices and nonuniform coupon probabilities. The ranges here do not cover all growing or heterogeneous regimes. See the [audit](AUDIT-SIBLING-COUPON-PHASE-LAWS.md) for precise distinctions from Long’s fixed-index limit and expectation results, Neal’s heterogeneous completion-time theorem, and Doumas–Spektor’s finite-size expectation extremality.
+
+## Conditional Poisson model used throughout
+Take independent rate λ_i Poisson clocks, T maximum of first arrivals, U_j number with fewer than j copies at T. It matches discrete order by exponential superposition. Given T=t and last type ℓ, its count is 1, and all other counts are independent Poi(λ_i t) conditioned on at least one. This follows by conditioning on ℓ's continuous first-arrival density, independent from events first arrival ≤t for the others. Thus U_j=1+sum of independent Bernoulli indicators given (T,ℓ); conditional variance ≤ conditional mean, or ≤N. Joint j statements require only coordinatewise concentration at common T, not independence across j.
+
+## A. Uniform rates, growing j
+By time rescaling take all rates 1. L=log N, Y_N=T−L converges to standard Gumbel Y with CDF exp(−e^(−y)), since P(T≤L+y)=(1−e^(−y)/N)^N. Write r_N=j_N−1≥1.
+- If r_N/L→α∈[0,1), then
+   U_{j_N}/(L^{r_N}/r_N!) ⇒ Exp(1)^{1−α}/(1−α),
+  jointly for any finite list of such indices with the **same** exponential variable.
+- If (r_N−L)/sqrt L→β∈R, then U_{j_N}/N→Φ(β) in probability, and more sharply
+   sqrt L (U_{j_N}/N−P(Poi(L)≤r_N)) ⇒ −φ(β)Y,
+  jointly for finite lists with common Gumbel Y. The exact deterministic centering avoids unsourced Edgeworth terms and lattice effects.
+- If r_N/L→α>1, then U_{j_N}/N→1 (Chebyshev or exponential tail at T=L+O_P(1)).
+Thus Long's literal common exponential law persists for j_N=o(log N), changes to different powers for j_N proportional to log N below threshold, and crosses to near-deterministic saturation at the sqrt(log N) window.
+
+Proof first regime: t=L+y for bounded y. Conditional expectation (independent of ℓ) is 1+(N−1) e^(−t)t^r/r! times Σ_{l=0}^{r−1}(r)_l/t^l divided by 1−e^(−t), with falling factorial. Sum→1/(1−α) uniformly on bounded y by geometric domination (r/t≤α'<1), and (1+y/L)^r→e^(αy). Divide by L^r/r!→∞ (for diverging r, use r≤α'L, factorial≤r^r, fixed r elementary), conditional variance vanishes on that scale uniformly bounded y by mean bound. Continuous mapping from tight Y_N gives claimed law, W=e^(−Y) exponential. Second regime: conditional expected fraction differs from F_r(t)=P(Poi(t)≤r) by O(1/N) on bounded y (subtract probability of 0 and condition; add last type). Conditional centered fluctuations are O_P(N^−1/2). Exact derivative F_r′(t)=−P(Poi(t)=r). Stirling/local CLT at t=L+y with r=L+β sqrt L+o(sqrt L), uniformly bounded y, gives sqrt L F'_r(t)→−φ(β). Hence centered mean shift is −φ(β)y to first order and standard Poisson CLT gives the zeroth-order Φ(β). Tightness and common T give joint assertions, including combinations of regime A statements if desired.
+
+## B. Nonuniform bounded rates, fixed j
+Assume rates λ_{N,i}∈[a,b] for constants 0<a≤b<∞; they are unnormalized relative rates, allowed because common scaling is only choice of clock. Let t_N solve Σ_i e^(−λ_i t_N)=1, and assume the probability measures μ_N=Σ_i e^(−λ_i t_N) δ_{λ_i} converge weakly to μ. Then t_N between log N/b and log N/a, and
+    P(Y≤y)=exp(−m_0(y)),  m_l(y)=∫λ^l e^(−λ y) μ(dλ)
+is limiting CDF of T−t_N. For any fixed j≥2 and jointly in finite lists,
+    U_j / t_N^(j−1) ⇒ m_{j−1}(Y)/(j−1)!.
+Proof: expand log completion product; max individual e^(−λ_i(t_N+y))→0 uniformly bounded y and total sum converges to m0(y), so quadratic log terms vanish and limit CDF tight and continuous. At t=t_N+y, independent conditional count probabilities equal e^(−λ_i t)(Σ_{h=1}^{j−1}(λ_i t)^h/h!)/(1−e^(−λ_i t)). For fixed j highest term gives the limiting conditional mean after dividing by t_N^(j−1), uniformly bounded y. Uniformity in μ_N follows equicontinuity in y on compact through bounded rates. Omit one type ℓ with error negligible and use conditional variance ≤mean. Common Y gives all coordinates. If μ_N fails converge, result applies to convergent subsequences, not a single mandatory distribution.
+In particular W=m0(Y) still Exp(1), but a **nondegenerate** μ generally prevents all coordinates being deterministic multiples of W: ratio m_l(y)/m_0(y) has strictly negative derivative −Cov_y(λ^l,λ) for l>0 under the exponentially tilted μ_y if μ is not a point mass. Even ratios m_2/m_1 vary by the same argument with λμ. Concentrating empirical unweighted rates says nothing about tilted μ automatically, a critical boundary.
+
+## Two tested models
+1. Growing uniform album r/L=1/2. Exact conditional mean divided by L^r/r! at y=0 computed by ratio recurrence of Poisson terms: 1.945388822 at L=64, 1.984949393 at L=256, 1.996131299 at L=1024, vs target 2. At L=1024, y=(−1,+1) gives 3.293454842 and 1.209248790 vs 3.297442541 and 1.213061319. Numerical model evaluations, not Monte Carlo proof.
+2. Mixed test with m channels rate1 and m² rate2, N=m+m². t_N=log(m φ), φ=(1+sqrt5)/2, μ=(1/φ)δ_1+(1/φ²)δ_2 exactly for every m. Completion CDF at its center exact (1−1/(mφ))^m(1−1/(mφ)^2)^(m²): computed .3642433695, .3671719431, .3678091334 at m=20,100,1000 vs e^−1. Write Z=e^−Y and w1=φ^−1,w2=φ^−2. For j=2 limit is w1 Z+2w2 Z², for j=3 limit times 2 is w1 Z+4w2 Z². Ratio nonconstant; rare subpopulation of only m among m+m² changes full joint limit. Physical interpretation only as exact stochastic model of independent event channels, not a laboratory finding. Bounded rates and finite fixed album list essential to B as stated; not an arbitrary changing-album heterogeneous joint theorem. Both calculations recorded explicitly in tool-free formulas for independent replay.

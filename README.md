@@ -241,3 +241,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Mathematical physics: finite-size phase coexistence
 
 - **[Complete-graph quantum interchange critical window](quantum-interchange-critical-window/README.md).** An explicit finite-volume well ratio and `log(n)/n` shift for fixed d ≥ 3; the thermodynamic landscape and general multiplicity-shift mechanism are credited as prior.
+
+## Probability: stopped profiles
+
+- **[Sibling coupon phase laws and stopped degree profiles](sibling-coupon-stopped-profiles/README.md).** Joint limits for growing or heterogeneous coupon albums in explicit regimes, with a separate random-graph application and a bounded-count failure boundary.
