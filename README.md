@@ -203,3 +203,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[The centered toroidal radius in complex order four](centered-toroidal-core-four/README.md).** Answers Eriksson §8 Question 1 with the uniform constant √3/2 and tetrahedral SIC uniqueness. Distinct from the PSD phase-gap result; known SIC attainment and exact toroidal membership are credited.
 
 - **[Coprime affine and Hall colour pinning](coprime-affine-pinning/README.md).** Logarithmic colour bounds beyond regular nilpotent actions via common-set matroid packing, with precise action-degree restrictions, earlier generation criteria, and independent replays.
+
+- **[Colour-disjoint pinning for coprime Hall towers](rado-hall-tower-pinning/README.md).** Logarithmic group-order budget and one-colour representative selection beyond abelian complements, with qualified scope and independent exact replay.
