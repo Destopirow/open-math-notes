@@ -157,3 +157,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Weighted tensor Gram lifts by Boolean flow](weighted-tensor-gram/README.md).** A constructive feasibility criterion for prescribed-diagonal cancellation, with a rank-two qutrit test guaranteeing n−1 of n wins, a Hamming-list exclusion separation, and exact weighted two-face discrepancy. Includes independent audit and exact replays; the earlier rank-one result remains intact.
 
 - **[AMR rank-one qubit grouping is not optimal](amr-partition-counterexample/README.md).** An exact five-trial, two-win counterexample to the grouping-optimality question in AMR §5, in their original rank-one model. Every proper independent partition fails; a separate audit proves minimality for k>1.
+
+- **[Layered difference codes and three-projection hardness](layered-difference-codes/README.md).** Exact tier cuts and factorization-free bounded-distance decoding for heterogeneous cyclic phases. With three projections of a pair of bits, minimum distance is NP-complete even on identifiable simple unweighted graphs. Includes independent exact replay.
