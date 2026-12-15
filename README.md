@@ -246,3 +246,4 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Sibling coupon phase laws and stopped degree profiles](sibling-coupon-stopped-profiles/README.md).** Joint limits for growing or heterogeneous coupon albums in explicit regimes, with a separate random-graph application and a bounded-count failure boundary.
 - **[Critical erasure at homological connectivity](homological-hitting-erasure/README.md).** The coupled Linial–Meshulam delay law and exact zero-delay limit under independent thinning; known topological hitting theorems credited separately.
+- **[Logarithmic regular network site-fault window](regular-network-site-fault-window/README.md).** A rigorous version of the predicted site-fault window for the uniform simple regular ensemble, including typical-graph reliability.
