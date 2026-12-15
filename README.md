@@ -8,6 +8,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Harmonic analysis
 
+- **[Binary tomography and balanced carries](binary-carry-tomography/README.md).** Genuine four-channel binary differences have a sharp support minimum governed by the least prime quotient, and all extremizers lift balanced carries. The earlier prime digit optimum is credited.
+
 - **[Exact Lee constants for two $3\times3$ matrices](lee-three/README.md).** Gives the sharp global algebraic values at $p=4/3$ and $p=3/2$, with a stationary reduction for other exponents between one and two. Not a dimension-free theorem.
 
 - **[Nonnegative common tilings on the real line](multi-lattice-tilings/QUESTION-6.md).** Negative answer to Kolountzakis–Papageorgiou Question 6, arXiv:2106.11701v2. For $N$ distinct comparable periods, a nonnegative common tile needs support diameter growing linearly in $N$. Explains the link to Logan's existing zero-count theorem, gives a self-contained interpolation proof, and quantifies the cancellation necessary for signed sublinear support.
