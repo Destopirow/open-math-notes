@@ -220,3 +220,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Directed graphs and inverse eigenvalue problems
 
 - **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
+
+## Metric geometry
+
+- **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
