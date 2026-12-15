@@ -126,6 +126,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Mathematical physics
 
+- **[A finite plateau in optimal Dirichlet partition energies](quantum-graph-finite-zeta/DIRICHLET-STAR-PLATEAU.md).** A three-star with arms 1, 1, and 3/4 refutes both parts of Kennedy–Kurasov–Léna–Mugnolo Conjecture 6.6; the exact onset is p*≈1.39612. Separate proof audit and exact witnesses.
+
 - **[Fully supported eigenfunctions in every prescribed basis](quantum-graph-finite-zeta/FULL-SUPPORT-RECURRENT-CLUSTERS.md).** Answers the published HKMP Conjecture 4.3: for each connected compact standard quantum graph, every real or complex orthonormal eigenbasis has fully supported members with bounded frequency gaps. The nodal-count corollary is only for real bases.
 
 - **[The shortest edge cannot be heard, even on one simple graph](quantum-graph-finite-zeta/SIMPLE-SHORTEST-EDGE.md).** Negative answer to Kurasov’s Problem 36. Two metrics on the same ten-edge graph have identical standard-Laplacian spectra, including multiplicities, with shortest lengths 2 and 1. Includes an independent exact determinant replay.

@@ -1,5 +1,7 @@
 # Explicit finite spectral-zeta data determine the spectrum of a quantum graph
 
+**Spectral partitions:** [An exact finite plateau on a three-star](DIRICHLET-STAR-PLATEAU.md) refutes both parts of Kennedy–Kurasov–Léna–Mugnolo Conjecture 6.6.
+
 **HKMP Conjecture 4.3:** [Fully supported eigenfunctions in every prescribed basis](FULL-SUPPORT-RECURRENT-CLUSTERS.md), with independent audit and a recurrence proof for degenerate clusters.
 
 **Kurasov Problem 36:** [One simple graph, two isospectral metrics with different shortest edges](SIMPLE-SHORTEST-EDGE.md). Proof, audit and two exact checks.
