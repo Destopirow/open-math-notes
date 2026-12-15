@@ -195,3 +195,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Even cone-volume reconstruction with bit bounds](even-cone-volume-bit-algorithm/README.md).** Fixed-dimensional exact feasibility and bit-polynomial rational residual output. The higher-dimensional result uses the published symmetric log-Brunn–Minkowski theorem. Includes independent audit and exact regressions.
 
 - **[Rigidity under unknown directional scales](projective-scale-rigidity/README.md).** Compact-law classification for independently rescaled oriented projections, finite sparse observation bounds, and noncompact ambiguity examples. Includes independent audit and replays.
+
+- **[Exact threshold for projecting three-point multisets](three-point-projection-threshold/README.md).** Generic 2k directions recover every three-point multiset in dimension k, matching the prior lower bound. Includes the ordinary/skipped-degree moment-curve distinction and independent review.
