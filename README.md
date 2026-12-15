@@ -279,3 +279,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Symbolic dynamics and marginal sets
 
 - **[Nonsemialgebraic nearest-neighbor marginals at 133 symbols](nearest-neighbor-marginals-133/README.md).** A two-layer tiling construction improving the earlier 2947-symbol bound without claiming minimality.
+
+## Flag vectors and decision complexity
+
+- **[Fixed-dimensional affine flag feasibility](fixed-dimensional-flag-feasibility/README.md).** Small arithmetic certificates in every fixed dimension and polynomial-time algorithms through dimension five, as a partial answer to Nevo Problem 6.6.
