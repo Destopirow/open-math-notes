@@ -259,3 +259,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Random networks: site reliability
 
 - **[Degree-profile and power-law site-fault window](degree-profile-site-fault-window/README.md).** Full-connectivity and typical-graph reliability for specified logarithmic degree profiles; rigorous γ>5 subcase with a separate ensemble definition and rounding-sensitive window.
+
+## Random topology: robust connectivity
+
+- **[Critical-window resilience against adversarial top-face deletions](homological-hitting-adversarial-resilience/README.md).** A simultaneous rational cohomology criterion and exact first robust step for separately specified local and total budgets.
