@@ -15,7 +15,7 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
-- **[Radical annihilator ideals for finite-valued integer configurations](radical-configuration-annihilators/README.md).** Extends Kari–Szabados Theorem 21 to every dimension in its finitary integral setting; also gives a torsion-flat description and exact bounded prime summands. Not Nivat’s conjecture or a statement for arbitrary complex alphabets.
+- **[Radical annihilators for arbitrary finite alphabets](radical-configuration-annihilators/FINITE-ALPHABET.md).** Answers the finite-range Kari–Szabados conjecture in every dimension, with arbitrary complex colors and a torsion-flat decomposition; radicality also holds in abstract Abelian group rings. [Shorter integer proof](radical-configuration-annihilators/README.md). Not Nivat’s conjecture.
 
 - **[Integer convolution: periodic solutions and decidability in every rank](integer-convolution-periodicity/README.md).** Affirmative answers to Greenfeld–Tao Questions 1.11 and 1.12 for bounded integer solutions to translation equations with periodic integer data. One shared scalar unknown; no prescribed-range or indicator restriction. Includes independent audit and examples.
 

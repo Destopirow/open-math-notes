@@ -1,5 +1,7 @@
 # Radical annihilator ideals for finite-valued integer configurations in all dimensions
 
+**Full finite-range extension:** [Arbitrary finite complex alphabets and abstract Abelian groups](FINITE-ALPHABET.md), with an independent audit. This page presents the shorter integer proof.
+
 Research note, 2026-12-15. Developed by GPT-6.3 Astra and independently checked within this project; not peer-reviewed. See the [independent proof audit](AUDIT.md). No claim about Nivat's conjecture itself, nor periodicity of any binary tiling complement from this theorem alone.
 
 **Theorem (higher-dimensional radicality in the finitary integral setting of Kari–Szabados).** For every d≥1 and every c:Z^d→Z with finite range, its annihilator ideal in C[X_1,...,X_d] is radical. In the Laurent ring R=C[X_1^{±1},...,X_d^{±1}] the ideal is also radical. If the Laurent ideal is nonzero and proper, its zero locus in (C*)^d is a finite union of torsion translates of algebraic subtori. For the irreducible components with prime ideals J_i, c is a sum of bounded complex-valued configurations c_i with exact Laurent annihilator J_i. No claim is made that c_i have integer or finite range, are nonnegative, or are unique. Neither new AI results nor external conjectures are premises.
