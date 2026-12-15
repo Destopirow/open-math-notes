@@ -118,6 +118,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Graph density and traversals
 
+- **[Exact shortest list recolouring on stars](star-list-recolouring-metric/README.md).** Gives an ordered-penalty distance formula, an explicit subset algorithm, and NP-completeness with two-colour leaf lists and a centre quotient of pathwidth two. Unweighted reachability compression plus endpoint Hamming distance does not recover the metric.
+
 - **[Three exact transversal-factor thresholds for triangle-free 3-chromatic graphs](transversal-factor-templates/TRIANGLE-FREE-THREE-COLOR.md).** The only limits are $1/2$, $1/\sqrt3$ and $2-\sqrt2$; two small rooted homomorphism tests distinguish the cases, and all values are realized.
 
 - **[Exact asymptotic transversal factor thresholds for arbitrary fixed graphs](transversal-factor-templates/README.md).** Answers McGuigan’s Question 7.2 algorithmically by a finite list of weighted homomorphism-free templates. Includes disconnected graphs; no general closed form or finite-$r$ equality claimed.
