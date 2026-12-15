@@ -197,3 +197,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Rigidity under unknown directional scales](projective-scale-rigidity/README.md).** Compact-law classification for independently rescaled oriented projections, finite sparse observation bounds, and noncompact ambiguity examples. Includes independent audit and replays.
 
 - **[Exact threshold for projecting three-point multisets](three-point-projection-threshold/README.md).** Generic 2k directions recover every three-point multiset in dimension k, matching the prior lower bound. Includes the ordinary/skipped-degree moment-curve distinction and independent review.
+
+- **[Frattini matroid pinning for structured matching graphs](frattini-matroid-pinning/README.md).** A logarithmic colour budget guarantees mutually colour-disjoint pinned trees for regular nilpotent translations and commuting permutation actions, but not arbitrary matching graphs.
