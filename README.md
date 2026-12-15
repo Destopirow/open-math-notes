@@ -189,3 +189,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Signed-slice synchronization](signed-slice-synchronization/README.md).** A finite-moment pole test for consistency of unknown directional offsets and sharp sparse-data moment/bispectrum orders, with independent review and exact replays.
 
 - **[Convex polygon ray-support reconstruction is NP-hard](convex-polygon-ray-support-hardness/README.md).** Binary-rational complexity result for the polar pair in Baumann et al. §4.8, with exact reduction, independent audit, and interval replays.
+
+- **[Paired side-data polygon reconstruction is NP-hard](convex-polygon-side-support-hardness/README.md).** An independent binary-rational reduction for Baumann et al. §4.9, using exact radial return and angle closure. Includes independent audit and interval replays.
