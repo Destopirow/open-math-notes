@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[Radical annihilator ideals for finite-valued integer configurations](radical-configuration-annihilators/README.md).** Extends Kari–Szabados Theorem 21 to every dimension in its finitary integral setting; also gives a torsion-flat description and exact bounded prime summands. Not Nivat’s conjecture or a statement for arbitrary complex alphabets.
+
 - **[Integer convolution: periodic solutions and decidability in every rank](integer-convolution-periodicity/README.md).** Affirmative answers to Greenfeld–Tao Questions 1.11 and 1.12 for bounded integer solutions to translation equations with periodic integer data. One shared scalar unknown; no prescribed-range or indicator restriction. Includes independent audit and examples.
 
 - **[Density zero for arbitrary-center radius-one perfect codes in root lattices](root-lattice-anticodes/PRIMARY-DENSITY.md).** A finite translational tile has a pure prime-power mask zero for each prime divisor of its size, even without a periodic complement; a norm obstruction and two finite sieves then give density zero for the admissible ranks of $A_n$. Not the full prime-power conjecture.
