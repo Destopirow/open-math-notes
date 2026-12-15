@@ -207,3 +207,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Colour-disjoint pinning for coprime Hall towers](rado-hall-tower-pinning/README.md).** Logarithmic group-order budget and one-colour representative selection beyond abelian complements, with qualified scope and independent exact replay.
 
 - **[Exact AMR two-win threshold](amr-exact-two-win-threshold/README.md).** Full parameter criterion for arbitrary joint channels to guarantee at least two wins in the original rank-one model. Includes independent audit and a critical-point diagonal unitary; does not settle every k.
+
+- **[Exact AMR half-win threshold for even n](amr-even-half-win-threshold/README.md).** Pairing is optimal when exactly half the rounds must be guaranteed in the original rank-one model. The new n≥6 range does not overlap the published exact two-win result.
