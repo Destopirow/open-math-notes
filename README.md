@@ -15,6 +15,8 @@ Independently checked proofs, precise scopes, and reproducible certificates for 
 
 ## Discrete geometry
 
+- **[Integer convolution: periodic solutions and decidability in every rank](integer-convolution-periodicity/README.md).** Affirmative answers to Greenfeld–Tao Questions 1.11 and 1.12 for bounded integer solutions to translation equations with periodic integer data. One shared scalar unknown; no prescribed-range or indicator restriction. Includes independent audit and examples.
+
 - **[Density zero for arbitrary-center radius-one perfect codes in root lattices](root-lattice-anticodes/PRIMARY-DENSITY.md).** A finite translational tile has a pure prime-power mask zero for each prime divisor of its size, even without a periodic complement; a norm obstruction and two finite sieves then give density zero for the admissible ranks of $A_n$. Not the full prime-power conjecture.
 
 - **[No radius-one perfect code in the root lattice $A_{18}$](root-lattice-anticodes/UNIT-BALL-RANK18-NONTILING.md).** Resolves rank 18 of Kovačević’s arbitrary-center question, extending the classical exclusion for lattice centers. No claim about general projective planes or other ranks.
