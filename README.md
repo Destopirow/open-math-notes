@@ -185,3 +185,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Reserve-basis consensus](reserve-basis-consensus/README.md).** Exact vector balance with few amplified conversions in the low-rank, high-amplification regime. Includes signed inputs, an independent audit, and exact rational checks.
 
 - **[Explicit separable mesh pattern formulas](separable-mesh-formulas/README.md).** Formula and state-compression refinements for S3, S4, S6 and S7, plus joint moment sums in one quadratic field. Credits the earlier formalized coefficient algorithm and marked-cell transfer.
+
+- **[Signed-slice synchronization](signed-slice-synchronization/README.md).** A finite-moment pole test for consistency of unknown directional offsets and sharp sparse-data moment/bispectrum orders, with independent review and exact replays.
