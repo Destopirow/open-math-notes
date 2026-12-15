@@ -183,3 +183,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Targeted probes for two missing finite directions](two-slice-sparse-probes/README.md).** Equality structure of finite ghosts, a known-total probe design criterion by graph cuts, and an exact Wigner parity setting application. Earlier finite-Radon minimum sizes are credited.
 
 - **[Reserve-basis consensus](reserve-basis-consensus/README.md).** Exact vector balance with few amplified conversions in the low-rank, high-amplification regime. Includes signed inputs, an independent audit, and exact rational checks.
+
+- **[Explicit separable mesh pattern formulas](separable-mesh-formulas/README.md).** Formula and state-compression refinements for S3, S4, S6 and S7, plus joint moment sums in one quadratic field. Credits the earlier formalized coefficient algorithm and marked-cell transfer.
