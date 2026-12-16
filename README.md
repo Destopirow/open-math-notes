@@ -388,3 +388,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Exact posterior tails for an elliptic Student prior](elliptic-student-posterior-tails/README.md).** Proves Karakuş–Eyüpoğlu Conjecture 7.3, gives the one-sided leading constant and a conditional product limit in total variation. Does not cover coordinate-product priors.
 
 - **[Exact log-chain tails for independent pure-power priors](product-prior-log-chain-posterior-tails/README.md).** Answers the separate exact-asymptotics question of Karakuş–Eyüpoğlu with a logarithmic chain degree and an explicit leading constant; verifies the authors’ three-dimensional prediction.
+
+## Graph posets
+
+- **[A finite counterexample to Smith–Tomon Question 22](connected-spanning-nonsperner-q22/README.md).** Gives a 46-vertex simple 2-connected planar host whose connected spanning-subgraph poset is not Sperner. It does not address minimum order or exact width.
