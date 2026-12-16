@@ -36,3 +36,5 @@ The [joint subword-count certificate](joint-subword-certificate/) excludes a ful
 [Weighted and history-aware local certificates](weighted-history-certificates/) verify several actual archived states, including two strict first-mode exclusions. They do not update the global interval.
 
 At archived node 417735, [a separate all-first-action certificate](all-first-417735/) proves the full local offline interval [103,106]. The local result does not change the global interval.
+
+[Exact short G-query compiler](short-g-run-compiler/): synthesizes or rules out every one-query short split-position decoder for additive observations on a complete known-support permutation fibre. No change to the score interval.
