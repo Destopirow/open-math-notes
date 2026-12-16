@@ -1,0 +1,111 @@
+'use strict';
+// Independent audit replay, Node >=18; no dependencies or contestant artifacts.
+function assert(ok,label){if(!ok)throw new Error(label);}
+const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+function pop(s){let n=0;while(s){s&=s-1;n++;}return n;}
+// Bit-parallel LCS row-difference algorithm (Allison–Dix, 1986, DOI 10.1016/0020-0190(86)90091-8).
+// This implementation is separate from the author's DP/shuffle and literal-subsequence code.
+function build(q){
+ const masks=Array(10).fill(0);
+ for(let i=0;i<q.length;i++)masks[Number(q[i])]|=1<<i;
+ return t=>{let s=0;for(const x of t){const w=s|masks[Number(x)];s=w&~(w-((s<<1)|1));}return pop(s);};
+}
+function perm(s,k,f){
+ function v(pre,left){if(pre.length===k){f(pre);return;}
+ for(let i=0;i<left.length;i++)v(pre+left[i],left.slice(0,i)+left.slice(i+1));}
+ v('',s);
+}
+const mat=(h,w,f)=>Array.from({length:h},()=>Array.from({length:w},f));
+const proposals=['405167','40516','05679','5679'];
+const labels=proposals.map(build), q='01234', first=build(q);
+const pool='012345679', by=[];
+for(let omit=0;omit<pool.length;omit++){
+ const S=pool.slice(0,omit)+pool.slice(omit+1);
+ const rows=proposals.map(p=>mat(6,p.length+1,()=>0));
+ perm(S,8,t=>{const i=first(t);for(let p=0;p<labels.length;p++)rows[p][i][labels[p](t)]++;});
+ by.push(rows);
+}
+const exact=proposals.map(p=>mat(6,p.length+1,()=>0));
+const shortcut=proposals.map(p=>mat(6,p.length+1,()=>0n));
+for(const rows of by){
+ for(let p=0;p<rows.length;p++){
+  const m=rows[p], a=m.map(r=>r.reduce((x,y)=>x+y,0));
+  const b=m[0].map((_,j)=>m.reduce((x,r)=>x+r[j],0));
+  assert(a.reduce((x,y)=>x+y,0)===40320,'support total');
+  for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++){
+   exact[p][i][j]+=m[i][j];shortcut[p][i][j]+=BigInt(a[i])*BigInt(b[j]);
+  }
+ }
+}
+const ratios=shortcut.map(m=>m.map(r=>r.map(String)));
+if(typeof process!=='undefined'&&process.argv[2]){
+ const data=JSON.parse(require('node:fs').readFileSync(process.argv[2],'utf8'));
+ assert(same(exact,data.map(d=>d.exact)),'all exact cells');
+ assert(same(ratios,data.map(d=>d.naiveNumerator)),'all support-product cells');
+}
+const cells=[[0,3,2],[1,2,2],[2,2,2]];
+const result=cells.map(([p,i,j])=>[exact[p][i][j],String(shortcut[p][i][j])]);
+assert(same(result,[[50338,'1844137344'],[68592,'3013984512'],[80326,'2883928320']]),'quoted cells');
+for(let i=0;i<exact[3].length;i++)for(let j=0;j<exact[3][i].length;j++)
+ assert(BigInt(exact[3][i][j])*40320n===shortcut[3][i][j],'disjoint equality');
+for(const m of exact)assert(m.flat().reduce((x,y)=>x+y,0)===362880,'all class-8 worlds');
+
+// Start from actual official target pool; the Y observations force all five
+// required digits and none of the other five, hence we need only generate class 5.
+function y(q,t){return [...q].filter(c=>t.includes(c)).length;}
+const P=[];perm('012346789',5,t=>{if(y('01234',t)===5&&y('56789',t)===0)P.push(t);});
+assert(P.length===120,'actual Y support worlds');
+const A=P.filter(t=>build('00120')(t)===3), B=P.filter(t=>build('01210')(t)===2);
+const H=[A,B];
+const restrictions=H.map(P=>[...new Set(P.map(t=>t.replace(/[34]/g,'')))].sort());
+assert(same(restrictions,[['012','120'],['102','201']]),'visible orders');
+assert(H.every(P=>P.length===40),'posterior counts');
+function histogram(P,q,n=q.length){const a=Array(n+1).fill(0), g=build(q);for(const t of P)a[g(t)]++;return a;}
+const firstDiff=H.map(P=>histogram(P,'034'));
+const joint=H.map(P=>P.filter(t=>build('03')(t)===2&&build('04')(t)===2).length);
+assert(same(firstDiff,[[0,7,26,7],[0,6,28,6]]),'width-three endpoint');
+assert(same(joint,[14,12]),'two-query joint');
+const updated=H.map(P=>{
+ const Z=P.filter(t=>build('03')(t)===2), M=[0,0,0];
+ for(const t of Z)for(const c of '12'){
+  const a=t.indexOf(c), gaps=(a>t.indexOf('0')?1:0)+(a>t.indexOf('3')?1:0);
+  M[gaps]++;
+ }
+ return [Z.length,...M];
+});
+assert(same(updated,[[20,10,15,15],[20,20,10,10]]),'optional depleted-moment candidate replay');
+const simple=[]; perm('012',3,t=>simple.push(t));
+assert(same([simple.filter(t=>build('01')(t)===2),simple.filter(t=>build('10')(t)===2)].map(P=>P.filter(t=>build('02')(t)===2).length),[2,1]),'small 2/3 versus 1/3');
+const nwords=[];
+function level(query,limit){
+ if(query.length===limit){
+  if(query.includes('3')&&query.includes('4'))return;
+  assert(same(...H.map(P=>histogram(P,query))),'all physical words through width five');
+  nwords[limit-1]++;return;
+ }
+ for(const c of '03456789')level(query+c,limit);
+}
+for(let m=1;m<=5;m++){nwords.push(0);level('',m);}
+assert(nwords.every((n,i)=>n===2*7**(i+1)-6**(i+1)),'literal word counts');
+let effective=0;
+const seen=new Set();
+function v(w,a){
+ if(seen.has(w))return;seen.add(w);effective++;
+ assert(same(...H.map(P=>histogram(P,w))),'all effective queries through width nine');
+ if(w.length<9)for(const ch of a)v(w+ch,a);
+}
+v('','03');
+// The second traversal starts with its non-overlapping digit somewhere; then
+// its whole binary dictionary is generated by visiting all possible first 4s.
+for(let n=0;n<9;n++)v('0'.repeat(n)+'4','04');
+assert(effective===2036,'effective query universe including empty');
+function debit(qs){
+ let balance=10, used=new Set(), arr=[];
+ for(const q of qs){assert(/^\d{1,9}$/.test(q),'literal syntax');const w=q.length;
+  balance=Math.max(0,balance-1-Number(used.has(w)));used.add(w);arr.push(balance);}
+ return [arr,[...used].sort((a,b)=>a-b)];
+}
+const money=['00120','01210'].map(q=>debit(['01234','56789',q,'03','04']));
+assert(money.every(x=>same(x,[[9,7,5,4,2],[2,5]])),'two histories actual debit');
+assert(same(proposals.map(p=>debit([q,p])[0][1]),[8,7,7,8]),'class-eight actual debit');
+console.log(JSON.stringify({k8Worlds:362880,denominator:40320,quotedCells:result,paidBalancesAfterSecond:proposals.map(p=>debit([q,p])[0][1]),exact,shortcutNumerators:ratios,k5WorldsBeforeL:P.length,afterL:H.map(P=>P.length),weightPerClass5World:24,restrictions,nwords,effective,firstDiff,joint,money,updated}));
