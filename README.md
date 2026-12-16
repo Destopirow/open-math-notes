@@ -146,6 +146,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Graph density and traversals
 
+- **[Structure and domatic bounds for triangle-free asymmetric-double-star-free graphs](triangle-free-asymmetric-double-star-domatic/README.md).** At minimum degree at least c²+1, the components are complete bipartite graphs minus maximum-degree-c deletions. The threshold is sharp for prime powers; a half-degree total domatic bound applies under the stated degree assumptions. This is only the triangle-free slice.
+
 - **[Selective local inversion can cost more than reversing every color](local-inversion-p4-counterexample/README.md).** The four-vertex path gives exact lengths 10 vs 8, and a subcubic tree family has an additive gap of n/2. Answers the question of Porte–Sandeep–Santra and Kumar–Porte–Sandeep.
 
 - **[Sharp coarse Menger ball radius for chordal graphs](chordal-coarse-menger-sharp-radius/README.md).** At fixed separation d, connected chordal graphs with disjoint terminal sets already force radius ceil(d/2) for the two-path alternative. The upper bounds are credited to prior work; an implicit BFS implementation provides explicit certificates.
