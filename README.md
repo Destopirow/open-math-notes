@@ -366,3 +366,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Topology of translate unions
 
 - **[Suspending translate unions with one centrally symmetric body](centrally-symmetric-translate-suspension/README.md).** Realizes the suspension using one additional dimension and a fixed number of extra translates; gives a fixed centrally symmetric body with cubic hole growth in four dimensions, not a result in three.
+
+## Coding theory
+
+- **[Turán-layer repairs for MDS stopping redundancy](mds-stopping-redundancy-turan-repair/README.md).** Gives a deterministic central-rank repair and proves asymptotic equality of stopping redundancy, the single-exclusion number, and the Turán number along actual MDS code sequences of growing dimension. No fixed-field existence or exact-equality claim.
