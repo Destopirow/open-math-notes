@@ -25,6 +25,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Discrete geometry
 
+- **[A robust simplex decoder for local ordinal comparisons](robust-local-ordinal-simplex-coloring/README.md).** The graph-coloring template tolerates an explicit positive normalized slack in all weak shared-endpoint comparisons, and nearest actual anchors still decode a proper coloring. The general exact hardness is credited to unit-distance realizability.
+
 - **[A five-point weak distance order that needs three dimensions](five-point-weak-distance-order/README.md).** A planar unit-lens equality case yields a counterexample to the universal positive answer in Lu–Zhang–Li Remark 2.15, including coincident labels; a tetrahedral witness gives sharp dimension three.
 
 - **[Exact multiplicities of minimum-surface integer boxes](integer-box-optimum-multiplicity/README.md).** Exponent-tag composition yields exactly 2^⌊k/3⌋ minimizers infinitely often at fixed dimension k, with new multiplicities from k=6.
