@@ -358,3 +358,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Convex intersection nerves
 
 - **[Same-width slab nerves realized by congruent oblate ellipsoids](slab-nerves-congruent-oblate-ellipsoids/README.md).** Preserves every nonempty intersection in the same dimension; transfers Keller’s existing piercing lower bounds to congruent ellipsoids, and gives a common-scale fixed-aspect-ratio upper bound.
+
+## Addressable Turán systems
+
+- **[Deterministic addressing at growing rank](addressable-growing-rank-turan/README.md).** Gives uniform polynomial-in-$n$ preprocessing and exact address queries for near-density systems even at central rank; the template and existence coefficient are due to Gao–Kuang–Pikhurko–Wang.
