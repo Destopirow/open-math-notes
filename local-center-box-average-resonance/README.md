@@ -45,7 +45,7 @@ If \(q/p\) is irrational, a finite set of translates of the open arc \(J\) cover
 
 If \(q/p\) is an integer at least 2, \(b\ge p\). The left endpoint pin for the wider aperture records \(f(t)\) at \(t-b\) for \(b<t<2b\). Therefore \(\|w\|_{L^2(b,2b)}\le\|D_bf\|_2+\|f-w\|_2\); this interval contains a full period. In every case, the finite number of periods in \((0,L)\) transfers this to a bound for \(\|w\|_{L^2(0,L)}\) and then \(\|f\|_2\). For example \(a=2,b=3,L=13\) is joint-injective but fails both single-width integer tests.
 
-In the opposite range \(L<2a\), the open interval \((\max(0,L-a),\min(L,a))\) is a nonempty common region contained in every width-\(a\) box and hence every width-\(b\) box. A smooth, compactly supported, zero-integral function there is in the kernel of both **original integral data**, not merely of their derivatives. Intermediate lengths are not classified here.
+In the opposite range \(L<2a\), the open interval \((\max(0,L-a),\min(L,a))\) is a nonempty common region contained in every width-\(a\) box and hence every width-\(b\) box. A smooth, compactly supported, zero-integral function there is in the kernel of both **original integral data**, not merely of their derivatives. The exact threshold and kernel at every intermediate length are given in the [independently checked two-width supplement](TWO-WIDTH-EXACT-THRESHOLD.md).
 
 ## Prior scope
 
