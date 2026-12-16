@@ -395,6 +395,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Nonconvex inverse geometry
 
+- **[No Hölder inverse for fixed-order probability difference decks](probability-difference-deck-instability/README.md).** For fixed common compact support and bounded finite smoothness, the full shared-anchor offset law can be superalgebraically close in TV while the underlying distributions remain polynomially separated in Wasserstein distance modulo translation. This concerns probabilities, not Hausdorff reconstruction of supports.
+
 - **[Lipschitz translation recovery from higher-order offset supports](higher-order-offset-stability/README.md).** For arbitrary compact sets, four-point ordered data in the plane give linear Hausdorff stability up to translation; in dimension d, 2d+1 points give a dimension-independent constant. No optimal arity or three-point obstruction is claimed.
 
 - **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
