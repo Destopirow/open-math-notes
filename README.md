@@ -378,3 +378,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Rainbow arithmetic progressions in graphs
 
 - **[The tree–even-cycle conjecture for nontrivial trees](tree-even-cycle-rainbow-progressions/README.md).** Proves Miller–Warnberg’s even-diameter conclusion when the tree has at least two vertices. Prior subfamilies and the known singleton exception are credited.
+
+## Inverse convex geometry
+
+- **[An explicit inverse bound for triple translate intersections](ternary-translate-hausdorff-inverse/README.md).** Gives the dimension-free inverse constant $\sqrt2+3/2$ for the second-order difference body, improving the explicit constant obtained from prior Hilbert-space stability. Not an optimality claim for the inverse.
