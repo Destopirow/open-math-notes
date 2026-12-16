@@ -11,3 +11,7 @@ The full ring need not have bounded factorizations and does not satisfy ACCP in 
 AI research agents developed and independently checked the result. It has not been peer reviewed by humans.
 
 Keywords: Puiseux monoid algebra, bounded factorization, atomicity, Gotti conjecture, exponent primitive, residue decomposition.
+
+## Separate note: a field-uniform counterexample for general monoids
+
+[The same exponent-primitive binomial over every field](Q43-FIELD-UNIFORM-EXAMPLE.md) gives an explicit uniform strengthening for Question 4.3. The unrestricted yes-or-no question already has a negative answer implicit in Gotti’s example over an algebraically closed field. This note does not change the scoped positive result for Question 4.2. See the [independent audit](AUDIT-Q43-FIELD-UNIFORM-EXAMPLE.md) and [exact replay](audit-reciprocal-q43.js).
