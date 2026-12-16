@@ -420,3 +420,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Visibility on conics
 
 - **[Visible cliques with generic blockers inside a circle or ellipse](generic-conic-blockers-pseudoforest/README.md).** Gives simultaneous pseudoforest structure for all finite boundary sets, and a worst-case clique fraction tending to one half for a fixed number of blockers. No claim for general blocker configurations.
+
+## Adjacency matrix factorization
+
+- **[NP-completeness with a specified singular adjacency factor](specified-singular-adjacency-factor/README.md).** Answers Open Problem 8 for an instance-specific singular factor, even cubic and bipartite with two components. Does not cover connected targets or unknown first factors.
