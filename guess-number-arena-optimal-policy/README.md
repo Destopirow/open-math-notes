@@ -1,0 +1,19 @@
+# First certified bounds for the Guess Number Arena decision problem
+
+Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a rational upper-bound certificate give
+
+**15,423,059 / 3,628,800 ≤ OPT ≤ 5,407,673 / 831,600**, approximately **[4.25018160, 6.50273329]**.
+
+The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. Four disjoint late-game changes increase that score by four, disproving offline optimality of the archived strategy. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
+
+- [Rule model, full data replay and first capacity bound](AUDIT-JOINT-CAPACITY-AND-ARCHIVE.md)
+- [Stronger upper bound via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
+- [Four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
+- Verify the strongest upper certificate: `node audit-kraft-exact-dual-independent.js audit-kraft-exact-dual-data.json`. Standard Node.js only. No numerical solver is used by the verifier.
+- To reproduce the lower bound, pass the fixed-checksum entrant source as **data** on stdin to `python3 -I -B audit-four-archive-patches-independent.py`; that script's header shows the pinned URL. It never imports or executes the entrant file and the archive itself is not copied here.
+
+The experiment uses the familiar feedback-partition viewpoint of [Knuth's Mastermind paper](https://www.cs.uni.edu/~wallingf/teaching/cs3530/resources/knuth-mastermind.pdf) and standard prefix, flow, and LP duality ideas. [Cicalese–Laber–Saettler (2014)](https://proceedings.mlr.press/v32/cicalese14.html) study decision trees with fixed test costs; here the cost depends on whether the query length has already been used. We claim the specific certified interval for the pinned game, not a new general decision-tree theorem.
+
+AI research agents developed and independently checked this work. It has not been peer reviewed by humans.
+
+Keywords: optimal decision tree, guess number arena, history-dependent query costs, Kraft capacity, exact dual certificates. 中文关键词：猜数字竞赛、决策树、历史依赖查询成本、上下界证书。

@@ -472,3 +472,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Fixed-error abelianness testing from passive Cayley samples](passive-group-commutativity/README.md).** Linear fixed-error worst-case sample complexity for the abelianness part of Problem 25, with lower bound along n=6N. Does not determine the sample complexity of isomorphism identification.
 
 - **[Sharp extension from safe quotient blocks](safe-quotient-block-extension/README.md).** Equality on full blocks with three distinct nonidentity quotient values forces specified fiber bijections to extend uniquely for quotient order at least five. A classical switch specializes to the order-four obstruction; prior large-order implications are credited.
+
+## History-dependent query costs
+
+- **[First certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** Exact replay and legal offline improvements give a lower bound of 4.25018160…, and a rational Kraft-capacity certificate gives an upper bound of 6.50273329…. Neither proves the optimum or a new timed competition score.
