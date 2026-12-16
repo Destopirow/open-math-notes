@@ -315,3 +315,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Magnitude and signed projection moments
 
 - **[A square counterexample to first-order magnitude](square-magnitude-first-variation/README.md).** An explicit gap below the predicted Euclidean slope from inconsistent directional second moments, using established first-variation tools.
+
+## Random permutations of finite groups
+
+- **[Lev's conjecture on distinct random partial sums](lev-random-partial-sums/README.md).** Uniform expectation asymptotics over all finite abelian groups, with separate variance and Poisson occupancy results.
