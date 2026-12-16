@@ -1,6 +1,10 @@
 # P4 refutes the color-reversal domination question
 [Porte–Sandeep–Santra, arXiv:2510.00149v1, Problem 5](https://arxiv.org/html/2510.00149v1#S5) and [Kumar–Porte–Sandeep, arXiv:2606.09066v1, §5](https://arxiv.org/html/2606.09066v1#S5) ask whether any selective color reversal returning the same labeled graph can be performed in at most its full color-reversal number. The four-vertex path is a connected counterexample. These operations and the underlying problem go back to [Sabidussi (1987)](https://www.sciencedirect.com/science/article/pii/0012365X87902408). The result does not affect the later sharp universal 3n bound or the first question in §5.
 
+## Subcubic trees and matched cores
+
+The [matched-core extension](SYMPLECTIC-CORONA-PARITY.md) applies when the core has a perfect matching. In the subcubic tree family formed from even paths with one new leaf per vertex, full reversal takes exactly 2n local inversions and reversing only the private leaves takes exactly 5n/2. For even bag size m in the general family, reversing all leaves and leaving h roots unchanged takes exactly 2n+h. The proof transfers the established binary graph-state matrices to signed module-by-module cost accounting.
+
 ## Connected family with a linear gap
 
 The [clique-corona extension](CLIQUE-CORONA-LINEAR-GAP.md) gives connected chordal graphs of diameter three on which full reversal takes exactly 2n moves, whereas reversing only the private leaves takes exactly 5n/2 in the one-leaf-per-clique-vertex family. The split-state proof accounts for simultaneous effects across all relevant modules. It does not impose bounded degree or claim an optimal ratio.
