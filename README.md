@@ -319,3 +319,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Random permutations of finite groups
 
 - **[Lev's conjecture on distinct random partial sums](lev-random-partial-sums/README.md).** Uniform expectation asymptotics over all finite abelian groups, with separate variance and Poisson occupancy results.
+
+## Finite geometry and ovoids
+
+- **[Equivalence in the characteristic-two Kantor family](kantor-ovoid-characteristic-two-equivalence/README.md).** A direct quadratic-space isometry answers Open Problem 5.6 for Eq. (16), with the exact finite-field ovoid condition.
