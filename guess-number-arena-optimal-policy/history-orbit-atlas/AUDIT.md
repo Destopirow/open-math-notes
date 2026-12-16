@@ -1,0 +1,12 @@
+# PASS: complete independent literal replay, 522 replacements / +2,657
+
+The independent verifier was run with 19 lines of input, the synthetic-522 Base64 shards in numeric order followed by protected-542. It checked both compressed stream SHA-256s and size, bounded gzip outputs and both JSON SHA-256s before parsing. Protected JSON is an object with base=15439386 and intervals, not a bare list. Archived original source downloaded from the fixed Yuritnos commit URL, length and fd722769…6c9c matched before strict inert base64 and bounded XZ decoding; no contestant code executed/imported. Old publications were downloaded pinned at their two manifest commits and checked by canonical hashes. Reconstructed 542 old intervals by actual byte-tree walk and verified exact set equality against protected manifest with its base, in addition to all disjointness tests.
+
+Independent replay iterates true target rules across every legal starting world, follows only archive replies in relevant prefixes, and derives destinations' world sets, depth, remaining balance and paid-width mask rather than relying on atlas discovery/metadata. Parses literal G/Y/L/R on actual target strings with a separate R maximal-run encoder and LCS DP; tests valid cut/width/digits and positive paid transition, exact state relabeling on every canonical repeat, branch/reply coverage, equality of claimed and calculated values and strict positive gain at every destination, plus all DAG nodes used. Old subtree score computed on the same actual posterior with the original literal tree and same fee. Scope: no claim of search optimality, proof of speed, or contestant program execution. The game permits using up score and finding the correct target at balance zero rather than a possibly penalized guess, consistent with zero payoff in compiler. DAG internal menu optimality not required for a lower certificate.
+
+Successful terminal output:
+Verified payload byte hashes
+Verified independently reconstructed old intervals 542
+(2657, 522, 38813, 542, 15442043)
+
+Thus verified new lower bound 15,442,043/10! ≈4.25541308. Published prior upper 22,008,490/10! unchanged. The independent +120 witness is contained in these totals already, and +2649 core and +2657 synthetic are alternative policies, not additive.
