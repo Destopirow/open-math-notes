@@ -47,3 +47,5 @@ If the edge equations hold for \(\sigma,\tau\), the ratio \(\tau_i/\sigma_i\) is
 ## Exact finite diagnostic
 
 Run `node audit-restricted-covariogram-sign-graph.js` (no packages) to verify separation of all 24 lobe centers for four rational planar directions, and the ambiguity count for all 64 graphs on four vertices. The diagnostic is independent of the general proof.
+
+[Unregistered random-ray profile collisions](../covariogram-random-ray-profile-collisions/) apply the same geometry to show loss of information even in a whole ray profile when its direction is not recorded.
