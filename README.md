@@ -295,3 +295,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Planar random-walk cover times
 
 - **[Counterexamples to three proposed planar cover-time constants](planar-cover-time-degree-counterexamples/README.md).** Independently checked constructions below the stated DPRZ constants for maximum degrees 3, 4 and 6.
+
+## Random walks on colored regular graphs
+
+- **[Exact balanced transit polygons](balanced-transit-polytope/README.md).** Resolves Williams's fixed-length walk question, with an exact connected-host boundary rule and a primal-dual four-step certificate.
