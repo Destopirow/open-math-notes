@@ -325,3 +325,4 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Equivalence in the characteristic-two Kantor family](kantor-ovoid-characteristic-two-equivalence/README.md).** A direct quadratic-space isometry answers Open Problem 5.6 for Eq. (16), with the exact finite-field ovoid condition.
 
 - **[Random prefix products in arbitrary finite groups](nonabelian-random-prefix-products/README.md).** Extends abelian occupancy to nonabelian groups, with exponential mixing of the terminal product in its known support coset.
+- **[Characteristic-three cubic graph ovoids](thas-kantor-ovoid-characteristic-three/README.md).** Answers Open Problem 5.7 without a large-field or factorization assumption; arbitrary ovoids remain outside the scope.
