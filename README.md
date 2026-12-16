@@ -456,3 +456,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Knot invariants and braid classification
 
 - **[Exact Harer–Zagier classification of closed three-braid knots](three-braid-hz-classification/README.md).** For single-component closures of three-strand braids, proves the original HZ/HOMFLY–PT–Kauffman equivalence and the full converse to Petrou–Hikami's known twist family. No claim for links or higher braid index.
+
+## Connected vertex inseparability
+
+- **[Sharp threshold for connected three-vertex inseparability](connected-three-block-threshold/README.md).** Answers Devine Problem 7.2 for k=3: the exact maximum without a connected inseparable triple is floor((3n−4)/2), for n≥2. The previously known sharp constructions and the 2-connected minimum-degree subcase are credited.
