@@ -8,8 +8,6 @@ const fingerprint=require('node:crypto').createHash('sha1')
   .update('blob '+approved.length+'\0').update(approved).digest('hex');
 A.equal(fingerprint,'a116ad3681604c4b0077ad7cbc5e6accfdb08a10','Use only the pinned prior mathematical verifier.');
 const old=approved.toString('utf8'),H=JSON.parse(fs.readFileSync(table,'utf8'));
-const lines=old.trimEnd().split(/\r?\n/);
-A.equal(lines.length,170);
 A.equal(H.length,10);
 for(let k=0;k<10;k++){A.equal(H[k].length,9);for(let j=0;j<9;j++){
  const a=H[k][j];A.equal(a.length,j+1);
