@@ -436,3 +436,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Spherical Gromov–Wasserstein bounds
 
 - **[When the hemisphere bound is sharp for a finite cross-polytope target](geodesic-gw-crosspolytope-hemisphere-bound/README.md).** The angular four-point target attains the bound from any positive-dimensional sphere; six or more points give a strict qualitative gap for all couplings.
+
+## Markov cross-correlations
+
+- **[Finite-lag cross-correlation asymmetry with original generator affinities](finite-lag-original-affinity-s38/README.md).** Gives an explicit proof of Ohga–Ito–Kolchinsky’s (S38) using their original affinities, with earlier semigroup and coarse-graining results credited.
