@@ -140,6 +140,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Graph density and traversals
 
+- **[Selective local inversion can cost more than reversing every color](local-inversion-p4-counterexample/README.md).** The four-vertex path returns to itself in exactly 10 moves for the endpoints-only reversal, versus 8 for full reversal, answering the question of Porte–Sandeep–Santra and Kumar–Porte–Sandeep.
+
 - **[Sharp coarse Menger ball radius for chordal graphs](chordal-coarse-menger-sharp-radius/README.md).** At fixed separation d, connected chordal graphs with disjoint terminal sets already force radius ceil(d/2) for the two-path alternative. The upper bounds are credited to prior work; an implicit BFS implementation provides explicit certificates.
 
 - **[Exact rainbow verification needs large sketches](rainbow-verification-sketches/README.md).** Gives sharp binary colour-check rank from Hall, a full-edge linear lower bound, and a near n-bit deterministic one-pass lower bound for a fixed hard order even when all row-and-image inputs are promised to form a permutation. Does not constrain randomized verification.
