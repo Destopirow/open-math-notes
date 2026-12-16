@@ -396,3 +396,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Nonconvex inverse geometry
 
 - **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
+
+## Extensible lattice avoidance
+
+- **[Deterministic polynomial-time prefixes for no-four-on-a-circle sets](extensible-circle-deterministic-prefix/README.md).** Constructs consistent prefixes of one infinite set in polynomial time in the value of $n$. The extremal existence and linear density are due to Ghosal–Goenka.
