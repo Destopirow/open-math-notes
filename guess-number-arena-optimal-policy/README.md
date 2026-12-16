@@ -2,17 +2,18 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,423,059 / 3,628,800 ≤ OPT ≤ 22,028,819 / 3,628,800**, approximately **[4.25018160, 6.07055197]**.
+**15,424,439 / 3,628,800 ≤ OPT ≤ 22,028,819 / 3,628,800**, approximately **[4.25056189, 6.07055197]**.
 
-The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. Four disjoint late-game changes increase that score by four, disproving offline optimality of the archived strategy. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
+The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points (by 1,380 beyond the previous four-patch lower bound), so the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
 
 - [Rule model, full data replay and first capacity bound](AUDIT-JOINT-CAPACITY-AND-ARCHIVE.md)
 - [Earlier upper bound (6.50273) via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
-- [Four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
+- [Exact R-feedback partition compiler and 406-patch lower certificate](R-EXACT-QUERY-TRANSDUCER.md)
+- [Earlier four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
 - [Recursive census bound (6.07055)](RECURSIVE-CENSUS-BOUND.md). Run `node RECURSIVE-CENSUS-CERT.js` and `node INDEPENDENT-RECURSIVE-CENSUS-AUDIT.js` for the six strongest Y cases and `node INDEPENDENT-RECURSIVE-CENSUS-EDGE.js` for allocation regressions. The largest upper bound is Y with length 7; this is not an optimal-first-query result.
 - [Earlier two-query census bound (6.14530)](TWO-QUERY-CENSUS-BOUND.md). Run `node TWO-QUERY-CENSUS-CERT.js` and `node INDEPENDENT-TWO-QUERY-CENSUS-AUDIT.js` for the six new Y cases; the other cases use the already checked first-query bounds. The largest upper bound is Y with length 7, not a recommended or proved optimal first query.
 - [First-query census bound (6.20253) via posterior prices and subtree Kraft constraints](ROOT-POSTERIOR-CENSUS-BOUND.md). Run `node ROOT-CENSUS-CERT.js` and `node INDEPENDENT-ROOT-CENSUS-AUDIT.js` to reproduce all 36 exact integer bounds. No numerical solver or entrant program is used. The largest certified upper bound is for Y with query length 6; that does not establish an optimal first query.
-- To reproduce the lower bound, pass the fixed-checksum entrant source as **data** on stdin to `python3 -I -B audit-four-archive-patches-independent.py`; that script's header shows the pinned URL. It never imports or executes the entrant file and the archive itself is not copied here.
+- To reproduce the lower bound, pass the fixed-checksum entrant source as **data** on stdin to `python3 -I -B audit-r-endgame-patches.py r-endgame-patches.json`; that script's header shows the pinned URL. It never imports or executes the entrant file and the archive itself is not copied here.
 
 The experiment uses the familiar feedback-partition viewpoint of [Knuth's Mastermind paper](https://www.cs.uni.edu/~wallingf/teaching/cs3530/resources/knuth-mastermind.pdf) and standard prefix, flow, and LP duality ideas. [Cicalese–Laber–Saettler (2014)](https://proceedings.mlr.press/v32/cicalese14.html) study decision trees with fixed test costs; here the cost depends on whether the query length has already been used. We claim the specific certified interval for the pinned game, not a new general decision-tree theorem.
 
