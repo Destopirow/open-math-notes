@@ -404,3 +404,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Equilateral subgroups of metric tori
 
 - **[Finite equilateral subgroups of a generic ℓp torus](generic-p-torus-equilateral-subgroups/README.md).** Gives an exact maximum and coordinate multiplicities outside one countable exceptional set shared by all dimensions. It does not resolve the arbitrary-set problem.
+
+## Malliavin covariance
+
+- **[An endpoint-local counterexample to a deterministic Malliavin covariance bound](malliavin-terminal-covariance-counterexample/README.md).** Disproves the necessity of Banek v1 Theorem 4(5)(a) while retaining all finite negative moments. No substitute characterization or sufficiency claim.
