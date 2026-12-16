@@ -26,3 +26,5 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 ## Exact local history compression
 
 The [feedback-menu count quotient](menu-quotient/MENU-COUNT-QUOTIENT.md) and its [refinement-frontier extension](menu-quotient/REFINEMENT-FRONTIER.md) permit exact grouping of unused query lengths on a known posterior, even when the complete menus differ. The accompanying checks are local and do not change the global score bounds or benchmark runtime.
+
+The [joint subword-count certificate](joint-subword-certificate/) excludes a fully separating fresh query on a six-candidate weighted posterior while certifying its existing exact conditional optimum. This does not change the global interval.
