@@ -2,9 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,424,439 / 3,628,800 ≤ OPT ≤ 22,028,819 / 3,628,800**, approximately **[4.25056189, 6.07055197]**.
+**15,424,440 / 3,628,800 ≤ OPT ≤ 22,028,819 / 3,628,800**, approximately **[4.25056217, 6.07055197]**.
 
-The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points (by 1,380 beyond the previous four-patch lower bound), so the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
+The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points. A [further disjoint budget-six replacement](exact-local-b6/) adds one raw point, for 1,385 total above the archive. Thus the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
 
 - [Rule model, full data replay and first capacity bound](AUDIT-JOINT-CAPACITY-AND-ARCHIVE.md)
 - [Earlier upper bound (6.50273) via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
