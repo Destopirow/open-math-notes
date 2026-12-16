@@ -35,3 +35,5 @@ This meets [Bodlaender–Jansen–Kratsch, *Kernelization Lower Bounds by Cross-
 ## Independent replay
 
 Run `node audit-reversible-critical-set-cross-composition.js` (Node.js 16+, no packages). It checks literal synchronous updates and compares the number of critical sets with the total balanced biclique count on 548 small inputs. The finite check is not a substitute for the proof.
+
+[Companion approximation result](../reversible-critical-set-majority-cover/): a logarithmic-order approximation with a matching hardness order in the nonnegative-self-coefficient regime, not an unrestricted polynomial-time guarantee.
