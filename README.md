@@ -307,3 +307,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Commutative algebra and geometric decomposition
 
 - **[The degenerate GVD condition is redundant](gvd-degenerate-condition-redundancy/README.md).** Answers Cummings–Da Silva Question 2.18 over arbitrary fields, retaining the recursive unmixedness hypotheses.
+
+## Principal minors and inequality cones
+
+- **[Real nonsemialgebraicity of the Gaussian principal-minor cone](gaussian-minor-cone-real-nonsemialgebraic/README.md).** Answers the coefficient-field question left after Boege–Bouthat's rational-coefficient theorem by proving a nonalgebraic boundary arc.
