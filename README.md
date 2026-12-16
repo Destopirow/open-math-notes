@@ -303,3 +303,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Unit-distance graph drawings
 
 - **[Sharp crossing growth for the ternary Hamming graph](ternary-hamming-unit-crossing-order/README.md).** A matching lower bound for proper crossings in strict faithful planar drawings, with the original upper bound credited.
+
+## Commutative algebra and geometric decomposition
+
+- **[The degenerate GVD condition is redundant](gvd-degenerate-condition-redundancy/README.md).** Answers Cummings–Da Silva Question 2.18 over arbitrary fields, retaining the recursive unmixedness hypotheses.
