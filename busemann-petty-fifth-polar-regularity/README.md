@@ -55,3 +55,5 @@ All normalizations and reciprocals are on compact sets separated from their sing
 As a separate consequence of the [earlier four-dimensional rotational theorem](https://github.com/Destopirow/open-math-notes/tree/4879024/busemann-petty-fifth-four-dimensional-rotational), a four-dimensional origin-symmetric body of revolution satisfying (1) and having \(C^{1,1}\) radial function is a centered ellipsoid. Neither this corollary nor the regularity theorem establishes the general BP5 classification. The proof as stated makes no assertion in dimension three or for bodies with only Lipschitz radial function.
 
 Developed with AI assistance, with a separate AI reviewer independently checking the low-order step and the extension to all dimensions \(n\ge4\). Not peer reviewed. See the [independent audit](AUDIT.md).
+
+The [equator–pole contact follow-up](../busemann-petty-fifth-contact-orders/) gives necessary conditions for solutions under separately imposed uniform contact hypotheses, including some cases below the starting regularity of this theorem. It does not derive \(C^{1,1}\) for general solutions.
