@@ -448,3 +448,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Fixed-affinity ring spectral geometry
 
 - **[Exact local spectral slope for a fixed-affinity odd Markov ring](fixed-affinity-odd-markov-ring-slope/README.md).** Matches the prior dimer lower bound with an upper bound covering all approaches to the normalized left endpoint at fixed positive affinity. No full-region claim.
+
+## Magnetic lattice spectral limits
+
+- **[Low-energy spectral limit in the critical Bopp lattice window](bopp-lattice-critical-window/README.md).** Gives a double-copy magnetic-crossing limit at every fixed low index, including finite positive electric detuning. Pure magnetic results are credited; no splitting or full-spectrum claim.
