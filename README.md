@@ -416,3 +416,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Inverse boundary geometry
 
 - **[Blind coordinate and depth calibration for parallel strip DtN channels](parallel-strip-dtn-coordinate-calibration/README.md).** Identifies the chart and merged positive depths and weights up to a common similarity from exact disjoint-probe measurements. Includes a single-depth nonaffine ambiguity.
+
+## Visibility on conics
+
+- **[Visible cliques with generic blockers inside a circle or ellipse](generic-conic-blockers-pseudoforest/README.md).** Gives simultaneous pseudoforest structure for all finite boundary sets, and a worst-case clique fraction tending to one half for a fixed number of blockers. No claim for general blocker configurations.
