@@ -334,3 +334,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Zero-forcing polynomials
 
 - **[Sharp complement-degree threshold for zero-forcing unimodality](zero-forcing-complement-degree/README.md).** Gives explicit connected counterexamples of every order at least 75 with maximum complement degree four; the subcubic direction is due to Kishore. No minimum-order claim.
+
+## Quantum contextuality
+
+- **[An exact 39-context qutrit all-versus-nothing arrangement](qutrit-avn-39-contexts/README.md).** Gives a reproducible 39-vertex, 57-edge instance in Hossain’s model. Credits Voráček–Navara for the first two blocks and the earlier implication of abstract existence.
