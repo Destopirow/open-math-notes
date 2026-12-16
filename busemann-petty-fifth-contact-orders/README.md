@@ -66,3 +66,5 @@ Developed with AI assistance, independently checked by a separate AI reviewer; n
 **Averaged second differences.** A separate [equatorial transfer note](INTEGRAL-CURVATURE.md) gives a two-way second-difference constraint without uniform contact orders. It also shows why the averaged condition alone cannot yield pointwise second-derivative bounds.
 
 **A singularity-location obstruction.** The [isolated radial cusp note](CUSP-PROPAGATION.md) rules out a specified isotropic fractional germ at two antipodal points in even ambient dimensions, by comparing the singularity set of the Funk transform with the regular support Gauss map. It makes no claim about arbitrary isolated singularities.
+
+**A microlocal extension in every dimension three and above.** The [projective wavefront obstruction](PROJECTIVE-WAVEFRONT.md) excludes a single antipodal nonsmooth pair without an isotropy hypothesis when the rest is smooth and positively curved. For several exceptional points it only gives necessary orthogonal relations. The explicit even-dimensional cusp proof remains useful for its leading coefficient.
