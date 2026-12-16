@@ -400,3 +400,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Extensible lattice avoidance
 
 - **[Deterministic polynomial-time prefixes for no-four-on-a-circle sets](extensible-circle-deterministic-prefix/README.md).** Constructs consistent prefixes of one infinite set in polynomial time in the value of $n$. The extremal existence and linear density are due to Ghosal–Goenka.
+
+## Equilateral subgroups of metric tori
+
+- **[Finite equilateral subgroups of a generic ℓp torus](generic-p-torus-equilateral-subgroups/README.md).** Gives an exact maximum and coordinate multiplicities outside one countable exceptional set shared by all dimensions. It does not resolve the arbitrary-set problem.
