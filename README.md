@@ -386,3 +386,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Bayesian posterior tails
 
 - **[Exact posterior tails for an elliptic Student prior](elliptic-student-posterior-tails/README.md).** Proves Karakuş–Eyüpoğlu Conjecture 7.3, gives the one-sided leading constant and a conditional product limit in total variation. Does not cover coordinate-product priors.
+
+- **[Exact log-chain tails for independent pure-power priors](product-prior-log-chain-posterior-tails/README.md).** Answers the separate exact-asymptotics question of Karakuş–Eyüpoğlu with a logarithmic chain degree and an explicit leading constant; verifies the authors’ three-dimensional prediction.
