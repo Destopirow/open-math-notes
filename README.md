@@ -12,6 +12,10 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
 
+## Convex geometry and intersection bodies
+
+- **[The fifth Busemann–Petty problem for four-dimensional bodies of revolution](busemann-petty-fifth-four-dimensional-rotational/README.md).** An origin-symmetric strictly convex C² body of revolution in R⁴ with constant support-times-central-section volume is an ellipsoid, without a near-ball assumption. No conclusion for nonrotational bodies or general dimensions.
+
 ## Harmonic analysis
 
 - **[Binary tomography and balanced carries](binary-carry-tomography/README.md).** Genuine four-channel binary differences have a sharp support minimum governed by the least prime quotient, and all extremizers lift balanced carries. The earlier prime digit optimum is credited.
