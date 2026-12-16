@@ -234,6 +234,10 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
 
+## Partial geometries and automorphisms
+
+- **[Fixed lines under small automorphisms of a hypothetical pg(6,10,5)](hyperfactorization-small-automorphisms/README.md).** An involution fixes exactly 11 or 15 lines, depending on its vertex type. An order-three automorphism fixes 2, 5 or 8 lines, with precise constraints on their alternating-cycle relations. These results are conditional on the geometry and the automorphisms, and do not resolve existence.
+
 ## Projective geometry
 
 - **[Quantitative rigidity for large standard skew-line layers](large-standard-skew-line-rigidity/README.md).** A cutoff of 15 forces all finite-group extensions onto the same quadric. Qualitative large-size rigidity already follows from Laczkovich; the small cases remain open here.
