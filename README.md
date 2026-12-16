@@ -362,3 +362,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Addressable Turán systems
 
 - **[Deterministic addressing at growing rank](addressable-growing-rank-turan/README.md).** Gives uniform polynomial-in-$n$ preprocessing and exact address queries for near-density systems even at central rank; the template and existence coefficient are due to Gao–Kuang–Pikhurko–Wang.
+
+## Topology of translate unions
+
+- **[Suspending translate unions with one centrally symmetric body](centrally-symmetric-translate-suspension/README.md).** Realizes the suspension using one additional dimension and a fixed number of extra translates; gives a fixed centrally symmetric body with cubic hole growth in four dimensions, not a result in three.
