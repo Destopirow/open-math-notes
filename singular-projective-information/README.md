@@ -6,6 +6,8 @@
 
 This gives the binary Shannon (weighted Jensen–Shannon) case of [Salazar, Question 12.2](https://arxiv.org/html/2609.27767#S12.SS2). Salazar's Theorem 8.2, Corollary 8.3 and §9 already treat faithful states, nonfaithful states at bases with all likelihoods positive, and the planar qubit question, respectively. [Wang, Wang, Hou and Chen, arXiv:2609.27992v3, Supplement S3](https://arxiv.org/html/2609.27992v3) classify singular **global** optima. The additional scope here is a strict within-pattern ascent at nonglobal **ambient-critical boundary bases**, including bases with vectors in the common nullspace. We do not claim new optimizer uniqueness results.
 
+**Separate follow-up problem.** [PMB-001 in Salazar’s public Pudim MathBench](../pmb-001-integer-iteration/README.md) concerns integer iteration, not Question 12.2. Its eventual-bound deduction uses three pinned public OpenAI results. Those dependencies do not apply to the binary Shannon proof below.
+
 ## Score and regularized derivative
 
 For a basis $e_i$, write $a_i=\langle e_i,\rho e_i\rangle$, $b_i=\langle e_i,\sigma e_i\rangle$, $m_i=pa_i+qb_i$, and $t_i=pa_i/m_i$ if $m_i>0$. At an outcome with $m_i=0$, assign $t_i=p$. With $T=\sum_i t_i|e_i\rangle\langle e_i|$, the information is the maximized diagonal log score. The underlying score function

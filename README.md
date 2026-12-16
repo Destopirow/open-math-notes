@@ -188,7 +188,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Box-cell compression and persistence](box-cell-compression/README.md).** Sharp duplicate-coordinate compression for induced finite product-cell complexes, with natural filtration maps and a fixed-star, small-list encoding. Includes independent audit and exact replays.
 
-- **[Sharp first-size PSD phase gaps](first-psd-phase-gaps/README.md).** Weighted simplex-facet rounding gives sharp ratios and equality classifications for all complex order-four and quaternionic order-six PSD objectives. The classical real triangle is included as a consistency case; gives independent proof audit and exact replays.
+- **[Sharp first-size PSD phase gaps](first-psd-phase-gaps/README.md).** Weighted simplex-facet rounding gives sharp ratios and equality classifications for all complex order-four and quaternionic order-six PSD objectives. The real triangle is included as a classical case. Distinguishes these finite-order results from general Grothendieck bounds; AIRR entry #107 verifies the citation, not the proof.
 
 - **[One calibrated spectrum as a coded probe](one-spectrum-coded-probe/README.md).** Exact one-spectrum reconstruction of labelled metric multigraphs under prescribed vertex coupling, a transfer to reciprocal delay networks, and a quantified distinction for Pistol’s degree-count conjecture. Includes independent audit and exact replays.
 
@@ -218,7 +218,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Rigidity under unknown directional scales](projective-scale-rigidity/README.md).** Compact-law classification for independently rescaled oriented projections, finite sparse observation bounds, and noncompact ambiguity examples. Includes independent audit and replays.
 
-- **[Exact threshold for projecting three-point multisets](three-point-projection-threshold/README.md).** Generic 2k directions recover every three-point multiset in dimension k, matching the prior lower bound. Includes the ordinary/skipped-degree moment-curve distinction and independent review.
+- **[Exact threshold for projecting three-point multisets](three-point-projection-threshold/README.md).** Generic 2k directions recover every three-point multiset in dimension k, matching the prior lower bound. Start with the exact-threshold proof; the ordinary and skipped-degree moment curves are treated separately.
 
 - **[Frattini matroid pinning for structured matching graphs](frattini-matroid-pinning/README.md).** A logarithmic colour budget guarantees mutually colour-disjoint pinned trees for regular nilpotent translations and commuting permutation actions, but not arbitrary matching graphs.
 
@@ -312,7 +312,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Benchmark deductions with explicit dependencies
 
-- **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** A common eventual bound from three pinned public OpenAI results. The local deduction was independently checked; the upstream proofs were not independently checked here.
+- **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** Salazar’s public benchmark problem, separate from Question 12.2 on projective measurements. The eventual bound uses three pinned public OpenAI results; the deduction was checked independently by a separate AI agent, but the upstream proofs were not checked here.
 
 ## Planar random-walk cover times
 

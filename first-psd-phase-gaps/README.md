@@ -4,6 +4,10 @@ Given a nonzero positive semidefinite matrix, compare the maximum over unit-modu
 
 The all-objective complex and quaternionic bounds are proved by weighted facet rounding, with equality precisely at positive multiples of projections onto regular Hopf-simplex frame ranges (up to coordinate gauges and reordering). Quaternionic coefficients themselves are allowed in the order-six theorem; the trace uses its real part. The real result follows from the classical weighted triangle, and the symmetric frame constructions and their extrema use prior ingredients.
 
+## Relation to general Grothendieck bounds and external indexing
+
+[Friedland and Lim’s symmetric Grothendieck inequalities](https://arxiv.org/abs/2003.07345) and [Friedland, Lai and Lim’s quaternionic bounds](https://arxiv.org/abs/2212.00208) provide general conic and quaternionic comparisons. The results here concern sharp ratios **at specific matrix orders**, with PSD coefficients over the same field as the phase variables. They do not determine the arbitrary-order constants. The [AIRR external citations index](https://airr.science/citations/), entry #107, records our citation to `ARR-2026-7BEZVJMZVH9X9RAH` v1, Theorem 1.1(a). This is verification of the citation, not review of the finite-order proof.
+
 对任意复数四阶、四元数六阶半正定目标，给出相位优化相对于 SDP 的尖锐最坏比和等号分类。实数三阶结果归于经典加权三角形。
 
 - [Theorems and rounding proof](FIELD-UNIFIED-FIRST-PSD-GAP.md)
