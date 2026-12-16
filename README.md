@@ -8,6 +8,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Information theory
 
+- **[Monomial compression for encoded-state local-unitary overlap](local-unitary-monomial-compression/README.md).** Repetition blocks reduce physical single-site overlap to a monomial optimization and give fidelity at most 1/2 for distinct fixed-label encoded graphs. A companion result treats different codebooks with distinct magnitudes, without requiring a common information cut.
+
 - **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
 
 ## Harmonic analysis
