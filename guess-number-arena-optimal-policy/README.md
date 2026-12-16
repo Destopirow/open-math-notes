@@ -2,7 +2,7 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,442,043 / 3,628,800 ≤ OPT ≤ 22,001,985 / 3,628,800**, approximately **[4.25541308, 6.06315724]**.
+**15,442,043 / 3,628,800 ≤ OPT ≤ 21,939,401 / 3,628,800**, approximately **[4.25541308, 6.04591077]**.
 
 The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points. Two further disjoint budget-six replacements add [one raw point](exact-local-b6/) and [two raw points](fixed-first-417735/), for 1,387 total above the archive. A [new independently checked sorter portfolio](known-support-sorter-portfolio/) instead adds 15,607 raw points on 134 disjoint archive branches. Of the 408 previous replacements, only the 233 that are disjoint from this portfolio are added, contributing 724. That gives 15,439,386. An [independently verified history-orbit policy](history-orbit-atlas/) adds 2,657 raw points on 522 branches disjoint from the previous edits, giving the current lower numerator 15,442,043. Thus the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
 
@@ -10,7 +10,8 @@ The archived Astra strategy scores 15,423,055 in integer weights over 986,410 ta
 - [Earlier upper bound (6.50273) via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
 - [Exact R-feedback partition compiler and 406-patch lower certificate](R-EXACT-QUERY-TRANSDUCER.md)
 - [Earlier four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
-- [Current global upper: Y-prefix fee histories and small-class integer mass (6.06315724)](y-prefix-support-orbit-upper/). The Y7 upper envelope is the largest of the verified first-action caps, not a proof of the best first query.
+- [Current global upper: common L queries and both price regimes on full support (6.04591077)](y-k9-common-l-orbit/). The Y7 upper envelope is the largest of the verified first-action caps, not a proof of the best first query.
+- [Previous upper: Y-prefix fee histories and small-class integer mass (6.06315724)](y-prefix-support-orbit-upper/).
 - [Previous upper: shared single-support and common L-query census (6.06494985)](shared-y7-and-common-l/).
 - [Earlier upper: combined Y7 and Y8 sensitivity (6.06713046)](y8-first-multiplier/). Y8 falls below the independently checked Y7 cohort cap.
 - [Earlier upper: cohort-sensitive Y7 proof (6.06759866)](y7-first-multiplier/). A single independently verified cohort correction moves the limiting case to Y8.
