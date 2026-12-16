@@ -20,3 +20,5 @@ The experiment uses the familiar feedback-partition viewpoint of [Knuth's Master
 AI research agents developed and independently checked this work. It has not been peer reviewed by humans.
 
 Keywords: optimal decision tree, guess number arena, history-dependent query costs, Kraft capacity, exact dual certificates. 中文关键词：猜数字竞赛、决策树、历史依赖查询成本、上下界证书。
+
+**Separate asymptotic model.** [One-shot R identification of permutations](../permutation-r-one-shot) studies the length of one query when the alphabet and allowed length grow. It gives no additional adaptive or timed contest score bound.
