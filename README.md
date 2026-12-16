@@ -222,7 +222,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Frattini matroid pinning for structured matching graphs](frattini-matroid-pinning/README.md).** A logarithmic colour budget guarantees mutually colour-disjoint pinned trees for regular nilpotent translations and commuting permutation actions, but not arbitrary matching graphs.
 
-- **[The centered toroidal radius in complex order four](centered-toroidal-core-four/README.md).** Answers Eriksson §8 Question 1 with the uniform constant √3/2 and tetrahedral SIC uniqueness. Distinct from the PSD phase-gap result; known SIC attainment and exact toroidal membership are credited.
+- **[The centered toroidal radius in complex order four](centered-toroidal-core-four/README.md).** Answers Eriksson §8 Question 1 with the uniform constant √3/2 and tetrahedral SIC uniqueness. Listed in the [AIRR external citations index](https://airr.science/citations/), entry #107; this is citation verification, not proof review. Distinct from the PSD phase-gap result; known SIC attainment and exact toroidal membership are credited.
 
 - **[Coprime affine and Hall colour pinning](coprime-affine-pinning/README.md).** Logarithmic colour bounds beyond regular nilpotent actions via common-set matroid packing, with precise action-degree restrictions, earlier generation criteria, and independent replays.
 
@@ -246,7 +246,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Discrete geometry
 
-- **[Sublinear defect for noncongruent convex hexagon partitions](taeuber-arp-sublinear-defect/README.md).** Answers Roldán Question 10.3 with an explicit all-large-integer bound; the separate strip-model lower bounds are not unrestricted.
+- **[Sublinear defect for noncongruent convex hexagon partitions](taeuber-arp-sublinear-defect/README.md).** Gives an explicit all-large-integer bound of 238 n^(5/6) for Roldán Question 10.3, crediting Zixuan He for the earlier same-order preprint. The separate strip-model lower bounds are not unrestricted.
 
 ## Metric geometry
 

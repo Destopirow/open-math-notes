@@ -1,6 +1,8 @@
 # Exact centered toroidal radius in order four, and unique tetrahedral extremality
 Independently audited solution to the one-sided order-four question. See the [audit](AUDIT-CENTERED-TOROIDAL-CORE-FOUR.md). Not the PSD ratio or symmetrical width.
 
+**Public citation listing (16 December 2026).** The [AIRR external citations index](https://airr.science/citations/) lists this repository at entry **#107** and identifies this note as addressing §8 Open Problem 1 of the v2 record. AIRR checks the citation and the version cited; this is not peer review or independent validation of our phase-repair argument. The proof and its separate AI audit retain their existing status.
+
 ## Exact primary question and normalization
 In Lluis Eriksson, *Rank-Stratified Toroidal-Core Radii of the Complex Elliptope, Exact 2D SIC-POVM Toroidal-Core Radius, and Sharpened PPT^2 Certificates for Diagonal Orthogonal Covariant Quantum Channels*, AIRR ARR-2026-3P6N2M98QG9Q2AZR v2 (2026-12-08, version ID 22be8d25-aed5-4849-b6ee-42ce0c317c01), pinned https://airr.science/papers/ARR-2026-3P6N2M98QG9Q2AZR/versions/v2/ARR-2026-3P6N2M98QG9Q2AZR-v2.pdf, §8 question 1, PDF p.19, extracted lines 2883–2901, asks whether its K_G^{C,Herm}(4)=2/sqrt(3), with the qubit SIC as unique correlation extremizer up to diagonal phase conjugation and permutation. This is the author's centered, one-sided convention:
   E_4 = {K Hermitian PSD of order 4: diag K=1},
