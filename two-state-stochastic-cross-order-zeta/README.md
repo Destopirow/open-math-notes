@@ -55,3 +55,5 @@ where the minimum is over its simple directed cycles. Decomposing any closed wal
 ## Exact finite replay
 
 Run `node audit-cross-order-stochastic.js` (no packages). The script checks two finite instances by independent exact matrix multiplication and closed-walk traces; it does not replace the proof.
+
+[General same-walk replica theorem and a three-dimensional collision](../same-path-replica-schur-threshold/): the replica threshold is determined by the number of rows of the observable Schur shapes; one replica can miss volume pressure even with complete length data.
