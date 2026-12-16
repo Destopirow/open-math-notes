@@ -1,0 +1,5 @@
+# Independent audit summary
+
+Passed independently: the planar normalization, Crofton and signed-distribution energy calculations, uniformity over signed measures of unbounded total variation, the second-moment quadratic form and its Fourier orthogonality gap, and the conversion from maximal signed energy to initial magnitude slope. [Pendyala, Theorem 3.1](https://arxiv.org/html/2610.13958v1#S3) already gives the first-variation identity. [Finch, Proposition 3.4 and Appendix A.8](https://arxiv.org/html/2611.31045v2) provides the line formula and width upper bound. The new argument here is the incompatibility of the directional optima with a common second moment on the square.
+
+The accompanying BigInt replay checks 25,920 signed projections, including 18,620 whose signed cumulative value leaves the interval [0,1]. It is diagnostic, not a proof of the analytic inequality. This release intentionally contains only the quantified filled-square counterexample, not a broader equality classification.

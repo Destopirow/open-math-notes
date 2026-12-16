@@ -311,3 +311,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Principal minors and inequality cones
 
 - **[Real nonsemialgebraicity of the Gaussian principal-minor cone](gaussian-minor-cone-real-nonsemialgebraic/README.md).** Answers the coefficient-field question left after Boege–Bouthat's rational-coefficient theorem by proving a nonalgebraic boundary arc.
+
+## Magnitude and signed projection moments
+
+- **[A square counterexample to first-order magnitude](square-magnitude-first-variation/README.md).** An explicit gap below the predicted Euclidean slope from inconsistent directional second moments, using established first-variation tools.
