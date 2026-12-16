@@ -392,3 +392,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Graph posets
 
 - **[A finite counterexample to Smith–Tomon Question 22](connected-spanning-nonsperner-q22/README.md).** Gives a 46-vertex simple 2-connected planar host whose connected spanning-subgraph poset is not Sperner. It does not address minimum order or exact width.
+
+## Nonconvex inverse geometry
+
+- **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
