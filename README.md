@@ -299,3 +299,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Random walks on colored regular graphs
 
 - **[Exact balanced transit polygons](balanced-transit-polytope/README.md).** Resolves Williams's fixed-length walk question, with an exact connected-host boundary rule and a primal-dual four-step certificate.
+
+## Unit-distance graph drawings
+
+- **[Sharp crossing growth for the ternary Hamming graph](ternary-hamming-unit-crossing-order/README.md).** A matching lower bound for proper crossings in strict faithful planar drawings, with the original upper bound credited.
