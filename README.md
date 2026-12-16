@@ -382,3 +382,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Inverse convex geometry
 
 - **[An explicit inverse bound for triple translate intersections](ternary-translate-hausdorff-inverse/README.md).** Gives the dimension-free inverse constant $\sqrt2+3/2$ for the second-order difference body, improving the explicit constant obtained from prior Hilbert-space stability. Not an optimality claim for the inverse.
+
+## Bayesian posterior tails
+
+- **[Exact posterior tails for an elliptic Student prior](elliptic-student-posterior-tails/README.md).** Proves Karakuş–Eyüpoğlu Conjecture 7.3, gives the one-sided leading constant and a conditional product limit in total variation. Does not cover coordinate-product priors.
