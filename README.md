@@ -428,3 +428,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Puiseux factorization
 
 - **[Bounded factorizations for exponential Puiseux polynomials over every field](exponential-puiseux-bf-atomicity/README.md).** Answers Question 4.2 and proves Gotti’s atomicity conjecture using known maximal common divisors. Boundedness is for exponent-primitive elements, not the entire ring.
+
+## Graph-to-continuum spectral limits
+
+- **[Low-index spectral convergence of binary van der Corput graphs](van-der-corput-trace-spectral-limit/README.md).** Identifies an explicit square trace-form limit for each fixed scaled eigenvalue, retaining the graph’s multiple edges. No Friedrichs or varying-frequency claim.
