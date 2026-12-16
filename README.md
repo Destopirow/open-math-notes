@@ -493,4 +493,4 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## History-dependent query costs
 
-- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** Exact replay and legal offline improvements give a lower bound of 4.25018160…, and an independently reproduced root-feedback certificate gives an upper bound of 6.20252673…. Neither proves the optimum or a new timed competition score.
+- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** Exact replay and legal offline improvements give a lower bound of 4.25018160…, and independently reproduced first- and second-feedback certificates give an upper bound of 6.14530341…. Neither proves the optimum or a new timed competition score.
