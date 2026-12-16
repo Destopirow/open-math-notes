@@ -408,3 +408,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Malliavin covariance
 
 - **[An endpoint-local counterexample to a deterministic Malliavin covariance bound](malliavin-terminal-covariance-counterexample/README.md).** Disproves the necessity of Banek v1 Theorem 4(5)(a) while retaining all finite negative moments. No substitute characterization or sufficiency claim.
+
+## Monochromatic boxes
+
+- **[Exact monochromatic box counts for a finite-field trace coloring](monochromatic-box-trace-second-order/README.md).** Gives an achievable $1/n$ improvement below the known main term. It does not determine the optimum second-order coefficient.
