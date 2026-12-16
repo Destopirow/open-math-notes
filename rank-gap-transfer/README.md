@@ -17,3 +17,5 @@ node audit-rank-gap-independent.js
 ```
 
 The uniform good-reduction generating function is already an instance of Rossmann–Voll's norm-integral theorem. Flag poles, Mellin logarithms and classical DMT mechanisms are prior. This AI-assisted package puts explicit bad-reduction corrections and exact block-rank tail orders in one reusable form; it is not a claim of three new general methods.
+
+**Further transfer.** [Observation-restricted Gaussian evidence](../observed-rank-gap-gaussian-evidence) uses the rank-gap calculation at fixed data to obtain a power and logarithmic exponent. Only observation-spanning block subsets are admissible, so the unconstrained minimizer lattice and its polynomial-time minimization do not carry over in general.
