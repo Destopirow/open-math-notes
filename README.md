@@ -2,6 +2,10 @@
 
 Independently checked proofs, precise scopes, and reproducible certificates in mathematics and theoretical physics. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
 
+## Polytope volume and incidence treewidth
+
+- **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
+
 ## Information theory
 
 - **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
