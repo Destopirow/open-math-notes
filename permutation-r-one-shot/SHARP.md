@@ -1,0 +1,32 @@
+# Sharp leading constant sqrt(2) for the length of a single permutation R query
+
+Deterministic sharpening of [the simpler randomized bound](UPPER.md). Given k publicly known distinct letters, hidden target is all k! permutations. Query alphabet contains those k letters and at least one neutral dot not in the targets. R reports for each width j≥2 how many **query** j-windows are substrings of the hidden permutation, including multiplicity of query positions. Then the minimum universal separating query length m(k) satisfies
+log_k m(k) = (sqrt(2)+o(1)) sqrt(k).
+The lower bound is the [entropy argument](LOWER.md) (and valid even when neutral symbols are forbidden). The new upper is deterministic by a downward window-multiplicity compiler and an explicit decoder. This does not claim optimal constants in smaller terms, applicability without a neutral letter, or any adaptive arena score.
+
+## 1. Independent window count compiler
+Let J≤k+1 and let each injective j-tuple u of the k alphabet symbols, j=2,…,J−1, have a desired nonnegative integer count a_j(u)≤(k+1)^(J−j). Construct multiset of blocks in decreasing width. At width j let S_j(u) be the number of copies of u as width-j windows internal to all longer blocks already chosen, counted with their chosen block multiplicities. Choose K_j=max_u S_j(u), and choose exactly
+c_j(u)=a_j(u)+K_j−S_j(u)
+blocks equal to u. Separate every block in the final literal word by neutral dot. No window containing dot can match. Shorter blocks contribute no width-j windows; blocks exactly length j contribute only their own pattern. Therefore for every target π, R_j−K_j (k−j+1) is exactly the sum of a_j over π's j-windows, simultaneously at all selected widths. Only injective tuple counts matter. Note the subtraction is effected by supplying extra blocks, not via a negative oracle measurement.
+
+Length estimate: if all longer blocks of width h have multiplicity ≤5^(J−h)(k+1)^(J−h), then
+S_j(u) ≤ sum_{h>j} (h−j+1) (k)^(h−j) 5^(J−h)(k+1)^(J−h)
+≤ (k+1)^(J−j) 5^(J−j) Σ_{d≥1} (d+1)/5^d.
+The sum equals 9/16 (r=1/5 gives (2r−r²)/(1−r)²). Adding a_j contributes relative ≤1/5; the induction closes. The completion bound is valid for each prescribed offset of a given injective u in an injective h-block, as at most k^(h−j) choices of other letters. Total word length including separators ≤O(J²)·5^J·(k+1)^J. The compiler can compute spills exactly over longer block types times integer multiplicities, independent of how arbitrary the desired scores are.
+
+## 2. Most successors via positional base-k+1 digits
+Take J=ceil(sqrt(2k))+5, for sufficiently large k so J−1≤k. Assign the k alphabet letters partitioned into groups A_j for j=4,…,J−1 with |A_j|≤J−j, possible because (J−4)(J−3)/2≥k. Each group has a fixed order i=0,…,|A_j|−1. Use labels 1,…,k. For width j≥4 choose desired weight
+a_j(u)=label(u_2)·(k+1)^i if u_1 is the ith letter of A_j, else 0.
+It is less than (k+1)^(J−j). Subtract compiler offset and read its digits in base k+1: each grouped letter occurs at most once as first symbol of a j-window, so there is no carry. Decode its successor if it appeared, else digit0. Thus the set U of not-yet-known outgoing vertices is known and lies among the last J−2 positions (largest allowed width J−1 has last possible start k−J+2); it includes the final vertex with conceptual successor0. Every known outgoing vertex starts at a position ≤k−3 since all decoding groups use j≥4. In particular known arcs appear in both width2 and width3 scans, and penultimate arc is missing from this first phase.
+
+## 3. Recover the few incomplete successors with two reserved widths
+Choose a prime p with k<p<2k (Bertrand), and use the distinct public vertex labels as field elements. Split moment exponents 2,…,J−1 nearly equally between widths2 and3, and include 0 and1 at *both* widths. Each width uses ≤ceil(J/2)+1 rows. Set integer base B=(J+1)p. For each width j=2 or3, define desired a_j of an injective word u as packed rows, in base B, with one digit equal to the canonical residue of label(u_2) label(u_1)^ell mod p for each assigned exponent ell. These are nonnegative integers < B^(ceil(J/2)+1) ≤ (k+1)^(J−j) for sufficiently large k, because J=O(sqrt(k)), p<2k and the base-k log of that bound is (.75+o(1))J. Thus the length compiler applies also at low widths.
+
+Subtract compiler offset. Before reading base-B digits, subtract the exact integer packed contributions of the arcs already decoded in Section 2; they occur at *both widths*, as each starts at position ≤k−3. Remaining packed sum has terms only from U, at most J−2 vertices, so each digit sum < B and no carry. Read digits and reduce them mod p.
+- At width2, recovered moments are M_ell=Σ_{u∈U} u^ell·succ(u), where succ(last)=0.
+- At width3, the same moments omit only the penultimate arc, because the last possible start is k−2 instead of k−1. The shared rows ell=0,1 give differences (v, u·v) where u=penultimate label and v=last label, v≠0. Thus both u and v are known in the field. Add its contribution to the other width3 rows.
+- Collect M_ell for ell=0,…,J−1 and solve the first |U| rows on the known distinct columns u∈U. Vandermonde invertibility gives every missing successor value, last 0 included. The full directed path (start = unique vertex of indegree0) reconstructs the permutation exactly.
+
+Finally J=sqrt(2k)+O(1) and 5^J·(k+1)^J·O(J²) has base-k logarithm J+o(sqrt(k)). This closes the lower leading constant. All code need only do integer arithmetic and finite field linear solving; query construction may enumerate all block types, consistent with the superpolynomial output size. The architecture is a transfer tool: arbitrary local desired counting features at different window widths can be implemented simultaneously via offset cancellation; the residual unknowns are then recovered by subtract-before-unpack sparse moments, not by random fingerprints. The older upper-only note remains a distinct simple randomized route, superseded in precision.
+
+Standard ingredients include Bertrand's postulate, positional digits, and Vandermonde interpolation. The contribution asserted here is their use after nonnegative overlap cancellation in the stated query model, not an absolute novelty claim. An [independent AI audit](SHARP-AUDIT.md) and [small arithmetic and literal-query diagnostic](verify-sharp-small.mjs) accompany this note. It has not been peer reviewed.
