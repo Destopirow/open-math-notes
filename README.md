@@ -452,3 +452,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Magnetic lattice spectral limits
 
 - **[Low-energy spectral limit in the critical Bopp lattice window](bopp-lattice-critical-window/README.md).** Gives a double-copy magnetic-crossing limit at every fixed low index, including finite positive electric detuning. Pure magnetic results are credited; no splitting or full-spectrum claim.
+
+## Knot invariants and braid classification
+
+- **[Exact Harer–Zagier classification of closed three-braid knots](three-braid-hz-classification/README.md).** For single-component closures of three-strand braids, proves the original HZ/HOMFLY–PT–Kauffman equivalence and the full converse to Petrou–Hikami's known twist family. No claim for links or higher braid index.
