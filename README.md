@@ -374,3 +374,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Persistence signatures
 
 - **[Bridges in second-order persistence signature varieties](barcode-signature-bridge-components/README.md).** Classifies the labelled continuous naive model: overlap bridge types merge, cycle-edge types do not. Gives 42 irreducible components for three bars.
+
+## Rainbow arithmetic progressions in graphs
+
+- **[The tree–even-cycle conjecture for nontrivial trees](tree-even-cycle-rainbow-progressions/README.md).** Proves Miller–Warnberg’s even-diameter conclusion when the tree has at least two vertices. Prior subfamilies and the known singleton exception are credited.
