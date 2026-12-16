@@ -2,7 +2,7 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,424,442 / 3,628,800 ≤ OPT ≤ 22,028,819 / 3,628,800**, approximately **[4.25056272, 6.07055197]**.
+**15,424,442 / 3,628,800 ≤ OPT ≤ 22,026,920 / 3,628,800**, approximately **[4.25056272, 6.07002866]**.
 
 The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points. Two further disjoint budget-six replacements add [one raw point](exact-local-b6/) and [two raw points](fixed-first-417735/), for 1,387 total above the archive. Thus the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
 
@@ -10,7 +10,8 @@ The archived Astra strategy scores 15,423,055 in integer weights over 986,410 ta
 - [Earlier upper bound (6.50273) via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
 - [Exact R-feedback partition compiler and 406-patch lower certificate](R-EXACT-QUERY-TRANSDUCER.md)
 - [Earlier four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
-- [Recursive census bound (6.07055)](RECURSIVE-CENSUS-BOUND.md). Run `node RECURSIVE-CENSUS-CERT.js` and `node INDEPENDENT-RECURSIVE-CENSUS-AUDIT.js` for the six strongest Y cases and `node INDEPENDENT-RECURSIVE-CENSUS-EDGE.js` for allocation regressions. The largest upper bound is Y with length 7; this is not an optimal-first-query result.
+- [Strongest upper: recursive census with exact R tails (6.07002866)](ordered-r-tail-census/). This tightens R caps only; no new timed or realized score is claimed.
+- [Earlier recursive census bound (6.07055)](RECURSIVE-CENSUS-BOUND.md). Run `node RECURSIVE-CENSUS-CERT.js` and `node INDEPENDENT-RECURSIVE-CENSUS-AUDIT.js` for the six strongest Y cases and `node INDEPENDENT-RECURSIVE-CENSUS-EDGE.js` for allocation regressions. The largest upper bound is Y with length 7; this is not an optimal-first-query result.
 - [Earlier two-query census bound (6.14530)](TWO-QUERY-CENSUS-BOUND.md). Run `node TWO-QUERY-CENSUS-CERT.js` and `node INDEPENDENT-TWO-QUERY-CENSUS-AUDIT.js` for the six new Y cases; the other cases use the already checked first-query bounds. The largest upper bound is Y with length 7, not a recommended or proved optimal first query.
 - [First-query census bound (6.20253) via posterior prices and subtree Kraft constraints](ROOT-POSTERIOR-CENSUS-BOUND.md). Run `node ROOT-CENSUS-CERT.js` and `node INDEPENDENT-ROOT-CENSUS-AUDIT.js` to reproduce all 36 exact integer bounds. No numerical solver or entrant program is used. The largest certified upper bound is for Y with query length 6; that does not establish an optimal first query.
 - To reproduce the lower bound, pass the fixed-checksum entrant source as **data** on stdin to `python3 -I -B audit-r-endgame-patches.py r-endgame-patches.json`; that script's header shows the pinned URL. It never imports or executes the entrant file and the archive itself is not copied here.
@@ -30,3 +31,5 @@ The [feedback-menu count quotient](menu-quotient/MENU-COUNT-QUOTIENT.md) and its
 The [joint subword-count certificate](joint-subword-certificate/) excludes a fully separating fresh query on a six-candidate weighted posterior while certifying its existing exact conditional optimum. This does not change the global interval.
 
 [Weighted and history-aware local certificates](weighted-history-certificates/) verify several actual archived states, including two strict first-mode exclusions. They do not update the global interval.
+
+At archived node 417735, [a separate all-first-action certificate](all-first-417735/) proves the full local offline interval [103,106]. The local result does not change the global interval.
