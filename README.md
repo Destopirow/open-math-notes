@@ -440,3 +440,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Markov cross-correlations
 
 - **[Finite-lag cross-correlation asymmetry with original generator affinities](finite-lag-original-affinity-s38/README.md).** Gives an explicit proof of Ohga–Ito–Kolchinsky’s (S38) using their original affinities, with earlier semigroup and coarse-graining results credited.
+
+## Quantum transport stability
+
+- **[Global Lipschitz stability of the original capped Schrödinger optimizer](capped-schrodinger-global-lipschitz/README.md).** Improves the perturbation exponent of the same joint optimizer to the sharp value one, including support changes. No conditionals at zero marginal or uncapped claim.
