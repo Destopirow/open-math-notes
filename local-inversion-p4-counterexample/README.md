@@ -1,7 +1,11 @@
 # P4 refutes the color-reversal domination question
 [Porte–Sandeep–Santra, arXiv:2510.00149v1, Problem 5](https://arxiv.org/html/2510.00149v1#S5) and [Kumar–Porte–Sandeep, arXiv:2606.09066v1, §5](https://arxiv.org/html/2606.09066v1#S5) ask whether any selective color reversal returning the same labeled graph can be performed in at most its full color-reversal number. The four-vertex path is a connected counterexample. These operations and the underlying problem go back to [Sabidussi (1987)](https://www.sciencedirect.com/science/article/pii/0012365X87902408). The result does not affect the later sharp universal 3n bound or the first question in §5.
 
-## Statement
+## Connected family with a linear gap
+
+The [clique-corona extension](CLIQUE-CORONA-LINEAR-GAP.md) gives connected chordal graphs of diameter three on which full reversal takes exactly 2n moves, whereas reversing only the private leaves takes exactly 5n/2 in the one-leaf-per-clique-vertex family. The split-state proof accounts for simultaneous effects across all relevant modules. It does not impose bounded degree or claim an optimal ratio.
+
+## Four-vertex statement
 Take the path G on labeled 0--1--2--3. For any initial signs, full reversal returning exactly the same labeled graph has min length 8; reversal of only its two endpoints returning exactly the same labeled graph has min length 10. Complete distances indexed by the parity bit mask m=0,…,15 are (0,5,1,6,1,6,2,7,5,10,6,9,6,9,7,8). Full reversal word 12303012; endpoints word 0102013232. The underlying graph may vary between steps, exactly as defined in source, and current neighbors, not original neighbors, are changed. This does not allow final graph isomorphism in lieu of equality.
 
 The order four is smallest among nonempty simple graphs without isolated vertices: at order two K2 each endpoint reversal is achieved by inverting the opposite endpoint, so full reversal distance 2 is maximum; at order three K3 and P3=S3 both have full reversal distance 9 by the exact small-graph table in the independent check below; this also follows from the connected 3n upper bound and the complete-graph and star lower bounds in the source. The only smaller eligible empty case is trivial. On a disjoint union of t copies, components always remain disjoint, so restriction of any sequence gives t valid sequences and concatenation attains equality. Thus global reversal distance 8t, specified partial reversal distance 10t. This amplification does not assert connectedness.

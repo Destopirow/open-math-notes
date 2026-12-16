@@ -140,7 +140,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Graph density and traversals
 
-- **[Selective local inversion can cost more than reversing every color](local-inversion-p4-counterexample/README.md).** The four-vertex path returns to itself in exactly 10 moves for the endpoints-only reversal, versus 8 for full reversal, answering the question of Porte–Sandeep–Santra and Kumar–Porte–Sandeep.
+- **[Selective local inversion can cost more than reversing every color](local-inversion-p4-counterexample/README.md).** The four-vertex path gives exact lengths 10 vs 8, and a connected chordal family has an additive gap of n/2. Answers the question of Porte–Sandeep–Santra and Kumar–Porte–Sandeep.
 
 - **[Sharp coarse Menger ball radius for chordal graphs](chordal-coarse-menger-sharp-radius/README.md).** At fixed separation d, connected chordal graphs with disjoint terminal sets already force radius ceil(d/2) for the two-path alternative. The upper bounds are credited to prior work; an implicit BFS implementation provides explicit certificates.
 
