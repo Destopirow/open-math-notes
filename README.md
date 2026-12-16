@@ -138,6 +138,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Graph density and traversals
 
+- **[Sharp coarse Menger ball radius for chordal graphs](chordal-coarse-menger-sharp-radius/README.md).** At fixed separation d, connected chordal graphs with disjoint terminal sets already force radius ceil(d/2) for the two-path alternative. The upper bounds are credited to prior work; an implicit BFS implementation provides explicit certificates.
+
 - **[Exact rainbow verification needs large sketches](rainbow-verification-sketches/README.md).** Gives sharp binary colour-check rank from Hall, a full-edge linear lower bound, and a near n-bit deterministic one-pass lower bound for a fixed hard order even when all row-and-image inputs are promised to form a permutation. Does not constrain randomized verification.
 
 - **[Exact shortest list recolouring on stars](star-list-recolouring-metric/README.md).** Gives an ordered-penalty distance formula, an explicit subset algorithm, and NP-completeness with two-colour leaf lists and a centre quotient of pathwidth two. Unweighted reachability compression plus endpoint Hamming distance does not recover the metric.
