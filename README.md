@@ -338,3 +338,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Quantum contextuality
 
 - **[An exact 39-context qutrit all-versus-nothing arrangement](qutrit-avn-39-contexts/README.md).** Gives a reproducible 39-vertex, 57-edge instance in Hossain’s model. Credits Voráček–Navara for the first two blocks and the earlier implication of abstract existence.
+
+## Matrix trace inequalities
+
+- **[Sharp double-commutator Golden–Thompson constant](golden-thompson-sharp-double-commutator/README.md).** Proves the optimal scalar constant 1/24 in a dimension-free one-sided bound, with an explicit finite-chain saturation sequence. Credits the earlier dimension-free order and interpolation.
