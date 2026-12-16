@@ -2,7 +2,7 @@
 
 Deterministic sharpening of [the simpler randomized bound](UPPER.md). Given k publicly known distinct letters, hidden target is all k! permutations. Query alphabet contains those k letters and at least one neutral dot not in the targets. R reports for each width j≥2 how many **query** j-windows are substrings of the hidden permutation, including multiplicity of query positions. Then the minimum universal separating query length m(k) satisfies
 log_k m(k) = (sqrt(2)+o(1)) sqrt(k).
-The lower bound is the [entropy argument](LOWER.md) (and valid even when neutral symbols are forbidden). The new upper is deterministic by a downward window-multiplicity compiler and an explicit decoder. This does not claim optimal constants in smaller terms, applicability without a neutral letter, or any adaptive arena score.
+The [sharper alphabet statement](NEUTRAL-FREE.md) removes the spare-symbol requirement by ignoring the width-two measurement. The lower bound is the [entropy argument](LOWER.md) (and valid even when neutral symbols are forbidden). The new upper is deterministic by a downward window-multiplicity compiler and an explicit decoder. This does not claim optimal constants in smaller terms, applicability without a neutral letter, or any adaptive arena score.
 
 ## 1. Independent window count compiler
 Let J≤k+1 and let each injective j-tuple u of the k alphabet symbols, j=2,…,J−1, have a desired nonnegative integer count a_j(u)≤(k+1)^(J−j). Construct multiset of blocks in decreasing width. At width j let S_j(u) be the number of copies of u as width-j windows internal to all longer blocks already chosen, counted with their chosen block multiplicities. Choose K_j=max_u S_j(u), and choose exactly
