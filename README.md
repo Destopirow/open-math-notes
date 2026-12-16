@@ -424,3 +424,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Adjacency matrix factorization
 
 - **[NP-completeness with a specified singular adjacency factor](specified-singular-adjacency-factor/README.md).** Answers Open Problem 8 for an instance-specific singular factor, even cubic and bipartite with two components. Does not cover connected targets or unknown first factors.
+
+## Puiseux factorization
+
+- **[Bounded factorizations for exponential Puiseux polynomials over every field](exponential-puiseux-bf-atomicity/README.md).** Answers Question 4.2 and proves Gotti’s atomicity conjecture using known maximal common divisors. Boundedness is for exponent-primitive elements, not the entire ring.
