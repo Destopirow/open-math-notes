@@ -73,3 +73,5 @@ Developed with AI assistance, with an independent AI proof check that also verif
 ## Reproducibility
 
 See the [independent audit](AUDIT.md) and run `node audit-symmetric-power-capacity.js` for exact finite checks of the two coefficient descriptions and the closed-edge-walk correction. The script does not substitute for the general proof.
+
+**Complementary stochastic result.** [The two-state signed-quotient criterion](../two-state-stochastic-cross-order-zeta/) detects recurring contraction through an (s)-ODE obstruction in a different model and variable direction. No identification with the integer case is asserted.
