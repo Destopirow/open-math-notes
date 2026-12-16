@@ -354,3 +354,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Edge-once permutation shuffles
 
 - **[Near-uniform parity from a dense edge-once transposition shuffle](dense-edge-once-transposition-shuffle/README.md).** Gives a total-variation bound for fixed dense graphs, including a suffix allowed to depend on early block edge sets; distinct from classical i.i.d. random transpositions and earlier support results.
+
+## Convex intersection nerves
+
+- **[Same-width slab nerves realized by congruent oblate ellipsoids](slab-nerves-congruent-oblate-ellipsoids/README.md).** Preserves every nonempty intersection in the same dimension; transfers Keller’s existing piercing lower bounds to congruent ellipsoids, and gives a common-scale fixed-aspect-ratio upper bound.
