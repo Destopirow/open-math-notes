@@ -370,3 +370,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Coding theory
 
 - **[Turán-layer repairs for MDS stopping redundancy](mds-stopping-redundancy-turan-repair/README.md).** Gives a deterministic central-rank repair and proves asymptotic equality of stopping redundancy, the single-exclusion number, and the Turán number along actual MDS code sequences of growing dimension. No fixed-field existence or exact-equality claim.
+
+## Persistence signatures
+
+- **[Bridges in second-order persistence signature varieties](barcode-signature-bridge-components/README.md).** Classifies the labelled continuous naive model: overlap bridge types merge, cycle-edge types do not. Gives 42 irreducible components for three bars.
