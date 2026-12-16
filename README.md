@@ -326,3 +326,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Random prefix products in arbitrary finite groups](nonabelian-random-prefix-products/README.md).** Extends abelian occupancy to nonabelian groups, with exponential mixing of the terminal product in its known support coset.
 - **[Characteristic-three cubic graph ovoids](thas-kantor-ovoid-characteristic-three/README.md).** Answers Open Problem 5.7 without a large-field or factorization assumption; arbitrary ovoids remain outside the scope.
+
+## Addressable covering sequences
+
+- **[Deterministically addressable insertion covering](addressable-insertion-covering-sequences/README.md).** The known optimal length order with deterministic polynomial-time target location and random window access, answering Pham–Ta–Vu's algorithmic question.
