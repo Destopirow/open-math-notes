@@ -395,6 +395,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Nonconvex inverse geometry
 
+- **[Lipschitz translation recovery from higher-order offset supports](higher-order-offset-stability/README.md).** For arbitrary compact sets, four-point ordered data in the plane give linear Hausdorff stability up to translation; in dimension d, 2d+1 points give a dimension-independent constant. No optimal arity or three-point obstruction is claimed.
+
 - **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
 
 ## Extensible lattice avoidance
