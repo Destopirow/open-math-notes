@@ -350,3 +350,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Spherical stochastic geometry
 
 - **[Joint intrinsic-volume limits in the spherical spindle critical window](spherical-spindle-critical-intrinsic-volumes/README.md).** Gives the joint positive finite-offset limit for fixed spherical dimension at least three. The planar law and hemispherical precedents are credited.
+
+## Edge-once permutation shuffles
+
+- **[Near-uniform parity from a dense edge-once transposition shuffle](dense-edge-once-transposition-shuffle/README.md).** Gives a total-variation bound for fixed dense graphs, including a suffix allowed to depend on early block edge sets; distinct from classical i.i.d. random transpositions and earlier support results.
