@@ -50,3 +50,5 @@ The Schur basis, bialternant, Cauchy formula and Newton identities are classical
 ## Exact finite replay
 
 Run `node audit-same-walk-replica-schur.js` (no packages) for independent BigInt coefficient checks of the replica collision, targeted elementary symmetric functions and the three-edge ladder. It does not replace the proof.
+
+[Application to quantum channels](../spectral-entanglement-breaking-boundaries/): three same-walk spectral factors are necessary and sufficient for an anonymous entanglement-breaking count in a shared Pauli basis. An independent companion separates direct indices for unital isospectral single channels.
