@@ -464,3 +464,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[Sharp threshold for connected three-vertex inseparability](connected-three-block-threshold/README.md).** Answers Devine Problem 7.2 for k=3: the exact maximum without a connected inseparable triple is floor((3n−4)/2), for n≥2. The previously known sharp constructions and the 2-connected minimum-degree subcase are credited.
 
 - **[Minimum degree four forces a 4-block](minimum-degree-four-block/README.md).** Answers Devine Problem 7.1 for k=4 by reducing the old all-graph upper bound from five to the sharp four. The previously known 3-connected theorem and cubic lower witness are credited. Does not require the witness to induce a connected subgraph.
+
+## Passive group testing
+
+- **[Fixed-error abelianness testing from passive Cayley samples](passive-group-commutativity/README.md).** Linear fixed-error worst-case sample complexity for the abelianness part of Problem 25, with lower bound along n=6N. Does not determine the sample complexity of isomorphism identification.
