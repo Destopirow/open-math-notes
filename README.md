@@ -444,3 +444,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Quantum transport stability
 
 - **[Global Lipschitz stability of the original capped Schrödinger optimizer](capped-schrodinger-global-lipschitz/README.md).** Improves the perturbation exponent of the same joint optimizer to the sharp value one, including support changes. No conditionals at zero marginal or uncapped claim.
+
+## Fixed-affinity ring spectral geometry
+
+- **[Exact local spectral slope for a fixed-affinity odd Markov ring](fixed-affinity-odd-markov-ring-slope/README.md).** Matches the prior dimer lower bound with an upper bound covering all approaches to the normalized left endpoint at fixed positive affinity. No full-region claim.
