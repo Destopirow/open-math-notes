@@ -330,3 +330,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Addressable covering sequences
 
 - **[Deterministically addressable insertion covering](addressable-insertion-covering-sequences/README.md).** The known optimal length order with deterministic polynomial-time target location and random window access, answering Pham–Ta–Vu's algorithmic question.
+
+## Zero-forcing polynomials
+
+- **[Sharp complement-degree threshold for zero-forcing unimodality](zero-forcing-complement-degree/README.md).** Gives explicit connected counterexamples of every order at least 75 with maximum complement degree four; the subcubic direction is due to Kishore. No minimum-order claim.
