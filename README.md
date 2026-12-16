@@ -412,3 +412,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Monochromatic boxes
 
 - **[Exact monochromatic box counts for a finite-field trace coloring](monochromatic-box-trace-second-order/README.md).** Gives an achievable $1/n$ improvement below the known main term. It does not determine the optimum second-order coefficient.
+
+## Inverse boundary geometry
+
+- **[Blind coordinate and depth calibration for parallel strip DtN channels](parallel-strip-dtn-coordinate-calibration/README.md).** Identifies the chart and merged positive depths and weights up to a common similarity from exact disjoint-probe measurements. Includes a single-depth nonaffine ambiguity.
