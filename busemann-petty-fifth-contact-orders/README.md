@@ -64,3 +64,5 @@ This application is not a general new exclusion of \(\ell_p\) sums. For ordinary
 Developed with AI assistance, independently checked by a separate AI reviewer; not peer reviewed. See the [audit](AUDIT.md).
 
 **Averaged second differences.** A separate [equatorial transfer note](INTEGRAL-CURVATURE.md) gives a two-way second-difference constraint without uniform contact orders. It also shows why the averaged condition alone cannot yield pointwise second-derivative bounds.
+
+**A singularity-location obstruction.** The [isolated radial cusp note](CUSP-PROPAGATION.md) rules out a specified isotropic fractional germ at two antipodal points in even ambient dimensions, by comparing the singularity set of the Funk transform with the regular support Gauss map. It makes no claim about arbitrary isolated singularities.
