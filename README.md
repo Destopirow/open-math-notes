@@ -432,3 +432,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Graph-to-continuum spectral limits
 
 - **[Low-index spectral convergence of binary van der Corput graphs](van-der-corput-trace-spectral-limit/README.md).** Identifies an explicit square trace-form limit for each fixed scaled eigenvalue, retaining the graph’s multiple edges. No Friedrichs or varying-frequency claim.
+
+## Spherical Gromov–Wasserstein bounds
+
+- **[When the hemisphere bound is sharp for a finite cross-polytope target](geodesic-gw-crosspolytope-hemisphere-bound/README.md).** The angular four-point target attains the bound from any positive-dimensional sphere; six or more points give a strict qualitative gap for all couplings.
