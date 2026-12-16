@@ -342,3 +342,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 ## Matrix trace inequalities
 
 - **[Sharp double-commutator Golden–Thompson constant](golden-thompson-sharp-double-commutator/README.md).** Proves the optimal scalar constant 1/24 in a dimension-free one-sided bound, with an explicit finite-chain saturation sequence. Credits the earlier dimension-free order and interpolation.
+
+## Distance spectra
+
+- **[An 18-vertex distance-cospectral pair of opposite bipartiteness](distance-cospectral-bipartiteness-order18/README.md).** Reduces Gong–Wang–Wang’s 61-vertex witness to 18; gives an upper bound, not a minimum-order theorem.
