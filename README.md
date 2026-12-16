@@ -25,6 +25,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Discrete geometry
 
+- **[A five-point weak distance order that needs three dimensions](five-point-weak-distance-order/README.md).** A planar unit-lens equality case yields a counterexample to the universal positive answer in Lu–Zhang–Li Remark 2.15, including coincident labels; a tetrahedral witness gives sharp dimension three.
+
 - **[Exact multiplicities of minimum-surface integer boxes](integer-box-optimum-multiplicity/README.md).** Exponent-tag composition yields exactly 2^⌊k/3⌋ minimizers infinitely often at fixed dimension k, with new multiplicities from k=6.
 
 - **[Radical annihilators for arbitrary finite alphabets](radical-configuration-annihilators/FINITE-ALPHABET.md).** Answers the finite-range Kari–Szabados conjecture in every dimension, with arbitrary complex colors and a torsion-flat decomposition; radicality also holds in abstract Abelian group rings. [Shorter integer proof](radical-configuration-annihilators/README.md). Not Nivat’s conjecture.
