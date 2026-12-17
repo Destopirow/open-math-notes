@@ -1,0 +1,5 @@
+# Exact property (P) transfer for one-port threaded graphs
+
+Take disjoint rooted graphs and add edges between roots according to a graph \(H\). The union admits a real symmetric invertible matrix with the specified support and zero inverse diagonal exactly when a subset of roots can be selected so that the induced thread, the selected modules with their root removed, and the unselected full modules each have property (P). This concerns adding edges between distinct roots, not identifying vertices, and does not address multiport constructions or the unrestricted edge-addition conjecture.
+
+The [proof](PROOF.md) credits the earlier one-bridge criterion and the original question in [arXiv:2512.10590v1](https://arxiv.org/html/2512.10590v1). A matching certificate is generally sufficient, not necessary. The [independent audit](AUDIT.md) and its no-dependency Node.js script include exact verification of a mixed example and the known bipartite counterexample to necessity. Developed and independently checked by separate AI agents; not human peer reviewed.
