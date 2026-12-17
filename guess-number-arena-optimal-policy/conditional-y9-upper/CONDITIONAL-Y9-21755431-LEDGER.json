@@ -1,0 +1,88 @@
+{
+  "units": "subpoints_D_1000000_except_raw_fields",
+  "oldWidth7": "1102081485360",
+  "oldWidth8": "1103523240006",
+  "width8Candidates": [
+    {
+      "profile": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "secondWord": "00110011",
+      "cut": 4,
+      "old": "1103523240006",
+      "childSize": 120960,
+      "oldChild": "315081486006",
+      "newChild": "307904837730",
+      "newFullAction": "1096346591730"
+    },
+    {
+      "profile": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "secondWord": "01220122",
+      "cut": 4,
+      "old": "1102473770634",
+      "childSize": 129600,
+      "oldChild": "329591951286",
+      "newChild": "322597995810",
+      "newFullAction": "1095479815158"
+    }
+  ],
+  "root": {
+    "firstWord": "004569999",
+    "multiplicities": [
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      4
+    ],
+    "knownClass": 9,
+    "physicalReply": 5,
+    "priceRaw": 100000,
+    "adjusted": "20480431638614",
+    "restorationRaw": 1275000,
+    "previousRaw": 21756873,
+    "newRaw": 21755431,
+    "denominator": 3628800,
+    "otherFirstModesRaw": {
+      "Y7": 21730330,
+      "Y8": 21747340,
+      "G": 21745702,
+      "L": 21747620,
+      "R": 21191303
+    }
+  },
+  "digests": {
+    "CONDITIONAL-WIDTH8-NEARPEAK.js": "cc330b11b4fa63d86a3bc592dceb6d16620dcefafdd078bdf57daf8d99b6ae94",
+    "CONDITIONAL-TOP-HISTOGRAM-ALL-LAYOUTS.js": "552f0364d45adbe74e3d17dc33373a42f69fd876ec51007b88ca7b920d1bd1b8",
+    "CONDITIONAL-THREE-MARK-Y9-REROOT.js": "4becb8cbb856913e19156c585e870b58ee7d8e08e7dd3c5b1d132662a9affd69",
+    "LITERAL-HISTOGRAM-SKYLINE-PART1.json": "32ef53227d619746e215895a51ae072bc5239235221c161729388daecec6acbf",
+    "LITERAL-HISTOGRAM-SKYLINE-PART2.json": "8519d25126b4cae4481a297db03a49cf9db6b29b4e979e054394331fc69e74a4",
+    "LITERAL-HISTOGRAM-SKYLINE-PART3.json": "e642bf0bd18b93ed2cc14dc903eea0e762511c926e627d606b050c2959dcb8fd",
+    "RECURSIVE-CENSUS-CERT.js": "433c37924ac7b6cea185231ca24958d213344c497551c5fa61593aaf6c36962e"
+  }
+}
