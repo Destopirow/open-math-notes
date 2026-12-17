@@ -1,0 +1,7 @@
+# Exact fixed-width compression of R queries by segments
+
+For distinct-letter targets that avoid a designated symbol, split an R query at adjacent repeats and edges incident to the absent symbol. No matching window of length at least two can cross such an edge. At a fixed physical query width, sorting the remaining segments preserves every coordinate of the feedback for every target. In one reachable Guess Number Arena branch, adding this rule to valid digit relabeling reduces 2,409,773 width-nine representatives to 636,734 segment signatures, about 74% fewer. Relabeling is a separate symmetry of the posterior, not pointwise equality on a fixed target.
+
+This is a sufficient compression, not the smallest possible quotient. It does not merge widths, shrink the entire decision network by the same factor, change the optimal-score bounds, or establish a timed-contest improvement. General state compression by preservation under continuations is classical.
+
+See the [construction](PROOF.md) and [independent audit](AUDIT.md); run `node R-SEGMENT-SEMANTIC-AUTOMATON.js` to reproduce the count. The method was developed and independently checked by separate AI agents and has not undergone human peer review.
