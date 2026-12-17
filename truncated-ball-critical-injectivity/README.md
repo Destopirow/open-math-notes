@@ -70,3 +70,5 @@ Now k_1*F is odd and has zero third derivative on (−R,R), hence is linear ther
 ## Exact finite diagnostic
 
 Run `node audit-truncated-ball-hobson.js` (no packages) to verify integer determinants up to harmonic degree 64 and exact piecewise-polynomial examples at seven noninteger ratios. The proof, not the finite replay, covers all harmonics and all noninteger ratios.
+
+[Companion stability and instability thresholds for general center radii](../ball-aperture-strict-center-threshold/) distinguish finite Sobolev stability from the exact injectivity proved here. In particular at equal radii the all-mode inverse is injective but cannot have a finite Sobolev loss on this window.
