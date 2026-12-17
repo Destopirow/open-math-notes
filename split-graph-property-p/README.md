@@ -1,0 +1,5 @@
+# Split graphs with property (P)
+
+For finite simple split graphs, repeatedly remove a leaf and its neighbor. A real symmetric invertible witness with all one-vertex principal deletions singular exists exactly when the remainder is empty or has no isolated vertex. Every eligible split seed has a regular witness; consequently, adding any batch of missing edges preserves (P), even when the enlarged graph is not split. This is the split-seed case of [Raickwade's Conjecture 2](https://arxiv.org/html/2612.24884v1), not the unrestricted conjecture.
+
+The proof uses a Schur-complement chart for the leafless core and a surjective inverse-diagonal differential. Prior leaf removal and perturbation arguments are credited in the [proof](PROOF.md). See the [independent AI audit](AUDIT.md) and run `node audit-pvertex-split-schur.js` for exact integer regression examples. These examples do not replace the proof. The result was developed and independently checked by separate AI agents and has not undergone human peer review.
