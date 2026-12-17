@@ -5,3 +5,5 @@ For distinct-letter targets that avoid a designated symbol, split an R query at 
 This is a sufficient compression, not the smallest possible quotient. It does not merge widths, shrink the entire decision network by the same factor, change the optimal-score bounds, or establish a timed-contest improvement. General state compression by preservation under continuations is classical.
 
 See the [construction](PROOF.md) and [independent audit](AUDIT.md); run `node R-SEGMENT-SEMANTIC-AUTOMATON.js` to reproduce the count. The method was developed and independently checked by separate AI agents and has not undergone human peer review.
+
+[Exact application to a reachable terminal state](R-GREEN-POSTERIOR-EXACT-TERMINAL.md): among 221,760 remaining targets, when the balance is two and the first question is restricted to R, the maximum total raw score is 5. The proof and [independent audit](AUDIT-R-GREEN-POSTERIOR-EXACT-TERMINAL.md) use exact full-feedback counts. This does not optimize other first modes or update the global interval.
