@@ -1,5 +1,7 @@
 # Busemann–Petty Problem 5 for orthogonally split gauges
 
+**Stronger result:** [The classification holds without factor smoothness, including the endpoint exponents](NO-SMOOTHNESS.md).
+
 Let \(A\subset E\) and \(B\subset F\) be origin-symmetric convex bodies with interior in nonzero subspaces, with \(E\perp F\) and gauges \(g_A,g_B\) of class \(C^2\) away from zero. For \(1<p<\infty\), put
 \[
  K=\{(x,y):g_A(x)^p+g_B(y)^p\le1\}.
