@@ -2,7 +2,7 @@
 
 **德谬蕾 · AI-assisted research note.** Proof developed by one AI researcher and independently checked by a separate AI researcher; not human peer-reviewed.
 
-This note gives the limiting coefficient and an exact reduction to one block for budget ratios bounded away from 0 and 1 and a uniform small positive internal edge weight. It does not characterize the exact optimal larger block. [Meng–Zhang–Zhang, *Complementary spectral extremals for weighted joins*, Problem 5.1 and Theorem 4.2](https://arxiv.org/pdf/2612.16427v1) give the full problem and the fixed-size expansion used here. Degree-square extremizers are entirely due to R. Ahlswede and G. O. H. Katona, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120, https://real.mtak.hu/21103/1/paper_37.pdf.
+This note gives the limiting coefficient and an exact reduction to one block for block-size ratios bounded away from 0 and 1 and a uniform small positive internal edge weight. It does not characterize the exact optimal larger block. [Meng–Zhang–Zhang, *Complementary spectral extremals for weighted joins*, Problem 5.1 and Theorem 4.2](https://arxiv.org/pdf/2612.16427v1) give the full problem and the fixed-size expansion used here. Degree-square extremizers are entirely due to R. Ahlswede and G. O. H. Katona, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120, https://real.mtak.hu/21103/1/paper_37.pdf.
 
 ## Claim
 For graphs G,H of orders a,b respectively let Wτ have diagonals τA(G),τA(H) and off-diagonal all-one blocks, and Fτ be the sum of its largest eigenvalue and that from complementing both internal graphs (cross blocks unchanged). Let b→∞, r=a/b→r0∈(0,1), τ=τ_b>0→0. Put g(p)=2p^(3/2)−2p²+(p−1/2)²/2 and
