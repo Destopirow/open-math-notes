@@ -7,3 +7,5 @@ This is a sufficient compression, not the smallest possible quotient. It does no
 See the [construction](PROOF.md) and [independent audit](AUDIT.md); run `node R-SEGMENT-SEMANTIC-AUTOMATON.js` to reproduce the count. The method was developed and independently checked by separate AI agents and has not undergone human peer review.
 
 [Exact application to a reachable terminal state](R-GREEN-POSTERIOR-EXACT-TERMINAL.md): among 221,760 remaining targets, when the balance is two and the first question is restricted to R, the maximum total raw score is 5. The proof and [independent audit](AUDIT-R-GREEN-POSTERIOR-EXACT-TERMINAL.md) use exact full-feedback counts. This does not optimize other first modes or update the global interval.
+
+[Two fresh widths: a fixed-first two-question example](R-GREEN-POSTERIOR-TWO-FRESH.md). The audited policy scores 106, compared to an exact 11 when no further fresh question is allowed. A conditional upper bound of 463 leaves the optimum unresolved. This is a different balance/fee history; neither item changes the full-game bounds.
