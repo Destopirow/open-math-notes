@@ -22,6 +22,6 @@ For any v let C=A\{v}, K=|C|, and j=#neighbors of v in C. If 0<j<K, replace just
 
 Therefore each vertex connects to all C or none of C. Low/no side has degree ≤εb as Z is isolated and the exceptional outside A∪Z has size ≤εb; even if v∈A nothing counts G loops. High/all side has degree at least K≥(p−O(ε))b and at most (p+O(ε))b. The same edit sign forces every high–high pair to be an edge and every pair with a low endpoint to be a nonedge since T is near 3p/2. This gives the claimed clique plus isolates. Scope is unrestricted simple internal graphs as in the source, not merely threshold or quasi-complete graphs. This argument requires the exact 2-star equality clause, not any claim that the finite degree-square maximizer is always unique. All constants can be selected in the order ε, then τ0 small and b0 large. It permits τ fixed independently of b within the strip.
 
-## Next falsifiable gate
+## Boundary of the result
 
-As r→1, the strip proof loses the smaller-block completion slope, whereas the star-reset itself only needs edit-close-to-clique and the strict degree gaps. Check the symmetric ratio r=1 separately by computing the joint cubic along the two-density boundary and determining whether coexistence or equal block polarity actually changes. Do not extrapolate this strip through r=1.
+The equal-size case is treated separately by [Meng–Zhang–Zhang, Theorem 1.2 and §3](https://arxiv.org/pdf/2612.16427v1). The uniform estimate here does not extend to size ratios tending to one: the small-block completion slope vanishes in that limit. The behavior of the weak-weight transition when the blocks are unequal but asymptotically equal is not established by this argument.
