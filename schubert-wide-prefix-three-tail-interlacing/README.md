@@ -85,3 +85,5 @@ Finally, if \(a=b_{m-2}\ge B_2(m)\) the two-tail theorem already applies. Otherw
 ## Exact finite diagnostic
 
 Run `node audit-schubert-three-tail-interlacing.js` (Node.js 18+, no packages) for independent exact checks of first-return polynomials, literal words and the Bernstein identities. The general proof is symbolic above.
+
+[Four- and five-tail certificates](FOUR-AND-FIVE-TAIL-CERTIFICATE.md) extend the preceding fixed-rank wide-prefix result to five arbitrary terminal rows, using fully checked exact coefficients. They do not prove the unrestricted conjecture.
