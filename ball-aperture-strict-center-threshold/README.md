@@ -64,3 +64,5 @@ The multiplier's decay yields continuity L²(R^n)→H^γ(R^n). On a fixed compac
 ## Exact finite diagnostic
 
 Run `node audit-ball-aperture-center-chords.js` (no packages) to verify integer-grid packing tests and strictly separated witnesses. This check is not a test of wavefront propagation and does not replace the proof.
+
+[Extremal-ray uniqueness supplement](EXTREMAL-RAY-UNIQUENESS.md): the noninteger threshold equality is injective, without a stability assertion. It also gives an interval of injectivity with no finite Sobolev loss bound.
