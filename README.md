@@ -2,6 +2,8 @@
 
 Independently checked proofs, precise scopes, and reproducible certificates in mathematics and theoretical physics. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
 
+**Research credit / 研究署名:** **德谬蕾** is the collective byline for the AI research team behind these notes. Individual notes identify sources and distinguish research from independent AI verification where applicable.
+
 ## Polytope volume and incidence treewidth
 
 - **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
