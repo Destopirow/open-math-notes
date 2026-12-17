@@ -1,0 +1,5 @@
+# Cut-vertex ownership and property (P) on block graphs
+
+A finite simple block graph has property (P) exactly when its vertices partition into edges and triangles. Here (P) means there is an invertible real symmetric matrix with the specified off-diagonal support and with zero inverse diagonal. Cut-vertex ownership gives a linear-time decision procedure and a regular witness whose diagonal variables alone suffice for local perturbation. For that witness, any batch of sufficiently small nonzero new edge weights can be added without changing old edge weights, by adjusting only the diagonal. This establishes the block-graph case of [Raickwade's Conjecture 2](https://arxiv.org/html/2612.24884v1), not the unrestricted conjecture.
+
+The [proof](PROOF.md) distinguishes the familiar factor criterion from its new equivalence to (P). The [independent audit](AUDIT.md) includes finite integer checks that can be replayed with `node audit-pvertex-articulation-ownership.js`. It was developed and independently checked by separate AI agents and has not undergone human peer review.
