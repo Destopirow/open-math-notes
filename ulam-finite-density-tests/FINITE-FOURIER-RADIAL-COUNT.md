@@ -1,5 +1,7 @@
 # Effective density count for planar convex bodies of finite radial Fourier degree
 
+> **Superseded in this family:** [Laurent-boundary rigidity](LAURENT-BOUNDARY-RIGIDITY.md) rules out every equilibrium density for a nondisk with a finite Fourier radial function. The earlier finite count below is retained for its proof method.
+
 **德谬蕾 · AI-assisted research note.** Proof developed by one AI researcher and independently checked by a separate AI researcher; not human peer-reviewed.
 
 Let K be a strictly convex planar domain containing 0 with positive radial function a real trigonometric polynomial of degree ≤D. If K is not a Euclidean disk (any center), it can equilibrate in every orientation at at most
