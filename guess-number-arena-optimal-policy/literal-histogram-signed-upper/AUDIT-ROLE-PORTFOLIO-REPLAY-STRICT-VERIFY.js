@@ -1,0 +1,20 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+assert.equal(process.argv.length,3,'pass ONLY the pinned self-generated research-policy source');
+const publishedSource=fs.readFileSync(process.argv[2],'utf8');
+const fixed='p=tree[r];path=String(r);let level=0;',preFix='p=tree[r];path=String(r),level=0;';
+assert.equal(publishedSource.split(fixed).length,2,'pass the corrected self-generated proof source');
+const b=Buffer.from(publishedSource.replace(fixed,preFix),'utf8');
+assert.equal(crypto.createHash('sha256').update(b).digest('hex'),"702007101534387ba653b9908718322c658345a270352f20b8df4e4ad484bd37");
+const original=b.toString('utf8');
+let source=original.slice(0,original.indexOf('\nif(files.length){'));
+source=source.replace("'use strict';","'use strict';\nlet globalResult;")
+ .replace("p=tree[r];path=String(r),level=0;","p=tree[r];path=String(r);let level=0;");
+const independent="function independentFull(open,tree){\n const F=[1];for(let j=1;j<=9;j++)F.push(F[j-1]*j);\n const rawR=Array(10).fill(0),N=Array(10).fill(0);let maxQueries=0;\n const stash=new Map;\n function decode(id){\n  if(typeof id===\"string\")return id;\n  const key=id;if(stash.has(key))return stash.get(key);\n  let k=0;while(id>=F[9]/F[9-k]){id-=F[9]/F[9-k];k++;}\n  let s=\"\",A=[...\"0123456789\"].filter(x=>Number(x)!==k);\n  for(let i=0;i<k;i++){let b=F[8-i]/F[9-k],j=Math.floor(id/b);s+=A[j];A.splice(j,1);id%=b;}\n  stash.set(key,s);return s;\n }\n function count(v){let c=0;while(v){v&=v-1;c++;}return c;}\n function e(k,w,M){\n  let h=k-Number(Boolean(M&2));if(!Object.hasOwn(tree,h))throw Error(\"root missing\");\n  let p=tree[h],bal=9,paid=1<<9,t=1;\n  const masks=Array(10).fill(0);for(let i=0;i<w.length;i++)masks[+w[i]]=1<<i;\n  function ask(m,word,c){\n    if(!Number.isInteger(m)||m<0||m>3||!/^[0-9]{1,9}$/.test(word)||m===1&&(word.length===1?c!==1:!Number.isInteger(c)||c<=0||c>=word.length))throw Error(\"illegal\");\n    const flag=1<<word.length;bal=Math.max(0,bal-1-Number(Boolean(paid&flag)));paid|=flag;t++;\n    if(m===0){let s=0;for(let x of word)s+=Number(Boolean(masks[+x]));return s;}\n    if(m===1){let a=0,b=0;for(let i=0;i<word.length&&i<k;i++)if(word[i]===w[i]){if(i<c)a++;else b++;}return 10*a+b;}\n    if(m===2){let z=0,j=0;for(let i=0;i+1<word.length;i++){let a=masks[+word[i]],b=masks[+word[i+1]];if(a&&b===(a<<1)){z+=9**j;j++;}else j=0;}return z;}\n    let K=0;for(let x of word){let X=K|masks[+x],Y=1|(K<<1);K=X&~(X-Y);}return count(K);\n  }\n  while(p&&p[0]!==\"T\"){const [q,A]=p;let r=ask(...q);if(!Object.hasOwn(A,r))throw Error(\"later missing\");p=A[r];}\n  let y;\n  if(p){y=decode(p[1]);}else{\n   while(bal>0)ask(0,\"0\");\n   let digits=[];for(let x of \"0123456789\")if(ask(0,x))digits.push(x);\n   let s=[];for(let x of digits){let lo=0,hi=s.length;while(lo<hi){let i=(lo+hi)>>1;if(ask(3,x+s[i])===2)hi=i;else lo=i+1;}s.splice(lo,0,x);}y=s.join(\"\");if(y!==w||bal)throw Error(\"fallback failure\");\n  }\n  if(!/^[0-9]*$/.test(y))throw Error(\"submission\");\n  rawR[h]+=(y===w?bal:-1)*F[9-k];N[h]++;maxQueries=Math.max(maxQueries,t);\n }\n for(let k=0;k<=9;k++){\n  function q(w,used){if(w.length===k){e(k,w,used^(1<<k));return;}for(let z=9;z>=0;z--)if(!(used>>z&1))q(w+z,used|(1<<z));}\n  q(\"\",1<<k);\n }\n return {rawR,N,maxQueries,raw:rawR.reduce((a,b)=>a+b,0),count:N.reduce((a,b)=>a+b,0)};\n}";
+const marker="const tree={...orig.tree,...replacement},check=replay(open,tree,false);";
+assert(source.includes(marker)&&source.includes('let level=0;'));
+source=source.replace(marker,marker+'\n'+independent+'\nglobalResult=independentFull(open,tree);');
+const answer=new Function('require','process','console',source+'\nreturn {independent:globalResult,compiled:result};')(require,{argv:['node','team-proof'],env:{}},console);
+assert.deepEqual(answer.independent.rawR,[3265920,2903040,2158560,1756320,1424160,851352,355834,161181,100431,0]);
+assert.equal(answer.independent.raw,12976798);assert.equal(answer.independent.count,986410);assert.equal(answer.independent.maxQueries,41);
+console.log(JSON.stringify(answer));
