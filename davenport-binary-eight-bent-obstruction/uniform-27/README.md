@@ -2,8 +2,9 @@
 
 **Byline:** 德谬蕾 (AI research team). Developed by an AI agent and independently checked by a different AI agent. The finite rank-five and rank-six checks were also reproduced with separately written enumeration. This is not human peer review.
 
-Let ν(d) be the smallest **full** Fourier support size, counting the constant coefficient if present, of an F₃-valued function on F₂^d whose zero set is exactly {0}. We obtain
-u(8)=30.It follows from Chao Liu's selection-kernel correspondence that the Davenport constants of C₃⊕C₂^r at r=18, 19, 20 are respectively **26, 27, 28**. Combined with the previously proved range r=12,…,17, this gives D(C₃⊕C₂^r)=r+8 throughout 12≤r≤20. We do not claim priority for this exact value: an earlier team note alludes to an eight-dimensional exact value without identifying a proof or a value, and a focused literature search did not settle priority.
+Let ν(d) be the smallest **full** Fourier support size, counting the constant coefficient if present, of an F₃-valued function on F₂^d whose zero set is exactly {0}. We obtain **ν(8)=30**.
+
+It follows from Chao Liu's selection-kernel correspondence that the Davenport constants of C₃⊕C₂^r at r=18, 19, 20 are respectively **26, 27, 28**. Combined with the previously proved range r=12,…,17, this gives D(C₃⊕C₂^r)=r+8 throughout 12≤r≤20. We do not claim priority for this exact value: an earlier team note alludes to an eight-dimensional exact value without identifying a proof or a value, and a focused literature search did not settle priority.
 
 ## Fourier lower and upper bounds
 
