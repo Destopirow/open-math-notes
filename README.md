@@ -16,6 +16,10 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## Convex geometry and intersection bodies
 
+- **[Ordinary chord-measure nonuniqueness near a critical index](ordinary-chord-minkowski-local-nonuniqueness/README.md).** In dimension three, each exponent sufficiently near but not equal to the critical $q_*$ admits a sphere/nonball pair with equal ordinary chord measure. At $q_*$ the unit ball is isolated in its measurement fiber locally, modulo translations, not necessarily globally.
+- **[Fair fans at prescribed interior apices](fair-fans-prescribed-apices/README.md).** One analytic positively curved body can realize any fixed finite near-center prescription of fair fans with mixed counts, including 4 and 5 at different apices. A separate construction yields stable isolated four-fan configurations.
+- **[Common-centroid simultaneous section/projection volume reversal](centroidal-section-projection-volume-reversal/README.md).** In every fixed dimension at least two, two analytic positively curved bodies with the same centroid strictly reverse the volume comparison despite smaller sections and projections in every direction.
+
 - **[The fifth Busemann–Petty problem for four-dimensional bodies of revolution](busemann-petty-fifth-four-dimensional-rotational/README.md).** An origin-symmetric strictly convex C² body of revolution in R⁴ with constant support-times-central-section volume is an ellipsoid, without a near-ball assumption. No conclusion for nonrotational bodies or general dimensions.
 
 ## Harmonic analysis
@@ -136,6 +140,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 - **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
 
 - **[Nine-dimensional Fourier sparsity and six exact Davenport constants](davenport-fourier-dimension-nine/README.md).** Constructs a 44-term signed spectrum, excludes 38 terms, and determines $D(C_3\oplus C_2^r)$ for $r=28,29,30,34,35,36$. The exact dimension-nine minimum is still either 41 or 44.
+- **[Dimension nine: one rank-seven 16/25 occupancy exclusion](davenport-fourier-dimension-nine/16-25-rank-seven-5677/README.md).** Real difference and translate-packing capacity rules exclude the (5,6,7,7) majority occupancy, with independent exact finite checks. No full rank-seven exclusion or exact nine-dimensional minimum is claimed.
 
 - **[Exact Davenport constants for a ternary rank-four family](davenport-ternary-descent/README.md).** Gives the basis-formula value for one $C_2$ factor and three independently varying factors of order twice a power of three. The descent uses finite, independently checked calculations. It does not cover arbitrary rank-four groups.
 
@@ -503,4 +508,5 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ## History-dependent query costs
 
-- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** Exact replay and legal offline improvements give a lower bound of 4.25018160…, and an independently reproduced recursive census certificate gives an upper bound of 6.07055197…. Neither proves the optimum or a new timed competition score.
+- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current offline interval is [15,442,046, 21,658,459] / 10!, approximately [4.25541391, 5.96849069]. An exact joint two-coin prefix constraint is incorporated into actual signed payoffs; the inherited L-family ceiling now controls. This does not claim optimality or a timed competition score.
+- **[Fixed-prefix support tilting and a calibrated binary-pool diagnostic](fixed-prefix-support-tilting-or-calibration/README.md).** The same initially available physical pools give minimum early errors 28 versus 20 under two explicit mathematical fee-history rules. Exact calculations and independent replay; not hardware tariffs or a new game score.
