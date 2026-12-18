@@ -2,7 +2,7 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,442,046 / 3,628,800 ≤ OPT ≤ 21,702,227 / 3,628,800**, approximately **[4.25541391, 5.98055197]**.
+**15,442,046 / 3,628,800 ≤ OPT ≤ 21,699,789 / 3,628,800**, approximately **[4.25541391, 5.97988013]**.
 
 The archived Astra strategy scores 15,423,055 in integer weights over 986,410 targets. An independently replayed set of 406 disjoint late-game replacements raises it by 1,384 points. Two further disjoint budget-six replacements add [one raw point](exact-local-b6/) and [two raw points](fixed-first-417735/), for 1,387 total above the archive. A [new independently checked sorter portfolio](known-support-sorter-portfolio/) instead adds 15,607 raw points on 134 disjoint archive branches. Of the 408 previous replacements, only the 233 that are disjoint from this portfolio are added, contributing 724. That gives 15,439,386. An [independently verified history-orbit policy](history-orbit-atlas/) adds 2,657 raw points on 522 branches disjoint from the previous edits, giving 15,442,043. The independently checked [exact continuation at node 417735](all-first-417735/FRESH-ONLY-106.md) adds three points, giving the current lower numerator 15,442,046. Thus the archived strategy is not offline-optimal. This is not a new official ranking or a timed 600-second rerun. The strongest upper bound applies also to the subset of feasible timed policies; neither bound proves the optimum.
 
@@ -10,7 +10,7 @@ The archived Astra strategy scores 15,423,055 in integer weights over 986,410 ta
 - [Earlier upper bound (6.50273) via separate and joint Kraft constraints](AUDIT-KRAFT-CAPACITY-UPPER.md)
 - [Exact R-feedback partition compiler and 406-patch lower certificate](R-EXACT-QUERY-TRANSDUCER.md)
 - [Earlier four strict improvements, with case counts](AUDIT-FOUR-ARCHIVE-PATCHES.md)
-- [Current global upper: matching signed continuation covers on the same L6 replies (5.98055197)](marked-price-matching/L6-EQUAL-DEBIT-NORMALIZER-LITERAL-HISTOGRAM-MEET.md). L6 falls sharply, but the verified [Y8 optional-support bound](literal-histogram-signed-upper/OPTIONAL-SUPPORT-INCIDENCE-COMPILER-Y8-K7-DEADLINE.md) takes over, so the latest whole-game reduction is 42 raw units. This does not identify an optimal strategy.
+- [Current global upper: same observable reply, one next physical width (5.97988013)](literal-histogram-signed-upper/COMMON-OBSERVABLE-NEXT-WIDTH-BEFORE-LENGTH-Y8.md). The latest proof tightens the [prior two-cohort cutoff](literal-histogram-signed-upper/Y8-TWO-COHORT-CEILING-AND-TAIL-MEET-STOP.md) by 1,196 raw units. G6 controls the upper certificate, not necessarily an optimal strategy.
 - Earlier refinements: [Y7/Y8 real-prefix prices](literal-histogram-signed-upper/Y78-K2-REAL-PREFIX-PRICE-ALL-MANIFESTS.md), [L6 two-step joint cap](marked-price-matching/L6-K2-TWO-STEP-JOINT-ALL-ROOT-BOUND.md), [Y9 shared k2 actions](conditional-y9-upper/Y9-K2-SHARED-ALL-ROOT-BOUND.md), and [conditional Y9 capacity](conditional-y9-upper/).
 - [Previous upper: marked price matching and recursive common L (6.03838597)](marked-price-matching/).
 - [Previous upper: common L queries and both price regimes on full support (6.04591077)](y-k9-common-l-orbit/).
