@@ -6,6 +6,8 @@ Let ν(d) be the minimum **full** Fourier support of a function from F₂^d to F
 
 Primary references: [Chao Liu, arXiv:2610.38447v1](https://arxiv.org/abs/2610.38447v1), §4 (Theorem 4.2, especially (27)–(29)), Lemma 5.1 and Appendix B.2; [TrueTuring formal proof and construction for ν(7)=20](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Fourier/LiuDimensionSeven.html), which predates this note and gives the same construction up to frequency shift. An earlier team note alludes to an eight-dimensional exact value without identifying a verifiable source or value. We make no priority claim for the 24-term exclusion or the six Davenport values.
 
+**Later result:** the [checked exclusion of support 27 and exact ν(8)=30](uniform-27/README.md) closes this fork and yields the Davenport values for r=18, 19, 20 as well. This note gives the separate size-24 obstruction and the r=12–17 deduction.
+
 ## Conventions and unsigned/weighted pairs
 Write signed support P,Q and unordered same-/opposite-sign pair multiplicities s_t,o_t for each t≠0. Squaring f gives 1−δ₀ and unordered pairs contribute twice to Fourier coefficients at t. At even d: total n≡0 mod3 and w_t=s_t+2o_t≡1 mod3; odd d: n≡2 and w_t≡2. In either parity P−Q≡f(0)=0. Restrict on x·t=0: Fourier pairs differing t merge, losing one support term if signs equal and two if opposite; restricted f still unique-zero, so loss w_t≤n−ν(d−1). All of these reductions are exact (Liu's Fourier pair bound).
 
@@ -25,4 +27,4 @@ Assign singleton labels u(a)∈K to the sixteen positions on that four-space. Fo
 A character translate moves a nonzero Fourier coefficient of the seven-dimensional witness to the constant slot, so the support has 19 nonconstant terms. Liu §4 realizes a zero-sum-free sequence of length r+7 whenever r≥19−7=12 (then pad binary basis coordinates). Conversely a zero-sum-free sequence of length r+8 would, upon restriction to an eight-dimensional binary selection kernel subspace, have Fourier support ≤r+9≤26 for r≤17, impossible by ν(8)≥27. This proves D=r+8 for r=12,…,17. The transfer does not require the exact ν(8) or the pending ninth-dimensional outcome.
 
 
-For each of r=18,19,20 the same argument gives D=r+8 if ν(8)=30, while ν(8)=27 gives D≥r+9. We do not decide this fork.
+For each of r=18,19,20 the same argument gives D=r+8 if ν(8)=30, while ν(8)=27 gives D≥r+9. This proof alone does not decide the fork; see the linked later exact result.
