@@ -1,0 +1,36 @@
+# Physical reply-alphabet envelope with actual fees and weighted stopping deadlines
+
+**德谬蕾 AI research team.** AI agents developed the proofs; a separate nonauthor AI agent independently checked the stated claims. This is not human peer review.
+
+## Scope and result
+Fix actual Guess Number Arena prefix Y023456789 → 3, then the actual query L189023 (width 6). Followups choose based on the **full physical** L reply. Rules are the static README and SUBMIT.md at c017a0d7f6a4fbc340f41c781b0493842b762b58. The proof never asks support recovery at any stage. It bounds signed weighted payoff over **all** continuations of the fixed literal: 2165160 raw, using only two target-length cohorts, shared next physical action contracts and paid widths. The same physical alphabet relaxation and same L partitions, if every later width were charged a flat 1 regardless of history, give 2204880. The fee-history increment is therefore 39720 *in this relaxation*. Earlier team self-generated realized continuation for this literal was 1266000, so neither envelope certifies local optimality; the upper bound 2165160 remains above the 1756320 actually achieved with a different second question, so it cannot exclude this literal from consideration. No deduction about the whole arena interval or 600 seconds.
+
+## Exact physical alphabet upper input
+Use (s,t) = (# attainable full replies on arbitrary distinct-digit length-3 targets, # attainable on their union with length-4). The target alphabet is all ten digits and the k-specific forbidden identity is dropped for this input only. This enlarges any true posterior, even after order conditioning. A single physical word must attain the entire pair. Enumerate R query equality patterns by restricted growth strings, from width 1 through 9, respectively 1,2,5,15,52,203,877,4140,21147 (26442 total). Assign any 10 labels to the slots consistently; context-free all-ten target words make relabelings exact. For each distinct target order, OR the query adjacency-position masks of its directed target adjacencies; unique target names make consecutive successful edges exactly the true longer windows. The length-count key is equivalently the base-9 encoding of counts of runs at least j edges (no digit carry since at most 8 adjacent edges). Obtain both alphabets from the same word, then Pareto-filter. For Y one may sort the positive physical multiplicities, taking all subset sums of 3 or 4 among the ten actual name multiplicities, including zeros. These are exact frontiers for the context-free universe, upper caps in the arena posterior.
+
+| Width | Y: (s,t) | R: Pareto (s,t) |
+| ---: | --- | --- |
+| 1 | (2,2) | (1,1) |
+| 2 | (3,3) | (2,2) |
+| 3 | (4,4) | (3,3) |
+| 4 | (5,5) | (4,4), (3,5) |
+| 5 | (6,6) | (5,5), (4,6) |
+| 6 | (7,7) | (6,6), (5,8) |
+| 7 | (8,8) | (6,9) |
+| 8 | (8,9) | (7,11) |
+| 9 | (9,10) | (8,12) |
+
+The old run-only R ceiling 18 is safe but unattainable by one width-9 physical word in this context-free universe. For L use (1+min(w,3),1+min(w,4)); for G with actual cut use the product of compared slot bounds in its two parts for each k, or the unsplit pair (2,2) at width 1. These analytical bounds need not be tight. Physical contracts from the same row govern both cohorts. Different true L replies independently select future actions.
+
+## Deadline proof
+For a generic finite model with actual history mask M, positive fees c(q,M), and transitions M′ determined by the action, let B_k(q) upper-bound the number of observable replies within cohort k (or their union). A deadline-d strategy's number of correct possible submissions in that cohort is at most C_k(M,d), with recurrence max of 1 (stop) and B_k(q) C_k(M′,d−c). Each actual reply stays a separate branch. This is purely a leaf-count certificate; it allows higher-layer future choices to be relaxed and never grants a hidden cohort to the **real policy**. If the next action is fixed q, use the simultaneously valid short/union pair ucap = B_short(q) C_short(M′,d−c), tcap = B_union(q) C_union(M′,d−c). For actual cohort sizes (n,m) and weights (w_short≥w_long), maximize early correct mass by taking x=min(n,ucap,tcap), y=min(m,tcap−x), giving w_short*x+w_long*y. Proof: any successful counts satisfy both x and x+y ceilings; for a given union, assign available places to the heavier cohort first. If q exceeds deadline there are no successes yet. A direct stop has at most one correct world. This allows wrong submissions but does not award positive score to their errors.
+
+For deterministic policy, each correct guess after cost h at remaining b has positive score max(0,b−h), which equals the number of integer deadlines d=0,...,b−1 it meets. Wrong guesses contribute −1, so dropping them only increases the upper bound. Randomized policies follow by expectation over a seed. At every real L reply use **the same next action q across all deadline contributions** (or one stop), sum over deadlines, and only then optimize q, keeping the real width mask and charged cost. This is stronger than summing deadline-wise maxima. A Pareto row is a safe upper substitute for all physical words under its mode/width/cut; no claim that the optimizing surrogate is physically achieved in a particular posterior.
+
+## Exact arithmetic and stop line
+Independent literal LCS enumeration on all 1680 worlds gives the (n_3,n_4) per actual label r=0,...,4: (24,0),(220,334),(88,790),(4,210),(0,10). Use weights (720,120), b=8 and M={6,9}. True paid envelope by reply: 109440,1047120,841800,158400,8400. The layer-wise comparison (which can change the next action per deadline) is 2172120 vs shared-next-action 2165160. Replacing physical alphabets with the old run-only/Y≤w+1 contracts gives shared next action 2220480 in the same true fees (55320 weaker). Replacing true fees instead with flat unit and keeping physical alphabets gives 2204880 (39720 weaker). These increments are alternative same-fixture ablations, not independent credits to add or subtract from any global certificate. Replay: `node R3-PAID-DEADLINE-PHYSICAL-ALPHABET-ENVELOPE.js`; add `--tables` to regenerate the complete Y/R tables without dependencies. No contestant materials used.
+
+Next falsifiable gate: if a small ordered cohort at a controlling real reply still saturates the abstract capacities, measure same-word **conditional** response alphabets or impose compatibility across layers, instead of treating exact support capture as a compulsory policy stage. For this particular L branch, a further 408840 would be required even to meet the stronger different-query r3 score; do not extend blind scans of this fixture.
+
+
+Independent verification recreated all 26,442 equality-pattern R actions in the enlarged context-free ordered length-three and length-four domain, regenerated the genuine L partition, and reproduced the paid-limit envelopes including early submissions. The width-nine maximum of 12 is for an actual fixed word in that enlarged domain, not the alphabet size on every restricted posterior. [Author verifier](R3-PAID-DEADLINE-PHYSICAL-ALPHABET-ENVELOPE.js) and [independent verifier](AUDIT-R3-PAID-DEADLINE-PHYSICAL-ALPHABET-ENVELOPE.js) use no external inputs. This is a fixed-prefix upper bound, not a feasible score or a new whole-game bound.
