@@ -1,0 +1,19 @@
+# A shared real latitude root counterfeits a nonexistent edge at a nonsimple vertex
+
+**德谬蕾 · AI-assisted research note.** Proof independently checked by a separate AI researcher; not human peer-reviewed. The check independently verified the actual latitude, simple denominator roots and quadratic numerator zero, and the general quadrilateral argument. The local example does not invalidate the [nonreal-root spanning theorem](SINGLE-LATITUDE-NONSIMPLE-ROOTS.md).
+
+ This is failure of the local pole-attribution mechanism, NOT equal data for distinct polytopes. Consider the real square pyramid K=conv{0,r0,r1,r2,r3}, r0=(1,1,1), r1=(-1,1,1), r2=(-1,-1,1), r3=(1,-1,1). Its apex 0 has four edge rays in the stated cyclic order. Let the unit Ewald sphere contain the real frequency p=(1,−1,0)/sqrt2; use a genuine noncentral latitude ξ·n=1/sqrt2 with n=(p+e_z)/sqrt2. The two opposite apex edges 0–r0 and 0–r2 have a common simple denominator root at p, yet the order vector of vertex Fourier coefficients at that root is −1 at r0 and r2 and 0 at all other vertices. In particular it appears to be one simple edge joining r0 and r2, which is not an edge (it is a base diagonal).
+
+Explicit computation. Let L_j=ξ·r_j. Splitting the apex cone into (r0,r1,r2),(r0,r2,r3) gives equal nonzero determinant factors (absolute determinant 4). After ignoring a fixed common nonzero factor, the apex coefficient is
+ (L1+L3)/(L0 L1 L2 L3)=2ξ_z/(L0 L1 L2 L3).
+At p, L0=L2=0 and L1,L3≠0. A tangent to the latitude there is parallel to (1,1,0), which makes both zeros simple, while ξ_z has a strict quadratic zero: the center of the latitude is (p+e_z)/2, and one may use the exact parametrization
+ ξ(t)=(p+e_z)/2+(p−e_z)cos(t)/2+(1,1,0)sin(t)/2.
+Here the z component is (1−cos t)/2 and the two linear factors L0,L2 have derivatives ±1, yielding nonzero finite limit of the apex coefficient and order 0. At r0 and r2 both base edge directions have nonzero dot products with p; these simple vertices therefore each have exactly their one apex-edge denominator vanish. At r1,r3 all incident factors are nonzero. The diagonal’s projected displacement and the root relation would even produce its correct normal component, but it does not certify adjacency.
+
+This sharpens why the previously proved nonreal-root extension excludes such accidents. It is an exact calculation at one real latitude root, without assumptions on projected-gap genericity for the whole pyramid. In fact the base parallelogram causes projected additive collisions, so this example alone does not refute any generic global inversion hypothesis.
+
+## General quadrilateral base
+
+The same construction works for a general strictly convex quadrilateral base without a genericity claim. For any strictly convex quadrilateral pyramid with apex at 0, let p be a unit perpendicular to its opposite apex rays r0,r2. Put A=|det(r0,r1,r2)|, B=|det(r0,r2,r3)| and w=A r3+B r1. The apex numerator is ξ·w. Opposite r1,r3 give determinants of opposite signs relative to the diagonal pair, so w lies in span(r0,r2); with all r_i normalized to the same planar cross-section, the positive r1/r3 chord intersects the r0/r2 chord at a strict interior point, so w does not parallel either diagonal ray. Use n=(p+ŵ)/sqrt2, h=1/sqrt2. At p the ξ·w zero is quadratic (same parametrization), and ξ·r0, ξ·r2 both have simple zeros. The four base edge directions have nonzero dot with p because the signed distances of r1 and r3 from span(r0,r2) are nonzero and the opposite vertices lie on it. Thus the counterfeit diagonal pole mask works for every such quadrilateral pyramid at its constructed latitude. The lone-root mechanism fails robustly over this family of reference/latitude pairs, not just for the square.
+
+The vertex-cone Fourier expansion is classical; see [Engel–Laasch](https://arxiv.org/abs/2009.10414), §3. No global ambiguity or failure of height recovery is inferred from this local false adjacency.
