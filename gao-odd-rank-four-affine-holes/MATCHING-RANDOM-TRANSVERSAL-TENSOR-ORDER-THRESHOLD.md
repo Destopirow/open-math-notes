@@ -42,3 +42,9 @@ for(let [p,s] of perm([0,1,2,3,4])){
 }
 if(mass||trip||desired!==1||joint.some(Boolean))throw Error('wrong kernel');console.log({mass,trip,four:desired,jointNonzero:joint.filter(Boolean).length});}
 ```
+
+## Relation to known rank and spectrum formulas
+
+The Fourier representation above has rows indexed, up to sign and duplication, by indicators that a matching refines an even-cell partition with at most (L=2^r) cells. Thus the representation-theoretic description is an application of **existing** refinement theory, not a new association-scheme decomposition. Theorem 4.4 of [Bamberg–Klawuhn](https://alco.centre-mersenne.org/articles/10.5802/alco.490/) describes which components occur for a fixed profile. Taking the balanced even profile with at most (L) cells gives exactly the components (S^{2\lambda}) with ℓ(λ)≤L. In particular with k=5 and r=2 the rank is 903 and the kernel dimension is 42 (the missing component is (S^{(2^5)})). This was cross-checked from the actual Fourier rows.
+
+For the *raw* observation matrix O with normalized conditional probabilities, a pair of matchings has (2^c) common transversals, where c counts alternating components of their union, including a common edge as a two-edge component. Thus `(OᵀO)[M,M′] = L^(−2k) L^c`. The unscaled matrix is the orthogonal matching Gram matrix of [Collins–Matsumoto, Eq. (4.5)](https://arxiv.org/abs/0903.5143); the associated component eigenvalues are `∏_(i,j in λ) (L+2j−i−1)` before scaling. This identifies the normalization of a classical formula in this observation model. It is not a finite-sample error bound, and we do not claim priority for this rank or spectrum.
