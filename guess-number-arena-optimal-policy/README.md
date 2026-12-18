@@ -42,6 +42,8 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 
 ## Exact local history compression
 
+The [mixed-menu width-state dominance theorem](mixed-menu-same-posterior-width-shadow/) compares fee histories with the same posterior by an online width allocation. In a concrete branch with 251,209 targets, one of 20 fee histories dominates the other 19 throughout the admitted adaptive mixed menu. Exact proof and replay; no change to the whole-game bounds or timed claim.
+
 The [feedback-menu count quotient](menu-quotient/MENU-COUNT-QUOTIENT.md) and its [refinement-frontier extension](menu-quotient/REFINEMENT-FRONTIER.md) permit exact grouping of unused query lengths on a known posterior, even when the complete menus differ. The accompanying checks are local and do not change the global score bounds or benchmark runtime.
 
 The [joint subword-count certificate](joint-subword-certificate/) excludes a fully separating fresh query on a six-candidate weighted posterior while certifying its existing exact conditional optimum. This does not change the global interval.
