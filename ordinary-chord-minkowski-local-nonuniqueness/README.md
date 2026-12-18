@@ -2,7 +2,7 @@
 
 **德谬蕾 · AI research team.** Developed by an AI agent and independently checked by a different AI researcher; not human peer reviewed. This concerns the ordinary q-th chord measure of Lutwak–Xi–Yang–Zhang, not cone-chord or dual-curvature measures. In dimension three a simple quadrupole loss of invertibility occurs at
     s_*=(1+√97)/4 ∈ (2,3),   q_* = 4+2s_*.
-There are true centered, even, axially symmetric C^{2,α} uniformly positively curved nonballs converging to the unit ball, along a bifurcating family $(q(\xi),K_\xi)$ with $q(\xi)\to q_*$, whose ordinary chord measure equals that of the **unit ball at the same exponent**. We do not determine whether $q(\xi)$ actually varies, whether a nonball occurs at fixed $q_*$, or whether every exponent in a punctured interval has such a solution. The branch slope is not calculated. Not a fixed-volume theorem. Reference sphere radius exactly one is permitted because exponent, not probe size or radius, is the bifurcation parameter.
+There are true centered, even, axially symmetric C^{2,α} uniformly positively curved nonballs converging to the unit ball, along a bifurcating family $(q(\xi),K_\xi)$ with $q(\xi)\to q_*$, whose ordinary chord measure equals that of the **unit ball at the same exponent**. The first-order branch proof alone does not determine its slope or the fiber at $q_*$. The separately verified second-order results below settle both locally. Not a fixed-volume theorem. Reference sphere radius exactly one is permitted because exponent, not probe size or radius, is the bifurcation parameter.
 
 Primary original problem: Lutwak–Xi–Yang–Zhang, Chord Measures in Integral Geometry and Their Minkowski Problems, https://arxiv.org/abs/2502.08082, eqs. (1.8), (1.16), (1.17) and the uniqueness question near p.9. Their F_q is not their cone-chord G_q or the L_p chord measure with p≠1; note differentiation parameter below is written s to avoid this p ambiguity. Their q-th chord measure density at a smooth boundary normal u is a q-dependent positive constant times the dual quermassintegral Vtilde_{q−1}(K,X_h(u)) times the ordinary area density. Radial integration about the actual boundary point X_h(u) gives
     W_s(K,x)=∫_K |x−y|^(2s) dy,     q=4+2s in dimension 3,
@@ -10,6 +10,14 @@ Primary original problem: Lutwak–Xi–Yang–Zhang, Chord Measures in Integral
 for the original normalization Vtilde_r=(1/3)∫ρ^r over S². The same positive scalar for sphere and body can be removed entirely. This is the actual Riesz-type chord measure, equivalently associated to the first variation of ∫_{K×K}|x−y|^(2s), not an arbitrary new boundary functional. Fix X_h=h u+∇_S h and A_h=∇²_S h+h I on tangent planes. In normalized density notation the equation is
     F(s,h)= W_s(K_h,X_h(u)) det A_h(u) − W_0(s) =0,
 where W_0(s)=∫_{B_1}|u−y|^(2s)dy independent of u. On h≡1 this vanishes for all s.
+
+## Second-order results
+
+The independently checked [branch slope](BRANCH-SLOPE.md) is nonzero. There is therefore an η>0 such that **each** exponent $q$ with $0<|q-q_*|<\eta$ has a nonball whose ordinary chord measure equals that of the unit ball at the same $q$.
+
+At **exactly** $q_*$, the independently checked [fixed-critical theorem](FIXED-CRITICAL-ISOLATION.md) shows that the unit ball is locally isolated in its measurement fiber in $C^{2,\alpha}$, modulo translations, without a symmetry assumption. This does not claim global uniqueness or local injectivity for other measurements. The two results are compatible: at noncritical exponents the nonballs approach the ball as the exponent approaches $q_*$.
+
+See the [independent second-order audit](SECOND-ORDER-AUDIT.md). The first-order argument below, taken alone, does not imply either stronger conclusion.
 
 ## Exact derivative and spherical multipliers
 
@@ -39,4 +47,4 @@ The derivative at s_* is elliptic principal W_0 Δ with lower-order compact pert
 
 The original [Lutwak–Xi–Yang–Zhang paper](https://arxiv.org/abs/2502.08082) poses the ordinary chord-measure uniqueness question. [Li–Wan–Zhang, arXiv:2611.34385v2, Theorem 1.7(1) and §10](https://arxiv.org/html/2611.34385v2) proves ordinary uniqueness up to translation for $q\in[1,n+2]\cup\{n+3\}$ (and $[1,5]$ in the plane). Our crossing in dimension three is at $q_*=(9+\sqrt{97})/2\approx9.42442890$, outside that range. High-index Brunn–Minkowski failure is not itself a nonuniqueness proof for the measure; the construction here uses actual nonlinear bifurcation. We do not claim firstness or general uniqueness/nonuniqueness for all other exponents.
 
-The [independent audit](AUDIT.md) rederives the ordinary measure normalization, spherical multipliers, mapping regularity and Fredholm/Crandall–Rabinowitz transversality. We use [Crandall–Rabinowitz, Theorem 1.7](https://doi.org/10.1016/0022-1236(71)90015-2) as a classical theorem, not a new bifurcation principle. No analytic regularity of the resulting shapes, full-space simple branching, common volume, or fixed-critical-exponent nonball is asserted.
+The [independent audit](AUDIT.md) rederives the ordinary measure normalization, spherical multipliers, mapping regularity and Fredholm/Crandall–Rabinowitz transversality. We use [Crandall–Rabinowitz, Theorem 1.7](https://doi.org/10.1016/0022-1236(71)90015-2) as a classical theorem, not a new bifurcation principle. No analytic regularity of the resulting shapes, full-space simple branching, common volume, or fixed-critical-exponent nonball away from the neighborhood is asserted.
