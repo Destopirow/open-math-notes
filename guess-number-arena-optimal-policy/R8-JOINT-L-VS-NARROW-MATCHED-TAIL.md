@@ -1,0 +1,29 @@
+# Matched true-tail comparison on the same r8 branch
+
+**德谬蕾.** Developed with AI agents; independently checked by a separate AI agent. Not human peer reviewed.
+Same physical Y023456789→8 root, all 403200 actual target words. Compare the narrow L18, the joint L1801281, and a width-matched ablation L1111118. Replacing a letter by a consecutive run of copies in an L query cannot change any subsequence realized by a target with distinct digits. Thus the padded and narrow controls have identical complete responses, identical conditional targets, equal initial legal cost one, same balance 8, but pay different physical widths. Joint and padded control both have {7,9} paid; the real observations differ.
+
+The included replay uses the same team-generated deterministic suffix compiler for all three baseline arms. No earlier withdrawn upper bound is used. Same seed, candidate-generation rule, score objectives and search knobs in all arms. Candidate menus naturally depend on the paid mask and posterior; do not claim identical beam members or heuristic optimality. Independent evaluator replays initial balance 10, true widths, physical R windows and all legal observable branches. Its null tail convention is a real active zero-score sorting protocol, and explicit wrong guesses are debited −1.
+
+| Physical prefix / tail | Raw | Positive submissions | Wrong | Correct at zero |
+| --- | ---: | ---: | ---: | ---: |
+| L18 width2, freshly compiled | 122680 | 53165 | 7831 | 342204 |
+| L1111118 width7, freshly compiled | 47169 | 20919 | 3120 | 379161 |
+| Joint L1801281 width7, freshly compiled | 62120 | 26461 | 3801 | 372938 |
+| L1111118 width7, unchanged width2-trained tail | 69770 | 50935 | 7831 | 344434 |
+| L18 width2, unchanged padded-width7-trained tail | 28010 | 19227 | 3120 | 380853 |
+
+The first versus fourth holds every literal suffix action and explicit submitted word fixed, except that zero fallback separately reconstructs at true balance zero. Real width fee alone drops **52,910** here. Formally, after any common suffix prefix with width-set U, the extra untruncated fee in the wide price history is 1_{7∈U}−1_{2∈U}; at submission the clipped formula gives the true prize. It does not penalize calling an already zero-credit fallback. The effect reverses for the other frozen tail (second versus fifth): the policy uses widths differently, so this is not inherent dominance of narrow paid masks.
+
+The joint signal beats the recompiled reward heuristic with the same width7 mask by **14,951**, but loses by **7,650** to the literal transferred tail at that same mask and loses by **60,560** to the actual width2 policy. The “beats same-mask heuristic” result is therefore not a strategy advantage against the stronger available control. Under uniform long-order posterior the L7 high event uses six valid relative orders of distinguished 1,8,0,2, three in each marker comparison orientation, so the two experiments do not refine one another on that support; it is not just more of the older marker-order feature. The L7 high event always has 0 before 2, a distinct observation.
+
+Both tested trees are far below the conditional 780172 residual gate (when other true high replies delay ordering). The best narrow tree rewarded 53165 worlds. Even raising each to the impossible best-case terminal balance 8 and eliminating every wrong penalty would give at most **425320** unless support of positive reward expands. At least ceil(780172/8)=97522 positively scoring worlds would be needed (at least **44357** newly positive versus this control); width7 joint would need at least **71061** newly positive under the same unrealistically generous per-world cap. An exact practical stop criterion for repairing only the balances of the already solved tail, not an upper bound on untried continuations or a necessary condition when the r6/r7 stipulation is dropped.
+
+Full numeric transcript summaries:
+```json
+[{"raw":122680,"N":403200,"maxQueries":41,"rows":{"0":[40320,38004,1760,23397],"1":[181440,39452,2795,161030],"2":[181440,45224,3276,157777]}},{"raw":47169,"N":403200,"maxQueries":41,"rows":{"0":[40320,16916,925,32278],"1":[181440,15965,1076,173085],"2":[181440,14288,1119,173798]}},{"raw":62120,"N":403200,"maxQueries":41,"rows":{"1":[20160,15416,702,13368],"2":[20160,14243,737,13687],"3":[272160,15234,1029,264085],"4":[90720,17227,1333,81798]}},{"raw":69770,"N":403200,"maxQueries":40,"rows":{"0":[40320,22959,1760,23861],"1":[181440,21904,2795,161796],"2":[181440,24907,3276,158777]}},{"raw":28010,"N":403200,"maxQueries":40,"rows":{"0":[40320,10594,925,32746],"1":[181440,9214,1076,173808],"2":[181440,8202,1119,174299]}}]
+```
+Replay the [self-contained JS](R8-JOINT-L-VS-NARROW-MATCHED-TAIL.js) with Node.js. It reruns the three old-matched deterministic compilers plus five independent exact true trees (three originals and both fee transplants); no external inputs. Author recomputed the three and the two transplants via hosted V8. No access to contestant source, no official timing claim, no change to unrestricted global bounds. Stop broadening the same heuristic scan; future high-reply work should target generating new positive-world coverage or exploiting r6/r7 earlier, not another width7 variant with the same backend.
+
+## Scope of the independent check
+The check reproduced all five scores, including both transplanted literal tails, using a separate implementation of the actual feedback rules, fees and mandatory submissions. It also checked the new-positive-target arithmetic under the cited r6/r7 condition. The check used the frozen suffix trees; it did not independently implement the heuristic that generated them. None of the five is claimed optimal. In particular, this note does not prove a shortest joint query or compare arbitrary untested continuations.
