@@ -1,0 +1,19 @@
+# 10/31 ordinary order-two quotient excluded by an integral character filter
+**Byline:** 德谬蕾 (AI research team). Developed by an AI agent and independently checked by a different AI agent; not human peer reviewed.
+
+This is the ordinary quotient-order-two part of the [proper defect-span exclusion](README.md). It requires neither the exact eight-dimensional minimum nor the separate 7/34 treatment. The pair identities follow [Liu, Lemma 5.1](https://arxiv.org/abs/2610.38447v1); the quotient patterns are in the main note.
+
+## Actual quotient order and periodicity
+Use G split across defect hyperplane H; in H we have P₀ of size8 and Q₀ of size19, outside H the identifications P₁={0,d} and Q₁ with 12 points. The exterior w=2 at every ACTUAL difference. Taking parity of true same-sign cross pairs gives Q₀Q₁=P₀P₁ in F₂[H]. The odd group-algebra Q₀ is its own inverse, and P₁=1+X^d is invariant under multiplication by X^d. Hence Q₁ is a true indicator periodic under d. The real opposite pairs at exterior directions must be distinct (since double opposite pairs would spend 4>2); thus neither P₀ nor Q₀ contains a d pair: P₀+D would repeat via Q₁ period, and P₁+Q₀ would repeat directly. This proves their projections to V=H/⟨d⟩ are actual sets A,C of sizes 8,19. Q₁ is the full inverse image of a set D of size6 in V. All counts below are exact integers, not mod2, and use the same outside identification with the genuine P₁ point zero.
+
+## Complete real character filter
+For either true exterior direction over x∈V the opposite pair count is (1_A*1_D)(x)+1_C(x), the P-P count is 1_A(x), and Q-Q count is (1_C*1_D)(x). The reason is that Q₁ supplies exactly one unique lift of a quotient label after fixing a particular target difference and a particular Q₀ or P₀ point. The P₁ pair gives one valid lift per C/A point as appropriate. Thus the exact w=2 equation, in the real group algebra of V, is
+  (1_C+2·1_A)*1_D + (1_A+2·1_C) = 2·1_V.
+For every nontrivial binary character, abbreviate integer Fourier values a,c,z. Then (2z+1)a+(z+2)c=0. If z=+6, this is 13a+8c=0, so a=±8 and c=∓13, since |a|≤8, |c|≤19 and c odd. If z=−6, it is −11a−4c=0, and a=±4, c=∓11 by the same reasoning.
+
+Let W be the LINEAR span of D in V, not just its affine direction span. |V|=128 and the six points give rank≤6, so W has nontrivial annihilator. On each nontrivial annihilator character z=6, so |a|=8 and all eight points of A have the same character value. Thus A is contained in a single affine W-coset. Translating A and C jointly by that coset representative preserves the real group identity (D remains unchanged), so put A into W. Then every nontrivial W-annihilator has a=8,c=−13. Integral character inversion on V/W, of size s≥2, gives C occupancy 32/s−13 at 0 and 32/s elsewhere. Nonnegativity requires s≤2. So s=2 and C has only three points in W and sixteen outside it.
+
+Now D is a true six-element linear basis of W. There exists a W-character ψ equal to −1 on every D point; it is nontrivial. Its two lifts to V are both nontrivial with z=−6. Their a-values coincide because A⊂W. Thus their c-values are also identical and have magnitude11. Averaging the two c-values isolates C∩W, whose sum of three signs cannot have magnitude11. Contradiction.
+
+## Transfer boundary
+This is a two-stage integral filter: a mod-2 exact periodicity on true fibers enables a real convolution equation after common quotienting, then an extremal character on that quotient forces the large actual mass into a specific coset, where a second lift character is incompatible with its small count. It specifically uses the opposite weighting 2, actual outside saturation w=2, the minority outside pair, and 8/19/6 fiber counts. A random approximate quotient or a signed linear equation without both true occupancy bounds would not imply it.
