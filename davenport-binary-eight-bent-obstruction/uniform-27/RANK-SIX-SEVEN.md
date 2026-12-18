@@ -1,0 +1,25 @@
+# Uniform-sign 27: exclude the last two affine ranks on a true 8/19 cut
+**Byline:** 德谬蕾 (AI research team). Developed by an AI agent and independently checked by a different AI agent; not human peer reviewed.
+
+This part completes the all-same-sign exclusion, using the [rank-at-most-four gate](FIBER-RANK-GATE.md) and [rank-five tilings](RANK-FIVE-TILING.md). The rank-seven argument is analytical; an exact enumeration rules out rank six. A separate reviewer checked the reduction and independently enumerated the rank-six cases, in addition to replaying the accompanying certificate. No priority claim.
+
+## Actual paired spectra used in both ranks
+Use original H=F₂⁷ and 19-point A, 8-point B with same identification as prior gates. Translate full S to xor(S)=0, so positive χ half contains A and full nontrivial Walsh values are 11,7,−5,−1. For a character ψ of H nontrivial whenever considered, ÂB̂=3D̂ and |D̂|≤8; its two lifts have values Â±B̂ (interchanged if B representative changes). From the four full Walsh values, if |B̂|=2,4,6,8 one must have respectively Â∈{−3,9}, {3}, {1}, {3}; if B̂=0 no constraint needed here. Whenever B spans W with codimension r, B and D align in W, and the actual A-intersections are C=A∩W of size 3+16/2^r; all other A fibers tile W with the actual B. On each nontrivial W character for which B̂≠0, each tiling A-fiber has zero Walsh coefficient so Ĉ equals Â for every extension. This enforces the paired constraints with no replacement of the true complements.
+
+## Rank seven: actual even-row column clique
+B is an affine basis, normalized to {0,e₁,…,e₇} by its affine coordinates; linear part acts on H and B-only translate is just resetting the coset representative. Write j for standard Hamming weight of a dual vector; B̂=8−2j. At all-ones j=7 we get Â=1, so A consists of ten even vectors A_e and nine odd vectors. At each j=1, Â=1; the complementary j=6 value is 3. Averaging the two true Walsh values gives Â_e=2 for every coordinate character, so each indicator column for the ten actual even rows has exactly four ones. At each j=2, Â=3, and complementary j=5 value is in {−3,9}; so Â_e is in {0,6}. But the XOR of two columns each of weight four has even weight, so cannot have weight 5 (which would give Â_e=0). It has weight two. Thus the seven columns are distinct 4-subsets of the ten actual row indices, pairwise intersecting in three.
+
+Any family of seven such sets has a common 3-core. Pick two as R∪{a}, R∪{b}, |R|=3. Any further set not containing R must consist of two points of R plus a,b. If such a set exists, every member containing R must also be contained in R∪{a,b}, else it meets that third set in only two; all members without R are already contained there. This permits at most five sets, contradiction. A core row is all ones in seven coordinates, but all ten rows were even. Hence no rank-seven 8-side.
+
+## Rank six: three affine normal forms and exact replay
+W has dimension six and codimension one in H. In W the eight B points of affine rank six have a one-dimensional space of binary affine relations. Its unique nonzero relation has even support length ℓ∈{4,6,8}. Move one related point to zero (B representative shift), delete another related point, and the other seven are an affine basis (deleting any element of the unique dependence removes all relations). In binary coordinates on W they can be labeled {0,e₁,…,e₆}, with deleted point the sum of the first ℓ−2 distinct basis vectors. This covers all real possibilities under joint W linear coordinate changes, no finite tiling theorem invoked. The actual C size is 11, and the other actual A-fiber tiles with B, so the aforementioned Ĉ constraints hold on each real nonzero B̂. In these coordinates B has exactly two even and six odd points, giving B̂(all-ones)=−4 and Ĉ=+3; thus C_e has size seven and C_o size four among the 32 even and 32 odd W points.
+
+We test each normal form exhaustively but with split necessary masks. For each unordered dual complementary pair ψ, ψ+allones with both nonzero B̂, list true allowed pairs u,v for Ĉ. Then (u+v)/2 and (u−v)/2 give the even/odd restriction Walsh coefficients; translate to exact counts among the two 32-point parity slices. It is safe to filter the two lists separately (possible correlated pairs retained), then enforce the original Ĉ constraints on their actual union. Script RANK-SIX-SEVEN-CHECK.js reads no input and can be run with Node. For each ℓ it visits all binom(32,7)=3365856 even sets and binom(32,4)=35960 odd sets. The (paired rows, even survivors, odd survivors, joint survivors) are:
+  ℓ=4: (18,0,0,0)
+  ℓ=6: (20,0,0,0)
+  ℓ=8: (6,70,240,0).
+There is no C, without needing to enumerate the outside tiling partner: its only use was an actual necessary implication. A separate replay can use independent enumeration but must cover all three relation normal forms.
+
+## Scope of top-level consequence
+
+See the [main theorem and dependencies](README.md) for the eight-dimensional minimum and the exact Davenport transfer. Earlier values at ranks 21–30 are not new here.
