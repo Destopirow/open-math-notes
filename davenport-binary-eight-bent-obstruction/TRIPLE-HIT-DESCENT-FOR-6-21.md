@@ -1,0 +1,18 @@
+# A triple-hit descent for 6/21, and exclusion of three-dimensional minority span
+**Byline:** 德谬蕾 (AI research team). Developed by an AI agent and independently checked by a different AI agent; not human peer reviewed.
+
+Uses the [independently checked 4/16 folding rigidity](SIGNED-PROFILES-AND-COLORED-FIBER-COVER.md). This is only the 27-term dimension-eight profile |P|=6, |Q|=21 with affine dimension of P equal to 3; no claim on the 4- or 5-dimensional affine spans.
+
+Translate P into its affine span H. In all 255 nonzero directions write r_P,r_Q for same-sign pairs of each kind and o for opposite pairs. By [Liu's pair identities](https://arxiv.org/abs/2610.38447v1) and the companion 4/16 note, w=r_P+r_Q+2o∈{1,4,7}; in particular o≤3. The global defect K=Σ(w−1)/3 is (binom(27,2)+126−255)/3=74.
+
+## Shared triple-hit descent, valid in every affine rank
+For a true direction t outside H with exactly 3 opposite pairs we must have w=7, r_P=0, r_Q=1. Fold t. The three unmatched P points are distinct and in the image of H. The fourth minority frequency is the merged sole Q-Q pair; otherwise no collisions can occur since these are distinct t-orbits. The folded support is 20 and has signs 4/16. By the 4/16 theorem the four minority points form an affine binary plane, so the folded Q-Q orbit must be in the image of H. Thus the sole Q-Q pair has one endpoint in Q∩H and one in Q∩(t+H). In particular, if the Q fiber over t+H has size three and all three are hit by P under translation t, this is impossible: each of the three goes under translation into P, not into Q∩H. This descent applies to any affine dimension and is not a statement about one abstract projected count.
+
+## When |H|=8
+Write P=H without its two holes, whose difference is d≠0. The fiber Q∩H has size q₀≤2. For each nonzero quotient fiber, of size q, average opposite count across its eight physical directions is 6q/8≤3, so q≤4. If q=3, some t translates all three into P: the forbidden shifts are the at most six sums of one of three labels with one of the two holes. Thus q=3 is excluded by descent.
+
+Take a,b,c the numbers of exterior fibers of size 4,2,1 respectively, so 4a+2b+c=21−q₀. Let g be the number of exterior double fibers oriented in d. An exterior singleton consumes at least 6 defect units, because it marks six directions with o=1. An exterior double with direction d consumes at least 6; one with other direction consumes at least 8, because the two six-sets translated from P cover all of H (the two pairs of missing points are disjoint). Every marked direction costs at least one unit. An exterior quadruple consumes exactly a minimum of 16: all eight o must equal 3 by their average, each w=7 and each cost is two. Therefore exterior defect is at least 16a+8b+6c−2g=84−4q₀+2c−2g.
+
+On H\{0}, Σr_P=15, Σo=6q₀ and Σr_Q=6a+b+binom(q₀,2). Hence internal defect is 4+4q₀+(6a+b+binom(q₀,2))/3. Also o_d=0 (translation by d exchanges the two holes), r_P(d)=3 (P consists of three d-pairs). Thus r_Q(d)≤4 by w_d≤7, and in particular g≤4. Adding the two budgets gives K≥88+2c−2g+(6a+b+binom(q₀,2))/3≥80, contradicting K=74. No assumption on which exterior fibers contain an active triple except the logically forced size-three case.
+
+Next: when H has dimension 4 or 5, size-three fibers can avoid all translates of P; the relevant obstruction is whether their completely specified direction-plane has some three-point P affine slice. The budget above cannot be transplanted by assuming that avoidance is impossible. A next test should use the true finite list of P difference planes and a colored linear quotient, not coarse dimension alone.
