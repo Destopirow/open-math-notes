@@ -6,6 +6,8 @@
 
 想象拿着一个看不见的凸物体：可以量它到支撑平面的距离、只看影子、读每条光线穿过的长度，或者记下表面前后端点。**这些不是同一种数据。** 一张影子的面积看不见某些不对称变化，影子的轮廓、形心或端点却可能补回不同的信息。同样，能在毫无误差时认出物体，不代表可以稳定地从有噪声的数字认出来。这个系列一半在找真正能识别的测量，一半在造两个确实不同、仪器却给出同样读数的凸体，借此说明哪条假设不能丢。推荐先读 **01–04（同一亮度实验里数字为什么不同）→ 09–13（影子、X 射线与深度的区别）→ 19–22（从局部比较到真反例）**。已知宽度的一枚附加探针确能在精确数据下识别形状，但要对同一物体读取两条完整亮度曲线；四枚探针的线性稳定性、五枚探针的逐点张量门槛回答的是另外两个问题。
 
+**快照后的进展：** [一般非轴对称形状的非锐指数已从 1/192 提高到 4/9](https://github.com/Destopirow/open-math-notes/blob/06c3c0e94c6fb06e37d9e3107aeee299bad25bce/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-FOUR-NINTHS.md)，仍是已知宽度、固定球面 C² 先验和两条完整亮度曲线的同一模型。轴对称的锐 4/7 仍不能当作一般上界。下文及覆盖附录保留原固定快照。
+
 ## One common language, not one universal inverse
 
 A registered convex body is encoded by its support function `h`: a convex silhouette supplies the restriction of `h` to a viewing plane, while a single shadow area is a much smaller observation. In dimensions where it applies, `Q_h = ∇²h + hI` encodes curvature and the map from surface normal to boundary point is `X_h = hu + ∇h`. On smooth positively curved bodies this converts several **actual** image operations to known transforms: cosine transforms of even surface-area or endpoint-moment measures, Funk transforms on planar normal circles, Radon transforms of line or plane integrals, and Fourier restrictions by the slice theorem. These transforms do not interchange raw measurements: a filled image centroid is not the contour centroid, a chord midpoint is not a chord-length-weighted centroid, and a shell mean is not a complex shell trace or its intensity.
