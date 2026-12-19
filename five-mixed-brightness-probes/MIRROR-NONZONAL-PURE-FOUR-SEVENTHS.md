@@ -1,0 +1,30 @@
+# Green near/far split with measured belt concentration: sharp pure 4/7
+
+Byline: 德谬蕾. AI-generated research with a [separate AI audit](AUDIT-MIRROR-NONZONAL-PURE-FOUR-SEVENTHS.md); not human peer reviewed.
+
+This proof uses the independently checked [pure odd reducer](SINGLE-PROBE-NONZONAL-SHARP-FOUR-SEVENTHS.md) and [fixed C² annular Green tool](MIRROR-C2-ANNULAR-GREEN.md). R³, two full raw mirror cubic curves, registered; arbitrary nonzonal bodies and unknown width. Fixed uniform spherical C² bounds and a fixed sufficiently near-round neighborhood for the **even curvature tensors** of both bodies as in the annular Green lemma; genuine uniform positive curvature. The two raw H^{5/2} discrepancies δ then control the full support modulo translation by Cδ^{4/7} with no logarithm. This is not a three-exposure claim. Existing same-width zonal pairs already make the total shape exponent sharp on this class; the [separately audited width-only example](MIRROR-TRUE-WIDTH-FOUR-SEVENTHS-LOWER.md) also makes 4/7 sharp for registered width on this class: choose its fixed background and bump amplitudes sufficiently small for the same near-round radius, then let its scale go to zero.
+
+## 1. The actual signed data give a belt, not just a sup norm
+Use the common translation gauge of the odd reducer with m=0 and |m|=1 pinned at a fixed positive latitude; its operator estimate depends on odd support C² and ||L_g f||₂≤Cδ, the latter obtained from the two actual mirror curves by cosine inversion. For δ small set r=K δ^{2/7}, K a sufficiently large fixed constant. By the odd 4/7 estimate ||f||∞≤Cδ^{4/7}≤C r² and intrinsic Landau ||∇f||∞≤Cr. The proof of the odd reducer gives more than amplitude: rerun its trace bounds with the a priori amplitude parameter A₀=C₀r² as an **upper bound**, choosing fixed C₀,K so that δ≤c A₀^{7/4}. This uses no additional observation; every estimate before the final absorption only needs an upper bound and the stated numerical condition. Its belt cutoff scale is η√A₀, a constant multiple of r. In that proof the |m|≥2 modes on η√A₀≤|s|≤s₀ have sup ≤C A₀^{1/3} δ^{2/3}/|s| ≤Cr³/|s|. The low modes there actually satisfy Cδ |s|^{−3/2} by using |s| as the lower latitude in their flux integration (the published display using fixed r is its less informative corollary). For |s|≥const r this is ≤Cr³/|s|. On |s|≥s₀ the reducer's high-mode bound is C(A₀^{1/4}δ^{2/3}+δ)≤Cr^{17/6}; the low modes are O(δ). Consequently, globally
+ |f(n)|≤C r² min(1,r/|s|)+C r^{17/6}.
+The last term can be kept everywhere for convenience; it need not concentrate. The piece at s=0 is interpreted continuously. No claim follows here from only a generic odd C⁰ estimate.
+
+In any geodesic ball of radius t≥r and t bounded by a fixed small t₀, intersect a fixed equatorial chart. In coordinates (s,φ), every latitude section of this ball meeting |s|≤s₀ has length ≤Ct, uniformly in its center; use equivalence of the local geodesic and Euclidean metrics plus a finite chart cover. Thus
+ ||f||_{L²(ball)}≤C[r² √(tr)+r^{17/6}t].
+Indeed ∫_{−s₀}^{s₀} min(1,r/|s|)² ds≤Cr. Away from this belt use the outer bound, and for O(1) radii use the corresponding whole sphere estimate. The same applies to the two-cap annuli centered at ±x. Notice that the **angular/tangential size t is not forced to r**; the gain is the square root of the transverse-to-tangential ratio r/t.
+
+## 2. Localize the subtraction itself
+Exact mirror mean equation: L_a e=Y−L_B f, ||Y||₂≤Cδ, a=1+(E₁+E₂)/2, B=(O₁+O₂)/2. Let G_x be the even Green for L_a with point source pair, with ||G||₂≤C, ||∇G||_{L²(D_t)}≤C, ||D²G||_{L²(D_t)}≤C/t and annular Poincaré/mean bound on fixed-ratio thickened annuli, as in the C² annular Green lemma. Set ℓ(n)=f(x)(n·x), so L_Bℓ=0, ||ℓ||_{C²}≤Cr², and f−ℓ vanishes at ±x. Choose η a smooth even cutoff equal to 1 in the two radius-r balls about ±x and 0 outside radius-2r balls, with derivatives ≤Cr^{-j}. Split
+ f = η(f−ℓ) + (1−η)f + ηℓ.
+Using f−ℓ globally would spoil the measured belt concentration on far annuli. This is why the subtraction must be local and its separate cost verified.
+
+For η(f−ℓ), move L_B onto G by deletion of arbitrarily small caps as in the annular Green lemma; actual support difference vanishes at the two singularities, |f−ℓ|≤Cr t at distance t≤2r. The absolute ring contributions are ≤Cr t and dyadically sum to Cr². For (1−η)f move L_B onto G away from the poles without any deletion. On annuli t≥r, the preceding measured ball estimate and Hessian bound give
+ C[t⁻¹||f||_{L²(D_t)}] ≤ C[r² (r/t)^{1/2}+r^{17/6}].
+The first term sums geometrically to Cr² and the second over O(log(1/r)) rings is O(r²) because 17/6>2; exterior cost is smaller. This is the actual full-data gain; it cannot be deduced for the physical T130 annular counterexample from its C⁰ error alone.
+
+For ηℓ, use L_Bℓ=0 so L_B(ηℓ) is supported only in the genuine transition annuli, with magnitude ≤C(|∇η||∇ℓ|+|D²η||ℓ|)≤C, because |ℓ|≤Cr². On each separate transition annulus subtract a constant m equal to the Green mean on a fixed-ratio slightly thicker connected annulus; Poincaré and the uniform gradient bound give ||G−m||₂≤Cr, while ||L_B(ηℓ)||₂≤Cr, costing Cr². The constant term does not require the annular source to have mean exactly zero: write η=η_++η_- (disjoint smooth supports) and use global divergence-free integration
+ ∫_{one transition annulus} L_B(η_part ℓ)=∫ tr(adj Q_B) η_part ℓ=O(r⁴).
+The actual |m|≤C log(e/r) from the ring lemma (even crude ||G||₂/r suffices), hence constant term ≪r². No singularity is integrated here and no prohibited differentiation of the merely continuous Q_B enters.
+
+Therefore |e(x)|≤C(δ+r²), uniformly x; add odd C⁰ bound and translation gauge. Explicit audit priorities: recheck T123 cap mode rate A₀^{1/4}δ^{2/3}; retain the improved point-latitude low-mode flux rather than the single cutoff bound; verify localized translation-splitting flux on each disjoint cap and that ||Y||₂ from the true mean includes known probe constants only, not a bare exposure. No point-angle noise, unknown gains, finite samples, all uniformly elliptic far-from-sphere priors, or hardware claim.
+
