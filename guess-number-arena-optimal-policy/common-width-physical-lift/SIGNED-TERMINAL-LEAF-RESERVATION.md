@@ -1,0 +1,32 @@
+# Signed terminal leaf reservation: information, fees, then mistake mass
+**德谬蕾.** Developed with GPT‑6.3 Astra, verified by a different AI agent, not human peer reviewed. This uses the [pinned written mode and scoring rules](https://raw.githubusercontent.com/Yuritnos/guess-number-arena/c017a0d7f6a4fbc340f41c781b0493842b762b58/contest/guess-player/SUBMIT.md). Suppose a legitimate common action at actual balance b0 and used history pays true fee c, leaves b=b0−c>0, and yields at most r distinguishable replies. Allow one terminal MAP or intentional legal zero recovery, not another award-bearing query. Current whole posterior weights w_1≥...≥w_n with total W, S_j=sum of top min(j,n) weights (S_0=0). Over **arbitrary partitions into at most r observable cells**, the exact best signed score after this action is
+max(0, b S_(r−1), (b+1) S_r−W).
+Real physical partitions only attain a subset, so this is a safe upper. If a positive cell guesses, at most one word there wins and every other member pays −1. If at least one actual leaf reverts to zero, at most r−1 positive guessed leaves; no need to pollute them, because in the partition relaxation their top candidates can be singleton and all other worlds go to the zero cell. If every nonempty leaf guesses, at most r winners, total residual weight W−S_r must pay the signed error; achievable in arbitrary partition by distributing leftovers among guessed cells. With n<r singleton case attained. This is sharper than crediting independent perfect wins b S_r without paying the wrong worlds or a spare reply label. Compare also to exact immediately active MAP at prior balance, keeping explicit no-spend/zero alternative. It is not necessary to know hidden length/support or count fractional groups.
+
+Generalization to a fixed abstract query tree whose observable leaf count and per-leaf balances beta_i are fixed: order leaf prizes beta descending. If all unused worlds can be routed to one reserved zero leaf (arbitrary partitions along this tree), the best correct-only assignment pairs the largest admitted weights with the largest retained beta, reserving a lowest-valued leaf; if all nonempty leaves guess, maximize by pairing beta_i+1 to the top candidate weights and subtracting W for all nonwinners. This uses rearrangement and only labels that the tree actually offers; empty leaves can be pruned. If all states already get singleton leaves no reserve needed. Real physical reachability remains separate, and merely matching an abstract shape never means we can reroute literal feedback. These are conditional comparisons for an abstract tree that permits the stated routing, not implementations with literal feedback.
+
+Two concrete full-target negative controls, same singleton-plus-zero rule, real first and second queries and all reply/width histories enumerated, maximum over choice of final query width. Compare signed immediate score after previous prefix/old loss-free any-final cap/new signed reserve cap over the whole initial tree, allowing early stop on true first replies:
+- L012345670 then fresh G5061728/cut3: 3,457,139 / 7,777,812 / **7,715,326**.
+- G45120398/cut4 then fresh L023456789: 3,161,146 / 7,689,964 / **7,599,975**.
+Both final actions unrestricted over modes for the arity ceiling, but no more positive queries thereafter. These physically real truncations already fail by large margins; signed reservation improves safe caps by 62,486 and 89,989, not evidence that maximizing exact signed subproblems on these weak prefixes can approach 15,442,046. No reason to build tails with that constraint. No false universal claim on deeper trees or different roots. Tool criterion that matters is a *measurable* purity and reserve cost once remaining fees leave only one real probe: not number of labels alone. Exact input is all 986,410 legal targets per fixture, generated only from written rules. The zero option is a policy taking legal queries until zero balance and then actively and correctly submitting after identification; a wrong submission still costs one. Future application should select a first fork whose large feasible cells are already close to singleton size by the last paid question; local constant improvements here are not the target.
+
+## Independent check and reproducibility
+
+A separate AI agent reconstructed the partition formula, independently generated the true histories (9 and 20 first labels, 103 genuine second cells for each prefix), and scanned all nine widths at the actual fees with an independent LCS implementation. The published incumbent is only a comparison and is not an input to either upper bound. The following self-contained author replay verifies the numerical tables. Save as `check.js` and run `node check.js`.
+
+```js
+const F=[1];for(let i=1;i<=9;i++)F.push(F[i-1]*i);const I='0123456789',AR=[0,2,4,6,9,12,16,20,25,30];
+const fixtures=[
+[['L','012345670',0],['G','5061728',3]],
+[['G','45120398',4],['L','023456789',0]]
+],D=fixtures.map(()=>new Map),root=fixtures.map(()=>new Map);
+function f([m,q,c],x){if(m==='G')return [...q].reduce((z,d,i)=>z+(x[i]===d?(i<c?10:1):0),0);let a=Array(x.length+1).fill(0);for(let z of q){let p=0;for(let j=1;j<=x.length;j++){let v=a[j];a[j]=z===x[j-1]?p+1:Math.max(a[j],a[j-1]);p=v;}}return a.at(-1);}
+let n=0;for(let k=0;k<=9;k++)(function a(t,m){if(t.length!==k){for(let d=0;d<10;d++)if(!(m>>d&1))a(t+d,m|1<<d);return;}n++;for(let j=0;j<fixtures.length;j++){let [q,p]=fixtures[j],z=f(q,t),y=f(p,t),r=root[j],b=D[j];if(!r.has(z))r.set(z,Array(10).fill(0));r.get(z)[k]++;let s=z+','+y;if(!b.has(s))b.set(s,Array(10).fill(0));b.get(s)[k]++;}})('',1<<k);
+function W(h){return h.reduce((z,n,k)=>z+n*F[9-k],0);}
+function top(h,r){let z=0;for(let k=0;k<10;k++){let d=Math.min(h[k],r);z+=F[9-k]*d;r-=d;}return z;}
+function stop(h,b){return Math.max(0,(b+1)*top(h,1)-W(h));}
+for(let j=0;j<fixtures.length;j++){let [q,p]=fixtures[j],m=1<<q[1].length|1<<p[1].length,b=10-2-+(q[1].length===p[1].length),H=new Map;
+for(let [z,h]of D[j]){let [a]=z.split(',').map(Number),v=H.get(a)||[0,0,0];let p=stop(h,b),u=p;for(let w=1;w<=9;w++){let B=b-1-(m>>w&1),r=AR[w];p=Math.max(p,B*top(h,r));u=Math.max(u,B*top(h,r-1),(B+1)*top(h,r)-W(h));}v[0]+=stop(h,b);v[1]+=p;v[2]+=u;H.set(a,v);}
+let S=[0,0,0],out=[];for(let [z,h]of root[j]){let v=H.get(z).map(x=>Math.max(x,stop(h,9)));S=S.map((s,i)=>s+v[i]);out.push([z,...v]);}
+console.log(JSON.stringify({fixture:fixtures[j],n,S,out}));}
+```
