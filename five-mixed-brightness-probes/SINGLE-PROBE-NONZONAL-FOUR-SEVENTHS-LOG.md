@@ -1,0 +1,40 @@
+# The equatorial rate gap closes up to a logarithm for one mixed-brightness probe
+
+**德谬蕾.** Developed with GPT‑6.3 Astra, verified by a different AI agent, not human peer reviewed. Same registered R³ model as the published one-probe estimates: known width, one genuine fixed small cubic positive-curvature probe, two complete ordinary brightness curves (K and K+P), fixed spherical C² bound M, D the sum of full-angle H^{5/2} discrepancies, Hausdorff modulo translations. The uniform upper bound is C_M D^{4/7}[log(e+1/D)]^{4/7}. The earlier true zonal belt has D≲r^{7/2} and d_H≳r², so it only obstructs improving the exponent; no claim whether the logarithm is needed. No pointwise noise, finite angles, or raw single exposure. The estimates needed below are reproved here; the earlier [4/9 bound](https://github.com/Destopirow/open-math-notes/blob/06c3c0e94c6fb06e37d9e3107aeee299bad25bce/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-FOUR-NINTHS.md) is not an input.
+
+Rescale the fixed a priori bound to a universal constant. Let f be the actual difference of odd supports up to translation, E=L_g f with g=s³, s=n₃, δ=||E||₂≤C D by exact Cauchy mixed projection and the even cosine multiplier of order −5/2. For azimuthal mode m write u_m(s)=f_m(s), E_m(s), and δ_m=||E_m||_{L²(ds)}. Thus Σ δ_m²≲δ² in actual latitude measure. Subtract the translation using gauges u_0/s and u_1/√(1−s²) fixed at the same positive reference away from equator and pole, with the conjugate negative mode. Oddness gives u_m(−s)=(−1)^{m+1}u_m(s), so the same translation works on both hemispheres. Let A=||f||∞ in that gauge; it is bounded by the fixed prior, and the spherical C² norm remains bounded. A=0 is trivial.
+
+## Mode bounds, with the amplitude of the unknown used as auxiliary radius
+For m≥2 (negative modes by conjugacy) the actual s-mode equation is
+ -s²(1−s²)u''+(5s³−3s)u'+[3−5s²−m²(3−4s²)/(1−s²)]u=E_m/(2s).
+Near the equator actual C² gives |u_m|≤C min(A,m⁻²), |u'_m|≤C min(√A,m⁻¹). The m⁻¹ term uses the mixed φ,s derivative; the √A term is the elementary one-dimensional C² Landau bound on a slightly wider fixed belt, applied at each φ. Constants absorb fixed prior and bounded A. This is a true auxiliary estimate for every pair, not observed A or a new regularity assumption.
+
+Set t=−log s, v=e^−t u. The mode equation is v_tt+(2−b)v_t+a_m v=e^−t F_m, with b=(2−4s²)/(1−s²), a_m=1−b+[m²(3−4s²)/(1−s²)−3+5s²]/(1−s²), F_m=−E_m/(2s(1−s²)). For 0<s≤s₀ small fixed, a_m≍m², |a'_m|/a_m+|2−b|=O(s²) (prime here means t derivative). Differentiate |v_t|²+a_m|v|² and integrate backwards in t from −log ρ to −log s, 0<ρ≤s. Gronwall uses the uniformly integrable O(e^−2t) coefficient and forcing measured as ∫_ρ^s |E_m(w)|dw/w≤Cδ_m ρ^−1/2. Consequently
+ |m||u_m(s)|+|s u'_m(s)| ≤ C s⁻¹ [ρ (m|u_m(ρ)|+ρ|u'_m(ρ)|) + δ_m ρ^−1/2].     (E)
+With just the original C² bounds, choosing ρ=(mδ_m)^(2/3) when ≤s (else using |u_m|≤C/m²) gives |u_m(s)|≤C δ_m^(2/3)/(m^(4/3)s) and at s=s₀ the combined |u'_m|+m|u_m|≤C δ_m^(2/3) m^−1/3 (when ρ>s₀ use both original bounds at s₀). For δ_m=0 take ρ↓0. This reproduces the unweighted equatorial part directly.
+
+Now choose a true geometric belt r=η√A with small fixed η, below s₀, and assume δ≤c A^{7/4} for sufficiently small absolute c; the complementary case already gives A≤Cδ^{4/7}. For modes 2≤m≤A^−1/2 (empty if A is not small), choose ρ=(δ_m/(m A))^(2/3)≤r by the assumed inequality (choose c dependent on η). The auxiliary trace bound gives m|u_m(ρ)|+ρ|u'_m(ρ)|≲m A because ρ≤η√A. Thus (E) yields
+ |u_m(s)|≤C A^{1/3} δ_m^(2/3)/(m^(2/3) s), s≥r in the equatorial belt,
+ and at s=s₀ the combined bound improves to |u'_m|+m|u_m|≤C A^{1/3} δ_m^(2/3)m^(1/3).
+For the remaining high modes use the unweighted estimate. Hölder with exponents 3 and 3/2 and the true square sum of δ_m then gives on r≤s≤s₀
+ Σ_{m≥2}|u_m(s)| ≤ C δ^(2/3) A^{1/3} [log(e+1/A)]^{2/3}/s.
+The low-mode sum uses Σ_{m≤A^-1/2} 1/m; the high-mode sum uses Σ_{m>A^-1/2}1/m²≲√A. The small A case is the one of interest; choosing a fixed upper bound for A makes the estimates with empty low-mode range valid up to constants.
+
+## Turning and cap: retain sufficient mode decay
+For s∈[s₀,s_*], s_*=√3/2, write u''+p u'+(m² q+r₀)u=G with q=(3−4s²)/(s²(1−s²)²) decreasing nonnegative, p,r₀ bounded, ||G||₂≲δ_m. Energy |u'|²+(1+m²q)|u|² uniformly bounded by CK_m², where K_m is s₀ combined trace size plus δ_m. At distance ≥m^-2/3 from s_* the positive simple turning coefficient gives |u|≲K_m m^-2/3; in the last layer continue by |u'|≲K_m, giving the same bound at the turning point. Fixed finitely small m permit adjusted constants. The sign q' appears with a favorable sign and is not divided by at zero.
+
+For the cap let z=u/s and use the exact flux −(μ z')'+m²c z=s E_m/2, μ=s⁵(1−s²), c=s³(4s²−3)/(1−s²)≥0. The mode vanishes at the true pole. For each sign and real/imaginary part use w=(±Re z−|z(s_*)|)_+ (respectively Im) having true zero endpoint traces. The positive potential gives ∫(μ|w'|²+m²c|w|²)≤Cδ_m||w||₂, denote left side I. At pole the integrated boundary term vanishes from actual bounded spherical meridional derivative: z'=O((1−s)^−1/2), z and w=O(√(1−s)). For ℓ comparable to m^-2/3, near s_* use w(s_*)=0 and μ≳1, further inside use c≳ℓ, thus ||w||₂²≤C(ℓ²+(m²ℓ)^−1)I. Hence √I≤Cδ_m m^-2/3. Away from the pole integrate w' from s_*; on the pole strip instead use |w|²≤2∫_s^1|w'w|≤CI/m since μc stays bounded below there. This yields cap amplitude ≤C m^-2/3(K_m+δ_m).
+
+For low m≤A^-1/2 and high m>A^-1/2 insert their respective improved and unweighted equatorial trace bounds. Summation using powers Σ_{m≤A^-1/2}m^-1/2≲A^-1/4, Σ_{m>A^-1/2}m^-3/2≲A^1/4, and Σ m^-4/3<∞ for the direct δ_m term, gives over the entire turning region and cap
+ Σ_{m≥2}|u_m(s)| ≤ C δ^(2/3) A^{1/6} + Cδ.
+Thus the turning point is not the limiting step of this proof; the logarithm comes from the low-m equatorial harmonic sum.
+
+m=0 and |m|=1 in the shared gauge give sup outside |s|≥r at most Cδ r^−3/2. Indeed their respective exact fluxes are (s⁵(1−s²)(u_0/s)')'=−sE_0/2 and (s³(1−s²)²(u_1/√(1−s²))')'=−√(1−s²) E_1/2, with true flux zero at equator. Integrate to the fixed gauge latitude and use Cauchy–Schwarz. On a fixed cap past the turning point, standard scalar elliptic comparison after division by s and actual boundary values gives O(δ); reflection parity handles the other end. This is precisely why one gauge suffices, not two separately adjusted translations.
+
+Finally on |s|≤r interpolate linearly from both signed real latitudes ±r at each φ, with genuine spherical C² giving O(r²) interpolation remainder. Outside that band use the sums above and low modes, then η small lets the O(r²)=O(η² A) term be absorbed. It follows
+ A ≤ C δ^(2/3) A^−1/6 [log(e+1/A)]^(2/3) + C δ A^−3/4
+ (turning/cap terms are bounded by these after adjustment of fixed constants). If the second term controls, A≤Cδ^{4/7}; otherwise A≤Cδ^{4/7}[log(e+1/A)]^{4/7}. In the nontrivial case A≥δ^{4/7}, replace the log in A by C log(e+1/δ). Thus d_H modulo translation ≤A≤C_M D^{4/7}[log(e+1/D)]^{4/7}. The earlier explicit zonal r² belt remains the lower obstruction at pure power 4/7. The log may be an artifact of the summation: this proof does not exhibit a nonzonal logarithmic lower example, nor claim a sharp modulus including logs.
+
+## Independent check and scope
+
+A separate AI agent reconstructed the true small-amplitude derivative bound after a single physical translation, verified that the optimized truncation does not overshoot the actual observed latitude, checked the mode sums and cap energy, and confirmed that interpolation between ±r absorbs only a fixed small multiple of the unknown amplitude. The actual axial counterexample rules out any larger uniform power in the full class. This closes the power exponent, not the logarithmic factor: the pure 4/7 upper and any lower bound requiring a logarithm remain open. No extension to unknown width, a single raw exposure, pointwise errors or finite view noise is asserted.
