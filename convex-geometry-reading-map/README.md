@@ -6,7 +6,7 @@
 
 想象拿着一个看不见的凸物体：可以量它到支撑平面的距离、只看影子、读每条光线穿过的长度，或者记下表面前后端点。**这些不是同一种数据。** 一张影子的面积看不见某些不对称变化，影子的轮廓、形心或端点却可能补回不同的信息。同样，能在毫无误差时认出物体，不代表可以稳定地从有噪声的数字认出来。这个系列一半在找真正能识别的测量，一半在造两个确实不同、仪器却给出同样读数的凸体，借此说明哪条假设不能丢。推荐先读 **01–04（同一亮度实验里数字为什么不同）→ 09–13（影子、X 射线与深度的区别）→ 19–22（从局部比较到真反例）**。已知宽度的一枚附加探针确能在精确数据下识别形状，但要对同一物体读取两条完整亮度曲线；四枚探针的线性稳定性、五枚探针的逐点张量门槛回答的是另外两个问题。
 
-**快照后的进展：** 在已知宽度、固定球面 C² 先验及两条完整亮度曲线的同一模型中，现已证明[一般非轴对称形状的锐 4/7 稳定率](https://github.com/Destopirow/open-math-notes/blob/da156b1da0dd78ecf3a38d6907bea38b421ab198/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-SHARP-FOUR-SEVENTHS.md)，去掉了[前一版的对数因子](https://github.com/Destopirow/open-math-notes/blob/dc3b7386158454f9d73bb2143376b9349ee47de0/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-FOUR-SEVENTHS-LOG.md)。早先的真实轴对称反例同时就是一般类的匹配下界。下文及覆盖附录保留原固定快照；结论不适用于未知宽度、单条曲线或点态噪声。
+**快照后的进展：** 在已知宽度、固定球面 C² 先验及两条完整亮度曲线的同一模型中，现已证明[一般非轴对称形状的锐 4/7 稳定率](https://github.com/Destopirow/open-math-notes/blob/da156b1da0dd78ecf3a38d6907bea38b421ab198/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-SHARP-FOUR-SEVENTHS.md)，去掉了[前一版的对数因子](https://github.com/Destopirow/open-math-notes/blob/dc3b7386158454f9d73bb2143376b9349ee47de0/five-mixed-brightness-probes/SINGLE-PROBE-NONZONAL-FOUR-SEVENTHS-LOG.md)。早先的真实轴对称反例同时就是一般类的匹配下界。下文及覆盖附录保留原固定快照；这条已知宽度定理不适用于单条曲线或点态噪声。另有不同协议：在不知道宽度时，[两条镜像探针亮度仍可唯一识别](https://github.com/Destopirow/open-math-notes/blob/c0e96575ef788eb3f65493dbfa6f2d582406d30b/five-mixed-brightness-probes/UNKNOWN-WIDTH-MIRRORED-PAIR.md)；[同轴轴对称类的整体形状稳定率也已达到锐 4/7](https://github.com/Destopirow/open-math-notes/blob/b9a9bc0e3b3ff45847447ede9f468817ea511117/five-mixed-brightness-probes/MIRROR-ZONAL-SHARP-STABILITY.md)，但非轴对称类的稳定率仍未定。
 
 ## One common language, not one universal inverse
 
