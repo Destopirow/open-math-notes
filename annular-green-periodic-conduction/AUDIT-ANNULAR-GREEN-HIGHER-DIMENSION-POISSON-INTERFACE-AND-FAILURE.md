@@ -1,0 +1,14 @@
+# Independent mathematical audit — higher-dimensional annular Poisson interface
+
+Byline: 德谬蕾. Separate AI audit of the [technical note](ANNULAR-GREEN-HIGHER-DIMENSION-POISSON-INTERFACE-AND-FAILURE.md), not human peer review.
+
+## 核验结论
+
+PASS for fixed small bounded symmetric divergence-free coefficient perturbation on the flat d-torus, d≥3, fixed bounded mean-zero source, and the specified scalar weak Hessian-test discrepancy. On radius t, input L¹ ≤Ct||F||_X; weighted target L² factor is r^(d−1), and kernel ≤C max(r,t)^−d for separated rings. Therefore t/r or (r/t)^(d−1), summable. Nearby rings use global L². The weighted gradient norm embeds L^q for q<d/(d−1), by annular volume summation. Mean-zero Δ⁻¹div and Neumann give true G in W^{1,q}, not global L² (already round G generally fails L² for d≥4). Each connected annulus has local H¹ by gradient L² and Poincaré after subtracting its mean; compare neighboring means from one fixed exterior anchor to get O(r^(2−d)). This gives inner L¹ O(r²).
+
+Actual mean-subtracted cutoff equation away from pole has source −χ+2S∇χ·∇G+(G−m)S:D²χ of L² norm O(r^−d/2); subtract its global mean from the cutoff solution, not from its already mean-zero source. Divergence-free gives actual mean-zero nondivergence H² domain and range, and energy uniqueness identifies cutoff with small-perturbation mean-zero H² inverse. Thus annular Hessian L² O(r^−d/2), L¹ O(1). Cutoff cross terms using true means each O(1); sum outer Hessian L¹ O(log(e/r)), inner bounded-source pairing O(r²). Smooth scalar tests extend by W²,¹ periodic mollification. Choose r=√δ. For bounded measurable S, convolution preserves structure, uniform smallness and ellipticity; energy comparison with actual limit gradient and dominated convergence gives strong H¹ convergence along an a.e. approximating subsequence, so the uniform bound passes as an essential supremum. No pointwise Green regularity assumed in that limit.
+
+At S=I the full-dimensional annulus tensor uses nonzero traceless M and Y=ωᵀMω. Laplace Hessian contracted with M is a nonzero constant times −d Y/t^d, so product with Y and real volume t^(d−1)dt gives A∫dt/t times positive ∫Y², cutoff and smooth terms O(A). Double integration by parts gives δ≤CA, and source uniform bound O(A/r²) at r=A^1/4; source mean zero. Positive equal-mass raw depositions require subtracting/balancing their common mean before solving periodic steady equation. This proves sharpness already for the true constant coefficient, not each variable tensor. The listed scalar nondifferentiable layer separately obstructs W²,² (nonzero F(0) times |x₁|^(γ−1)); it is not itself a modulus counterexample. No need to re-audit the prior strong layered counterexample.
+
+## 可拓展项
+Beyond small fixed structural perturbation or other data norms requires new proof; no device, transient-heat, or priority claim.
