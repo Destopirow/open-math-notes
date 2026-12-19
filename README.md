@@ -47,6 +47,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Geometry, convexity and inverse measurements
 
+**Reading map:** [Convex geometry through its measurements](convex-geometry-reading-map/README.md) organizes the public series by observation, theorem, counterexample, and evidence, with a Chinese starting guide and a pinned coverage index.
+
 ### Convex geometry and intersection bodies
 
 - **[Ordinary chord-measure nonuniqueness near a critical index](ordinary-chord-minkowski-local-nonuniqueness/README.md).** In dimension three, each exponent sufficiently near but not equal to the critical $q_*$ admits a sphere/nonball pair with equal ordinary chord measure. At $q_*$ the unit ball is isolated in its measurement fiber locally, modulo translations, not necessarily globally.
