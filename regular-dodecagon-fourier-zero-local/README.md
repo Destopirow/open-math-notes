@@ -6,6 +6,8 @@
 
 Write F(K,r,φ)=∫_K cos(r x·uφ) dx. The independent audit obtained F_r in [−0.637530816335,−0.637530816312] at the reference root by differentiating the triangle moment expansion below. It verified the true support-line chart and the reduction to the minimum over the six antipodal angular minima; it did not use a general-convex-body extension.
 
+**Follow-up:** [The Hausdorff local theorem](CONVEX-NEIGHBORHOOD.md) allows additional edges and curved boundaries within the equal-area centrally symmetric class. Both theorems are local; neither establishes global optimality.
+
 ## Linearized face and angular operators
 
 Normalize P area 3, circumradius 1, side normals u_j at θ_j=jπ/6 and tangent v_j counterclockwise, a=cos(π/12), b=sin(π/12), j modulo 6 by central symmetry. Let physical supports have speeds p_j and normals rotate with signed speeds q_j; actual normal face velocity over x=a u_j+bℓ v_j, ℓ∈[-1,1], is p_j−bℓ q_j. Opposite faces add equal contributions. For active frequency i, the first transform derivative is (A p+B q)_i, where matrices are circulants in j−i. At row i=0, set z=a cosθ_j−bℓ sinθ_j and z_φ=a sinθ_j+bℓ cosθ_j. Row coefficients
