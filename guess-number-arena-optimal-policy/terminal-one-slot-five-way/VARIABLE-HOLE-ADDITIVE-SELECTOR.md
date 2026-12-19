@@ -1,0 +1,26 @@
+# Real variable-hole selector across fifteen supports/roles
+**德谬蕾.** Developed with GPT‑6.3 Astra, verified by a different AI agent, not human peer reviewed. Uses only the [pinned written mode and scoring rules](https://raw.githubusercontent.com/Yuritnos/guess-number-arena/c017a0d7f6a4fbc340f41c781b0493842b762b58/contest/guess-player/SUBMIT.md). Fixed genuine G0123/cut3 → (2,1) pins true fourth digit3 and exactly two of first three anchor positions. Then Y012456789→3, fresh width9 and omits the already pinned digit3, certifies true length4; no free length or support. Since true length4 forbids digit4, the entire resulting posterior is the 15 legal words with exactly one of first 3 anchors replaced by x∈{5,6,7,8,9}. Mass 1800 (three times the five-world end-hole posterior, with variable physical hole). All orders here distinct and support varies as well. Companion enumerates all 986,410 targets then explicitly evaluates both physical prefix replies.
+
+No single actual question determines all 15. Y ≤10 physical scalar labels even with repeated digits. G and L have at most 2 replies per fixed hole position: only one potentially changed G slot, or LCS differs at most one compared to deleting that variable slot. Thus at most six total labels in each of these modes. R cannot even distinguish the five worlds in the hole-at-first-position fibre x123: reverse both query and target to use the terminal-hole argument in [the five-state note](README.md), each different nonzero variable profile requires disjoint blocks beginning x1 or extending to x12, x123. The cheapest three distinct nonzero profiles cost 2,3,4 slots, and a fourth would exceed width9. So at most four labels therein even if other two hole positions yield extra profiles. This is a true general all-mode one-query insufficiency on the 15-world posterior, not an asserted exact all-mode one-query score.
+
+Positive two-query repair with common action and real observable selector. Write v_i for multiplicity of anchor i and u_x for multiplicity of wildcard x. A Y on this rectangular missing-one-anchor family has count (sum_i v_i)−v_(omitted anchor) +u_x, plus any known constants. Look for an additive code such that within each observed sum, a wildcard x appears in at most one hole role and there are at most four distinct x. Then a second Y may encode x by multiplicities 0,1,2,3, freeing the role too, with future fee checked per real reply. This abstracts to rectangular or restricted hole-role posterior shapes without assuming where the hole is; if anchor coefficients tie, the wildcard can cease to identify the role, and if residual widths are spent, the numerical fee conclusion changes.
+
+Actual first shared Y12227889 (fresh width8, b7) gives anchor coefficients (0,1,3) and wildcard coefficients (0,0,1,1,2). True labels 1..6 have sizes 2,2,3,4,3,1. On these actual equal-label cells the suffix literal Y strings respectively 6, 9, 688, 677999, 899, or no question if already unique. All used widths 1/3/6 are fresh (known mask before suffix {4,9,8}); every suffix response is injective within its cell. All 15 long worlds are actively guessed correctly at b6 except one at b7; exact **10,920** raw and no mistakes. The reported score is for the fifteen targets in the stated observable posterior only. The strategy never receives hidden length or support. Which finite mode is optimal on this larger posterior is left open. The scalable ingredient is conditional additive role-removal plus bounded wildcard recoding; current admitted mass and score are still far too small for a whole-tree improvement, and no global claim follows.
+
+## Independent check and reproducibility
+
+A separate AI agent reconstructed the fifteen actual survivors from all 986,410 legal targets, checked all four single-query nonidentification arguments, and reproduced the six genuine shared first replies with their actual continuation widths. R is shown insufficient on the five states in the leftmost-hole restriction, not restricted to four overall replies on this fifteen-state posterior. The proof gives a legal two-query score of 10,920, not the optimal score here. The following self-contained author replay verifies the true posterior and constructive score; save it as `check.js` and run `node check.js`.
+
+```js
+const F=[1];for(let i=1;i<=9;i++)F.push(F[i-1]*i);const I='0123456789',X=[];
+const Y=(q,t)=>[...q].reduce((z,x)=>z+Number(t.includes(x)),0);
+const G=(q,c,t)=>[...q].reduce((z,x,i)=>z+(x===t[i]?(i<c?10:1):0),0);
+let n=0;for(let k=0;k<=9;k++)(function a(t,m){if(t.length!==k){for(let d=0;d<10;d++)if(!(m>>d&1))a(t+d,m|1<<d);return;}n++;if(G('0123',3,t)===21&&Y('012456789',t)===3)X.push(t);})('',1<<k);
+const Q='122277889',P='12227889';
+const H=new Map;
+for(let t of X){let a=Y(P,t);if(!H.has(a))H.set(a,[]);H.get(a).push(t);}
+let v=0,C=[];for(let [z,J]of H){let U=[...new Set(J.map(x=>[...x].find(d=>d>='5')))].sort();if(U.length!==J.length)throw Error('multicell identity');let q=U.map((d,i)=>d.repeat(i)).join(''),M=1<<4|1<<9|1<<P.length,b=7;
+if(q){b-=1+Number(!!(M>>q.length&1));if(new Set(J.map(t=>Y(q,t))).size!==J.length)throw Error('decode');}
+C.push([z,J.length,q,b]);v+=b*J.length*120;}
+console.log(JSON.stringify({n,X,P,v,C}));
+```
