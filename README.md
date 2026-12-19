@@ -4,17 +4,50 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 **Research credit / 研究署名:** **德谬蕾** is the collective byline for the AI research team behind these notes. Individual notes identify sources and distinguish research from independent AI verification where applicable.
 
-## Polytope volume and incidence treewidth
+## Start here
 
-- **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
+**By problem, not by file.** The short guide below links the strongest available statement for each highlighted problem. Proofs, examples, checkers, and supplements are not separate results. See the [complete pinned directory inventory](CATALOG.md), the [specialized repositories](#specialized-repositories), or the [topic index](#topic-index).
 
-## Information theory
+| Problem / principal entry | What is established | What is not established by this entry |
+| --- | --- | --- |
+| [Distance-cospectral bipartiteness, order 18](distance-cospectral-bipartiteness-order18/PROOF.md) | Explicit connected 18-vertex pair; the core graphs and cell sizes let readers rebuild all distances and compare exact characteristic polynomials. [Reproduction entry](distance-cospectral-bipartiteness-order18/README.md). | The minimum possible order. Compare [Gong–Wang–Wang, §5](https://arxiv.org/abs/2608.17311). |
+| [Regular dodecagon and the first Fourier zero](regular-dodecagon-fourier-zero-local/CONVEX-NEIGHBORHOOD.md) | Strict Hausdorff-local maximum for equal-area centrally symmetric planar convex bodies, modulo rigid motions. The [twelve-edge proof](regular-dodecagon-fourier-zero-local/README.md) is a companion used in the extension, not a second problem. | The global maximum asked in [Problem 1.6](https://arxiv.org/html/2609.10517v2); or a claim without central symmetry. |
+| [Golden–Thompson double-commutator estimate](golden-thompson-sharp-double-commutator/PROOF.md) | Sharp constant 1/24 for the stated one-sided operator-norm estimate over finite dimensions; the note identifies the earlier interpolation and scalar inequality used. | Sharpness in each fixed dimension; the underlying double-commutator method is not new. |
+| [Davenport nine-dimensional line](davenport-fourier-dimension-nine/README.md) | Structural reductions and branch-specific certificates. The [rank-six physical obstruction](d9-physical-inner-rank-six/README.md) starts from two explicit pointwise identities and provides an independent replay. | The value of the nine-dimensional invariant or an unrestricted Davenport constant. |
+| [Blind support ranging under rotations](rotated-support-blind-gain-small-divisors/MULTIANGLE.md) | Sharp stability under joint arithmetic assumptions for several rotations. The [single-angle note](rotated-support-blind-gain-small-divisors/README.md) separately covers rational ambiguity and Liouville instability. | Discrete-angle or hardware performance, or extension from a joint to merely componentwise arithmetic assumption. |
+| [Guess Number decision problem](guess-number-arena-optimal-policy/README.md) | An independently replayed feasible score and upper bound in the offline model; restricted strategy exclusions are supporting results. | The unrestricted optimum or an official timed score. |
 
-- **[Monomial compression for encoded-state local-unitary overlap](local-unitary-monomial-compression/README.md).** Repetition blocks reduce physical single-site overlap to a monomial optimization and give fidelity at most 1/2 for distinct fixed-label encoded graphs. A companion result treats different codebooks with distinct magnitudes, without requiring a common information cut.
+### How to read the evidence
 
-- **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
+- **Construction or witness:** check that it satisfies the definitions. A witness alone does not establish optimality or exhaustion.
+- **Proof with a finite certificate:** distinguish the reduction to the checked instance, the coverage argument, and the checker output. See the linked proof for which parts were independently replayed. An independent AI check is not human peer review.
+- **Restricted or conditional:** preserve the hypotheses, including reliance on another result. Distinguish an application of an established theorem from a new theorem and an unproved assumption. See [benchmark deductions with explicit dependencies](#benchmark-deductions-with-explicit-dependencies).
+- For provenance, versions and exact research/checking roles, use the individual notes and specialized repositories. The index is not a priority claim and does not turn a directory or companion proof into another result.
 
-## Convex geometry and intersection bodies
+## Specialized repositories
+
+The following are separate entry points, not duplicate publications of the topic index. Attribution and evidence are recorded in each repository.
+
+| Topic | Repository |
+| --- | --- |
+| Weak Schur partitions | [Five-color bounds, delayed fifth color and certificates](https://github.com/Destopirow/weak-schur-delayed-fifth) |
+| Sophie Taeuber–Arp four-piece problem | [Defect results in the stated four-piece model](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces) |
+| Permutation patterns | [Almost avoiding permutations](https://github.com/Destopirow/almost-avoiding-permutations) · [Bounded-gap 132 avoidance](https://github.com/Destopirow/bounded-gap-132-avoiders) · [Separable mesh dichotomy](https://github.com/Destopirow/separable-mesh-dichotomy) |
+| Graphical zeta functions | [Graphical zeta and forest formulas](https://github.com/Destopirow/graphical-zeta-forests) |
+| Erdős Problem 168 | [Density results, with the density notions distinguished](https://github.com/Destopirow/erdos-168-infinite-density) |
+| Grünbaum genus two | [Dot-product obstructions for specific branches](https://github.com/Destopirow/grunbaum-genus-two-dot-products) |
+| Games and tilings | [Cyclic Gordon game](https://github.com/Destopirow/cyclic-gordon-game) · [CRIM hook conjectures](https://github.com/Destopirow/crim-hook-conjectures) |
+| Chowla–Milnor | [Conditional results and their hypotheses](https://github.com/Destopirow/conditional-chowla-milnor) |
+| Five-cell hexagonal fences | [597-cell witness](https://github.com/Destopirow/pentahex-fence-597/blob/main/layout597.json) · [Separate optimality argument](https://github.com/Destopirow/pentahex-fence-597/blob/main/proof-zh/exclude598_zh.md) |
+| Tate roots and log shells | [Local models, not the global IUT or abc claim](https://github.com/Destopirow/tate-root-log-shells) |
+
+## Topic index
+
+The topic entries below retain the original proofs and artifact links. The [pinned inventory](CATALOG.md) includes directories not named in this guide.
+
+## Geometry, convexity and inverse measurements
+
+### Convex geometry and intersection bodies
 
 - **[Ordinary chord-measure nonuniqueness near a critical index](ordinary-chord-minkowski-local-nonuniqueness/README.md).** In dimension three, each exponent sufficiently near but not equal to the critical $q_*$ admits a sphere/nonball pair with equal ordinary chord measure. At $q_*$ the unit ball is isolated in its measurement fiber locally, modulo translations, not necessarily globally.
 - **[Fair fans at prescribed interior apices](fair-fans-prescribed-apices/README.md).** One analytic positively curved body can realize any fixed finite near-center prescription of fair fans with mixed counts, including 4 and 5 at different apices. A separate construction yields stable isolated four-fan configurations.
@@ -22,20 +55,7 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[The fifth Busemann–Petty problem for four-dimensional bodies of revolution](busemann-petty-fifth-four-dimensional-rotational/README.md).** An origin-symmetric strictly convex C² body of revolution in R⁴ with constant support-times-central-section volume is an ellipsoid, without a near-ball assumption. No conclusion for nonrotational bodies or general dimensions.
 
-## Harmonic analysis
-
-- **[Binary tomography and balanced carries](binary-carry-tomography/README.md).** Genuine four-channel binary differences have a sharp support minimum governed by the least prime quotient, and all extremizers lift balanced carries. The earlier prime digit optimum is credited.
-
-- **[Exact Lee constants for two $3\times3$ matrices](lee-three/README.md).** Gives the sharp global algebraic values at $p=4/3$ and $p=3/2$, with a stationary reduction for other exponents between one and two. Not a dimension-free theorem.
-
-- **[Nonnegative common tilings on the real line](multi-lattice-tilings/QUESTION-6.md).** Negative answer to Kolountzakis–Papageorgiou Question 6, arXiv:2106.11701v2. For $N$ distinct comparable periods, a nonnegative common tile needs support diameter growing linearly in $N$. Explains the link to Logan's existing zero-count theorem, gives a self-contained interpolation proof, and quantifies the cancellation necessary for signed sublinear support.
-
-中文索引：多格铺砌、非负函数、支撑直径、傅里叶零点、有符号相消。每篇笔记单独标明问题、前人结果和证明范围。
-
-- **[Signed convolution roots and Question 2](multi-lattice-tilings/QUESTION-2.md).** Counterexamples in the stated unrestricted $L^1$ setting, not for the general compact-factor formulation. Fractional B-splines are credited to Unser–Blu.
-- **[Sparse nonnegative common tiles and Question 3](multi-lattice-tilings/QUESTION-3.md).** For any finite family, the volume of the nonzero set can be bounded by the sum of covolumes; the closed essential support is bounded by this sum plus any positive error. This answers the sublinear-in-$N^d$ question for $d\ge2$, not the one-dimensional version.
-
-## Discrete geometry
+### Discrete geometry
 
 - **[A robust simplex decoder for local ordinal comparisons](robust-local-ordinal-simplex-coloring/README.md).** The graph-coloring template tolerates an explicit positive normalized slack in all weak shared-endpoint comparisons, and nearest actual anchors still decode a proper coloring. The general exact hardness is credited to unit-distance realizability.
 
@@ -83,75 +103,120 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Diameters five and six in $A_n$](root-lattice-anticodes/COLLISION56.md).** All ranks, exact cardinalities and extremizers, with a collision argument and exact certificates. The diameter-five extremizers are ℓ¹ sections; this does not assert the general diameter conjecture.
 
-## Probability and majorization
+### Discrete geometry
 
-- **[Exact finite-alphabet birthday multicollision bound](birthday-fixed-multicollision/FIXED-ALPHABET.md).** At a fixed $k$th power sum, one heavy atom and equal remaining atoms uniquely minimize the chance of any $k$-fold hit, for every nontrivial sample size with $k\ge3$. Ordinary majorization and known norm endpoints are credited.
+- **[Sublinear defect for noncongruent convex hexagon partitions](taeuber-arp-sublinear-defect/README.md).** Gives an explicit all-large-integer bound of 238 n^(5/6) for Roldán Question 10.3, crediting Zixuan He for the earlier same-order preprint. The separate strip-model lower bounds are not unrestricted.
 
-- **[An exact birthday bound at fixed $k$-fold coincidence probability](birthday-fixed-multicollision/README.md).** For fixed $q=\sum_i p_i^k$ and $k\ge3$, the least probability of a $k$-hit is the binomial tail with success probability $q^{1/k}$. The exact extremizer is one atom plus nonatomic mass; no fixed-alphabet optimizer is asserted.
+### Metric geometry
 
-- **[Same-stratum strict ascent for singular binary projective Shannon information](singular-projective-information/README.md).** Answers the Shannon case of Salazar's Question 12.2 at zero-likelihood boundaries: every nonglobal ambient-critical basis has a positive-curvature two-vector escape preserving the zero pattern.
+- **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
 
-- **[The seven-input Hilbert-space Tomaszewski constant is 3/16](vector-tomaszewski-n7/README.md).** Sharp bounds for both inclusive tails in unrestricted dimension. Fano coset geometry and 54 independently checked integer certificates, with the five-input upper witness credited to Eriksson.
+### Unit-distance graph drawings
 
-- **[Two equal stakes are optimal in an explicit wedge of Csóka's conjecture](csoka-simultaneous-bets/README.md).** For $0.499999\le q<1/2$ and $q\le t\le1/2$, the maximum success probability is $2q-q^2$, including countable summable stakes. An analytic coupling proves optimality below the previously known $t=1/2$ boundary.
+- **[Sharp crossing growth for the ternary Hamming graph](ternary-hamming-unit-crossing-order/README.md).** A matching lower bound for proper crossings in strict faithful planar drawings, with the original upper bound credited.
 
-- **[A doubly stochastic proof of normalized entropy-vector majorization](entropy-vector-majorization/README.md).** Answers MathOverflow 476966 and extends the result to all nonnegative concave transforms with $f(0)=0$, without assuming monotonicity or using numerical tests.
+### Magnitude and signed projection moments
 
-## Exact random generation
+- **[A square counterexample to first-order magnitude](square-magnitude-first-variation/README.md).** An explicit gap below the predicted Euclidean slope from inconsistent directional second moments, using established first-variation tools.
 
-- **[The double-exponential Bernoulli factory (PD)](bernoulli-factory-double-exponential/README.md).** An integer-only construction for Occil's question, with uniform expected budgets for unknown-bias tosses and auxiliary fair bits.
+### Spherical stochastic geometry
 
-## Markov chains and statistical mechanics
+- **[Joint intrinsic-volume limits in the spherical spindle critical window](spherical-spindle-critical-intrinsic-volumes/README.md).** Gives the joint positive finite-offset limit for fixed spherical dimension at least three. The planar law and hemispherical precedents are credited.
 
-- **[Exact one-tag spectral reduction for binary spin chains](one-tag-spectral-gap/README.md).** For reversible block-exchangeable single-bit flips, counts plus one tagged bit per block separately suffice for the exact gap, even with missing ranks. Includes a uniform antiferromagnetic parity law and limits for weighted larger alphabets and binary long jumps.
+### Convex intersection nerves
 
-## Probability on trees
+- **[Same-width slab nerves realized by congruent oblate ellipsoids](slab-nerves-congruent-oblate-ellipsoids/README.md).** Preserves every nonempty intersection in the same dimension; transfers Keller’s existing piercing lower bounds to congruent ellipsoids, and gives a common-scale fixed-aspect-ratio upper bound.
 
-- **[Sharp reconstruction threshold in the hard-core broadcast, branching degrees 2–5](hardcore-tree-reconstruction/README.md).** Reconstruction holds precisely above Kesten–Stigum and fails at equality. This is distinct from the optimal heat-bath spectral gap.
+### Topology of translate unions
 
-- **[Exact hard-core spectral threshold on arbitrary trees](tree-hardcore-threshold/README.md).** Uniform spectral independence and the optimal single-site heat-bath gap hold exactly below $\lambda_*=15.67367648\ldots$, with sharp critical orders for spectral independence and size variance. Independent audit and exact interval replays included.
+- **[Suspending translate unions with one centrally symmetric body](centrally-symmetric-translate-suspension/README.md).** Realizes the suspension using one additional dimension and a fixed number of extra translates; gives a fixed centrally symmetric body with cubic hole growth in four dimensions, not a result in three.
 
-## Additive number theory
+### Inverse convex geometry
 
-- **[Same cyclic-subfield index, different invariant factors](cyclic-subfield-invariant-factors/README.md).** Tame and wild abelian number fields over the rationals with the same Galois group and de Smit index can have quotient exponents whose ratio is unbounded. Includes the smallest-degree contrast, in degree eight, and two exact checks.
+- **[An explicit inverse bound for triple translate intersections](ternary-translate-hausdorff-inverse/README.md).** Gives the dimension-free inverse constant $\sqrt2+3/2$ for the second-order difference body, improving the explicit constant obtained from prior Hilbert-space stability. Not an optimality claim for the inverse.
 
-- **[Frobenius quotient laws uniform over every generator gap modulo a prime](frobenius-quotient-tail/UNIFORM-ALL-GAPS-TYPICAL.md).** The integer branch has the same affine Haar limit and subcritical moments for all $1\le d<p$; the [second moment](frobenius-quotient-tail/UNIFORM-ALL-GAPS-MOMENT.md) has the uniform constant $3/\pi^2$. No transfer to nonuniform coprime or positive relative-gap sampling is claimed.
+### Nonconvex inverse geometry
 
-- **[Counting product-free subsets at the square-root boundary](product-free-square-boundary/README.md).** Matches Cameron–Erdős’s historical lower bound with $\Theta(2^{N-\lfloor\sqrt N\rfloor})$, gives explicit boundary expansions and proves infinitely many subsequential limits. Separates OEIS A326489, A326117 and distinct pairs only.
+- **[No Hölder inverse for fixed-order probability difference decks](probability-difference-deck-instability/README.md).** For fixed common compact support and bounded finite smoothness, the full shared-anchor offset law can be superalgebraically close in TV while the underlying distributions remain polynomially separated in Wasserstein distance modulo translation. This concerns probabilities, not Hausdorff reconstruction of supports.
 
-- **[Exact parity asymptotics for all weakly sum-free interval subsets](weak-sum-free-parity/README.md).** Counts OEIS A085489 (distinct summands), gives convergent series for both leading constants, and proves an $O(2^{N/2-N/1000})$ error. Separate from maximal weak sets and from WS(5).
+- **[Lipschitz translation recovery from higher-order offset supports](higher-order-offset-stability/README.md).** For arbitrary compact sets, four-point ordered data in the plane give linear Hausdorff stability up to translation; in dimension d, 2d+1 points give a dimension-independent constant. No optimal arity or three-point obstruction is claimed.
 
-- **[The square-root-scale limit of consecutive-generator Frobenius quotients](frobenius-quotient-tail/TYPICAL-LIMIT.md).** Proves convergence of the prime-quadratic residue lattices to Haar, hence convergence to Pattison's known triangular void law and all positive moments below order two.
+- **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
 
-- **[A mesoscopic tail constant for consecutive-generator Frobenius quotients](frobenius-quotient-tail/README.md).** Under uniform residue sampling, proves the tail equivalent $3p/(\pi^2 X^2)$ between scales $\sqrt p$ and $p$, and the critical second moment $3p\log p/\pi^2$.
+### Extensible lattice avoidance
 
-- **[Exact mod-six asymptotics for maximal weakly sum-free interval sets](maximal-weak-sum-free/MOD-SIX-CONSTANTS.md).** The normalized count at $N=6n+\rho$ has a positive finite limit after division by $3^n$, with a convergent finite-boundary formula. Distinct-summand variant; not a new numerical WS(5) bound.
+- **[Deterministic polynomial-time prefixes for no-four-on-a-circle sets](extensible-circle-deterministic-prefix/README.md).** Constructs consistent prefixes of one infinite set in polynomial time in the value of $n$. The extremal existence and linear density are due to Ghosal–Goenka.
 
-- **[Exact single-valley Erdős rank sums for $q=3,4$](primitive-polynomials-over-finite-fields/SINGLE-VALLEY-Q3-Q4.md).** Every adjacent comparison is strict: the unique turns are at ranks 6 and 9 respectively. Two independent integer enclosures and an analytic tail; not an immediate-monotonicity claim for $q=2$.
+### Equilateral subgroups of metric tori
 
-- **[Maximal weakly sum-free subsets of an interval](maximal-weak-sum-free/README.md).** The number is $3^{N/6+o(N)}$ and the dominant anchor-and-triangle structure is stable at exponential precision. This is the distinct-summand variant, not the known strong interval count or a new numerical bound on WS(5).
+- **[Finite equilateral subgroups of a generic ℓp torus](generic-p-torus-equilateral-subgroups/README.md).** Gives an exact maximum and coordinate multiplicities outside one countable exceptional set shared by all dimensions. It does not resolve the arbitrary-set problem.
 
-- **[Unique global minima of small-field Erdős rank sums](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-MINIMA.md).** The predicted minima are at ranks 4, 6, and 9 for $q=2,3,4$, respectively. New analytic tail bound plus 192 independent exact integer enclosures; no claim about the starting rank of strict increase.
+### Inverse boundary geometry
 
-- **[Small-field Erdős rank sums: eventual increase and a cubic correction at $q=2$](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-ASYMPTOTICS.md).** Proves the eventual behavior for $q=2,3,4$ from the 2021 experiments; the $q=2$ deficit is of order $k^3 2^{-k}$, not $O(2^{-k})$.
+- **[Blind coordinate and depth calibration for parallel strip DtN channels](parallel-strip-dtn-coordinate-calibration/README.md).** Identifies the chart and merged positive depths and weights up to a common similarity from exact disjoint-probe measurements. Includes a single-depth nonaffine ambiguity.
 
-- **[An elementary proof of the Erdős primitive-set inequality over finite fields](primitive-polynomials-over-finite-fields/README.md).** For every finite field (and arbitrary allowed irreducible factors), the irreducibles uniquely attain the maximum. Independent analytic proof, with prior work and earlier unsubmitted-proof report credited.
+### Visibility on conics
 
-- **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
+- **[Visible cliques with generic blockers inside a circle or ellipse](generic-conic-blockers-pseudoforest/README.md).** Gives simultaneous pseudoforest structure for all finite boundary sets, and a worst-case clique fraction tending to one half for a fixed number of blockers. No claim for general blocker configurations.
 
-- **[Nine-dimensional Fourier sparsity and six exact Davenport constants](davenport-fourier-dimension-nine/README.md).** Constructs a 44-term signed spectrum, excludes 38 terms, and determines $D(C_3\oplus C_2^r)$ for $r=28,29,30,34,35,36$. The exact dimension-nine minimum is still either 41 or 44.
-- **[Dimension nine: one rank-seven 16/25 occupancy exclusion](davenport-fourier-dimension-nine/16-25-rank-seven-5677/README.md).** Real difference and translate-packing capacity rules exclude the (5,6,7,7) majority occupancy, with independent exact finite checks. No full rank-seven exclusion or exact nine-dimensional minimum is claimed.
+### Spherical Gromov–Wasserstein bounds
 
-- **[Exact Davenport constants for a ternary rank-four family](davenport-ternary-descent/README.md).** Gives the basis-formula value for one $C_2$ factor and three independently varying factors of order twice a power of three. The descent uses finite, independently checked calculations. It does not cover arbitrary rank-four groups.
+- **[When the hemisphere bound is sharp for a finite cross-polytope target](geodesic-gw-crosspolytope-hemisphere-bound/README.md).** The angular four-point target attains the bound from any positive-dimensional sphere; six or more points give a strict qualitative gap for all couplings.
 
-- **[Shortest progression windows for cyclic triples](cyclic-triple-windows/README.md).** Proves Kadlec's universal upper bound for all moduli and gives an exact arithmetic test and affine-orbit characterization in the remaining semiprime range, with independent audit and replays.
+## Analysis, optimization and algebra
 
-- **[Exact Davenport constant $D(C_6^4)=21$](davenport-rank-four-exponent-six/README.md).** Unconditional computer-assisted proof with two exact replays; also determines the remaining rank-four exponent-six cases, giving 9, 13, 17, and 21. This is distinct from the high-rank counterexample construction.
+### Polytope volume and incidence treewidth
 
-- **[A lower rank threshold for Davenport counterexamples](davenport-homocyclic/README.md).** For $n=PQ$ with coprime factors greater than one, failure of the classical basis formula is guaranteed at rank $6(n-\min(P,Q)+1)+1$. The new general construction improves the threshold of Gao–Geroldinger–Wang–Zeng and retains their stronger specialized bounds where applicable. It does not determine the first failure rank or the exact constant.
+- **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
 
+### Harmonic analysis
 
-## Graph density and traversals
+- **[Binary tomography and balanced carries](binary-carry-tomography/README.md).** Genuine four-channel binary differences have a sharp support minimum governed by the least prime quotient, and all extremizers lift balanced carries. The earlier prime digit optimum is credited.
+
+- **[Exact Lee constants for two $3\times3$ matrices](lee-three/README.md).** Gives the sharp global algebraic values at $p=4/3$ and $p=3/2$, with a stationary reduction for other exponents between one and two. Not a dimension-free theorem.
+
+- **[Nonnegative common tilings on the real line](multi-lattice-tilings/QUESTION-6.md).** Negative answer to Kolountzakis–Papageorgiou Question 6, arXiv:2106.11701v2. For $N$ distinct comparable periods, a nonnegative common tile needs support diameter growing linearly in $N$. Explains the link to Logan's existing zero-count theorem, gives a self-contained interpolation proof, and quantifies the cancellation necessary for signed sublinear support.
+
+中文索引：多格铺砌、非负函数、支撑直径、傅里叶零点、有符号相消。每篇笔记单独标明问题、前人结果和证明范围。
+
+- **[Signed convolution roots and Question 2](multi-lattice-tilings/QUESTION-2.md).** Counterexamples in the stated unrestricted $L^1$ setting, not for the general compact-factor formulation. Fractional B-splines are credited to Unser–Blu.
+- **[Sparse nonnegative common tiles and Question 3](multi-lattice-tilings/QUESTION-3.md).** For any finite family, the volume of the nonzero set can be bounded by the sum of covolumes; the closed essential support is bounded by this sum plus any positive error. This answers the sublinear-in-$N^d$ question for $d\ge2$, not the one-dimensional version.
+
+### Algebraic geometry: branched covers
+
+- **[Binary inertia and the Kodaira threshold](binary-inertia-kodaira-threshold/README.md).** An explicit linear-span criterion at the critical hyperplane count, including a non-Fano test with the same branch arrangement and label counts.
+
+### Flag vectors and decision complexity
+
+- **[Fixed-dimensional affine flag feasibility](fixed-dimensional-flag-feasibility/README.md).** Small arithmetic certificates in every fixed dimension and polynomial-time algorithms through dimension five, as a partial answer to Nevo Problem 6.6.
+
+### Commutative algebra and geometric decomposition
+
+- **[The degenerate GVD condition is redundant](gvd-degenerate-condition-redundancy/README.md).** Answers Cummings–Da Silva Question 2.18 over arbitrary fields, retaining the recursive unmixedness hypotheses.
+
+### Principal minors and inequality cones
+
+- **[Real nonsemialgebraicity of the Gaussian principal-minor cone](gaussian-minor-cone-real-nonsemialgebraic/README.md).** Answers the coefficient-field question left after Boege–Bouthat's rational-coefficient theorem by proving a nonalgebraic boundary arc.
+
+### Matrix trace inequalities
+
+- **[Sharp double-commutator Golden–Thompson constant](golden-thompson-sharp-double-commutator/README.md).** Proves the optimal scalar constant 1/24 in a dimension-free one-sided bound, with an explicit finite-chain saturation sequence. Credits the earlier dimension-free order and interpolation.
+
+### Malliavin covariance
+
+- **[An endpoint-local counterexample to a deterministic Malliavin covariance bound](malliavin-terminal-covariance-counterexample/README.md).** Disproves the necessity of Banek v1 Theorem 4(5)(a) while retaining all finite negative moments. No substitute characterization or sufficiency claim.
+
+### Puiseux factorization
+
+- **[Bounded factorizations for exponential Puiseux polynomials over every field](exponential-puiseux-bf-atomicity/README.md).** Answers Question 4.2 and proves Gotti’s atomicity conjecture using known maximal common divisors. Boundedness is for exponent-primitive elements, not the entire ring.
+
+### Knot invariants and braid classification
+
+- **[Exact Harer–Zagier classification of closed three-braid knots](three-braid-hz-classification/README.md).** For single-component closures of three-strand braids, proves the original HZ/HOMFLY–PT–Kauffman equivalence and the full converse to Petrou–Hikami's known twist family. No claim for links or higher braid index.
+
+## Combinatorics, graphs and discrete structures
+
+### Graph density and traversals
 
 - **[Domatic boundedness for split graphs forbidding double stars](split-double-star-domatic/README.md).** Answers Chuet et al. Problem 3 for every fixed balanced double star, with an explicit linear lower bound and a polynomial-time construction. This does not resolve the unrestricted conjecture.
 
@@ -171,7 +236,187 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[The $C_5$-factor traversal threshold is asymptotically one half](transversal-c5-factors/README.md).** Resolves the five-cycle case of McGuigan's Question 7.2 via a weighted local coverage proof and her existing local-to-factor lemma; no finite-order exactness claim.
 
-## Mathematical physics
+### Directed graphs and inverse eigenvalue problems
+
+- **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
+- **[Fixed-sign spectral-angle cells for arbitrary directed graphs](signed-spectral-angle-cells/README.md).** Uniform finite Farey partition for independent free magnitudes, with a separate bounded-frequency delay result; fixed-point and common-anchor precedents credited.
+- **[Planar oriented Euler counterexamples with linear deficiency](planar-oriented-euler-deficiency/README.md).** Every even order at least 60 admits a 4-vertex-connected planar underlying graph and a linear gap; earlier multigraph counterexamples and 2-sums are credited.
+
+### Partial geometries and automorphisms
+
+- **[Fixed lines under small automorphisms of a hypothetical pg(6,10,5)](hyperfactorization-small-automorphisms/README.md).** An involution fixes exactly 11 or 15 lines, depending on its vertex type. An order-three automorphism fixes 2, 5 or 8 lines, with precise constraints on their alternating-cycle relations. These results are conditional on the geometry and the automorphisms, and do not resolve existence.
+
+### Projective geometry
+
+- **[Quantitative rigidity for large standard skew-line layers](large-standard-skew-line-rigidity/README.md).** A cutoff of 15 forces all finite-group extensions onto the same quadric. Qualitative large-size rigidity already follows from Laczkovich; the small cases remain open here.
+
+### Nonlinear networks
+
+- **[Sharp sparsification by reweighting three-terminal power stars](three-terminal-power-star-sparsification/README.md).** Optimal cubic rate for retaining and rescaling original star profiles, with a separate exact quadratic case and explicit limits on broader topologies.
+
+### Symbolic dynamics and marginal sets
+
+- **[Nonsemialgebraic nearest-neighbor marginals at 133 symbols](nearest-neighbor-marginals-133/README.md).** A two-layer tiling construction improving the earlier 2947-symbol bound without claiming minimality.
+
+### Finite geometry and ovoids
+
+- **[Equivalence in the characteristic-two Kantor family](kantor-ovoid-characteristic-two-equivalence/README.md).** A direct quadratic-space isometry answers Open Problem 5.6 for Eq. (16), with the exact finite-field ovoid condition.
+
+- **[Random prefix products in arbitrary finite groups](nonabelian-random-prefix-products/README.md).** Extends abelian occupancy to nonabelian groups, with exponential mixing of the terminal product in its known support coset.
+- **[Characteristic-three cubic graph ovoids](thas-kantor-ovoid-characteristic-three/README.md).** Answers Open Problem 5.7 without a large-field or factorization assumption; arbitrary ovoids remain outside the scope.
+
+### Addressable covering sequences
+
+- **[Deterministically addressable insertion covering](addressable-insertion-covering-sequences/README.md).** The known optimal length order with deterministic polynomial-time target location and random window access, answering Pham–Ta–Vu's algorithmic question.
+
+### Zero-forcing polynomials
+
+- **[Sharp complement-degree threshold for zero-forcing unimodality](zero-forcing-complement-degree/README.md).** Gives explicit connected counterexamples of every order at least 75 with maximum complement degree four; the subcubic direction is due to Kishore. No minimum-order claim.
+
+### Distance spectra
+
+- **[An 18-vertex distance-cospectral pair of opposite bipartiteness](distance-cospectral-bipartiteness-order18/README.md).** Reduces Gong–Wang–Wang’s 61-vertex witness to 18; gives an upper bound, not a minimum-order theorem.
+
+### Edge-once permutation shuffles
+
+- **[Near-uniform parity from a dense edge-once transposition shuffle](dense-edge-once-transposition-shuffle/README.md).** Gives a total-variation bound for fixed dense graphs, including a suffix allowed to depend on early block edge sets; distinct from classical i.i.d. random transpositions and earlier support results.
+
+### Addressable Turán systems
+
+- **[Deterministic addressing at growing rank](addressable-growing-rank-turan/README.md).** Gives uniform polynomial-in-$n$ preprocessing and exact address queries for near-density systems even at central rank; the template and existence coefficient are due to Gao–Kuang–Pikhurko–Wang.
+
+### Coding theory
+
+- **[Turán-layer repairs for MDS stopping redundancy](mds-stopping-redundancy-turan-repair/README.md).** Gives a deterministic central-rank repair and proves asymptotic equality of stopping redundancy, the single-exclusion number, and the Turán number along actual MDS code sequences of growing dimension. No fixed-field existence or exact-equality claim.
+
+### Persistence signatures
+
+- **[Bridges in second-order persistence signature varieties](barcode-signature-bridge-components/README.md).** Classifies the labelled continuous naive model: overlap bridge types merge, cycle-edge types do not. Gives 42 irreducible components for three bars.
+
+### Rainbow arithmetic progressions in graphs
+
+- **[The tree–even-cycle conjecture for nontrivial trees](tree-even-cycle-rainbow-progressions/README.md).** Proves Miller–Warnberg’s even-diameter conclusion when the tree has at least two vertices. Prior subfamilies and the known singleton exception are credited.
+
+### Graph posets
+
+- **[A finite counterexample to Smith–Tomon Question 22](connected-spanning-nonsperner-q22/README.md).** Gives a 46-vertex simple 2-connected planar host whose connected spanning-subgraph poset is not Sperner. It does not address minimum order or exact width.
+
+### Monochromatic boxes
+
+- **[Exact monochromatic box counts for a finite-field trace coloring](monochromatic-box-trace-second-order/README.md).** Gives an achievable $1/n$ improvement below the known main term. It does not determine the optimum second-order coefficient.
+
+### Adjacency matrix factorization
+
+- **[NP-completeness with a specified singular adjacency factor](specified-singular-adjacency-factor/README.md).** Answers Open Problem 8 for an instance-specific singular factor, even cubic and bipartite with two components. Does not cover connected targets or unknown first factors.
+
+### Connected vertex inseparability
+
+- **[Sharp threshold for connected three-vertex inseparability](connected-three-block-threshold/README.md).** Answers Devine Problem 7.2 for k=3: the exact maximum without a connected inseparable triple is floor((3n−4)/2), for n≥2. The previously known sharp constructions and the 2-connected minimum-degree subcase are credited.
+
+- **[Minimum degree four forces a 4-block](minimum-degree-four-block/README.md).** Answers Devine Problem 7.1 for k=4 by reducing the old all-graph upper bound from five to the sharp four. The previously known 3-connected theorem and cubic lower witness are credited. Does not require the witness to induce a connected subgraph.
+
+## Probability, statistical mechanics and testing
+
+### Probability and majorization
+
+- **[Exact finite-alphabet birthday multicollision bound](birthday-fixed-multicollision/FIXED-ALPHABET.md).** At a fixed $k$th power sum, one heavy atom and equal remaining atoms uniquely minimize the chance of any $k$-fold hit, for every nontrivial sample size with $k\ge3$. Ordinary majorization and known norm endpoints are credited.
+
+- **[An exact birthday bound at fixed $k$-fold coincidence probability](birthday-fixed-multicollision/README.md).** For fixed $q=\sum_i p_i^k$ and $k\ge3$, the least probability of a $k$-hit is the binomial tail with success probability $q^{1/k}$. The exact extremizer is one atom plus nonatomic mass; no fixed-alphabet optimizer is asserted.
+
+- **[Same-stratum strict ascent for singular binary projective Shannon information](singular-projective-information/README.md).** Answers the Shannon case of Salazar's Question 12.2 at zero-likelihood boundaries: every nonglobal ambient-critical basis has a positive-curvature two-vector escape preserving the zero pattern.
+
+- **[The seven-input Hilbert-space Tomaszewski constant is 3/16](vector-tomaszewski-n7/README.md).** Sharp bounds for both inclusive tails in unrestricted dimension. Fano coset geometry and 54 independently checked integer certificates, with the five-input upper witness credited to Eriksson.
+
+- **[Two equal stakes are optimal in an explicit wedge of Csóka's conjecture](csoka-simultaneous-bets/README.md).** For $0.499999\le q<1/2$ and $q\le t\le1/2$, the maximum success probability is $2q-q^2$, including countable summable stakes. An analytic coupling proves optimality below the previously known $t=1/2$ boundary.
+
+- **[A doubly stochastic proof of normalized entropy-vector majorization](entropy-vector-majorization/README.md).** Answers MathOverflow 476966 and extends the result to all nonnegative concave transforms with $f(0)=0$, without assuming monotonicity or using numerical tests.
+
+### Exact random generation
+
+- **[The double-exponential Bernoulli factory (PD)](bernoulli-factory-double-exponential/README.md).** An integer-only construction for Occil's question, with uniform expected budgets for unknown-bias tosses and auxiliary fair bits.
+
+### Markov chains and statistical mechanics
+
+- **[Exact one-tag spectral reduction for binary spin chains](one-tag-spectral-gap/README.md).** For reversible block-exchangeable single-bit flips, counts plus one tagged bit per block separately suffice for the exact gap, even with missing ranks. Includes a uniform antiferromagnetic parity law and limits for weighted larger alphabets and binary long jumps.
+
+### Probability on trees
+
+- **[Sharp reconstruction threshold in the hard-core broadcast, branching degrees 2–5](hardcore-tree-reconstruction/README.md).** Reconstruction holds precisely above Kesten–Stigum and fails at equality. This is distinct from the optimal heat-bath spectral gap.
+
+- **[Exact hard-core spectral threshold on arbitrary trees](tree-hardcore-threshold/README.md).** Uniform spectral independence and the optimal single-site heat-bath gap hold exactly below $\lambda_*=15.67367648\ldots$, with sharp critical orders for spectral independence and size variance. Independent audit and exact interval replays included.
+
+### Mathematical physics: finite-size phase coexistence
+
+- **[Complete-graph quantum interchange critical window](quantum-interchange-critical-window/README.md).** An explicit finite-volume well ratio and `log(n)/n` shift for fixed d ≥ 3; the thermodynamic landscape and general multiplicity-shift mechanism are credited as prior.
+
+### Probability: stopped profiles
+
+- **[Sibling coupon phase laws and stopped degree profiles](sibling-coupon-stopped-profiles/README.md).** Joint limits for growing or heterogeneous coupon albums in explicit regimes, with a separate random-graph application and a bounded-count failure boundary.
+- **[Critical erasure at homological connectivity](homological-hitting-erasure/README.md).** The coupled Linial–Meshulam delay law and exact zero-delay limit under independent thinning; known topological hitting theorems credited separately.
+- **[Logarithmic regular network site-fault window](regular-network-site-fault-window/README.md).** A rigorous version of the predicted site-fault window for the uniform simple regular ensemble, including typical-graph reliability.
+
+### Random networks: site reliability
+
+- **[Degree-profile and power-law site-fault window](degree-profile-site-fault-window/README.md).** Full-connectivity and typical-graph reliability for specified logarithmic degree profiles; rigorous γ>5 subcase with a separate ensemble definition and rounding-sensitive window.
+
+### Random topology: robust connectivity
+
+- **[Critical-window resilience against adversarial top-face deletions](homological-hitting-adversarial-resilience/README.md).** A simultaneous rational cohomology criterion and exact first robust step for separately specified local and total budgets.
+
+### Graphon processes
+
+- **[Laplace criterion for a sharp connectivity window](graphon-laplace-connectivity-window/README.md).** An exact discrete hitting law and an if-and-only-if sharp-window criterion under the original paper's fixed-graphon assumptions.
+
+### Graphon processes: conditional laws
+
+- **[Realized-host variance at the connectivity window](graphon-quenched-connectivity-variance/README.md).** An L² degree product approximation for the conditional law, its exact asymptotic variance, and a criterion for self-averaging.
+
+### Planar random-walk cover times
+
+- **[Counterexamples to three proposed planar cover-time constants](planar-cover-time-degree-counterexamples/README.md).** Independently checked constructions below the stated DPRZ constants for maximum degrees 3, 4 and 6.
+
+### Random walks on colored regular graphs
+
+- **[Exact balanced transit polygons](balanced-transit-polytope/README.md).** Resolves Williams's fixed-length walk question, with an exact connected-host boundary rule and a primal-dual four-step certificate.
+
+### Random permutations of finite groups
+
+- **[Lev's conjecture on distinct random partial sums](lev-random-partial-sums/README.md).** Uniform expectation asymptotics over all finite abelian groups, with separate variance and Poisson occupancy results.
+
+### Bayesian posterior tails
+
+- **[Exact posterior tails for an elliptic Student prior](elliptic-student-posterior-tails/README.md).** Proves Karakuş–Eyüpoğlu Conjecture 7.3, gives the one-sided leading constant and a conditional product limit in total variation. Does not cover coordinate-product priors.
+
+- **[Exact log-chain tails for independent pure-power priors](product-prior-log-chain-posterior-tails/README.md).** Answers the separate exact-asymptotics question of Karakuş–Eyüpoğlu with a logarithmic chain degree and an explicit leading constant; verifies the authors’ three-dimensional prediction.
+
+### Markov cross-correlations
+
+- **[Finite-lag cross-correlation asymmetry with original generator affinities](finite-lag-original-affinity-s38/README.md).** Gives an explicit proof of Ohga–Ito–Kolchinsky’s (S38) using their original affinities, with earlier semigroup and coarse-graining results credited.
+
+### Fixed-affinity ring spectral geometry
+
+- **[Exact local spectral slope for a fixed-affinity odd Markov ring](fixed-affinity-odd-markov-ring-slope/README.md).** Matches the prior dimer lower bound with an upper bound covering all approaches to the normalized left endpoint at fixed positive affinity. No full-region claim.
+
+### Passive group testing
+
+- **[Fixed-error abelianness testing from passive Cayley samples](passive-group-commutativity/README.md).** Linear fixed-error worst-case sample complexity for the abelianness part of Problem 25, with lower bound along n=6N. Does not determine the sample complexity of isomorphism identification.
+
+- **[Sharp extension from safe quotient blocks](safe-quotient-block-extension/README.md).** Equality on full blocks with three distinct nonidentity quotient values forces specified fiber bijections to extend uniquely for quotient order at least five. A classical switch specializes to the order-four obstruction; prior large-order implications are credited.
+
+### History-dependent query costs
+
+- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current offline interval is [15,442,046, 21,658,459] / 10!, approximately [4.25541391, 5.96849069]. An exact joint two-coin prefix constraint is incorporated into actual signed payoffs; the inherited L-family ceiling now controls. This does not claim optimality or a timed competition score.
+- **[Fixed-prefix support tilting and a calibrated binary-pool diagnostic](fixed-prefix-support-tilting-or-calibration/README.md).** The same initially available physical pools give minimum early errors 28 versus 20 under two explicit mathematical fee-history rules. Exact calculations and independent replay; not hardware tariffs or a new game score.
+
+## Quantum information and mathematical physics
+
+### Information theory
+
+- **[Monomial compression for encoded-state local-unitary overlap](local-unitary-monomial-compression/README.md).** Repetition blocks reduce physical single-site overlap to a monomial optimization and give fidelity at most 1/2 for distinct fixed-label encoded graphs. A companion result treats different codebooks with distinct magnitudes, without requiring a common information cut.
+
+- **[Exact transfer of binary entropy-gap bounds](entropy-gap-transfer/README.md).** Relative convexity for all positive Tsallis orders, sharp high-order thresholds for arbitrary binary experiments, and the same bounds for noncommuting qubit ensembles. The Boolean-cube applications separately identify earlier preprint theorems used as inputs.
+
+### Mathematical physics
 
 - **[A finite plateau in optimal Dirichlet partition energies](quantum-graph-finite-zeta/DIRICHLET-STAR-PLATEAU.md).** A three-star with arms 1, 1, and 3/4 refutes both parts of Kennedy–Kurasov–Léna–Mugnolo Conjecture 6.6; the exact onset is p*≈1.39612. Separate proof audit and exact witnesses.
 
@@ -249,264 +494,71 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 - **[Exact adversarial resistance noise radius](exact-resistance-noise-radius/README.md).** For n≥4, the sharp uniform graph-completion noise radius is 1/[n(n−2)]. Crediting the earlier convex recovery algorithm, this establishes identifiability rather than optimal-radius efficient decoding.
 
-## Directed graphs and inverse eigenvalue problems
-
-- **[Spectral angles of arbitrary directed graphs](spectral-angle-phase-closure/README.md).** Polynomial classification of individually attainable nonreal angles when permitted weights may vanish; exact-nonzero fixed support and a prescribed delayed-root application are separate.
-- **[Fixed-sign spectral-angle cells for arbitrary directed graphs](signed-spectral-angle-cells/README.md).** Uniform finite Farey partition for independent free magnitudes, with a separate bounded-frequency delay result; fixed-point and common-anchor precedents credited.
-- **[Planar oriented Euler counterexamples with linear deficiency](planar-oriented-euler-deficiency/README.md).** Every even order at least 60 admits a 4-vertex-connected planar underlying graph and a linear gap; earlier multigraph counterexamples and 2-sums are credited.
-
-## Discrete geometry
-
-- **[Sublinear defect for noncongruent convex hexagon partitions](taeuber-arp-sublinear-defect/README.md).** Gives an explicit all-large-integer bound of 238 n^(5/6) for Roldán Question 10.3, crediting Zixuan He for the earlier same-order preprint. The separate strip-model lower bounds are not unrestricted.
-
-## Metric geometry
-
-- **[One-sided inverse stability for distance comparisons](one-sided-ordinal-inverse-stability/README.md).** A global additive similarity bound under two-sided minimizing-line extension, with separate sharp real-line and lattice results.
-
-## Partial geometries and automorphisms
-
-- **[Fixed lines under small automorphisms of a hypothetical pg(6,10,5)](hyperfactorization-small-automorphisms/README.md).** An involution fixes exactly 11 or 15 lines, depending on its vertex type. An order-three automorphism fixes 2, 5 or 8 lines, with precise constraints on their alternating-cycle relations. These results are conditional on the geometry and the automorphisms, and do not resolve existence.
-
-## Projective geometry
-
-- **[Quantitative rigidity for large standard skew-line layers](large-standard-skew-line-rigidity/README.md).** A cutoff of 15 forces all finite-group extensions onto the same quadric. Qualitative large-size rigidity already follows from Laczkovich; the small cases remain open here.
-
-## Mathematical physics: finite-size phase coexistence
-
-- **[Complete-graph quantum interchange critical window](quantum-interchange-critical-window/README.md).** An explicit finite-volume well ratio and `log(n)/n` shift for fixed d ≥ 3; the thermodynamic landscape and general multiplicity-shift mechanism are credited as prior.
-
-## Probability: stopped profiles
-
-- **[Sibling coupon phase laws and stopped degree profiles](sibling-coupon-stopped-profiles/README.md).** Joint limits for growing or heterogeneous coupon albums in explicit regimes, with a separate random-graph application and a bounded-count failure boundary.
-- **[Critical erasure at homological connectivity](homological-hitting-erasure/README.md).** The coupled Linial–Meshulam delay law and exact zero-delay limit under independent thinning; known topological hitting theorems credited separately.
-- **[Logarithmic regular network site-fault window](regular-network-site-fault-window/README.md).** A rigorous version of the predicted site-fault window for the uniform simple regular ensemble, including typical-graph reliability.
-
-## Algebraic geometry: branched covers
-
-- **[Binary inertia and the Kodaira threshold](binary-inertia-kodaira-threshold/README.md).** An explicit linear-span criterion at the critical hyperplane count, including a non-Fano test with the same branch arrangement and label counts.
-
-## Quantum information: measurement landscapes
+### Quantum information: measurement landscapes
 
 - **[Singular qutrit projective trap](singular-qutrit-projective-trap/README.md).** A nonglobal local maximum on the complete complex three-outcome flag, refuting the stratified reading of Salazar Question 12.2 for the stated generator.
 
-## Random networks: site reliability
-
-- **[Degree-profile and power-law site-fault window](degree-profile-site-fault-window/README.md).** Full-connectivity and typical-graph reliability for specified logarithmic degree profiles; rigorous γ>5 subcase with a separate ensemble definition and rounding-sensitive window.
-
-## Random topology: robust connectivity
-
-- **[Critical-window resilience against adversarial top-face deletions](homological-hitting-adversarial-resilience/README.md).** A simultaneous rational cohomology criterion and exact first robust step for separately specified local and total budgets.
-
-## Graphon processes
-
-- **[Laplace criterion for a sharp connectivity window](graphon-laplace-connectivity-window/README.md).** An exact discrete hitting law and an if-and-only-if sharp-window criterion under the original paper's fixed-graphon assumptions.
-
-## Nonlinear networks
-
-- **[Sharp sparsification by reweighting three-terminal power stars](three-terminal-power-star-sparsification/README.md).** Optimal cubic rate for retaining and rescaling original star profiles, with a separate exact quadratic case and explicit limits on broader topologies.
-
-## Graphon processes: conditional laws
-
-- **[Realized-host variance at the connectivity window](graphon-quenched-connectivity-variance/README.md).** An L² degree product approximation for the conditional law, its exact asymptotic variance, and a criterion for self-averaging.
-
-## Symbolic dynamics and marginal sets
-
-- **[Nonsemialgebraic nearest-neighbor marginals at 133 symbols](nearest-neighbor-marginals-133/README.md).** A two-layer tiling construction improving the earlier 2947-symbol bound without claiming minimality.
-
-## Flag vectors and decision complexity
-
-- **[Fixed-dimensional affine flag feasibility](fixed-dimensional-flag-feasibility/README.md).** Small arithmetic certificates in every fixed dimension and polynomial-time algorithms through dimension five, as a partial answer to Nevo Problem 6.6.
-
-## Quantum spectra and direct matrix inequalities
+### Quantum spectra and direct matrix inequalities
 
 - **[Minimum direct pencil size for absolute PPT](absolute-ppt-minimum-direct-pencil/README.md).** Sharp lower bounds for arbitrary direct pencils, with separate unordered, closed sorted, and promised sorted conventions; no claims about lifts.
 
-## Benchmark deductions with explicit dependencies
-
-- **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** Salazar’s public benchmark problem, separate from Question 12.2 on projective measurements. The eventual bound uses three pinned public OpenAI results; the deduction was checked independently by a separate AI agent, but the upstream proofs were not checked here.
-
-## Planar random-walk cover times
-
-- **[Counterexamples to three proposed planar cover-time constants](planar-cover-time-degree-counterexamples/README.md).** Independently checked constructions below the stated DPRZ constants for maximum degrees 3, 4 and 6.
-
-## Random walks on colored regular graphs
-
-- **[Exact balanced transit polygons](balanced-transit-polytope/README.md).** Resolves Williams's fixed-length walk question, with an exact connected-host boundary rule and a primal-dual four-step certificate.
-
-## Unit-distance graph drawings
-
-- **[Sharp crossing growth for the ternary Hamming graph](ternary-hamming-unit-crossing-order/README.md).** A matching lower bound for proper crossings in strict faithful planar drawings, with the original upper bound credited.
-
-## Commutative algebra and geometric decomposition
-
-- **[The degenerate GVD condition is redundant](gvd-degenerate-condition-redundancy/README.md).** Answers Cummings–Da Silva Question 2.18 over arbitrary fields, retaining the recursive unmixedness hypotheses.
-
-## Principal minors and inequality cones
-
-- **[Real nonsemialgebraicity of the Gaussian principal-minor cone](gaussian-minor-cone-real-nonsemialgebraic/README.md).** Answers the coefficient-field question left after Boege–Bouthat's rational-coefficient theorem by proving a nonalgebraic boundary arc.
-
-## Magnitude and signed projection moments
-
-- **[A square counterexample to first-order magnitude](square-magnitude-first-variation/README.md).** An explicit gap below the predicted Euclidean slope from inconsistent directional second moments, using established first-variation tools.
-
-## Random permutations of finite groups
-
-- **[Lev's conjecture on distinct random partial sums](lev-random-partial-sums/README.md).** Uniform expectation asymptotics over all finite abelian groups, with separate variance and Poisson occupancy results.
-
-## Finite geometry and ovoids
-
-- **[Equivalence in the characteristic-two Kantor family](kantor-ovoid-characteristic-two-equivalence/README.md).** A direct quadratic-space isometry answers Open Problem 5.6 for Eq. (16), with the exact finite-field ovoid condition.
-
-- **[Random prefix products in arbitrary finite groups](nonabelian-random-prefix-products/README.md).** Extends abelian occupancy to nonabelian groups, with exponential mixing of the terminal product in its known support coset.
-- **[Characteristic-three cubic graph ovoids](thas-kantor-ovoid-characteristic-three/README.md).** Answers Open Problem 5.7 without a large-field or factorization assumption; arbitrary ovoids remain outside the scope.
-
-## Addressable covering sequences
-
-- **[Deterministically addressable insertion covering](addressable-insertion-covering-sequences/README.md).** The known optimal length order with deterministic polynomial-time target location and random window access, answering Pham–Ta–Vu's algorithmic question.
-
-## Zero-forcing polynomials
-
-- **[Sharp complement-degree threshold for zero-forcing unimodality](zero-forcing-complement-degree/README.md).** Gives explicit connected counterexamples of every order at least 75 with maximum complement degree four; the subcubic direction is due to Kishore. No minimum-order claim.
-
-## Quantum contextuality
+### Quantum contextuality
 
 - **[An exact 39-context qutrit all-versus-nothing arrangement](qutrit-avn-39-contexts/README.md).** Gives a reproducible 39-vertex, 57-edge instance in Hossain’s model. Credits Voráček–Navara for the first two blocks and the earlier implication of abstract existence.
 
-## Matrix trace inequalities
-
-- **[Sharp double-commutator Golden–Thompson constant](golden-thompson-sharp-double-commutator/README.md).** Proves the optimal scalar constant 1/24 in a dimension-free one-sided bound, with an explicit finite-chain saturation sequence. Credits the earlier dimension-free order and interpolation.
-
-## Distance spectra
-
-- **[An 18-vertex distance-cospectral pair of opposite bipartiteness](distance-cospectral-bipartiteness-order18/README.md).** Reduces Gong–Wang–Wang’s 61-vertex witness to 18; gives an upper bound, not a minimum-order theorem.
-
-## Spherical stochastic geometry
-
-- **[Joint intrinsic-volume limits in the spherical spindle critical window](spherical-spindle-critical-intrinsic-volumes/README.md).** Gives the joint positive finite-offset limit for fixed spherical dimension at least three. The planar law and hemispherical precedents are credited.
-
-## Edge-once permutation shuffles
-
-- **[Near-uniform parity from a dense edge-once transposition shuffle](dense-edge-once-transposition-shuffle/README.md).** Gives a total-variation bound for fixed dense graphs, including a suffix allowed to depend on early block edge sets; distinct from classical i.i.d. random transpositions and earlier support results.
-
-## Convex intersection nerves
-
-- **[Same-width slab nerves realized by congruent oblate ellipsoids](slab-nerves-congruent-oblate-ellipsoids/README.md).** Preserves every nonempty intersection in the same dimension; transfers Keller’s existing piercing lower bounds to congruent ellipsoids, and gives a common-scale fixed-aspect-ratio upper bound.
-
-## Addressable Turán systems
-
-- **[Deterministic addressing at growing rank](addressable-growing-rank-turan/README.md).** Gives uniform polynomial-in-$n$ preprocessing and exact address queries for near-density systems even at central rank; the template and existence coefficient are due to Gao–Kuang–Pikhurko–Wang.
-
-## Topology of translate unions
-
-- **[Suspending translate unions with one centrally symmetric body](centrally-symmetric-translate-suspension/README.md).** Realizes the suspension using one additional dimension and a fixed number of extra translates; gives a fixed centrally symmetric body with cubic hole growth in four dimensions, not a result in three.
-
-## Coding theory
-
-- **[Turán-layer repairs for MDS stopping redundancy](mds-stopping-redundancy-turan-repair/README.md).** Gives a deterministic central-rank repair and proves asymptotic equality of stopping redundancy, the single-exclusion number, and the Turán number along actual MDS code sequences of growing dimension. No fixed-field existence or exact-equality claim.
-
-## Persistence signatures
-
-- **[Bridges in second-order persistence signature varieties](barcode-signature-bridge-components/README.md).** Classifies the labelled continuous naive model: overlap bridge types merge, cycle-edge types do not. Gives 42 irreducible components for three bars.
-
-## Rainbow arithmetic progressions in graphs
-
-- **[The tree–even-cycle conjecture for nontrivial trees](tree-even-cycle-rainbow-progressions/README.md).** Proves Miller–Warnberg’s even-diameter conclusion when the tree has at least two vertices. Prior subfamilies and the known singleton exception are credited.
-
-## Inverse convex geometry
-
-- **[An explicit inverse bound for triple translate intersections](ternary-translate-hausdorff-inverse/README.md).** Gives the dimension-free inverse constant $\sqrt2+3/2$ for the second-order difference body, improving the explicit constant obtained from prior Hilbert-space stability. Not an optimality claim for the inverse.
-
-## Bayesian posterior tails
-
-- **[Exact posterior tails for an elliptic Student prior](elliptic-student-posterior-tails/README.md).** Proves Karakuş–Eyüpoğlu Conjecture 7.3, gives the one-sided leading constant and a conditional product limit in total variation. Does not cover coordinate-product priors.
-
-- **[Exact log-chain tails for independent pure-power priors](product-prior-log-chain-posterior-tails/README.md).** Answers the separate exact-asymptotics question of Karakuş–Eyüpoğlu with a logarithmic chain degree and an explicit leading constant; verifies the authors’ three-dimensional prediction.
-
-## Graph posets
-
-- **[A finite counterexample to Smith–Tomon Question 22](connected-spanning-nonsperner-q22/README.md).** Gives a 46-vertex simple 2-connected planar host whose connected spanning-subgraph poset is not Sperner. It does not address minimum order or exact width.
-
-## Nonconvex inverse geometry
-
-- **[No Hölder inverse for fixed-order probability difference decks](probability-difference-deck-instability/README.md).** For fixed common compact support and bounded finite smoothness, the full shared-anchor offset law can be superalgebraically close in TV while the underlying distributions remain polynomially separated in Wasserstein distance modulo translation. This concerns probabilities, not Hausdorff reconstruction of supports.
-
-- **[Lipschitz translation recovery from higher-order offset supports](higher-order-offset-stability/README.md).** For arbitrary compact sets, four-point ordered data in the plane give linear Hausdorff stability up to translation; in dimension d, 2d+1 points give a dimension-independent constant. No optimal arity or three-point obstruction is claimed.
-
-- **[Stable reconstruction from ordered triple displacements](noisy-nonconvex-ternary-reconstruction/README.md).** Gives a dimension-free noisy diameter-slice bound for arbitrary compact sets using complete Hausdorff data. Earlier exact slice methods are credited.
-
-## Extensible lattice avoidance
-
-- **[Deterministic polynomial-time prefixes for no-four-on-a-circle sets](extensible-circle-deterministic-prefix/README.md).** Constructs consistent prefixes of one infinite set in polynomial time in the value of $n$. The extremal existence and linear density are due to Ghosal–Goenka.
-
-## Equilateral subgroups of metric tori
-
-- **[Finite equilateral subgroups of a generic ℓp torus](generic-p-torus-equilateral-subgroups/README.md).** Gives an exact maximum and coordinate multiplicities outside one countable exceptional set shared by all dimensions. It does not resolve the arbitrary-set problem.
-
-## Malliavin covariance
-
-- **[An endpoint-local counterexample to a deterministic Malliavin covariance bound](malliavin-terminal-covariance-counterexample/README.md).** Disproves the necessity of Banek v1 Theorem 4(5)(a) while retaining all finite negative moments. No substitute characterization or sufficiency claim.
-
-## Monochromatic boxes
-
-- **[Exact monochromatic box counts for a finite-field trace coloring](monochromatic-box-trace-second-order/README.md).** Gives an achievable $1/n$ improvement below the known main term. It does not determine the optimum second-order coefficient.
-
-## Inverse boundary geometry
-
-- **[Blind coordinate and depth calibration for parallel strip DtN channels](parallel-strip-dtn-coordinate-calibration/README.md).** Identifies the chart and merged positive depths and weights up to a common similarity from exact disjoint-probe measurements. Includes a single-depth nonaffine ambiguity.
-
-## Visibility on conics
-
-- **[Visible cliques with generic blockers inside a circle or ellipse](generic-conic-blockers-pseudoforest/README.md).** Gives simultaneous pseudoforest structure for all finite boundary sets, and a worst-case clique fraction tending to one half for a fixed number of blockers. No claim for general blocker configurations.
-
-## Adjacency matrix factorization
-
-- **[NP-completeness with a specified singular adjacency factor](specified-singular-adjacency-factor/README.md).** Answers Open Problem 8 for an instance-specific singular factor, even cubic and bipartite with two components. Does not cover connected targets or unknown first factors.
-
-## Puiseux factorization
-
-- **[Bounded factorizations for exponential Puiseux polynomials over every field](exponential-puiseux-bf-atomicity/README.md).** Answers Question 4.2 and proves Gotti’s atomicity conjecture using known maximal common divisors. Boundedness is for exponent-primitive elements, not the entire ring.
-
-## Graph-to-continuum spectral limits
+### Graph-to-continuum spectral limits
 
 - **[Low-index spectral convergence of binary van der Corput graphs](van-der-corput-trace-spectral-limit/README.md).** Identifies an explicit square trace-form limit for each fixed scaled eigenvalue, retaining the graph’s multiple edges. No Friedrichs or varying-frequency claim.
 
-## Spherical Gromov–Wasserstein bounds
-
-- **[When the hemisphere bound is sharp for a finite cross-polytope target](geodesic-gw-crosspolytope-hemisphere-bound/README.md).** The angular four-point target attains the bound from any positive-dimensional sphere; six or more points give a strict qualitative gap for all couplings.
-
-## Markov cross-correlations
-
-- **[Finite-lag cross-correlation asymmetry with original generator affinities](finite-lag-original-affinity-s38/README.md).** Gives an explicit proof of Ohga–Ito–Kolchinsky’s (S38) using their original affinities, with earlier semigroup and coarse-graining results credited.
-
-## Quantum transport stability
+### Quantum transport stability
 
 - **[Global Lipschitz stability of the original capped Schrödinger optimizer](capped-schrodinger-global-lipschitz/README.md).** Improves the perturbation exponent of the same joint optimizer to the sharp value one, including support changes. No conditionals at zero marginal or uncapped claim.
 
-## Fixed-affinity ring spectral geometry
-
-- **[Exact local spectral slope for a fixed-affinity odd Markov ring](fixed-affinity-odd-markov-ring-slope/README.md).** Matches the prior dimer lower bound with an upper bound covering all approaches to the normalized left endpoint at fixed positive affinity. No full-region claim.
-
-## Magnetic lattice spectral limits
+### Magnetic lattice spectral limits
 
 - **[Low-energy spectral limit in the critical Bopp lattice window](bopp-lattice-critical-window/README.md).** Gives a double-copy magnetic-crossing limit at every fixed low index, including finite positive electric detuning. Pure magnetic results are credited; no splitting or full-spectrum claim.
 
-## Knot invariants and braid classification
+## Number theory and conditional deductions
 
-- **[Exact Harer–Zagier classification of closed three-braid knots](three-braid-hz-classification/README.md).** For single-component closures of three-strand braids, proves the original HZ/HOMFLY–PT–Kauffman equivalence and the full converse to Petrou–Hikami's known twist family. No claim for links or higher braid index.
+### Additive number theory
 
-## Connected vertex inseparability
+- **[Same cyclic-subfield index, different invariant factors](cyclic-subfield-invariant-factors/README.md).** Tame and wild abelian number fields over the rationals with the same Galois group and de Smit index can have quotient exponents whose ratio is unbounded. Includes the smallest-degree contrast, in degree eight, and two exact checks.
 
-- **[Sharp threshold for connected three-vertex inseparability](connected-three-block-threshold/README.md).** Answers Devine Problem 7.2 for k=3: the exact maximum without a connected inseparable triple is floor((3n−4)/2), for n≥2. The previously known sharp constructions and the 2-connected minimum-degree subcase are credited.
+- **[Frobenius quotient laws uniform over every generator gap modulo a prime](frobenius-quotient-tail/UNIFORM-ALL-GAPS-TYPICAL.md).** The integer branch has the same affine Haar limit and subcritical moments for all $1\le d<p$; the [second moment](frobenius-quotient-tail/UNIFORM-ALL-GAPS-MOMENT.md) has the uniform constant $3/\pi^2$. No transfer to nonuniform coprime or positive relative-gap sampling is claimed.
 
-- **[Minimum degree four forces a 4-block](minimum-degree-four-block/README.md).** Answers Devine Problem 7.1 for k=4 by reducing the old all-graph upper bound from five to the sharp four. The previously known 3-connected theorem and cubic lower witness are credited. Does not require the witness to induce a connected subgraph.
+- **[Counting product-free subsets at the square-root boundary](product-free-square-boundary/README.md).** Matches Cameron–Erdős’s historical lower bound with $\Theta(2^{N-\lfloor\sqrt N\rfloor})$, gives explicit boundary expansions and proves infinitely many subsequential limits. Separates OEIS A326489, A326117 and distinct pairs only.
 
-## Passive group testing
+- **[Exact parity asymptotics for all weakly sum-free interval subsets](weak-sum-free-parity/README.md).** Counts OEIS A085489 (distinct summands), gives convergent series for both leading constants, and proves an $O(2^{N/2-N/1000})$ error. Separate from maximal weak sets and from WS(5).
 
-- **[Fixed-error abelianness testing from passive Cayley samples](passive-group-commutativity/README.md).** Linear fixed-error worst-case sample complexity for the abelianness part of Problem 25, with lower bound along n=6N. Does not determine the sample complexity of isomorphism identification.
+- **[The square-root-scale limit of consecutive-generator Frobenius quotients](frobenius-quotient-tail/TYPICAL-LIMIT.md).** Proves convergence of the prime-quadratic residue lattices to Haar, hence convergence to Pattison's known triangular void law and all positive moments below order two.
 
-- **[Sharp extension from safe quotient blocks](safe-quotient-block-extension/README.md).** Equality on full blocks with three distinct nonidentity quotient values forces specified fiber bijections to extend uniquely for quotient order at least five. A classical switch specializes to the order-four obstruction; prior large-order implications are credited.
+- **[A mesoscopic tail constant for consecutive-generator Frobenius quotients](frobenius-quotient-tail/README.md).** Under uniform residue sampling, proves the tail equivalent $3p/(\pi^2 X^2)$ between scales $\sqrt p$ and $p$, and the critical second moment $3p\log p/\pi^2$.
 
-## History-dependent query costs
+- **[Exact mod-six asymptotics for maximal weakly sum-free interval sets](maximal-weak-sum-free/MOD-SIX-CONSTANTS.md).** The normalized count at $N=6n+\rho$ has a positive finite limit after division by $3^n$, with a convergent finite-boundary formula. Distinct-summand variant; not a new numerical WS(5) bound.
 
-- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current offline interval is [15,442,046, 21,658,459] / 10!, approximately [4.25541391, 5.96849069]. An exact joint two-coin prefix constraint is incorporated into actual signed payoffs; the inherited L-family ceiling now controls. This does not claim optimality or a timed competition score.
-- **[Fixed-prefix support tilting and a calibrated binary-pool diagnostic](fixed-prefix-support-tilting-or-calibration/README.md).** The same initially available physical pools give minimum early errors 28 versus 20 under two explicit mathematical fee-history rules. Exact calculations and independent replay; not hardware tariffs or a new game score.
+- **[Exact single-valley Erdős rank sums for $q=3,4$](primitive-polynomials-over-finite-fields/SINGLE-VALLEY-Q3-Q4.md).** Every adjacent comparison is strict: the unique turns are at ranks 6 and 9 respectively. Two independent integer enclosures and an analytic tail; not an immediate-monotonicity claim for $q=2$.
+
+- **[Maximal weakly sum-free subsets of an interval](maximal-weak-sum-free/README.md).** The number is $3^{N/6+o(N)}$ and the dominant anchor-and-triangle structure is stable at exponential precision. This is the distinct-summand variant, not the known strong interval count or a new numerical bound on WS(5).
+
+- **[Unique global minima of small-field Erdős rank sums](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-MINIMA.md).** The predicted minima are at ranks 4, 6, and 9 for $q=2,3,4$, respectively. New analytic tail bound plus 192 independent exact integer enclosures; no claim about the starting rank of strict increase.
+
+- **[Small-field Erdős rank sums: eventual increase and a cubic correction at $q=2$](primitive-polynomials-over-finite-fields/SMALL-FIELD-RANK-ASYMPTOTICS.md).** Proves the eventual behavior for $q=2,3,4$ from the 2021 experiments; the $q=2$ deficit is of order $k^3 2^{-k}$, not $O(2^{-k})$.
+
+- **[An elementary proof of the Erdős primitive-set inequality over finite fields](primitive-polynomials-over-finite-fields/README.md).** For every finite field (and arbitrary allowed irreducible factors), the irreducibles uniquely attain the maximum. Independent analytic proof, with prior work and earlier unsubmitted-proof report credited.
+
+- **[A dimension-ten Fourier obstruction and three further exact Davenport constants](davenport-fourier-dimension-nine/dimension-ten-bound.md).** Excludes full support 48 and gives exact values at binary ranks 37–39, without deciding the exact Fourier minimum in dimensions nine or ten.
+
+- **[Nine-dimensional Fourier sparsity and six exact Davenport constants](davenport-fourier-dimension-nine/README.md).** Constructs a 44-term signed spectrum, excludes 38 terms, and determines $D(C_3\oplus C_2^r)$ for $r=28,29,30,34,35,36$. The exact dimension-nine minimum is still either 41 or 44.
+- **[Dimension nine: one rank-seven 16/25 occupancy exclusion](davenport-fourier-dimension-nine/16-25-rank-seven-5677/README.md).** Real difference and translate-packing capacity rules exclude the (5,6,7,7) majority occupancy, with independent exact finite checks. No full rank-seven exclusion or exact nine-dimensional minimum is claimed.
+
+- **[Exact Davenport constants for a ternary rank-four family](davenport-ternary-descent/README.md).** Gives the basis-formula value for one $C_2$ factor and three independently varying factors of order twice a power of three. The descent uses finite, independently checked calculations. It does not cover arbitrary rank-four groups.
+
+- **[Shortest progression windows for cyclic triples](cyclic-triple-windows/README.md).** Proves Kadlec's universal upper bound for all moduli and gives an exact arithmetic test and affine-orbit characterization in the remaining semiprime range, with independent audit and replays.
+
+- **[Exact Davenport constant $D(C_6^4)=21$](davenport-rank-four-exponent-six/README.md).** Unconditional computer-assisted proof with two exact replays; also determines the remaining rank-four exponent-six cases, giving 9, 13, 17, and 21. This is distinct from the high-rank counterexample construction.
+
+- **[A lower rank threshold for Davenport counterexamples](davenport-homocyclic/README.md).** For $n=PQ$ with coprime factors greater than one, failure of the classical basis formula is guaranteed at rank $6(n-\min(P,Q)+1)+1$. The new general construction improves the threshold of Gao–Geroldinger–Wang–Zeng and retains their stronger specialized bounds where applicable. It does not determine the first failure rank or the exact constant.
+
+### Benchmark deductions with explicit dependencies
+
+- **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** Salazar’s public benchmark problem, separate from Question 12.2 on projective measurements. The eventual bound uses three pinned public OpenAI results; the deduction was checked independently by a separate AI agent, but the upstream proofs were not checked here.
