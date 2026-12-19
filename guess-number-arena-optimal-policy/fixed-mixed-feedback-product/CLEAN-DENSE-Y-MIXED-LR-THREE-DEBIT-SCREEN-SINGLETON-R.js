@@ -1,0 +1,4 @@
+for(let r=1;r<=4;r++)for(let J=0;J<r;J++){let D=new Map;
+function go(w,m){if(w.length===r){for(let h=0;h<1<<(r-1);h++){let e=0,j=0;for(let i=0;i<r-1;i++)if(h>>i&1)e|=1<<(r*w[i]+w[i+1]);else j++;if(j<=J)D.set(e,j);}return;}for(let d=0;d<r;d++)if(!(m>>d&1))go([...w,d],m|1<<d);}go([],0);
+let best=0;
+function gen(w,n){if(w.length){let ar=new Map,ed=[];for(let i=1;i<w.length;i++)ed.push(1<<(r*w[i-1]+w[i]));for(let[e,j]of D){let h=0;for(let i=0;i<ed.length;i++)if(e&ed[i])h|=1<<i;let p=0;for(let q=1;q<=ed.length;q++){let v=0;for(let i=0;i+q<=ed.length;i++)if((h>>i&((1<<q)-1))===((1<<q)-1))v++;p=9*p+v;}ar.set(p,(ar.get(p)||0)+(j?2:1));}best=Math.max(best,[...ar.values()].filter(x=>x===1).length);}if(w.length<9)for(let i=0;i<Math.min(r,n+1);i++)gen([...w,i],Math.max(n,i+1));}gen([],0);console.log(r,J,D.size,best);}
