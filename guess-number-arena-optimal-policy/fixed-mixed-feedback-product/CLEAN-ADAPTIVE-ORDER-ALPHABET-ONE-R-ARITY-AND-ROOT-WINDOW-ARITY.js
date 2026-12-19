@@ -1,0 +1,4 @@
+const D=new Set;function go(w,m){if(w.length===4){for(let h=0;h<8;h++){let e=0;for(let i=0;i<3;i++)if(h>>i&1)e|=1<<(4*w[i]+w[i+1]);D.add(e);}return;}for(let d=0;d<4;d++)if(!(m>>d&1))go([...w,d],m|1<<d);}go([],0);
+let A=[...D],best=[0,""],counts=new Int32Array(10),st=new Int32Array(262144);let seen=new Set;
+function qgen(w,names){if(w.length){let branches=new Set,edges=[];for(let i=1;i<w.length;i++)edges.push(1<<(4*w[i-1]+w[i]));for(let e of A){let h=0;for(let i=0;i<edges.length;i++)if(e&edges[i])h|=1<<i;let p=0;for(let j=1;j<=edges.length;j++){let v=0;for(let i=0;i+j<=edges.length;i++)if((h>>i&((1<<j)-1))===((1<<j)-1))v++;p=9*p+v;}branches.add(p);}counts[w.length]++;if(branches.size>best[0])best=[branches.size,w.join("")];}if(w.length===9)return;for(let i=0;i<Math.min(4,names+1);i++)qgen([...w,i],Math.max(names,i+1));}qgen([],0);
+console.log(A.length,Array.from(counts),best);
