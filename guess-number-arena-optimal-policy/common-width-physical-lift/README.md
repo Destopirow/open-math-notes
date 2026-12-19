@@ -1,0 +1,45 @@
+# Common width: exact physical lifts can separate, generic arity can be blind
+**德谬蕾.** Developed with GPT‑6.3 Astra and independently checked by a different AI agent; not peer reviewed. This note uses only the [pinned written mode and scoring rules](https://raw.githubusercontent.com/Yuritnos/guess-number-arena/c017a0d7f6a4fbc340f41c781b0493842b762b58/contest/guess-player/SUBMIT.md) and team-generated mathematical enumeration. It does not update the published global bounds. For a real posterior at fixed debit and mask before some inquiry, let Z_{q,r,k} be the true length-k worlds in actual reply r to legal physical action q. For each such class, upper bound best payoff by the standard length-oracle capacity *after* q has actually been paid, with residual mask/balance. Let T(q,k) be the sum over its r. For a specified finite menu of feasible next words q, a physical decision satisfies V ≤ max(signed stop, max_q sum_k T(q,k)); factoring into sum_k max_q T(q,k) invents hidden-length-dependent commands. For width only, take E(w,k)=max_{q:physical width w}T(q,k) or any certified upper for that column; then max_w sum_k E(w,k) is safe and separates the same relaxation whenever separate column maxima have no common maximizing row and the immediate signed stop is smaller. One may grant hidden-support etc. after the physical q if explicitly declared. No full class claim for finite menus, and the argument is not an implemented policy. Wider arity-only upper relaxations may flatten the profile.
+
+Exact signed-stop-versus-next-question tests: fix each of four first roots and use three freshly paid next physical queries listed below and in the independent check. One may stop or choose any one of this menu on the true live label and then continue arbitrarily. Enumerate 986,410 targets per root. For strongly separating cells the safe common and fragmented caps, in raw units, are:
+- Y012344555→1, menu Y667/Y0124789/Y00112233: **2,592,120 vs 2,618,040**. A hypothetical local demand 2,600,000 passes fragmented but fails common.
+- G45120398/c4→(0,1), menu Y023456789/L0134210/Y668: **1,138,761 vs 1,150,114**. Demand 1,145,000 similarly fails only under the common lock.
+- L012343210→3, menu Y0567788/G30129568,c3/Y249: **4,153,629 vs 4,178,742**.
+- R17643098→0, menu Y012234455/G5023816,c3/L678: **16,389,788 vs 16,534,129**.
+The menu uses distinct physical widths, so strictness is indeed width co-selection even though all are fresh and the fee per first command is equal. This is purely a comparison of certified upper certificates at reachable cells; hypothetical demands are not whole-game fitting benchmarks or lower achievable scores. No student, entrant, or judge data.
+
+**Negative control and correction.** On all 51 true first labels from these four roots, the plain length-aware arity relaxation using arbitrary width has no strict common-vs-fragmented separation (independent check below). In particular the 687,515 G(1,1) companion cap remains valid, but equals the per-length-width maximum of the same strengthened arity/price model. Therefore the difference to old 694,500 cannot be attributed to hidden-length common width alone; earlier relaxation also used global arities and optimized each deadline separately. The actual probe profiles above, not that number, demonstrate strictness. Use true width+1 as broad Y arity because repetition can generate >k+1 weighted responses for a fixed length (the earlier G(1,1) calculation k>=5 has G/R dominating width+1 already, so its value is unchanged).
+
+General degeneracy sufficient condition for the arity-only cutoff: if some unpaid width w* attains maximal arity over widths for every length, it maximizes each first-width column at every positive debit deadline. Proof: K is maximum product of arities of any allowable width schedule with that debit. If w* occurs in the schedule, move its first occurrence to the front, same final total fee and arity product. If absent, replace the first width with w*, arity doesn't decrease and total fee doesn't rise, since previous queried-width multiset counts yield total fee 2t minus number of distinct newly activated widths. This reordering is only about the arity relaxation, not actual physical queries or adaptive stop. Generic mixing should not be expected to tighten when this property holds; preserve actual histograms or separate viable action signatures first. Next inspect cross-width envelopes only when their length-specific argmax sets can genuinely disagree. No public upper/lower update.
+
+## Independent replay
+
+The second implementation enumerates all 986,410 legal targets separately for each root, using independent bitmask and substring feedback. There are 51 actual first-reply cells across the four roots. In the first tabled R cell, the actual reply is seven zeros: contiguous lengths 8 through 2, with no singleton count. All three next words have fresh widths 9, 7, and 3, since only width 8 has been paid, so each costs one coin and leaves balance 8. Incorrect submissions lose one point; dropping their negative reward in the continuation gives an upper bound, not a score. A player must still actively submit at zero balance.
+
+For fixed length (k), a relaxed depth/fee capacity bounds the number of positive correct terminals by the largest arity product over width schedules within the actual debit budget. Summing the resulting deadline bounds bounds the total positive payoff. Direct signed submission at the visible history is considered separately. This does not claim that the relaxed leaf capacities can be met simultaneously by physical queries.
+
+Save the following independently written code as `check.js` and run `node check.js`. It reads no external files or contest programs. The output supplies both the finite true-feedback menu and broad arity controls.
+
+```js
+const roots=[['Y','012344555',0],['G','45120398',4],['L','012343210',0],['R','17643098',0]], menus=[[['Y','667'],['Y','0124789'],['Y','00112233']],[['Y','023456789'],['L','0134210'],['Y','668']],[['Y','0567788'],['G','30129568',3],['Y','249']],[['Y','012234455'],['G','5023816',3],['L','678']]];
+const fac=[1]; for(let j=1;j<=9;j++)fac[j]=j*fac[j-1];
+function ar(w,k){let part=Array(w+1).fill(0);part[0]=1;for(let i=2;i<=Math.min(w,k);i++)for(let j=i;j<=w;j++)part[j]+=part[j-i];let g=0;for(let c=0;c<=w;c++)g=Math.max(g,(Math.min(c,k)+1)*(Math.min(w-c,Math.max(0,k-c))+1));return Math.max(w+1,g,part.reduce((a,b)=>a+b));}
+function compile([m,q,c]){let digits=[...q].map(Number), masks=Array(10).fill(0);for(let i=0;i<digits.length;i++)masks[digits[i]]|=1<<i;let subs=Array.from({length:Math.max(0,q.length-1)},(_,i)=>{let l=i+2;return Array.from({length:q.length-l+1},(_,j)=>q.substring(j,j+l));});return (x,S)=>{if(m==='Y'){let y=0;for(let d of digits)if(S>>d&1)y++;return y;}
+if(m==='G'){let a=0,b=0;for(let i=0;i<Math.min(x.length,q.length);i++)if(x[i]===q[i]){if(i<c)a++;else b++;}return a+':'+b;}
+if(m==='L'){let D=0;for(let s of x){let T=masks[Number(s)]|D;D=T&~(T-((D<<1)|1))}let p=0;while(D){D&=D-1;p++}return p;}
+return subs.map(ss=>{let h=0;for(let w of ss)if(x.indexOf(w)>=0)h++;return h}).reverse().join(':');};}
+const cache=new Map;function K(d,M,k){if(d<=0)return 1;const key=(10*d+k)*1024+M;if(cache.has(key))return cache.get(key);let best=1;for(let w=1;w<=9;w++){let b=1<<w,fee=M&b?2:1;if(fee<=d)best=Math.max(best,ar(w,k)*K(d-fee,M|b,k))}cache.set(key,best);return best}
+let output=[];
+for(let i=0;i<4;i++){let R=roots[i],Q=menus[i], F=[R,...Q].map(compile), H=new Map(),num=0;
+for(let k=0;k<10;k++){function gen(x,s){if(x.length===k){num++;let key=F[0](x,s),n=H.get(key);if(!n)H.set(key,n={N:Array(10).fill(0),T:Q.map(()=>new Map)});n.N[k]++;for(let j=0;j<Q.length;j++){let v=F[j+1](x,s),a=n.T[j].get(v);if(!a)n.T[j].set(v,a=Array(10).fill(0));a[k]++;}return}let rem=(1023^s)&~(1<<k);while(rem){let bit=rem&-rem;gen(x+(31-Math.clz32(bit)),s|bit);rem^=bit;}}gen('',0)}
+const M=1<<R[1].length;
+function combine(C,stop){let together=stop,apart=0;for(let row of C)together=Math.max(together,row.reduce((x,y)=>x+y));for(let k=0;k<10;k++)apart+=Math.max(...C.map(row=>row[k]));return [together,Math.max(apart,stop)];}
+let rows=[];
+for(let [z,{N,T}] of H){let stop=Math.max(0,10*fac[9-N.findIndex(n=>n>0)]-N.reduce((s,n,k)=>s+n*fac[9-k],0));
+let P=T.map((map,j)=>{let w=Q[j][1].length,b=1<<w,fee=M&b?2:1,B=9-fee;return N.map((_,k)=>fac[9-k]*[...map.values()].reduce((s,cnt)=>{let n=cnt[k];if(!n)return s;let dsum=0;for(let d=1;d<B;d++)dsum+=Math.min(n,K(d,M|b,9));return s+Math.max(B,dsum)},0))});
+let A=Array.from({length:9},(_,j)=>N.map((n,k)=>{let w=j+1, mask=1<<w, fee=M&mask?2:1,sum=0;for(let d=fee;d<=8;d++)sum+=Math.min(n,ar(w,k)*K(d-fee,M|mask,k));return fac[9-k]*sum;}));
+rows.push({z,N,stop,P,p:combine(P,stop),a:combine(A,stop)});}
+let best=rows.sort((x,y)=>(y.p[1]-y.p[0])-(x.p[1]-x.p[0]))[0];
+output.push({num,labels:rows.length,physicalStrict:rows.filter(x=>x.p[0]<x.p[1]).length,arityStrict:rows.filter(x=>x.a[0]<x.a[1]).length,best,control:i===1?rows.find(x=>x.z==='1:1'):undefined});}
+console.log(JSON.stringify(output));
+```
