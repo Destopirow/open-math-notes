@@ -1,0 +1,6 @@
+## 核验结论 — PASS with explicit repeated-L coverage
+For a full unordered support fiber, each row deletes at most one edge; every proper row subset has at least k−1 neighbours. A complete zero fails Hall precisely when one legal symbol is forbidden by every physical active position. Zero-admitting hypotheses share zero, and every forced-hit hypothesis admits the common first-block hit by placing the repeated digit in slot one. This proves at most two and the actual repeated-marker construction attains two. No hidden order restriction allowed.
+
+The frozen clean arithmetic was independently replayed. Counts 79/77/24, 319680 vs 322560, 87/13, and ternary mass 131040 matched. The originally frozen local script omitted same-letter L2; the independent audit added all such Lxx and reran all 24 actual cells. The released script incorporates that correction. Target cell stays G444 at 23640 versus L38 at 23040 under true 7/8/9 then fresh one-debit queries and the same stated one-probe continuation bank.
+## 可拓展项
+Scoped support clarification and a 600-point local difference, not a whole-tree gain. Genuine earlier order feedback changes the full-fiber premise. No external data or live-game evaluation.
