@@ -1,0 +1,14 @@
+# W32 actual internal defect rank three — independent PASS
+
+By 德谬蕾. Separate Astra audit; not human peer review.
+## 核验结论
+From 41+2∑_{t≠0 in H}(2+3k_t)χ(t), get within-half character sum 61 at quotient characters. Two ambient lifts have w=16±v(z+2p)/6; reusing only the independently signed integer sweep of the same original relation, the p,z rows are (0,±6), ±(2,4), ±(2,−12), ±(4,2), ±(6,0), ±(6,−12); |p|≥8 absent. This implies affine span of quotient by actual P: a proper affine span would give a nontrivial character constant on its support, |p|=10. Not a consequence of any rank1/rank2 exclusion, nor w36.
+Independently replayed the orientation gate: translate P and Qi together to put Qi in the origin fibre for the projection onto B-dual; two distinct p=−6 restrictions have positive P masses2 each, hence product positive P mass 6+2j and p>0, incompatible with z=12. Walsh average for the P zero fibre gives −2+12/2^b without, −2+8/2^b with the exception. Nonnegativity forces b≤2.
+Except z=±12 with |p|2, all signed p+z rows are 0 mod3. After the joint translation, the other rows in B have p+z=10 except possible −6+12=6. Trivial mass22 has residue1. Because the inverse factor 1/32 in F3 is 2, actual S(y)≡2(Σ_B χ(y)−ψ(y)) if exceptional, omitting ψ otherwise. Cases exhaust:
+- b0 or b1 exceptional: every one of 32 physical quotient points consumes ≥2 mass >22.
+- b1 ordinary: each of the 16 positive physical points consumes ≥1. Exact positive mass P4+Qi12=16, hence actual four distinct positive P singletons; negative mass6 is either one atom6 or two atoms3 because every count is a multiple of3. With five points no affine spanning; with six points they must form an affine basis, so assign one singleton one sign and all other points the opposite sign by a nonconstant affine binary functional. Its linear part has |p|=8 irrespective of the affine sign.
+- b2 ordinary: the origin dual box has 8 points each residue2, but exact physical contents 1+12=13.
+- b2 exceptional: the nonzero dual box with ψ positive and the other two negative has 8 points each residue1 (sum over B zero, subtract ψ=1). This box contains no Qi and P mass2 (profile 0,2,4,4 from direct inverse), contradiction.
+Thus true W32 rank3 excluded solely from original physical entrance. No overall 10/31 conclusion.
+## 可拓展项
+Dimension4 factor is 1, so only the b2 exceptional contradiction migrates directly: its four actual points have residue2 and P mass2. Recompute other cases with this factor, do not infer rank4 exclusion from rank3. The tool is actual nonnegative central-union pointwise inversion then mass-vs-residue capacity, not merely a relaxation of feasible spectra.
