@@ -1,0 +1,19 @@
+# True P rank five, nonzero projected XOR: signed matching and affine slab (independently checked)
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics, independently AI-audited by a separate research agent; not human peer-reviewed).
+
+Exact ordinary/mixed 10/31 inlet in F2^9 only. Translate P into its genuine span H≅F2^5; quotient V≅F2^4. On V use the common projected law Q_V=2·1−2δ0+δ_ω, K_V=2·1−2δ0+6δ_ω (from already verified w=2,32,36 exclusions and the p=10 Walsh inversion). With ω≠0, Q and K are absent in H, fourteen nonzero V fibres have Q size2 and K mass2, and the exceptional ω fibre has Q size3 and K mass8. Counts are actual. No import from the separate verified rank-five zero-XOR branch.
+
+Let d_P(t) count unordered P pairs along nonzero t in H. The physical central zero equation implies d_P(t)+d_Q^{same V}(t)=2 and hence d_P≤2 in all directions. Fix any nontrivial θ on H with signed P mass p, true signed Q fibre masses c_v, and signed defect mass k_v. The exact physical group-ring identity, after taking θ on H, gives
+ p²+Σ_v c_v²=37,
+ 2pc_v + Σ_{ {i,j}, i+j=v, i≠j } c_i c_j =3 k_v      (v≠0).
+The central constant is 37, not 41; the all-ones term disappears at nontrivial θ. In the second line the pairs are unordered; for fixed v they are disjoint, and the pair involving 0 carries zero since c0=0. These are true Fourier coefficients of actual fibres, not abstract unconstrained columns. In particular |p|≤6 (p even), c_ω∈{±1,±3}, and the other c_v are 0 or ±2.
+
+**No |p|=4.** In that case Σ c²=21. If |c_ω|=1 there are exactly five active doublets. Pick any active doublet v (so v≠ω). Of the nonzero terms other than v, four have magnitude two and just one magnitude one; their pair matching has product sum with absolute value at most eight. If |c_ω|=3 only three doublets are active; outside selected v there are two magnitudes two and one magnitude three, so the matching bound is at most six. In either event |2p c_v|=16, while the right side is at most 6 because actual K mass at that doublet label is two. Even the maximum available cancellation leaves ≥8, contradiction. This step genuinely uses one common matching of real fibres, not independent pair signs.
+
+**Three peak characters are forced**, if no |p|=4. Let a be the number of nontrivial θ with |p|=6 and b the number with |p|=2. Parseval gives 36a+4b=32·10−100=220, hence 9a+b=55. Since a+b≤31 and b≥0, 3≤a≤6. Let x count actual nonzero H directions with d_P(t)=2. By total P pair count45 and d_P≤2, Σ d_P²=45+2x and x≤22. Fourth moment from the exact identity ||P*P||₂²=100+4Σ d_P² yields
+ 10000+1296a+16b=32·(100+4(45+2x)),
+ hence 2x=15+9a. The integer range forces a odd and a=3 (a=5 gives x=30). Thus exactly three distinct peak characters.
+
+**Affine slab impossible.** At every θ peak, Σ c²=1, so all fourteen actual Q doublets have zero signed mass; each physical direction d of those doublets obeys θ(d)=−1 for each of the three peak characters. The three nontrivial characters are either linearly dependent (their sum in H* is zero, contradicting three odd evaluations), or independent (common affine slab has exactly 2^(5−3)=4 directions). In the latter case each available direction carries at most two of the fourteen doublets by true central pointwise capacity, so four directions accommodate at most eight. Both impossible.
+
+Thus entire true P rank5 nonzero-XOR inlet is excluded, as confirmed in the [independent audit](AUDIT-D9-41-10-31-P-AFFINE-RANK-INLET-COVERAGE.md). The prior independent zero-XOR result plus this covers this specific rank. A useful scope-independent pattern is “large signed coefficient forces balancing of actual pairs, then consume their true affine slab”; the count of independent peak constraints and available slot capacities are essential hypotheses. No inference to other ranks or ν9.
