@@ -15,6 +15,7 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 - [Signed spread construction of the 44-term witness, with an odd-dimensional family](signed-spread-construction.md)
 - [Excluding 38 terms](lower-bound.md)
 - [Davenport transfer and scope](davenport-corollaries.md)
+- [Reusable integer convolution tool: complete coefficient-3 monomial factor classification](FINITE-INTEGER-THREE-MONOMIAL-CONVOLUTION-FACTOR-CLASSIFICATION.md), independently AI-checked; does not itself close dimension nine or the remaining sign profiles.
 
 ## Reproduce
 
