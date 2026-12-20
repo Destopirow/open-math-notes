@@ -32,3 +32,11 @@ The non-recursive top-level trees at `5c85bb4300ea` (350 directories) and `ab7c4
 - [`connected-gate-observation-capacity`](https://github.com/Destopirow/open-math-notes/tree/ab7c43a5cf000edbb8695a11b30bd4caab854e28/connected-gate-observation-capacity)
 
 [Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/5c85bb4300ea1eeb7c41ae2724afa77209cbc712...ab7c43a5cf000edbb8695a11b30bd4caab854e28).
+
+## Further directory addition (December 20, later snapshot)
+
+The non-recursive top-level trees at `ab7c43a5cf00` (351 directories) and `b9892fa9a522` (352 directories) differ by one directory addition, with zero removals. Directory count is not a theorem count.
+
+- [`joint-distance-moment-tomography`](https://github.com/Destopirow/open-math-notes/tree/b9892fa9a522a79f206aaca1a97f44af8cf4c256/joint-distance-moment-tomography)
+
+[Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/ab7c43a5cf000edbb8695a11b30bd4caab854e28...b9892fa9a522a79f206aaca1a97f44af8cf4c256).
