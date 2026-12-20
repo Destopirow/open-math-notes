@@ -46,6 +46,8 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 
 ## Exact local history compression
 
+[Actual long-order common-label bridge graft](long-order-common-label-bridge/README.md): full literal, fee and active-zero replay establishes clean-tree 12,412,038 (+13,872), now with 10,331 positive nine-digit correct submissions and 15 genuine nine-digit penalties. Lengths seven/eight still zero; 3,030,008 below the public floor. This fixed graft is not a new whole-game bound.
+
 [Clean adaptive short-order whole-tree replay and common-anchor poset](causal-anchor-poset-replay/README.md): independently validated actual self-generated 12,398,166 versus matched 11,901,360 over all 986,410 targets. The bank and true padded tails yield +496,806; dynamic-chain ablation is equal. Long targets k≥7 remain zero, and this does not change the public lower bound.
 
 [Width-capability chains for mixed exact search](width-capability-chain-search/README.md) extend suffix-flexible fee profiles to actual mixed forced-width menus by an inclusion-chain decomposition; chain selection remains causal and explicit. Independent depth-three values on a true 395-word posterior coincide with literal search while state counts fall from 82,417 to 39,545 and 99,113 to 38,701 in two true fee histories. No speed or whole-game claim.

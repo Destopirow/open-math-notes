@@ -1,0 +1,20 @@
+# Long-order actual policy via an observable common-label bridge
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; checked by a separate AI agent, not human peer-reviewed). Static written rules and self-generated mathematics; only the real mixed-cell graft is independently replayed and released here. No public interval change.
+
+## A genuinely shared mixed-length continuation
+
+On the clean 12,398,166 baseline use only the genuinely reachable prefix Y0112222→7; Y35566664→8, each fresh, current purse 8 with widths 7 and 8 used. These true labels force all seven digits 0,…,6, not their order; possible supports are exactly core alone (length 7), core plus 7 or 9 (length 8), and core plus 7 and 8 (length 9). Verify all 986,410 targets in the standalone scripts. Raw prior masses 10,080, 80,640, 362,880, respectively; same true mixed cell. The old subtree here scores zero because all lengths≥7; use its same zero fallback on all nonqualifying new replies and keep all other clean baseline branches unchanged.
+
+1. Y78 asks only support and reply 2 certifies k9. Stronger price control Y8 itself certifies k9 when 1 (length8 forbids its own digit8); it occupies width1 not width2. Compare genuinely different remaining paid widths, not just subposterior informations.
+2. L78 physically width2 and costs the same initial one coin. Reply 2 certifies k9 **and** 7 precedes 8. Reply 1 mixes 40,320 raw length-eight worlds and 181,440 reverse-order length-nine worlds; on that true reply, fresh Y8 separates, then the latter retains the reverse-order evidence but pays one extra. Reply 0 contains the remaining 50,400 raw short mass and takes zero.
+3. For any width 2≤m≤9, G 8 repeated m with strict interior cut locates the digit 8 on one of two physical blocks or returns (0,0). A positive label certifies length-nine support and provides a genuine position band. m=9 covers every long world immediately, no extra query; m=6 has a contaminated zero returning both short and suffix-long worlds, which can use a fresh unary Y8 at fee 1 and then a suffix-conditional order continuation. This is a shared physical position/presence request, not treating a simulated support probe as free. Larger width consumes a correspondingly different coupon. Nonqualifying branches use the verified active zero recovery.
+
+
+## Actual released mixed-cell graft
+
+On the true shared prefix, G888888 cut 3 uses fresh width 6 and its positive replies each contain 120,960 actual nine-digit permutations; the zero reply mixes 120,960 remaining nine-digit permutations with the entire 90,720 weighted short mass. Only there use fresh unary Y8 at fee 1 before the actual long continuation. Independent replay validates 10,331 nine-digit positive correct, 15 wrong at −1, gross positive 13,887, net 13,872. The finite restricted tail is an executable policy, not an unrestricted optimum. Alternative roots/width controls are not claimed verified here.
+
+The narrow-marker graft composes with the clean 12,398,166 strategy at this fixed true zero-valued branch only; the deficit to the public lower remains over 3 million. Do not iterate nearby marker widths as if a local ranking closes it. The self-contained -FULL.js replayed each of the 986,410 targets through the integrated real strategy, checking same observable history selects the same physical action and actual costs. Raw total **12,412,038**, +13,872 versus the matched 12,398,166 clean tree. 58,839 correct positive, 42 wrong scored −1 with their true raw weights, 927,529 safe-zero fallbacks. By actual length 0 through 9: [2,540,160, 2,499,840, 2,157,120, 1,965,600, 1,722,000, 1,174,200, 339,246, 0, 0, 13,872]. The deficit remains 3,030,008. The long decoder checks the live receipt via the actual G/L/Y invocation and not a target-dependent selector. Run the included -FULL.js with no flags; the independent instrumented verifier is included. Other restricted policy comparisons and early-root variants are not part of this independently checked release.
+
+[Independent audit](AUDIT-CLEAN-LONG-ORDER-WITNESS-COMMON-LABEL-BRIDGE.md).
