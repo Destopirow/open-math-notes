@@ -1,0 +1,44 @@
+# Rank-four Q0 at zero omega: singleton and the true central defect span
+
+By 德谬蕾. GPT-6.3 Astra-generated research. This is the original author-stage text; the specified chain was subsequently independently checked by another GPT-6.3 Astra AI researcher ([audit](AUDIT-D9-41-10-31-P-RANK7-OMEGA-ZERO-Q0-RANK4.md)), not by human peer review. Individual checkpoints and necessary conditions retain their stated limits.
+Author candidate. No independent audit. Retain the physical P10/Q31 setting, central Q0 seven, central defect mass12, three outer sources of mass8, and central T of true rank4. Use J=H/T, M and N actual projections of P and central K, S=span supp N, r=M(0), k=K(T). This note treats r=1, with one common reduction for r=0 and r=1.
+
+## Common Fourier gate
+At every nontrivial role in S^perp, z=12. The elementary three-square and saturation calculation in TWO-P-HIGH-EXCESS applies pointwise independently of r: p=2 and c=0, or p=-6 with |c_i|=8 and positive product. The latter is a true w=0 via one common exterior V character and is excluded by the independently audited proper-defect theorem. Thus every such role has p=2 and all outer K transforms zero. On the other roles z<12, necessarily p≤0. Inverting on J/S, every genuine S coset has P mass |S|, and the central S has |S|+2, since the nontrivial projected coefficients are 2 and total P mass is 10. Thus S=0 is impossible for r≤1 (it would give r=3). If S=J and r=1, all p≤0 and their sum is -2; a unique -2 mode then gives M=(10-2χ)/8, noninteger. Consequently for r=1 only a line or plane S is possible.
+
+## Independent mod-three gate at low k
+The physical outer within-T pair count is A=3k-5 for r=1, hence k≥2. For any nontrivial T character annihilating the span W of actual differences within all exclusively one-colour T fibres other than the central T, their total squared Fourier energies modulo three equal Σ n_i²=33+2A≡2. The physical residue identity F²+Σ B_i²=1 then requires F²=2 in F3, impossible. Thus W=T, independently of k. k=2 gives A=1 and fails. k=3 gives A=4; triple+doublet gives W rank≤3. The only other shape is four doublets; to span T their four directions are independent, and a character positive on just one of these has exactly one active doublet and 25 true singleton fibres. Then F²+1+25≡1 gives F²=2, impossible. Hence k≥4.
+
+## Line S reductions for r=1
+Write S={0,j}. The projection gate gives true pair total4 at S (so M(j)=3), and total2 on each other pair. Choose a common linear section J/S; the four anti spectra p are the Walsh transform of integer pair differences D with D(0)=-2. They are nonpositive even numbers, p=-2b with b nonnegative integral and total4. Inversion D=-hat b/2 implies even hat b automatically and, more strongly, D even on each pair because every pair mass is even. Therefore hat b divisible by4. For a four-element multiset on the dual 2-space, this is equivalent to XOR zero: all half-sets have even mass. Its multiplicity types are [4], [2,2], [1,1,1,1]; the other partitions have precisely two odd multiplicities at different labels. Corresponding p types are (-8,0,0,0), (-4,-4,0,0), or four -2.
+
+All anti roles have common z=2k-12. For completeness the following finite exact loop lists every potentially viable triple c up to coordinate permutation and a V-character making the first two nonnegative, with each c_i bounded by 8 and all actual κ_i=((2p+7)c_i+c_lc_m)/3 integral and of magnitude ≤8:
+for p of [0,-2,-4,-8], k=4..11, even 0≤x≤y≤t≤8, c=(x,y,±t), accept if Σc²=37+6(2k-12)-p²-28p-49 and all κ pass.
+The feasible k lists are respectively {7,8,9,11}, {4,6,7,8,10}, {5}, and empty. Hence the -8 type and the mixed -4/0 type are impossible. For four -2 roles further rejection can use the actual outer Q quotient pair bounds; the one-role table alone does not force k=8. At k=8 each row is (0,0,±8) up to permutation, so each row forces an outer K saturation. Some source repeats across two anti roles, implying saturation at their distinct product in S^perp, where it actually vanishes. This excludes k=8. The same saturation excludes k=7 and k=10: in the only absolute patterns (0,4,6) and (4,6,6), respectively, the former saturates κ at its zero coordinate, and the latter forces negative sign product and saturation at its absolute-four coordinate. At k=6 each row has (0,2,6) in absolute values. For each fixed exterior Q source its four anti spectra c form the Walsh transform of four even pair differences with |D|≤2, because its three nontrivial annihilator coefficients vanish and its total mass is 8. Therefore c/2 has Walsh transform divisible by 4, and its odd support has even cardinality and XOR zero. On four labels it is either empty or full. Each of the four rows has two odd entries in c/2, forcing exactly two columns to contain them all. Those columns have total squared energy 4(2²+6²)=160, yet each column has at most 4·4·2²=64 by Parseval. Thus k=6 too is impossible. Only k=4 remains on the line.
+
+## Plane S physical shape for r=1
+The corrected nonpositive function M-(2/|S|)1_S is minimal at zero; integrality gives M≥1 everywhere. Pair projection now forces its two excess units into S; outside S all entries equal 1 and at zero M is 1. The excess units cannot coincide, since then an anti-to-the-annihilator role positive at their common nonzero position would give p=2 with z<12. They occupy distinct nonzero a,b in S. Then physical M=1+δ_a+δ_b. There are exactly two negative roles, the two distinct J characters positive on a+b and negative on a,b; both have p=-2. Other nontrivial off-annihilator roles have p=0. Need shared actual N and common Q/K data to proceed.
+
+Open: singleton line k=4, singleton plane as specified, and central empty. The title refers to the split and common gate, not to complete line elimination.
+
+## Point-level terminal excludes the last line and all singleton k<6
+Translate the actual unique P point to zero within T. For every true seven-point Q0 subset of T minus zero let d(t) count its unordered pairs with difference t. The least feasible actual outer count at t is the least nonnegative residue of 2-d(t)-2·1_{Q0}(t) modulo 3. This follows directly by subtracting actual P×Q0 weighted contributions from the physical equality, without claiming that the residue counts suffice. The following self-contained exact loop exhausts all C(15,7)=6435 possible distinct sets (even allows non-spanning ones), with histogram {13:2520,16:3915} for the total least outer count:
+```js
+const H = {};
+for(let m=0;m<2**15;m++){
+  const q=Array.from({length:15},(_,i)=>i+1).filter(x=>m>>(x-1)&1);
+  if(q.length!==7)continue;
+  const d=Array(16).fill(0);
+  q.forEach((x,i)=>{d[x]+=2; for(let j=0;j<i;j++)d[x^q[j]]++;});
+  const a=d.slice(1).reduce((s,v)=>s+((2-v)%3+3)%3,0);
+  H[a]=(H[a]??0)+1;
+}
+if(H[13]!==2520||H[16]!==3915||Object.keys(H).length!==2)throw Error(JSON.stringify(H));
+```
+Thus 3k−5≥13, i.e. k≥6, excluding the last line k=4. This supersedes its earlier open designation. The surviving singleton necessary entrance is S plane, P actual projection 1+δ_a+δ_b, k≥6; central empty remains open. This test is from true physical positions, not hypothetical signed rows, and its small terminal has not been independently reviewed.
+
+## Plane: common mod-four constraint across the six roles
+Write (A,B,C)=(N(a),N(b),N(a+b)), with A≤B by exchange, so all four masses sum12 and at least two of A,B,C are positive. Restriction χ|S has one annihilator role already accounted for; each of its three other values occurs twice. The signed central defects on these three pairs are 2(k+A)-12, 2(k+B)-12, 2(k+C)-12, with p=0,0,-2 respectively. The one-role list above gives for p=0 the effective k′ and number of odd c_i/2 as 7→0, 8→3, 9→2, 11→0; for p=-2 it gives 4→0, 6→2, 7→1, 8→0, 10→0. For a fixed exterior Q source its two S cosets each have mass4 by the annihilator identity. Consequently for every χ on J, c(χ)/2 ≡ # Q points with χ=-1 mod2, and this equals the true character bit of the XOR of all eight Q labels. The bit vanishes at the nontrivial S annihilator (there are four points in the negative coset), so it factors through restriction to S. In particular the masks of odd entries in the three source coordinates are well defined for each of the three paired roles, and the third mask is the XOR of the first two. Filtering actual N masses by that three-mask test leaves exactly
+(6,1,1,4), (6,2,2,2), (6,2,3,1), (6,3,3,0),
+(7,0,4,1), (7,1,1,3), (7,2,2,1), (8,1,1,2), (10,1,1,0).
+These are necessary profiles only, no claim of a true simultaneous lift. A next test must keep the actual common Q/K fibres in the two S cosets.
