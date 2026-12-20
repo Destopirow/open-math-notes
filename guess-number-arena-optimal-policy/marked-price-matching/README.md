@@ -72,3 +72,6 @@ The next [causal short-rebate branch meet](CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET
 
 
 The next [signed L6 meet and ordered-deadline transfer](CLEAN-L6-TILTED-MEET-AND-ORDERED-DEADLINE-TRANSFER.md) has separate [L6](AUDIT-CLEAN-L6-TILTED-MEET-AND-ORDERED-DEADLINE-TRANSFER-L-ONLY.md) and [Y9 / ordered transfer](AUDIT-L6-TRANSFER-Y9-AND-ORDERED-DEADLINES.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,533,603]/10!**, upper 5.93408372, lowering the prior cap 21,544,514 by 10,911. Earlier bounds above are historical; the separate ordered-comparison theorem is not a game score.
+
+
+The next [observable tilt meet and matched width transfer](CLEAN-OBSERVABLE-TILT-MEET-AND-WIDTH-TRANSFER.md) has separate [G/L](AUDIT-CLEAN-OBSERVABLE-TILT-MEET-AND-WIDTH-TRANSFER-G-L-ONLY.md) and [Y/ablation](AUDIT-OBSERVABLE-TILT-Y9-AND-Y8-ABLATION.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,525,761]/10!**, upper 5.93192267, lowering preceding 21,533,603 by 7,842. The tested Y8 ablation is a valid zero-gain outcome, not the numerical source of this improvement.
