@@ -46,6 +46,8 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 
 ## Exact local history compression
 
+[Width-capability chains for mixed exact search](width-capability-chain-search/README.md) extend suffix-flexible fee profiles to actual mixed forced-width menus by an inclusion-chain decomposition; chain selection remains causal and explicit. Independent depth-three values on a true 395-word posterior coincide with literal search while state counts fall from 82,417 to 39,545 and 99,113 to 38,701 in two true fee histories. No speed or whole-game claim.
+
 [Causal fresh-tail profile exact search](causal-fresh-tail-profile/README.md) proves prefix-optimal least-fresh allocation for complete upward-flexible semantic menus and exact clipped tail-profile updates, with independent verification. True 54-world, 16-base, depth-three local score 3,072,936; cache states 40,736→1,760, not measured speed. No conclusion for forced fixed widths or new whole-game bound.
 
 [Matching-feasible columns and cross-history semantic state compression](matching-semantic-state/README.md) gives exact action/continuation symmetry only on true matching-type posteriors with a common concrete fee mask and purse, plus a safe signed score correction for outer hulls. Separate 575,423-world and 54-world histograms are verified over the real four modes. The 459,504 conditional single-query gain is not a full-route gain; no whole-game bound change.
