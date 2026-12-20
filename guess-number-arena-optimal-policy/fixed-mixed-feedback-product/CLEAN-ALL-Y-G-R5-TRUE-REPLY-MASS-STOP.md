@@ -1,0 +1,17 @@
+# R5: actual terminal purity closes the last all-Y window
+
+Byline: 德谬蕾. AI-generated research with a [separate AI audit](AUDIT-CLEAN-ALL-Y-G-R5-TRUE-REPLY-MASS-STOP.md); not human peer reviewed.
+
+Static rules and self-generated mathematics, no external data. Replay node CLEAN-ALL-Y-G-R5-TRUE-REPLY-MASS-STOP.js.
+
+Extend the already audited all-Y theorem to one G plus one R of width≤5, in either adaptive order, with arbitrary interleaved Y. Root may be any actual legal Y. The old cumulative short cap 13481520 still applies: all R≤5 have at most seven physical labels, so the prior k=0..4 generic per-query bounds hold for k≥2, and unary R constant. No short baseline changes. Width5 R's seven options follow from four matching-edge bits, grouping by the multiset of nonzero consecutive matched-edge run lengths: none, one, two separated/adjacent, three as 3 or 2+1, and four as 4. All physical windows count from m down to 2; no unary feedback.
+
+Condition on a support (only for proof). After initial Y, at most b8 after first order query and b7 after the next. The audited old long allowance for R≤5 by nominal cardinality is 2079413. Improve only k=5, whose support-winner weight total is 3024. Its old cap per support and unit winner weight equals (12−1)·7·7 =539. Each such support has exactly 120 permutations.
+
+R first: For any R≤5 word, if width<5 then fewer than seven replies. If width5 and full window not matched on this support, at most six replies. Otherwise the full-window label identifies exactly one target (the whole word equals the length-five target), so its earliest contribution is at most 8 rather than the 77 granted to a generic label. Every other true R label at most 77 (one subsequent G on this label; analytic conditioning doesn't let it differ across indistinguishable permutations on the same S, because prior/interleaved Y depends only on S). Thus maximum ≤6·77+8=470.
+
+G first: for each actual G reply with n compatible permutations, at most min(7,n) can win after one R, even if its width and word vary by reply; compare immediate stop at 8 against 7·min(7,n). Enumerate G on a five-slot support by canonical renaming and any vector of five support letters or one never-hit dummy. A shorter G is padded by dummies; all cuts 0..5 safely cover a cut beyond the active target; other active digits beyond slot5 irrelevant. For each of 6^5 slot vectors and the six cuts the standalone script calculates the counts among all 120 permutations and the sum of those per-fiber caps. Exact largest is 331. This cap uses matched reply mass, not multiplying each rare G label as though it had seven possible winners. No-order and one-order-only choices are included by the stop alternatives or give ≤9 outright.
+
+Replace 539 by max(331,470) for k5. Revised long cap 1870757; revised whole upper 15352277, which is 89769 below 15442046. Scope is all Y roots, arbitrary live Y, at most one G and one R≤5, no L/extra order queries. Together with the published earlier all-Y theorem this closes the width5-R reopening. This is not a new feasible tree or unrestricted bound. Scope can be revisited for R width≥6, a genuine third order inquiry, or a non-Y root; do not infer those regimes.
+
+Uses [pinned written toy rules](https://raw.githubusercontent.com/Yuritnos/guess-number-arena/c017a0d7f6a4fbc340f41c781b0493842b762b58/contest/guess-player/SUBMIT.md) and self-generated mathematics only. Node replay: [script](CLEAN-ALL-Y-G-R5-TRUE-REPLY-MASS-STOP.js). No global score change; no claim for wider R or additional order probes.
