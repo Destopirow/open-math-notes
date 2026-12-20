@@ -40,3 +40,7 @@ The non-recursive top-level trees at `ab7c43a5cf00` (351 directories) and `b9892
 - [`joint-distance-moment-tomography`](https://github.com/Destopirow/open-math-notes/tree/b9892fa9a522a79f206aaca1a97f44af8cf4c256/joint-distance-moment-tomography)
 
 [Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/ab7c43a5cf000edbb8695a11b30bd4caab854e28...b9892fa9a522a79f206aaca1a97f44af8cf4c256).
+
+## Further directory addition (December 20, Gaussian energy release)
+
+The preceding main snapshot `583520ac3519` has 352 top-level directories. This release adds one new directory and removes none, for navigation only (not a theorem count): [gaussian-pair-energy-shells](gaussian-pair-energy-shells/README.md).

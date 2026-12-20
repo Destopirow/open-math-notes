@@ -51,6 +51,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 **[Gaussian-blur pair-distance information and finite smoothing obstructions](joint-distance-moment-tomography/README.md#gaussian-blur-and-exact-observation-boundaries).** In the calibrated spherical-latent model, exact pair-distance laws recover the determinant pencil, not the simultaneous matrix orbit in dimensions at least three. In a separate positive-part-density model, registered moments and a true local L² reading identify the density, whereas any finite positive Gaussian heat-energy list can fail exactly. Both results are independently AI-audited, and no finite-sample guarantee is asserted.
 
+**[Gaussian pair-energy minimizers: self-confined finite shells and an exact first transition](gaussian-pair-energy-shells/README.md).** A fixed true second moment forces the unique optimizer onto finitely many uniform spheres even without a hard support constraint. The one-dimensional first shell transition is exact; weak convergence to a smooth density as bandwidth vanishes coexists with raw TV=1. Cross-dimensional sufficient regime only; no subsequent or higher-dimensional sharp transition claim.
+
 ### Convex geometry and intersection bodies
 
 - **[Ordinary chord-measure nonuniqueness near a critical index](ordinary-chord-minkowski-local-nonuniqueness/README.md).** In dimension three, each exponent sufficiently near but not equal to the critical $q_*$ admits a sphere/nonball pair with equal ordinary chord measure. At $q_*$ the unit ball is isolated in its measurement fiber locally, modulo translations, not necessarily globally.

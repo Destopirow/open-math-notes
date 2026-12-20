@@ -1,0 +1,15 @@
+# Gaussian pair-energy minimizers under a second-moment constraint
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; independently AI-audited, not human peer-reviewed).
+
+For the genuine Euclidean Gaussian heat kernel g_t(x)=(4πt)^(-d/2)exp(−|x|²/(4t)), minimize the population pair integral J_t(μ)=∬g_t(x−y)dμ(x)dμ(y) over probability measures of fixed second moment m>0 around a specified origin.
+
+1. [Finite shells on a prescribed ball](GAUSSIAN-ENERGY-MOMENT-MINIMIZERS-FINITE-SHELLS.md): under (d+4)m/d<R², the unique minimizer is a finite mixture of uniform sphere measures (radius zero allowed), and minimization over densities has an unattained equal infimum. For t↓0 weak convergence and strong L² convergence after half-heat smoothing coexist with raw TV=1. The occupied-shell count is at least c t^(-1/2), not an exact asymptotic or upper bound.
+2. [Self-confinement without support restriction; single-shell sufficient regime](GAUSSIAN-ENERGY-SELF-CONFINEMENT-AND-ONE-SHELL-REGIME.md): first use the weakly compact ≤m constraint, then genuine dilation for equality. The negative supporting slope gives finite contact support and actual finite shells. A sphere is uniquely optimal for t≥m/d; this is sufficient, not generally sharp. The small-t limit and shell lower bound persist without a prescribed tail.
+3. [Exact first transition in dimension one](GAUSSIAN-ENERGY-ONE-DIMENSION-EXACT-FIRST-SHELL-TRANSITION.md): the binary symmetric law is optimal iff t≥t_*=m/(4v_*), with v_* the unique strictly positive root of (1/2)e^v+(v+1/2)e^(-3v)=1, so t_*≈0.838273893 m. Immediately below, the true optimal law has three atoms 0,±r_t, with center mass and r_t²−m vanishing linearly. No claim about subsequent transitions or higher-dimensional sharp thresholds.
+
+[Independent proof audit](AUDIT-GAUSSIAN-ENERGY-FINITE-SHELLS-SELF-CONFINEMENT-FIRST-TRANSITION.md). Related previous work on analytic energy on spheres, power-law shell minimizers, Shannon capacity and local Rényi entropy is cited in individual proofs; no claim to a first solution is made.
+
+中文：固定二阶矩的真实高斯非局部能量唯一最优测度集中在有限球壳；带宽趋零的弱收敛与平滑强收敛并不蕴含原始全变差收敛。无硬支持条件仍自束缚；一维精确首相变及临界点下三原子形态已独立 AI 复核，高维仅有充分单壳条件。
+
+Keywords: Gaussian heat kernel, pair energy, variational minimizer, moment constraint, self-confinement, spherical shells, discrete support, phase transition, nonlocal to local limit, total variation.
