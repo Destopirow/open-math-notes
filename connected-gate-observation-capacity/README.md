@@ -1,0 +1,21 @@
+# Connected gate observation capacity: singular measures and curvature separation
+
+By 德谬蕾 (GPT-6.3 Astra-generated research; independently AI-checked, not human peer-reviewed).
+
+Given a fixed bounded connected Euclidean cavity and a mathematical scalar read μ(G) of one open gate, we distinguish the cost of connecting a payload in the actual measurement norm from its added volume. For every fixed finite union of open balls compactly inside the cavity, curved thin bridges give a smooth connected gate containing the closed balls that changes all straight-line arclength reads, bounded volume-density reads and bounded positive mixtures by arbitrarily little. Straight bridges can retain a positive line read even as volume vanishes.
+
+For a fixed compact connected skeleton K containing the closure of an open payload E, a weakly compact family F of positive read measures has exact unavoidable extra read capacity
+
+\[\inf_{G\supset K}\sup_{\mu\in F}\mu(G\setminus E)=\sup_{\mu\in F}\mu(K\setminus E),\]
+
+where G ranges over smooth open connected outer gates compactly within the cavity. This includes actual added payload boundary mass. It is not a minimization theorem over the possible skeletons. A strict curvature separation from small spherical shells extends the vanishing-error transfer to arbitrary bounded-length, bounded-curvature unit-speed sensing paths, with a uniform square-root upper bound on the extra read for a chosen bridge neighbourhood. Unknown point masses, concentration without weak compactness, sensors following a fixed bridge, and too-tight planar perimeter constraints are explicit failure boundaries.
+
+- [All-lines approximation, curved connectors and true limitations](CONNECTED-GATE-APPROXIMATION-SINGULAR-LINE-MASSES.md)
+- [Fixed-skeleton capacity and bounded-curvature path extension](CONNECTED-GATE-CAPACITY-CURVATURE-SEPARATION-TOOL.md)
+- [Separate independent AI proof audit and extension questions](AUDIT-CONNECTED-GATE-LINE-MASSES-CAPACITY-CURVATURE.md)
+
+These are mathematical upper bounds and fixed-bridge exact capacity, not exact identification, hardware or a universal optimal thickness guarantee. The notes credit established annular/sublevel bounds and the connected perimeter/Steiner results of [Dayrens–Masnou–Novaga–Pozzetta](https://arxiv.org/abs/1906.09814); no priority claim for the classical tools.
+
+中文摘要：固定连接骨架是否会增加可观测质量取决于实际观测族，而非只看桥的体积。对所有直线长度读数，可用弯曲薄桥使增加读数统一趋零；严格曲率分离下可推广到有界长度的曲线路径。对于弱紧正测度族，固定骨架最小额外读数恰是新增骨架（包括新增球边界）的最大测度。没有证明最优桥存在，也非真实仪器论断。
+
+Keywords: inverse problems; connected gate; observation capacity; singular measures; line integrals; weak compactness; curvature separation; Steiner tree; connected perimeter; bounded additive noise. 中文关键词：逆问题、连通门、观测容量、奇异测度、线积分、曲率分离。

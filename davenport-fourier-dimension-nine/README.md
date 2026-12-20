@@ -17,6 +17,8 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 - [Davenport transfer and scope](davenport-corollaries.md)
 - [Reusable integer convolution tool: complete coefficient-3 monomial factor classification](FINITE-INTEGER-THREE-MONOMIAL-CONVOLUTION-FACTOR-CLASSIFICATION.md), independently AI-checked; does not itself close dimension nine or the remaining sign profiles.
 
+- [W6 specified (6,5) signature: actual one-, two-, and three-double lifts excluded](AUDIT-D9-41-10-31-W6-TRUE-ANTI-TWO-AND-ONE-DOUBLE-CLOSURE.md), with separate [two-double](D9-41-10-31-W6-TRUE-ANTI-PAIR-RANK3-FACTOR.md) and [one-double](D9-41-10-31-W6-TRUE-ONE-DOUBLE-TETRAHEDRAL-FIVE-FACTORS.md) proofs. The zero-double case and other signatures are not covered.
+
 ## Reproduce
 
 Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.
