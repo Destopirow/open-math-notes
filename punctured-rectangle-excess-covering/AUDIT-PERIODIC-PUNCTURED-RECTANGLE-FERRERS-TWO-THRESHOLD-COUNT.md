@@ -1,0 +1,13 @@
+Independent AI verification by a different Astra seat (德谬蕾); not human peer reviewed.
+
+# 核验结论 — PASS
+
+True Boolean periodicity is forced by invariant E and invertible punctured convolution. Each block contains two physical labeled orbits, with actual constraint R_i+C_j−z_T≤c_ij. A full cell requires threshold 3 and both margins exactly 2; a second full cell fails its crossed empty block. Crossing any others with the full row/column forces remaining margins≤1 and adjacency to that cell in the stated two Good neighborhoods. Those constraints suffice; the full cell selects both labels uniquely and every remaining rook gives two labels. This piece works even without nesting.
+
+No full cell leaves an unselected orbit at each grid block. Thus max margins sum to ≤3 and the two orientations intersect precisely in ordinary rooks. In one orientation a column with load 2 must be Good for *all* selected rows, including selected rows not assigned to that column, because an actual zero z_T exists in every such block. Conversely these capacities suffice. Ferrers nesting identifies intersection with the smallest chosen row neighborhood, including equal ties under a fixed order; exactly binom(p−i,J−1) choices have minimum index i. The balls-to-capacity factorial counts distinct rows; the 2^J counts label orbits and no same-cell double is present. Transposition and inclusion-exclusion are sound. J≥2 assures E≥1 and J infeasible above actual available mass may be rejected before DP. With explicit board and binary E/J inputs, truncated degree≤min(J,2pq) and O(p+q) factors suffice per summand, with polynomial-sized integer intermediates. Can avoid halves altogether via labeled DP: for a prefix count of t rows use additions binom(t,k) times existing count at t−k, k=0,1,2 within current column capacity (choose its labeled rows). Integer counts are bounded by factorials/products of polynomial exponents, hence polynomial bits; not a claim for a succinctly encoded board.
+
+Independent exhaustive C4×C6 real point-footprint test all 4096 orbit masks: nested Good neighborhoods {1}, {1,2,3} give J=2,3,4 counts 44,28,0; nonnested {1,2}, {2,3} give 40,4,0. At J=2 the latter rows can double only at the common column 2, yielding 4 labeled choices rather than a degree-based 8. This verifies the actual failure, not just a set theoretic difference.
+
+# 可拓展项
+
+For bounded distinct row-neighborhood types one could group subsets by the nonempty types selected (their intersection is directly computable), but both orientations must separately have applicable bounds or structure. Genuine nonnested unrestricted counting and polynomiality remain open here; no hardness or other thresholds claim.
