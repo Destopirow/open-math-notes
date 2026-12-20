@@ -1,0 +1,10 @@
+# Actual 13/28: P true rank6 zero XOR, two central Q points (independently audited)
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction and GPT-6.3 Astra theoretical review, not human peer-reviewed).
+
+Exact quotient mass inlet as in D9-41-13-28-19-22-TRUE-QUOTIENT-INLET-AND-JOINT-RANK-GATE. Here |Q0|=2; the three q=-4 characters are independent (complete nonnegative mass inversion), so normalize to Q=(2,3,3,4,3,4,4,5), K=(14,0,0,8,0,8,8,16) by a true V coordinate change. Translate one true Q0 point to 0; let d be the nonzero difference to the other. On any nontrivial H character killing d, actual Q0 signed a=2.
+
+The original equations on θ give p²+4pa+a²+Σ c_i²=37+6k0, and (2p+a)c_v+Σ_{i<j, i+j=v, i,j≠0} c_i c_j=3k_v. The attached exact bounded signed row test allows on a=2 only p∈{−3,−1,1}, assuming no additional physical condition. Thus on the real quotient H/⟨d⟩ (32 points), all nontriv P signed magnitudes ≤3. Its mass13 and Parseval give 31-value square sum 247+64·d_P(d)≤279, so no P pair in that direction and actual projected P is a set. That square sum247 forces exactly four nontriv values of magnitude1. Inverse Walsh of squared coefficients at nonzero t is 5−Σ_four χ(t)/4. This must be an even integer for an actual binary set (each nonzero difference is counted unordered twice), forcing all four chars to have the same value at every t≠0. They are distinct, contradiction. No dependence on the separate one-central-point common-carrier proof: the actual Q0 doublet supplies d directly.
+This excludes this genuine zero-XOR rank6/two-central-Q inlet only. Combined independent audit cases include nonzero omega and zero omega central1/2; zero omega central3 remains. Tool transfers whenever a folded actual size13 support on 32 points has integer signed amplitudes ≤3; it is a parity obstruction, not just spectral moment bounds.
+
+[Independent finite audit](AUDIT-D9-41-13-28-19-22-TRUE-QUOTIENT-AND-RANK6-SCOPED.md) and [separate theoretical audit](AUDIT-SECOND-SEAT-D9-13-28-19-22-CORRECTION-AND-TWO-AXIS.md).
