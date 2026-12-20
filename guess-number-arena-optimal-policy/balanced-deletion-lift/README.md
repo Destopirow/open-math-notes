@@ -1,0 +1,7 @@
+# Balanced deletion lift and guarded support information
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction, not human peer-reviewed).
+
+[Independent audit and scoped proof](AUDIT-CLEAN-BALANCED-DELETION-LIFT-AND-GUARDED-SUPPORT.md). A classical permutation major-index insertion residue bijection yields exact one-hole deletion coordinates. In the actual 80,640-target prior (root Y023456789/r7, L1701=3), actual legal targets factor into 13,440 checksum decks and six equally likely possible missing digits; this is a mathematical representation, not a free strategy observation. All literal Y/L/G/R shared feedback transfers and fees agree with direct literal replay on a prescribed adaptive sequence, 71 exact signatures. One real inquiry's best missing-support nomination probability at this unconditioned prior: Y=2/3, L=G=1/3, R strictly below 2/3 (not claimed sharp). A genuinely reachable different G-conditioned cell shows 7/9 even with uniform holes: later independence cannot be reset. No signed strategy improvement, timing benchmark, or change in canonical interval. Guarded exact-width and weak continuation claims are not part of this audited packet.
+
+Reproduce: `node AUDIT-CLEAN-BALANCED-DELETION-LIFT-AND-GUARDED-SUPPORT-INDEPENDENT.js`. [Full independently computed output](AUDIT-CLEAN-BALANCED-DELETION-LIFT-AND-GUARDED-SUPPORT-RESULTS.json). Classical major index is an input, not a priority claim; contribution is a specific common-query compiler with conditional failure boundary.
