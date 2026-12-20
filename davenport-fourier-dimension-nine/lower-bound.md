@@ -80,3 +80,7 @@ Apply this separately to the two vectors for $P$ and $Q$; their $h_B$ need not a
 ### Optional replay
 
 The small weight and signed-value lists come from (1) by testing the stated parity and size ranges, or by checking $p=-2q\pm\sqrt{3q^2+34+6L-12w}$. Run `node check.js` to verify the lists and separately replay the original exhaustive balanced-profile check: there are $8^7=2{,}097{,}152$ candidate pairs of fiber vectors, none with both inverse transforms nonnegative and integral. The replay is not needed for the modulo-four argument.
+
+## Follow-up: partial exclusion at 41 terms
+
+The independently AI-audited [41-term 7/34 profile exclusion](D9-41-7-34-CLOSURE.md) closes that one sign profile (and its swapped-sign counterpart), by separate ordinary/exceptional and defect-rank cases with actual difference constraints. Other 41-term profiles are not excluded by that result; the stated interval $\nu(9)\in\{41,44\}$ is unchanged. The accompanying audits are independent AI checks, not human peer review.
