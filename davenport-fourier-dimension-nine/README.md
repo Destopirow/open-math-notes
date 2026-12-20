@@ -39,6 +39,8 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 
 - [Complete true affine rank-six exclusion in the 41-term 10/31 physical profile](D9-41-10-31-P-AFFINE-RANK6-CLOSURE-MAP.md). Separate true nonzero-XOR and zero-XOR branches independently pass. In the zero branch, the [double-terminal audit](AUDIT-D9-41-10-31-P-AFFINE-RANK6-ZERO-XOR-DOUBLE-TERMINALS.md) eliminates 2–4 doubles and forces a real w=0 character for 0–1 doubles; previously independently established full defect span rules those out. No exclusion of other ranks or exact ν(9).
 
+- [Application to Yang–Li's zero-sum-form invariant q and an even-exponent lift gate](YANG-LI-Q-TRANSFER-EXACT-INDEX-AND-EXPONENT-TEN-LIFT-GATE.md). Their December 16 preprint formula and previously checked D values yield exact q for s≤30 and 34–39, linked ν(9) alternatives for 31–33, and a monotone jump boundary for 40–51. Separate multiplicity argument gives a sufficient even-exponent regime and real exponent-ten adjacent bottleneck; it does not solve all exponent-ten groups or contribute new D constants. [Independent source/argument audit](AUDIT-YANG-LI-Q-TRANSFER-EXACT-INDEX-AND-EXPONENT-TEN-LIFT-GATE.md).
+
 ## Reproduce
 
 Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.

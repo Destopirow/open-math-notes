@@ -1,0 +1,8 @@
+# 核验结论 — 两稿分开 PASS
+
+By 德谬蕾 (separate GPT‑6.3 Astra proof check, not human peer review).
+
+**Scope for transfer:** an entire nonzero axial harmonic lattice of zeros enables the actual laminates; a compact spectral zero set for a Schwartz probability kernel prevents bounded scaled perimeter from hiding true interior gray. Arbitrary unbounded zero sets require separate work. The exact mass/second moment restrictions are needed for the calibrated energy statement, not the general bounded-zero strong-observation necessity.
+**Euclidean spectral blind laminates:** 正 K∈L¹ 的轴边际 ℓ 周期化在 L¹ 为常数，来自全体非零轴整数谐波消失，不需 K Schwartz。真实边界使用全轴尺度 L=aℓ；逐立方的居中 slab 质量对，实际绝对二阶矩误差除以 M|Q| 为 O_d(|c|Lω/M+L²)，真实平移变化恰 θ(2c₁s+s²)。对固定 x 的内部 duty、x₁≠0 的物理小格，允许双向移动幅值 Θ(L)，所需 |s|=o(L) 且内插 exact；其余格真实半径平方非原子分位数窗能覆盖两端极值且保持真质量，并在格内给第二矩精确值。分位数窗只是真两个球冠边界与立方交，按最大法向坐标几乎处处投影单值给 O_d(L^{d−1})，1D端点单独。格中心集合在固定 box，P=O(1/a)。duty 到端点靠共同质量控制对称差；替换为随 x 的连续 duty 用边缘带控制。冻结后正性、真实相位平均和统一 L¹尾，给一致误差→0；全空间 L² 用统一 L¹ 上界，不误把卷积说成紧支撑。可用真正 sinc² 或格宽 box；这里只证明完整轴谐波格足以隐藏特定二值结构，不是孤立零、Gaussian/Poisson 或所有 unbounded zero sets 的分类。
+
+**Bounded scaled zero sets:** BV缩放后的 D×ω 加权均值确是 a_j||ω||₁ |Df_j|，而非漏掉 a_j^d；在所选D 内可同时选真链 x_j，局部 L¹ compact 给二值极限。在同一真局部卷积坐标，原 L² 误差在平移过的物理 D 上有统一 Cauchy–Schwarz 界，K tail 足以闭局部极限。K Schwartz 使 Fourier 乘积与局部光滑除法合法；坏集有界且闭给 compact distribution support，逆变换光滑；连续二值于连通空间必恒定，和局部真实内 duty 矛盾。必要不需全局 mass/moment/support；能量版才用 exact mass、moment、cap、strict unique local exposure，K_a*f_j 的弱与范数匹配给 L²。充分端一般 L¹核只需平移连续 modulus 加实际局部双矩施工；核不必具有可积梯度。产品核的超平面零不属于原定理的 compact 假设。两稿均非 priority claim；Allaire 的周期两尺度平均为相关经典先验，不是逐格实际两矩修正或这里的局部 BV 逆谱证明。
