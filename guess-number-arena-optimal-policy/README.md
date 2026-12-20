@@ -83,3 +83,5 @@ The [joint subword-count certificate](joint-subword-certificate/) excludes a ful
 At archived node 417735, the [all-first-action upper certificate](all-first-417735/) and [new legal policy](all-first-417735/FRESH-ONLY-106.md) establish the exact conditional optimum 106.
 
 [Exact short G-query compiler](short-g-run-compiler/): synthesizes or rules out every one-query short split-position decoder for additive observations on a complete known-support permutation fibre. No change to the score interval.
+
+[Omitted-name transport and physical Hall support gates](omit-nine-hall-support-gates/): a checked modular clean policy reaches **12,804,550** (+347,044 over the previous clean policy), with separate literal module replays covering all 986,410 targets. Exact support separation and matching-domain Hall tools plus the live R-star width formula are independently AI-audited; unreviewed diagnostics are explicitly marked. The canonical interval remains unchanged; no timed or single-process whole replay claim.
