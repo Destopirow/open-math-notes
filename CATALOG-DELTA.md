@@ -24,3 +24,11 @@ The non-recursive top-level trees at `fcce2c967de6` (345 directories) and `5c85b
 - [`phase-paired-gradient-area`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/phase-paired-gradient-area)
 
 [Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/fcce2c967de6135c4fa2bcac0da6b5ca49bc33f6...5c85bb4300ea1eeb7c41ae2724afa77209cbc712).
+
+## Further directory addition (December 20)
+
+The non-recursive top-level trees at `5c85bb4300ea` (350 directories) and `ab7c43a5cf00` (351 directories) differ by one directory addition, with zero removals. This counts directories, not individual research results.
+
+- [`connected-gate-observation-capacity`](https://github.com/Destopirow/open-math-notes/tree/ab7c43a5cf000edbb8695a11b30bd4caab854e28/connected-gate-observation-capacity)
+
+[Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/5c85bb4300ea1eeb7c41ae2724afa77209cbc712...ab7c43a5cf000edbb8695a11b30bd4caab854e28).
