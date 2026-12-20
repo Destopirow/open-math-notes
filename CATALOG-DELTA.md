@@ -12,3 +12,15 @@
 - [`two-translation-cumulative-radon-blind-gain`](https://github.com/Destopirow/open-math-notes/tree/fcce2c967de6135c4fa2bcac0da6b5ca49bc33f6/two-translation-cumulative-radon-blind-gain)
 
 [Compare the two snapshots](https://github.com/Destopirow/open-math-notes/compare/330e537d8d8c80c801d90dc7cee09f7dd6a1a9fb...fcce2c967de6135c4fa2bcac0da6b5ca49bc33f6).
+
+## Further directory additions
+
+The non-recursive top-level trees at `fcce2c967de6` (345 directories) and `5c85bb4300ea` (350 directories) differ by the following 5 additions, with 0 removals. The previous delta above remains unchanged. This is navigation, not a count of theorems.
+
+- [`binary-layer-adaptive-weighted-readout`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/binary-layer-adaptive-weighted-readout)
+- [`convex-loss-two-population-cdfs`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/convex-loss-two-population-cdfs)
+- [`paired-elliptic-resolvent-genus`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/paired-elliptic-resolvent-genus)
+- [`passive-heat-covariance-lag-resonance`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/passive-heat-covariance-lag-resonance)
+- [`phase-paired-gradient-area`](https://github.com/Destopirow/open-math-notes/tree/5c85bb4300ea1eeb7c41ae2724afa77209cbc712/phase-paired-gradient-area)
+
+[Compare these two snapshots](https://github.com/Destopirow/open-math-notes/compare/fcce2c967de6135c4fa2bcac0da6b5ca49bc33f6...5c85bb4300ea1eeb7c41ae2724afa77209cbc712).
