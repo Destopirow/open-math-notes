@@ -1,0 +1,326 @@
+{
+  "r4": {
+    "originals": [
+      {
+        "N": 10080,
+        "mass": 403200,
+        "signed": 1521504,
+        "correctPos": 9741,
+        "wrong": 339,
+        "correctZero": 0,
+        "questions": 64915,
+        "pay": [
+          64783,
+          132
+        ],
+        "activeS": 10080,
+        "byK": {
+          "4": {
+            "N": 1680,
+            "mass": 201600,
+            "signed": 868560,
+            "correctPos": 1680,
+            "wrong": 0,
+            "correctZero": 0
+          },
+          "5": {
+            "N": 8400,
+            "mass": 201600,
+            "signed": 652944,
+            "correctPos": 8061,
+            "wrong": 339,
+            "correctZero": 0
+          }
+        }
+      },
+      {
+        "N": 10080,
+        "mass": 403200,
+        "signed": 1198104,
+        "correctPos": 9860,
+        "wrong": 60,
+        "correctZero": 160,
+        "questions": 74739,
+        "pay": [
+          71619,
+          3120
+        ],
+        "activeS": 10080,
+        "byK": {
+          "4": {
+            "N": 1680,
+            "mass": 201600,
+            "signed": 632400,
+            "correctPos": 1680,
+            "wrong": 0,
+            "correctZero": 0
+          },
+          "5": {
+            "N": 8400,
+            "mass": 201600,
+            "signed": 565704,
+            "correctPos": 8180,
+            "wrong": 60,
+            "correctZero": 160
+          }
+        }
+      },
+      {
+        "N": 10080,
+        "mass": 403200,
+        "signed": 1134000,
+        "correctPos": 9036,
+        "wrong": 88,
+        "correctZero": 956,
+        "questions": 91951,
+        "pay": [
+          74082,
+          17869
+        ],
+        "activeS": 10080,
+        "byK": {
+          "4": {
+            "N": 1680,
+            "mass": 201600,
+            "signed": 652560,
+            "correctPos": 1680,
+            "wrong": 0,
+            "correctZero": 0
+          },
+          "5": {
+            "N": 8400,
+            "mass": 201600,
+            "signed": 481440,
+            "correctPos": 7356,
+            "wrong": 88,
+            "correctZero": 956
+          }
+        }
+      },
+      {
+        "N": 10080,
+        "mass": 403200,
+        "signed": 1378320,
+        "correctPos": 9620,
+        "wrong": 130,
+        "correctZero": 330,
+        "questions": 73260,
+        "pay": [
+          65270,
+          7990
+        ],
+        "activeS": 10080,
+        "byK": {
+          "4": {
+            "N": 1680,
+            "mass": 201600,
+            "signed": 798000,
+            "correctPos": 1680,
+            "wrong": 0,
+            "correctZero": 0
+          },
+          "5": {
+            "N": 8400,
+            "mass": 201600,
+            "signed": 580320,
+            "correctPos": 7940,
+            "wrong": 130,
+            "correctZero": 330
+          }
+        }
+      }
+    ],
+    "portfolio": {
+      "N": 10080,
+      "mass": 403200,
+      "signed": 1525800,
+      "correctPos": 9821,
+      "wrong": 239,
+      "correctZero": 20,
+      "questions": 65502,
+      "pay": [
+        64975,
+        527
+      ],
+      "activeS": 10080,
+      "byK": {
+        "4": {
+          "N": 1680,
+          "mass": 201600,
+          "signed": 868560,
+          "correctPos": 1680,
+          "wrong": 0,
+          "correctZero": 0
+        },
+        "5": {
+          "N": 8400,
+          "mass": 201600,
+          "signed": 657240,
+          "correctPos": 8141,
+          "wrong": 239,
+          "correctZero": 20
+        }
+      }
+    },
+    "v": 1525800,
+    "stats": {
+      "classes": 10080,
+      "leafOccurrences": 38718,
+      "internalOccurrences": 14708,
+      "states": 195761,
+      "memo": 195761,
+      "expanded": 344200,
+      "hits": 152912,
+      "bound": 204893,
+      "stopChecks": 865253,
+      "choices": 549093,
+      "boxChecks": 383,
+      "literalComputations": 219385,
+      "cutoffs": 0
+    }
+  },
+  "toy": {
+    "P": [
+      "012",
+      "021",
+      "102",
+      "120",
+      "201",
+      "210"
+    ],
+    "balance": 7,
+    "mask": 522,
+    "realGroups": {
+      "2:2": [
+        "012"
+      ],
+      "2:1": [
+        "021",
+        "201"
+      ],
+      "1:2": [
+        "102",
+        "120"
+      ],
+      "1:1": [
+        "210"
+      ]
+    },
+    "single": [
+      8,
+      8
+    ],
+    "both": 14,
+    "external": [
+      "021",
+      "201"
+    ],
+    "externalLabels": [
+      2,
+      1
+    ],
+    "unitWeight": 720
+  },
+  "modular": {
+    "before": [
+      986410,
+      3628800,
+      13213931,
+      199500,
+      8456,
+      778454
+    ],
+    "newTotal": [
+      986410,
+      3628800,
+      13218227,
+      199580,
+      8356,
+      778474
+    ],
+    "delta": 4296,
+    "canonicalGap": 2223819,
+    "fresh": [
+      [
+        1,
+        362880,
+        3265920,
+        1,
+        0,
+        0
+      ],
+      [
+        25,
+        443520,
+        2993760,
+        25,
+        0,
+        0
+      ],
+      [
+        224,
+        403200,
+        2128320,
+        224,
+        0,
+        0
+      ],
+      [
+        1680,
+        403200,
+        1873560,
+        1680,
+        0,
+        0
+      ],
+      [
+        10080,
+        403200,
+        1525800,
+        9821,
+        239,
+        20
+      ],
+      [
+        47040,
+        403200,
+        882864,
+        38163,
+        6445,
+        2432
+      ],
+      [
+        161280,
+        403200,
+        335426,
+        57270,
+        939,
+        103071
+      ],
+      [
+        362880,
+        403200,
+        110519,
+        38836,
+        733,
+        323311
+      ],
+      [
+        403200,
+        403200,
+        102058,
+        53560,
+        0,
+        349640
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
