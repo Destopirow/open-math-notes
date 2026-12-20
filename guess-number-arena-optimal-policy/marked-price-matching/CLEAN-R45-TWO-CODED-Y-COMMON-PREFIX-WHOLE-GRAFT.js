@@ -1,0 +1,13 @@
+'use strict';
+const fs=require("node:fs");
+const [baselinePath,y4,y5]=process.argv.slice(2);
+if (!baselinePath||!y4||!y5) throw Error("pass pinned team baseline -WHOLE.js, then r4/r5 generated trees");
+const R4=JSON.parse(fs.readFileSync(y4,'utf8')),R5=JSON.parse(fs.readFileSync(y5,'utf8'));
+if(R4.p!==1521504||R5.p!==882864)throw Error("wrong generated tree");
+let source=fs.readFileSync(baselinePath,'utf8');
+const patch="\nfunction response(a,q,c,t){\n if(a==='Y')return [...q].reduce((x,y)=>x+(t.includes(y)?1:0),0);\n if(a==='G'){let u=[0,0];[...q].forEach((x,i)=>{if(x===t[i])u[+(i>=c)]++;});return 10*u[0]+u[1];}\n if(a==='L'){let best=0;for(let M=0;M<1<<t.length;M++){let s=[...t].filter((_,j)=>M>>j&1),i=0;for(let x of q)if(s[i]===x)i++;if(i===s.length)best=Math.max(best,i);}return best;}\n if(a==='R'){let z=0;for(let l=2;l<=q.length;l++)for(let i=0;i+l<=q.length;i++){let x=q.slice(i,i+l);if(t.includes(x))z+=1<<((l-2)*4);}return z;}\n throw Error('mode');\n}\n\nfunction graft(g,t){\n let z=(g===4?R4:R5),b=9,p=1<<9;\n while(z.a){const m=z.q.length;if(m<1||m>9||[...z.q].some(x=>x<'0'||x>'9'))throw Error('illegal literal');\n  if(z.a==='G'&&m>1&&(z.c<1||z.c>=m||!Number.isInteger(z.c)))throw Error('illegal cut');\n  b=Math.max(0,b-1-(p>>m&1));p|=1<<m;z=z.next[response(z.a,z.q,z.c,t)];if(!z)throw Error('missing label');\n }\n if(typeof z.guess!=='string')throw Error('no active submission');\n return {z:(z.guess===t?b:-1)*F[9-t.length],k:t.length,a:z.guess!==t?1:b>0?0:2};\n}\n";
+let line="for(let [g,D] of groups){let T=build(D,9,1<<9,4);";
+let old="let Q=tree.get(ask('Y',root));";
+if(!source.includes(line)||!source.includes(old))throw Error("wrong clean baseline splice");
+let s=source.replace(line,"for(let [g,D] of groups){if(g===4||g===5){predicted+=(g===4?R4.p:R5.p);continue;}let T=build(D,9,1<<9,4);").replace("function run(t,m){",patch+"\nfunction run(t,m){").replace(old,"let g0=ask('Y',root);if(g0===4||g0===5)return graft(g0,t);let Q=tree.get(g0);").replace("if(out!==predicted)","if(out!==12457506||out!==predicted)");
+new Function("R4","R5","console",s)(R4,R5,console);

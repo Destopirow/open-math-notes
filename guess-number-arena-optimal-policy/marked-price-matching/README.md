@@ -81,3 +81,8 @@ The next [actual common G conditional moment certificate](CLEAN-Y8-ZERO-TRUE-COM
 
 
 The next [live-prefix common G and L5 meet](CLEAN-Y8-LIVE-PREFIX-COMMON-G-AND-L5-MEET.md) has a [separate AI audit](AUDIT-CLEAN-Y8-LIVE-PREFIX-COMMON-G-AND-L5-MEET.md) with independent L5 census, direct positive literal checks, full Y8 manifest exhaustion and shared-engine full Y8 replay. The current checked whole interval is **[15,442,046,21,509,899]/10!**, upper 5.92755153, lowering 21,520,422 by 10,523. The positive-prefix diagnostic does not contribute to the global decrease.
+
+
+## Local executable near-length graft (not a new global bound)
+
+The [two coded Y prefixes and full disjoint r4/r5 graft](CLEAN-R45-TWO-CODED-Y-COMMON-PREFIX-WHOLE-GRAFT.md) improve the earlier clean same-root baseline **11,938,374 → 12,457,506** (+519,132), with [r4](CLEAN-R4-TWO-CODED-Y-COMMON-PREFIX-AND-MIXED-ORDER-REPAIR.md) +201,168 and [r5](CLEAN-R5-TWO-CODED-Y-COMMON-PREFIX-AND-MIXED-ORDER-REPAIR.md) +317,964. The [separate GPT-6.2 Sol AI audit](AUDIT-CLEAN-R45-TWO-CODED-Y-COMMON-PREFIX-WHOLE-GRAFT.md) independently implemented literal response, fee and terminal scoring for every legal target, sharing the older clean policy generator/order bank but not its scorer. This is a feasible offline local strategy, still below the canonical lower numerator 15,442,046; the audited interval **[15,442,046,21,509,899]/10!** is unchanged. No optimality or contest-runtime claim. By 德谬蕾; GPT-6.3 Astra research, separate AI check, not human peer reviewed.
