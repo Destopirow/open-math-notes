@@ -1,0 +1,3 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880],M=new Map,N=Array.from({length:10},()=>0);
+function g(t,m){let k=t.length;if(!(m>>k&1)){let key=[m,t[0]??'-'].join(':'),a=M.get(key)||[0,0,t];a[0]+=F[9-k];a[1]=Math.max(a[1],F[9-k]);M.set(key,a);N[k]++}if(k<8)for(let d=1;d<=9;d++)if(!(m>>d&1))g(t+d,m|1<<d);}g('',0);
+let A=[];for(let mode of ['G','Y'])for(let d=0;d<10;d++){let H=[[0,0],[0,0]];for(let [z,[w,c,t]]of M){let j=mode==='Y'?Number(z.split(':')[0])>>d&1:+t[0]===d?1:0;H[j][0]+=w;H[j][1]=Math.max(H[j][1],c);}A.push([mode,d,H,H.reduce((s,[w,c])=>s+Math.max(0,2*c-w),0)]);}console.log({worlds:N.reduce((s,x)=>s+x,0),atoms:M.size,A});
