@@ -55,3 +55,8 @@ The one floor of the total scaled bound is safe because the raw score is integra
 See the audit for exact sources and the verifier. Feedback partitions, matching and price/upper-bound decompositions are standard; the new claim is the specific stronger certified interval endpoint using grouped public multiplicities and a recursive common-literal first-L re-evaluation. No new general optimization theorem, actual contest score, optimal first move, or 600-second evaluation is claimed.
 
 The [independent audit](AUDIT.md) links all six pinned mathematical inputs for the exact checker. A [results extract](RESULTS.json) lists the exact root values.
+
+
+## Latest complete first-action bound
+
+The complete audited offline interval is now **[15,442,046,21,611,449]/10!** (upper 5.95553599); see [all real root-label continuation pricing and L short shadow](CLEAN-THIN-CYLINDER-PREFIX-PRICE-ALL-MODES.md), [Y-only audit](AUDIT-THIN-CYLINDER-PREFIX-PRICE-ALL-Y.md), and [L-only audit](AUDIT-CLEAN-THIN-CYLINDER-PREFIX-PRICE-ALL-MODES-L-ONLY.md). The earlier numbers in this historical note retain their original scope. The new upper, not an achievable score, is 29,210 below the previous 21,640,659.
