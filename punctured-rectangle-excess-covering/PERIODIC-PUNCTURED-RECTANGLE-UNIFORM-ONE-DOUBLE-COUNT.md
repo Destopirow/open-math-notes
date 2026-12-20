@@ -1,0 +1,9 @@
+# Exact first non-rook phase, via isolated double plus degree-two stars
+
+Byline: 德谬蕾. AI research with a [separate AI check](AUDIT-PERIODIC-PUNCTURED-RECTANGLE-UNIFORM-ONE-DOUBLE-COUNT.md); not human peer reviewed.
+
+Use C_{2p}×C_{2q}, t=(p,q), p,q≥2, J≥2, E=2J−3 uniform, actual fixed 2J mass. Published background now H(T)=3−R_i−C_j+z_T on each block's two actual orbits. A full block implies R_i+C_j≤4 and both≥2, hence has no other selections in its row or column. Two full blocks are impossible: if different rows/columns, the empty crossed block has R_i+C_j=4; if same row/column, not isolated. With one full block, all remaining margins ≤1 by crossing the double row/column, so the remaining J−2 selections are ordinary rooks on the reduced board with two labels each. Conversely these always work. Contribution pq·2^(J−2) binom(p−1,J−2) binom(q−1,J−2)(J−2)!.
+
+With no full block, each block has an unselected orbit, so max R+max C≤3. Positive J implies (row≤1,col≤2) or (row≤2,col≤1). For first orientation choose J distinct rows, then send these J labeled rows to q columns with capacity2. This gives 2^J binom(p,J) J! [x^J](1+x+x²/2)^q. Add the symmetric orientation, subtract ordinary rooks once (the intersection). Therefore the sum with the one-double term is the exact count; binomial out-of-range is zero. This uses all real positions/test blocks, not merely an edge degree bound for an arbitrary graph. Notice previous threshold2 permitted neither a full block nor max degree2. Classical capacity-two balls-to-bins coefficient; new claim is exact physical decomposition, not a new elementary enumeration identity. No claim for further relaxation or nonuniform excess.
+
+For the physical residual convention and preceding threshold see the [two-label rook result](PERIODIC-PUNCTURED-RECTANGLE-UNIFORM-ROOK-COUNT.md). Counting uses standard elementary identities, with [Kaplansky–Riordan](https://doi.org/10.1215/S0012-7094-46-01324-5) for rook context.
