@@ -1,0 +1,6 @@
+# Independent verification of the sharp original thick-path band mass
+
+Independent AI proof verification, not human peer review. This checks only the original free competitor class, not an additional constraint of containing the reference balls.
+
+## Findings
+Under the original center-path prior, take actual path centers x,y at distance r₀, and η₀=min(η,r₀)/8. Use the intermediate value theorem on distance from x along the path from x to y, selecting radii 3ρj ≤η₀. Reverse triangle inequality separates those chosen centers by at least 3ρ, irrespective of how the path folds. Their disjoint true ρ-balls contribute volume ≥cη₀ρ² near x. Do the same near y. For ρ≤η₀/4, every cross distance belongs to J=[r₀−η,r₀+η], so the weighted band mass is ≥cρ⁴. A fixed straight segment of length >r₀ with its open 2ρ tube contains the required closed center balls; it fits a fixed box containing the two reference balls by choosing the segment between their centers and taking ρ small. Its volume is O(ρ²), hence its band mass is O(ρ⁴) since J avoids zero. This proves sharpness for band mass in that prior, not for noise or number of screens, and not with volume or payload preservation imposed. Substitution in the existing positive-polynomial argument changes the certified exponent to 4+4 log(C/A)/log(A/B), without claiming it is optimal.
