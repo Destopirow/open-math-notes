@@ -46,6 +46,8 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 
 ## Exact local history compression
 
+[Terminal-claim atlas: exact signed recombination and convex budget envelopes](terminal-claim-atlas/CLEAN-TERMINAL-CLAIM-ATLAS-CONVEX-RECOMBINATION.md) compiles genuine observed paths and complete cylinder masses. The exact fixed-tree replay is unchanged at 11,901,360; granting arbitrary continuations in its 77 mixed-support third-question cylinders still gives at most 13,875,840 with all other branches fixed. The resulting restart gate is not an unrestricted upper or a competitive score, and the canonical whole-game interval is unchanged. Independent AI audit and result tables accompany it.
+
 The [mixed-menu width-state dominance theorem](mixed-menu-same-posterior-width-shadow/) compares fee histories with the same posterior by an online width allocation. In a concrete branch with 251,209 targets, one of 20 fee histories dominates the other 19 throughout the admitted adaptive mixed menu. Exact proof and replay; no change to the whole-game bounds or timed claim.
 
 The [feedback-menu count quotient](menu-quotient/MENU-COUNT-QUOTIENT.md) and its [refinement-frontier extension](menu-quotient/REFINEMENT-FRONTIER.md) permit exact grouping of unused query lengths on a known posterior, even when the complete menus differ. The accompanying checks are local and do not change the global score bounds or benchmark runtime.
