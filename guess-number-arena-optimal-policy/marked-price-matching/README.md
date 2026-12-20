@@ -78,3 +78,6 @@ The next [observable tilt meet and matched width transfer](CLEAN-OBSERVABLE-TILT
 
 
 The next [actual common G conditional moment certificate](CLEAN-Y8-ZERO-TRUE-COMMON-G-CONDITIONAL-MOMENTS.md) has separate [Y8 audit](AUDIT-Y8-TRUE-COMMON-G-CONDITIONAL-MOMENTS.md) and [complete inherited all-root ledger audit](AUDIT-ALL-ROOT-LEDGER-21520422.md). The new independently AI-checked whole interval is **[15,442,046,21,520,422]/10!**, upper 5.93045139, lowering preceding 21,525,761 by 5,339. Earlier bounds above are historical.
+
+
+The next [live-prefix common G and L5 meet](CLEAN-Y8-LIVE-PREFIX-COMMON-G-AND-L5-MEET.md) has a [separate AI audit](AUDIT-CLEAN-Y8-LIVE-PREFIX-COMMON-G-AND-L5-MEET.md) with independent L5 census, direct positive literal checks, full Y8 manifest exhaustion and shared-engine full Y8 replay. The current checked whole interval is **[15,442,046,21,509,899]/10!**, upper 5.92755153, lowering 21,520,422 by 10,523. The positive-prefix diagnostic does not contribute to the global decrease.
