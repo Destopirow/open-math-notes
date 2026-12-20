@@ -1,0 +1,10 @@
+# Y-side audit of the newer literal L9 / signed-price candidate
+## 核验结论 — PASS for full Y coverage only
+Exact source comparison against the preceding independently replayed Y9 kernel: only strict cutoff 21600591000000→21589759000000 changes. The same 97 inherited physical group prices, exact SAFE ceilings, existing child relaxations, visible-label stop/continue and real fee restoration therefore apply unchanged. No dependence on earlier repeated-role L7 or extension shadow.
+
+Revalidated all 97 group keys and counts from physical coefficient arrangements with distinguished digit 9, compared every safe value to the pinned prior independently audited safe table. 22 active groups / 25,620 literal words, 75 untouched / 23,000, total 48,620. Replayed all active identities using pinned clean three skyline files and source's exact hash checks. Active max 21524421808205, zero threshold escapes; untouched max 21587780035240. Thus full Y9 ≤21587780 after floor, not the active result. All Y1–8 already independently re-run at max 21570113199550 exact subpoints (Y8 controls), which is strictly below both new Y9 ceiling and prospective overall controller 21589758 raw. This is every physical Y category; no statement about L proof or final cross-mode stitch by this audit alone. Only static written rules + pinned mathematical data, no actual contest programs or evaluator.
+
+## 可拓展项
+Only an older safe group now controls the certified Y ceiling; if a later separate root ceiling undercuts it, consider a further re-open of exact matched safe groups. Minimal check is set inclusion and signed restoration with identical fixed prices, not extrapolation from present active groups. No new Y inequality or attainable strategy inferred.
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; checked by separate AI agents, not human peer-reviewed).

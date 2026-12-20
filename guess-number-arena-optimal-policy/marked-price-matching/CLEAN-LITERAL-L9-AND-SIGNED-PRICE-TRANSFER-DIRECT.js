@@ -1,0 +1,3 @@
+const q="013456789",p=Array.from(q,Number),H=Array.from({length:10},()=>Array(10).fill(0));
+let t=[];function gen(M,k){if(t.length===k){let a=Array(k+1).fill(0);for(let x of p){let tmp=0;for(let j=1;j<=k;j++){let v=a[j];a[j]=x===t[j-1]?tmp+1:Math.max(a[j],a[j-1]);tmp=v;}}H[k][a[k]]++;return;}for(let z=0;z<10;z++)if(!(M>>z&1)){t.push(z);gen(M|1<<z,k);t.pop();}}for(let k=0;k<10;k++)gen(1<<k,k);
+console.log(H);

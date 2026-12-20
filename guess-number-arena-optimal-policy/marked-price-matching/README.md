@@ -60,3 +60,6 @@ The [independent audit](AUDIT.md) links all six pinned mathematical inputs for t
 ## Latest complete first-action bound
 
 The complete audited offline interval is now **[15,442,046,21,611,449]/10!** (upper 5.95553599); see [all real root-label continuation pricing and L short shadow](CLEAN-THIN-CYLINDER-PREFIX-PRICE-ALL-MODES.md), [Y-only audit](AUDIT-THIN-CYLINDER-PREFIX-PRICE-ALL-Y.md), and [L-only audit](AUDIT-CLEAN-THIN-CYLINDER-PREFIX-PRICE-ALL-MODES-L-ONLY.md). The earlier numbers in this historical note retain their original scope. The new upper, not an achievable score, is 29,210 below the previous 21,640,659.
+
+
+The next [complete literal L9 and signed-price transfer]( CLEAN-LITERAL-L9-AND-SIGNED-PRICE-TRANSFER.md) has separate [L](AUDIT-CLEAN-LITERAL-L9-AND-SIGNED-PRICE-TRANSFER-L-ONLY.md) and [Y](AUDIT-LITERAL-L9-SIGNED-PRICE-Y9-CUTOFF.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,589,758]/10!**, upper 5.94955853, lowering the prior cap 21,611,449 by 21,691. Earlier numbers in this historical note retain their respective scopes.
