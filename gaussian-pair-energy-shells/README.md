@@ -13,3 +13,7 @@ For the genuine Euclidean Gaussian heat kernel g_t(x)=(4πt)^(-d/2)exp(−|x|²/
 中文：固定二阶矩的真实高斯非局部能量唯一最优测度集中在有限球壳；带宽趋零的弱收敛与平滑强收敛并不蕴含原始全变差收敛。无硬支持条件仍自束缚；一维精确首相变及临界点下三原子形态已独立 AI 复核，高维仅有充分单壳条件。
 
 Keywords: Gaussian heat kernel, pair energy, variational minimizer, moment constraint, self-confinement, spherical shells, discrete support, phase transition, nonlocal to local limit, total variation.
+
+## Bounded-density model: Gaussian and harmonic Poisson energies
+
+[Actual capped minimizers and persistent TV gap](CAPPED-GAUSSIAN-ENERGY-RADIAL-BANG-BANG-LIMIT.md) consider the different, genuinely absolutely continuous class 0≤f≤M with second moment strictly above the cap-saturated ball minimum. The unique optimizer is M times the indicator of finitely many concentric occupied annuli for each positive heat or Poisson scale. Weak convergence to the clipped parabola and strong convergence after physical half-scale smoothing coexist with exact strictly positive raw TV limit 1−∫f_*²/M. A Gaussian annulus count ≥c/√t and a Poisson count ≥c/s follow using bounded multiplier transfer and BV; no count upper bound or sharp locations. [Independent audit of both kernels](AUDIT-CAPPED-GAUSSIAN-ENERGY-RADIAL-BANG-BANG-LIMIT.md). This is not the singular-sphere optimizer nor a practical sampled observation guarantee.
