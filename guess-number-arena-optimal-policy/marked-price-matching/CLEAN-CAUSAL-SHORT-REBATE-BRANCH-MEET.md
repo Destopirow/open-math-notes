@@ -1,0 +1,31 @@
+# Causal restoration of a short-deadline signed rebate
+
+Independently AI-checked within the stated static mathematical model. Local rule, not a new game value by itself.
+
+At a real reply h to the first question, let F_h be the unaltered signed contribution, C_h the correctly submitted empty/singleton prior through total debit two, E_h the wrong middle prior through that debit. The tilted contribution is F_h−τ C_h+(4τ/11)E_h. Fix all true policy choices A=stop, or one next real mode×width, allowing a valid upper envelope U_h(A) of the tilted contribution with the root-label price p subtracted. Suppose B_h(A) majorizes C_h for that choice. Then
+ F_h ≤ p + max(exact raw best immediate stop or safe zero minus p, max_A [U_h(A)+τ B_h(A)]).
+Proof: if continuing, rearrange the exact objective and discard −(4τ/11)E_h≤0. For immediate stop clamp only the true raw stopping score, not the adjusted result after price. Retain the old aggregate restoration as an independent upper bound and take the minimum; do not add them. This is a joint feasible-action comparison, not adding two maxima computed on different widths. The recipe works for any nonnegative deadline bonus, signed or not, if the conditional branch cap is proved for the same actual action and price convention.
+
+For Y first, exactly n1 true singleton targets occupy each visible reply r (prohibited singleton digit 1 always excluded); empty occupies only r=0. When width is reused, costs are 1+2 already and B=0. Otherwise cap the number of short-target reply labels by J(a)=max{j:j(j−1)/2≤a} for Y, 2 for G/L, 1 for R (no unary hit). If r>0, B=40320 min(n1,J). If r=0, allowing empty correct yields B=362880+40320 min(n1,J−1), which also dominates the empty-incorrect alternative. All common next-width and mode choices operate across lengths before summing. The same published all-label thin price correction and adjusted hull minima are retained. This cap ignores actual mid wrong worlds and should not be read as a feasible short score.
+
+A one-line exact extension on the root-zero cell for a physical next Y above is available without a new history oracle: on its omitted support names choose nonnegative coefficients of sum at most a, pad with any confirmed absent name; enumerate legal support masks (delete the length digit before counting), tabulate short maximum W and mid total M by actual next label, and sum max(0,11W−4M). This bounds the exact branch signed resource at that width, unless paid-width history makes the deadline unreachable, in which case it is zero. No such stronger width-vector implementation is used in the numerical pass.
+
+## Complete replay and candidate control
+
+-Y678.js consumes the same exact pinned Y678.js, skyline parts 1–3, and two manifests as the prior audited all-label upper. All rows use τ=.55. Keep the existing sharper root-zero restoration available at gate 21567600000000, then meet the new fully restored branch-by-branch bound with it; the four gate rows do not escape that gate, and direct OUT is the authoritative maxima after the meet. Coverage and exact maxima:
+- Y6: 11 groups, 5005 physical identities, 21402843847787 subpoints.
+- Y7: 291 groups, 11440 physical identities, 21461674834786.
+- Y8: 477 groups, 24310 physical identities, 21525761199550.
+
+The former audited full Y8 was 21570113199550. Do not assign the whole 44,352 raw change to a matched single intervention: the existing zero exact activation gate is also lower in this run. Separate trial of only τ=.66 without the causal branch splice reached 21569652399550 at the altered gate, not enough to clear the next control gap; not part of the proof.
+
+-L7.js (Node >=18, no inputs) uses the already reviewed family 11C−4E budgets (5765760,6209280,6226560,6410880,6606720,6652800,6652800). Last is the prior injective L7 case. Keep exactly the L literal histogram and assignment kernel, true m=7 paid width, τ=.66. Alternative fixed dual prices [375000,80000,80000,80000,80000,80000,10000,0] peak at 21533498082608 subpoints over all 877 patterns. No alteration to the actual query fees. Trial analogous price transfer to L6 gave 21607964521750 and is not used in the proof.
+
+-Y9.js consumes the earlier three pinned skyline files; same active/inherited separation and original safe rows, threshold 21544515000000. Now 36 active groups / 36708 actual identities with max 21524421808205 and no escapes. Other 61 safe rows max 21543873025024. This covers all 97 groups, so Y9≤21543873. No new Y9 inequality is used here.
+
+Combine all widths. Y1–5 inherit ≤21316587; Y6–8 ≤21402843,21461674,21525761; Y9 ≤21543873. All L1…9 ceilings 20905110,21327956,21411319,21533603,21520422,21544514,21533498,21493591,21224208. G all 21522952 (from independently AI-checked predecessor CLEAN-G-POSITIONAL-SHORT-RESOURCE-ALL-WIDTHS, commit 71478e5834e4e803a2e6bdd951bc990d292da724), R all 21191303 and immediate submit 362880. Thus the complete independently audited interval is **[15442046,21544514]/10!**, down **25599** from immediately preceding published 21570113 (or 45244 from 21589758). L6 controls the proof, not an optimal opening claim. The separate Y-only and L-only audits jointly cover all new and inherited entries. No attained score, contest interaction, or timing claim.
+
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; checked by separate AI agents, not human peer-reviewed).
+
+Both [complete Y audit](AUDIT-CAUSAL-SHORT-REBATE-COMPLETE-Y.md) and [L7 and inherited ledger audit](AUDIT-CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET-L-ONLY.md) passed. The Y wrapper consumes the same prior [clean source blob](https://api.github.com/repos/Destopirow/open-math-notes/git/blobs/24262c057ba680f40f5898db310bf47ca07c5528), three skyline parts and Y7/Y8 manifests from the [pinned mathematical directory](https://github.com/Destopirow/open-math-notes/tree/a72fd3a290523b261feefd6cc394b663e7f06cde/guess-number-arena-optimal-policy/literal-histogram-signed-upper), with source and data pin checks; Y9 only three parts. Separate audit replays shared vetted child hull and independently reimplements outer L partitions and assignment. These are mathematical proofs and self-generated certificates only, not contestant or evaluator programs.

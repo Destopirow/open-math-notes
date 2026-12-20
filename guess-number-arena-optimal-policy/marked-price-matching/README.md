@@ -66,3 +66,6 @@ The next [complete literal L9 and signed-price transfer]( CLEAN-LITERAL-L9-AND-S
 
 
 The next [positional G short-resource and all-width census](CLEAN-G-POSITIONAL-SHORT-RESOURCE-ALL-WIDTHS.md) has separate [G/L4](AUDIT-CLEAN-G-POSITIONAL-SHORT-RESOURCE-ALL-WIDTHS-G-L-ONLY.md) and [Y](AUDIT-G-POSITIONAL-RESOURCE-Y9-CUTOFF.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,570,113]/10!**, upper 5.94414490, lowering the prior cap 21,589,758 by 19,645. Earlier bounds above remain historical.
+
+
+The next [causal short-rebate branch meet](CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET.md) has separate [L7](AUDIT-CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET-L-ONLY.md) and [Y](AUDIT-CAUSAL-SHORT-REBATE-COMPLETE-Y.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,544,514]/10!**, upper 5.93709050, lowering the prior cap 21,570,113 by 25,599. Earlier numbers above are historical.
