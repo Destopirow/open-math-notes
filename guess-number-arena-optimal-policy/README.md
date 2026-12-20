@@ -46,6 +46,8 @@ Keywords: optimal decision tree, guess number arena, history-dependent query cos
 
 ## Exact local history compression
 
+[Matching-feasible columns and cross-history semantic state compression](matching-semantic-state/README.md) gives exact action/continuation symmetry only on true matching-type posteriors with a common concrete fee mask and purse, plus a safe signed score correction for outer hulls. Separate 575,423-world and 54-world histograms are verified over the real four modes. The 459,504 conditional single-query gain is not a full-route gain; no whole-game bound change.
+
 [Two-pass full-permutation subsequence count and middle-swap L probe](two-pass-permutation-coverage/README.md): exact universal 2^h−h maximum with disjoint-adjacent-swap equality classification, actual same-backend comparison 8,206,320 vs 8,209,440, and independently recomputed cap 14,196,353 for the specified 24-root support-first architecture. This is below the public floor; the global interval is unchanged.
 
 [Certified consecutive-block localization and known-position marker padding](marker-block-localization/CLEAN-R-G-BLOCK-LOCATOR-TOKEN-BOUND-AND-MARKER-PADDING.md) uses actual literal G slot tokens after an R block tag; one publicly located digit permits upward neutral extension of every mode under the corresponding full-label decoder. The complete weak fixed tree scores 600,960; its positive-side oracle ceiling 3,492,000 leaves a necessary R-zero sibling target 11,950,047 to improve the existing lower bound under that architecture. This gate is conditional, not a global upper; independent audit attached.
