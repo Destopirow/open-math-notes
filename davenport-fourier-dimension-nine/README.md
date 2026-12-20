@@ -48,3 +48,6 @@ Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check
 中文摘要：九维二元空间上取值于三元域、仅在原点为零的函数，其最小傅里叶谱大小只能是 41 或 44。给出 44 项的有符号构造，并证明 38 项不可能。由此确定 $C_3\oplus C_2^r$ 在 $r=28,29,30,34,35,36$ 的 Davenport 常数。九维谱的精确值和 $r=31,32,33$ 尚未确定。
 
 Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique zero; Walsh transform; finite-field spread; binary linear code; Chao Liu; abelian groups; 达文波特常数；零和序列；傅里叶稀疏度。
+
+
+- [Rank-seven nonzero projected Q XOR: genuine minimum/period reduction](D9-41-10-31-P-AFFINE-RANK7-NONZERO-XOR-ANNIHILATOR-MINIMUM-STRUCTURE.md). True Q₀ rank is four or five; in rank four, the [periodic shape is excluded](D9-41-10-31-P-AFFINE-RANK7-OMEGA-NONZERO-PERIODIC-ZERO-BOX-EXCLUSION.md) using two physical zero-excess boxes, with [independent audit](AUDIT-D9-41-10-31-P-AFFINE-RANK7-OMEGA-NONZERO-PERIODIC-ZERO-BOX.md) and [independent exact replay](AUDIT-D9-41-10-31-P-AFFINE-RANK7-OMEGA-NONZERO-PERIODIC-ZERO-BOX-CHECK.js). [Elementary general nonpositive-Fourier period lemma](FINITE-NONPOSITIVE-FOURIER-MINIMUM-AND-PERIOD-LEMMA.md). The three-basis-double shape and Q₀ rank five are outside this published package; neither rank seven nor ν(9) is resolved.

@@ -1,0 +1,9 @@
+# Nonpositive Fourier modes force an actual minimum subgroup and period
+Elementary finite-group tool, no novelty claim. Let G be any finite abelian group, M a real function, and suppose every nontrivial Fourier coefficient is real and nonpositive in the convention M̂(χ)=Σ_x M(x)overline{χ(x)}. Set S=intersection of kernels of the strictly negative coefficients. Combining conjugate characters, Fourier inversion gives
+  |G| (M(y)−M(0)) = Σ_{χ≠1} (−M̂(χ))(1−Re χ(y)).
+All summands nonnegative; equality precisely when every negative mode evaluates 1, so S is the exact minimum set. It is also the exact group of true translations fixing M: forward direction uses the Fourier characters of the translated M; backward can be read from preserving its minimum subgroup or directly from inversion. And M≤2·avg(M)−M(0) since Reχ≥−1. For a nonnegative integer M a mean below 1/2 whenever the minimum is 0 forces M≡0. If M is an indicator not containing the origin, its holes must be a true subgroup; conversely a complement of a subgroup indeed has nonpositive nontrivial spectrum (its negative modes are the annihilator's nontrivial characters).
+
+Application fragment (not a general structural novelty claim): in the genuine rank-seven, nonzero projected Q XOR 10/31 branch, four actual Walsh lifts force all negative-or-zero nontrivial modes on M=P projected off the true Q₀ span. The lemma excludes a 16-point quotient with exactly six holes and larger ones, and gives a true period group or a three-direction basis when the quotient has eight points. This requires the actual nonnegative integer inverse M and the sign of *all* its nontrivial Fourier modes; a few low frequencies, a larger real interval, or absolute magnitudes cannot replace it.
+
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; checked by a separate AI agent, not human peer-reviewed).
