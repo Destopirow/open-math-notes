@@ -63,3 +63,6 @@ The complete audited offline interval is now **[15,442,046,21,611,449]/10!** (up
 
 
 The next [complete literal L9 and signed-price transfer]( CLEAN-LITERAL-L9-AND-SIGNED-PRICE-TRANSFER.md) has separate [L](AUDIT-CLEAN-LITERAL-L9-AND-SIGNED-PRICE-TRANSFER-L-ONLY.md) and [Y](AUDIT-LITERAL-L9-SIGNED-PRICE-Y9-CUTOFF.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,589,758]/10!**, upper 5.94955853, lowering the prior cap 21,611,449 by 21,691. Earlier numbers in this historical note retain their respective scopes.
+
+
+The next [positional G short-resource and all-width census](CLEAN-G-POSITIONAL-SHORT-RESOURCE-ALL-WIDTHS.md) has separate [G/L4](AUDIT-CLEAN-G-POSITIONAL-SHORT-RESOURCE-ALL-WIDTHS-G-L-ONLY.md) and [Y](AUDIT-G-POSITIONAL-RESOURCE-Y9-CUTOFF.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,570,113]/10!**, upper 5.94414490, lowering the prior cap 21,589,758 by 19,645. Earlier bounds above remain historical.

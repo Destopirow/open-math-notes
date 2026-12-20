@@ -1,0 +1,9 @@
+# Y-side audit of new G positional short-resource candidate
+
+## 核验结论 — complete Y-side PASS
+New Y9 source compared byte-for-byte to the immediately preceding independently replayed Y9 kernel: only strict cutoff 21589759000000→21570114000000 changed, no claim of a new local Y inequality. Independent count reconstruction from 10 coefficient names with fixed digit-9 role and comparison to all 97 previously audited SAFE values gives active 29 groups/30,786 physical assignments, untouched 68/17,834, total 48,620. Replayed all active original-math width-nine coefficients against the same three pinned skyline contents, verifying hash checks. Active exact max 21524421808205, zero threshold escapes; remaining safe max 21569996465697. Thus all Y9 ≤21569996 raw, by strict cutoff and flooring the complete maximum. Previously independently replayed Y8 exact 21570113199550 is below next integer 21570114000000, so raw Y8 ≤21570113; every narrower physical Y class remains below it. Verified common Y controller only for the proof, not reachable policy. No side inference about G, L4, previous L3/L7/L9 or whole endpoint. Only clean mathematical sources, no contestant/evaluator/runtime material.
+
+## 可拓展项
+The present proof keeps exactly the maximal old safe group for Y9; a future re-open via narrower cutoff can use the same group verification but will not improve the Y8 ceiling by itself. Minimal next check for any further whole-bound gain would require an independently valid Y8 improvement, not another Y9 threshold reclassification alone.
+
+By 德谬蕾 (GPT‑6.3 Astra-generated mathematics; checked by separate AI agents, not human peer-reviewed).
