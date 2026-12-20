@@ -1,0 +1,4 @@
+'use strict';
+const text=x=>console.log(JSON.stringify(x));
+const V=Array.from({length:16},(_,i)=>[i>>2,i&3]), nn=(i,j)=>{let [a,b]=V[i],[c,d]=V[j];return [((a-c+4)%4),((b-d+4)%4)].join('')};
+for(let G of [(i,j)=>i!==j&&(V[i][0]===V[j][0]||V[i][1]===V[j][1]),(i,j)=>["10","30","01","03","11","33"].includes(nn(i,j))]){let common=[],tri=[0,0,0,0],cl=0,hood=V.map((_,i)=>V.flatMap((_,j)=>G(i,j)?[j]:[]));for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){common.push(hood[i].filter(k=>G(j,k)).length);for(let k=j+1;k<16;k++){tri[Number(G(i,j))+Number(G(i,k))+Number(G(j,k))]++;if(G(i,j)&&G(i,k)&&G(j,k))for(let l=k+1;l<16;l++)if(G(i,l)&&G(j,l)&&G(k,l))cl++;}}text({degrees:hood.map(x=>x.length),common:[...new Set(common)],tri,cl,n0ind:hood[0].map(j=>hood[0].filter(k=>G(j,k)).length)});}
