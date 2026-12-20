@@ -411,7 +411,7 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ### History-dependent query costs
 
-- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current independently AI-checked offline interval is [15,442,046, 21,525,761] / 10!, approximately [4.25541391, 5.93192267]. Transfer of matched signed hulls to G and L4/L7 and actual causal Y9 restoration reduce the preceding upper by 7,842; inherited Y8 controls the proof ledger. This does not claim optimality or a timed competition score.
+- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current independently AI-checked offline interval is [15,442,046, 21,520,422] / 10!, approximately [4.25541391, 5.93045139]. An actual common literal G second question for all possible lengths in the Y8 zero branch reduces the preceding upper by 5,339; inherited L5 controls the proof ledger. This does not claim optimality or a timed competition score.
 - **[Fixed-prefix support tilting and a calibrated binary-pool diagnostic](fixed-prefix-support-tilting-or-calibration/README.md).** The same initially available physical pools give minimum early errors 28 versus 20 under two explicit mathematical fee-history rules. Exact calculations and independent replay; not hardware tariffs or a new game score.
 
 ## Quantum information and mathematical physics

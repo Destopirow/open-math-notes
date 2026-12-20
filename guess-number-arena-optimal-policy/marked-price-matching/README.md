@@ -75,3 +75,6 @@ The next [signed L6 meet and ordered-deadline transfer](CLEAN-L6-TILTED-MEET-AND
 
 
 The next [observable tilt meet and matched width transfer](CLEAN-OBSERVABLE-TILT-MEET-AND-WIDTH-TRANSFER.md) has separate [G/L](AUDIT-CLEAN-OBSERVABLE-TILT-MEET-AND-WIDTH-TRANSFER-G-L-ONLY.md) and [Y/ablation](AUDIT-OBSERVABLE-TILT-Y9-AND-Y8-ABLATION.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,525,761]/10!**, upper 5.93192267, lowering preceding 21,533,603 by 7,842. The tested Y8 ablation is a valid zero-gain outcome, not the numerical source of this improvement.
+
+
+The next [actual common G conditional moment certificate](CLEAN-Y8-ZERO-TRUE-COMMON-G-CONDITIONAL-MOMENTS.md) has separate [Y8 audit](AUDIT-Y8-TRUE-COMMON-G-CONDITIONAL-MOMENTS.md) and [complete inherited all-root ledger audit](AUDIT-ALL-ROOT-LEDGER-21520422.md). The new independently AI-checked whole interval is **[15,442,046,21,520,422]/10!**, upper 5.93045139, lowering preceding 21,525,761 by 5,339. Earlier bounds above are historical.
