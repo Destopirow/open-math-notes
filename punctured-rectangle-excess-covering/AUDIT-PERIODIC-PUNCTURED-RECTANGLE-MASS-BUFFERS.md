@@ -1,0 +1,11 @@
+Independent AI verification by a different Astra seat (德谬蕾); not human peer reviewed.
+
+# 核验结论 — uniform buffer 5 PASS
+A real entire free orbit adds 2 minus each of the two class matches plus actual self-bit; zero occurs only for its other orbit in the same block, hence any four distinct reserves add at least three at each evaluation orbit. If pool has fewer than four extras, full pool is nonnegative by nesting over an actual strict cover; if exactly four, it is likewise full. Use released exact original-period fixed-J tolerance-three path. Maintain strict U=S plus k=min(4,F−J) actual extras; if blue already present no move, otherwise insert it then remove an orbit outside the new J-subset, peaking at J+k+1≤J+5. If k=F−J, U is full and insertion is impossible/not needed. Actual ends add/remove via monotonic supersets. Fixed E and pinning, original differences maintained; no states below J. Diagnostic search not audited and not used.
+
+# 核验结论 — exact level criterion PASS
+For H=J+k≤F, every H−1 strict extension of a given smaller strict set belongs to one component by exchanging extras while keeping that set. Nested sets of size ≤H−1 share an extension containing the larger set, so define the same component. Top visits are isolated for single adds/deletes and compress to one real swap or repetition on level H−1. Conversely simulate each swap by add first then delete; intermediate size H is strict by upward closure. Handles saturated H=F, no arbitrary hidden reserves; if k>F−J truncate budget to F−J and if zero only identical endpoints connect because no allowed moves. k=1 gives strict-J swap graph exactly, not arbitrary same-size states via their union unless first actual union fits.
+Cycle physical witness keeps original E. At J=n two isolated strict swaps; at J+1 all selected subsets strict because real row & col capacities 2 cap the deductions from constant 4. Thus connected Johnson graph and exact buffer 2 for n≥3. Independent C6² all 64 free masks, recomputing actual off-row/off-column point loads, gives strict counts by free size 3:2, 4:15, 5:6, 6:1, smaller 0. No forced difference or E altered.
+
+# 可拓展项
+Buffer 5 and cycle exact 2 leave general optimal buffer open; fixed-energy defect and physical mass excursion are different. No arbitrary footprint, variable pins, or complexity claim.
