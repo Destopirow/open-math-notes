@@ -69,3 +69,6 @@ The next [positional G short-resource and all-width census](CLEAN-G-POSITIONAL-S
 
 
 The next [causal short-rebate branch meet](CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET.md) has separate [L7](AUDIT-CLEAN-CAUSAL-SHORT-REBATE-BRANCH-MEET-L-ONLY.md) and [Y](AUDIT-CAUSAL-SHORT-REBATE-COMPLETE-Y.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,544,514]/10!**, upper 5.93709050, lowering the prior cap 21,570,113 by 25,599. Earlier numbers above are historical.
+
+
+The next [signed L6 meet and ordered-deadline transfer](CLEAN-L6-TILTED-MEET-AND-ORDERED-DEADLINE-TRANSFER.md) has separate [L6](AUDIT-CLEAN-L6-TILTED-MEET-AND-ORDERED-DEADLINE-TRANSFER-L-ONLY.md) and [Y9 / ordered transfer](AUDIT-L6-TRANSFER-Y9-AND-ORDERED-DEADLINES.md) audits. The new independently AI-checked whole interval is **[15,442,046,21,533,603]/10!**, upper 5.93408372, lowering the prior cap 21,544,514 by 10,911. Earlier bounds above are historical; the separate ordered-comparison theorem is not a game score.
