@@ -21,6 +21,8 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 
 - [Triple-parity transfer and bounded-nine obstruction in arbitrary finite dimension](FINITE-INTEGER-MONOMIAL-TRIPLE-PARITY-AND-BOUNDED-NINE-GATE.md): separately independently audited exact finite convolution theorem; it does not resolve the entire zero-double branch or D9.
 
+- [W6 specified (6,5) actual zero-double reduction: two-odd anchor and real capacity conditions](D9-41-10-31-W6-TRUE-ZERO-DOUBLE-TWO-ODD-PHYSICAL-ANCHOR.md). Under the named physical equations, independently audited prerequisites eliminate zero-, two- and four-odd residuals, leaving only six different signed unit sites unexcluded in this particular zero-double configuration. The actual one/two/three-double proofs are separate; no claim that any six-site configuration survives, that other w6 signatures are covered, or that dimension nine is solved.
+
 ## Reproduce
 
 Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.
