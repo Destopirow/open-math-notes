@@ -27,6 +27,8 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 
 - [Complete exclusion of the specified actual W6(6,5) half-signature](D9-41-10-31-W6-TRUE-SIGNATURE-65-AUDIT-MAP.md). Separate [rank-four review](AUDIT-D9-41-10-31-W6-SIX-SITES-RANK4-FOUR-BOX-AND-TERMINAL.md) and [rank-five review](AUDIT-D9-41-10-31-W6-SIX-SITES-RANK5-ONE-AND-THREE-ODD.md) complete the six-site partition at ranks 3–5; the earlier physical double-count and odd-site reductions are independently checked in separate linked notes. Other signed characters of weight 6 and the entire 10/31 profile are not resolved.
 
+- [All ambient weight-35 characters excluded in the 41-term 10/31 profile](D9-41-10-31-W35-ONE-INSIDE-SLOT-EXCLUSION.md). The single actual inside excess direction gives a physical quotient; modular Parseval and nonnegative annihilator occupancies contradict both genuine inner Q sizes 5 and 10. The [independent audit](AUDIT-D9-41-10-31-W35-ONE-INSIDE-SLOT-EXCLUSION.md) verifies that the argument works without importing other ambient-weight exclusions, with an [exact finite scan](AUDIT-D9-41-10-31-W35-ONE-INSIDE-SLOT-EXCLUSION.js). No full 10/31 exclusion or value of ν(9).
+
 ## Reproduce
 
 Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.
