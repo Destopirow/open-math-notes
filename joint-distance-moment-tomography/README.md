@@ -24,3 +24,5 @@ Keywords: random simplex; joint distances; covariance determinant; density cap; 
 中文概要：可控高斯模糊倍率下，两点距离分布恰好确定实对称矩阵铅笔，但三维起不能保证恢复两组主轴相对朝向；共享多点距离的四阶累积量对同一反例提供区分。多项式正部密度的局部 L² 范数与有限高斯能量并不等价，有限正时间观测即使加配准矩也可存在精确别名。
 
 Keywords: Gaussian blur, determinant pencil, isospectral pair, distance cumulants, moment tomography, polynomial positive-part density, Gaussian heat energy, nonidentifiability, inverse problem.
+
+- [Two independently checked extensions](GAUSSIAN-PAIR-AND-LOCAL-NORM-SMALL-EXTENSIONS.md): eight actual iid points suffice to separate the explicit 3D pair using tr(CM²), with exact difference +12 in the N₁−N₂ direction (not a minimum arity). Arbitrary finite derivatives at finitely many strictly positive heat times cannot replace the true local norm, even with registered moments. [Independent verification](VERIFY-GAUSSIAN-PAIR-AND-LOCAL-NORM-SMALL-EXTENSIONS.md).
