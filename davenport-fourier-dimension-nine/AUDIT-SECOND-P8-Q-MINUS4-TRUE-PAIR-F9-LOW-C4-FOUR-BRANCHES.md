@@ -1,7 +1,7 @@
 # Independent second-seat A/B: actual (3,1) low C4, four branches
 
 ## 核验结论 — PASS for this one scalar row only
-Use the actual 19/22 P affine rank8, q=-4 inlet and actual full-rank F13 with a 2/11 affine cut. In the common U=F2^7 sections, scalar (3,1) yields P_low/P_high=8/11, C_low/C_high=4/5, F0/F1=11/2. F1 is the real pair of direction e. The true exterior low row is F0*(2P_low+C_low)+F1*(2P_high+C_high)=2+3E (LHS total274, E mass6). The central law splits with cross terms P_low*P_high+2(P_low*C_high+P_high*C_low)+2 C_low*C_high+F0*F1, baseline 2 and multiplier 3; same row is P_low²+P_high²+4(P_low*C_low+P_high*C_high)+C_low²+C_high²+F0²+F1², baseline 4+37δ0 and multiplier6. Use actual nonnegative central defects, not independently fitted signs.
+Use the actual 19/22 P affine rank8, q=-4 inlet and actual full-rank F13 with a 2/11 affine cut. In the common U=F2^7 sections, scalar (3,1) yields P_low/P_high=8/11, C_low/C_high=4/5, F0/F1=11/2. F1 is the real pair of direction e. The true exterior low row is F0*(2P_low+C_low)+F1*(2P_high+C_high)=2+3E (LHS total274, E mass6). The central law splits with cross terms P_low*P_high+2(P_low*C_high+P_high*C_low)+C_low*C_high+F0*F1, baseline 2 and multiplier 3; same row is P_low²+P_high²+4(P_low*C_low+P_high*C_high)+C_low²+C_high²+F0²+F1², baseline 4+37δ0 and multiplier6. Use actual nonnegative central defects, not independently fitted signs.
 
 The four-point C_low has affine rank2 (plane) or3 (tetrahedron). Write W for its direction, fold by V=W+<e>, and let m=|V|. Anchor actual projected C_low and F1 both at 0. Translating all P/C and all F separately inside the old cut is covariant (central terms translate twice, exterior shifts by sum); a real change of section at label1 simultaneously translates all label1 roles. Restoring both anchors after that shear moves A=projected F0 by that relative shift (C_high moves with it); hence one may place an odd A at 0 without choosing phases independently. Full F rank8 drops exactly dim V and projected F1 is one site; A spans the whole actual quotient of dimension 7−dim V. Let a,T,C denote projected low/high P and high C, B=Ebar/2. Actual folded equations are
 - A*(a+2δ0)+2T+C=m+3B;
@@ -22,3 +22,6 @@ Tetrahedron transverse: all 546 full positive mass/cap arrays with at least four
 
 ## 可拓展项
 The local true tetra texture (even difference code, odd affine coset) and the pairing parity cost transport independently of the mass-specific terminal. To apply elsewhere first compute the physical odd translate coset and check whether it stays constant-weight and really interacts with the parallel/transverse pair geometry. Positive coarse feasibility is not a lift theorem; a higher budget may need retained signed sectors. Do not import older incorrect axis-difference generators.
+
+
+**2026-12-22 clarification.** In the introductory cross equation the C–C coefficient is 1, because the two-section central cross row has already been divided by 2. Earlier prose had coefficient 2. The actual folded equations and checkers used the correct coefficient throughout (the empty-C case has zero C–C term); the audited conclusions and scope do not change.
