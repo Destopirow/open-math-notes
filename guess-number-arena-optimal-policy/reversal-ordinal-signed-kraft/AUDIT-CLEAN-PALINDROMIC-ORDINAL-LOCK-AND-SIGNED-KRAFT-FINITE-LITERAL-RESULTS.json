@@ -1,0 +1,133 @@
+{
+  "literal": 986400,
+  "pairs": 493200,
+  "named": {
+    "L": {
+      "q": "012373210",
+      "layers": [
+        1451520,
+        1272960,
+        1200960,
+        1084512,
+        931320,
+        746892,
+        575702,
+        391464
+      ],
+      "raw": 14187170
+    },
+    "R": {
+      "q": "301242103",
+      "layers": [
+        1451520,
+        1283760,
+        1213920,
+        1099824,
+        947688,
+        778196,
+        599116,
+        412643
+      ],
+      "raw": 14318507
+    }
+  },
+  "r4Head": {
+    "worlds": 10080,
+    "rows": [
+      {
+        "labels": [
+          0,
+          0
+        ],
+        "lengthCounts": {
+          "4": 360
+        },
+        "weight": 43200,
+        "tagCount": 0,
+        "middle": null
+      },
+      {
+        "labels": [
+          1,
+          1
+        ],
+        "lengthCounts": {
+          "4": 960,
+          "5": 1800
+        },
+        "weight": 158400,
+        "tagCount": 1,
+        "middle": null
+      },
+      {
+        "labels": [
+          2,
+          2
+        ],
+        "lengthCounts": {
+          "4": 360,
+          "5": 4800
+        },
+        "weight": 158400,
+        "tagCount": 2,
+        "middle": null
+      },
+      {
+        "labels": [
+          2,
+          3
+        ],
+        "lengthCounts": {
+          "5": 600
+        },
+        "weight": 14400,
+        "tagCount": 3,
+        "middle": "1"
+      },
+      {
+        "labels": [
+          3,
+          2
+        ],
+        "lengthCounts": {
+          "5": 600
+        },
+        "weight": 14400,
+        "tagCount": 3,
+        "middle": "2"
+      },
+      {
+        "labels": [
+          3,
+          3
+        ],
+        "lengthCounts": {
+          "5": 600
+        },
+        "weight": 14400,
+        "tagCount": 3,
+        "middle": "7"
+      }
+    ],
+    "triple": 43200,
+    "unknown": 316800,
+    "headResource": {
+      "literalWidths": [
+        9,
+        5,
+        6
+      ],
+      "fees": [
+        1,
+        1,
+        1
+      ],
+      "bank": 7,
+      "paid": [
+        5,
+        6,
+        9
+      ]
+    }
+  }
+}
