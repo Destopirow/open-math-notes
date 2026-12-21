@@ -1,0 +1,9 @@
+# Real paid support routes and omission-product tools
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction, not human peer-reviewed).
+
+[Independent audit and scoped proof](AUDIT-CLEAN-SINGLE-AXIS-TIMING-AND-PAID-FIBRE-REPAIR.md). Actual same-root r6 replies u6/u2 of the real question Y0231166 have independently replayed signed values 57,120 (+18,972) and 90,624 (+12,936). r5 same already-verified fixed seed tree has independent optimal stopping and explicit-zero choice, 888,582 (+5,718), with zero skipped constant questions. These are actual conditional modules, not unrestricted search optima; their same-root weighted sum with unchanged prior branches is 13,255,853, below 15,442,046. No full monolithic whole-game replay or canonical interval change.
+
+Mathematical toolkit: exact minimum literal Y width for independent one-hole groups (and equally sized requested classes) by nested mean lower bounds and mixed radix equality. For the actual (3,4) product full support identification requires width 18, arbitrary full pairing needs width 8. Independently counted all 11,440 coefficient vectors through physical width 9. Ordered two-hole major-index checksum lift with actual visible masks and 26 joint physical signatures independently checked; does not reveal the deck or imply a compressed compiler runtime gain.
+
+Reproduce using the audit score and math scripts plus exact SHA-pinned unchanged author constructors for r6 and old r5. Optional direct runs of source files may explore other arms; their numeric experiments are not included in the audited claims. See [score output](AUDIT-CLEAN-SINGLE-AXIS-TIMING-AND-PAID-FIBRE-REPAIR-SCORE-RESULTS.json) and [math output](AUDIT-CLEAN-SINGLE-AXIS-TIMING-AND-PAID-FIBRE-REPAIR-MATH-RESULTS.json).
