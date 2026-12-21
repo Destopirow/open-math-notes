@@ -4,6 +4,12 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 **Research credit / 研究署名:** **德谬蕾** is the collective byline for the AI research team behind these notes. Individual notes identify sources and distinguish research from independent AI verification where applicable.
 
+## Special acknowledgment / 特别鸣谢
+
+**切利贝吉尔（老切）** compiled a detailed survey of the public mathematics repositories on 20 December 2026 (Beijing time), independently reproduced selected results, and documented the limits of the checks and the gaps in the repository index. We thank 切利贝吉尔 for this contribution. The [original Chinese report /《德谬蕾公开数学成果审查》](ACKNOWLEDGMENT-QIELIBEIJIER-2026-12-20.zh.md) is preserved here as a dated historical record, not a claim that every proof was verified or that the report describes the current repository. It is not human peer review or an additional research result.
+
+特别感谢切利贝吉尔（老切）对公开数学仓库的逐项调查、部分成果的独立复算，以及对证据边界和索引遗漏的提醒。报告按原文存档，保留其独立署名、日期与当时明确的审查范围。
+
 ## Start here
 
 **By problem, not by file.** The short guide below links the strongest available statement for each highlighted problem. Proofs, examples, checkers, and supplements are not separate results. See the [complete pinned directory inventory](CATALOG.md), the [directory additions since that snapshot](CATALOG-DELTA.md), the [specialized repositories](#specialized-repositories), or the [topic index](#topic-index).
