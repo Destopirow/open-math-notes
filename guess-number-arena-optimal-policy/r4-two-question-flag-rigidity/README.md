@@ -1,0 +1,7 @@
+# Two physical queries recovering six actual r4 flags
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction, not human peer-reviewed).
+
+[Independent audit and scoped proof](AUDIT-CLEAN-R4-TWO-QUESTION-PHYSICAL-FLAG-RIGIDITY.md). At the true r4 reply of Y023456789, 140 actual supports, 60 distinct flag values (membership in {0,1,2,3,6,7}), 10,080 actual ordered targets. Any protocol exactly recovering those flags for all targets in at most two further queries must start with Y of physical width ≥7; at least one of its actual first-reply cells forces a subsequent Y of width ≥7, even allowing other cells to select different modes adaptively. The independent enumeration checks 92,377 first-Y multisets and true common-cell and R-forest bounds, not unrelated maxima. Under two extra coins the forced path uses distinct fresh widths 7 and 8. Both 7→8 and 8→7 attain the same actual 60 flag partition/fees on all 10,080 orders; no score improvement or global bound. Lossy policies remain possible.
+
+Separate true successful-trace conflict cograph: join at differing commands at one shared visible history, disjoint union at differing responses to one common command; exact compatible success-credit recurrence, not net signed score because wrong penalties on other worlds require a full posterior. Independent toy and scope boundary included. No weaker signed arms/score replay asserted. [Full independently computed output](AUDIT-CLEAN-R4-TWO-QUESTION-PHYSICAL-FLAG-RIGIDITY-RESULTS.json).
