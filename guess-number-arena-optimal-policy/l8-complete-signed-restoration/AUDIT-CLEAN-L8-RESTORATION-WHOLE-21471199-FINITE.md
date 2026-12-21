@@ -1,0 +1,56 @@
+# Independent B and shared C: physical L8 signed restoration, synchronized candidate 21471199 /10!
+
+This audit treats the new L8 family bound separately from using unchanged public team mathematics to synchronize Y8/Y9. No paid resources, desktop, participant/evaluator program, mathematical planner, or author verifier was executed. Only prior pinned team proof kernels are reused for C (and as the source of old contract entries in the reported Y9 B/C hybrid). **PASS:** newly independent L8 restoration, Y8 coverage and whole shared replay, and Y9 coverage/once-only restoration using pinned contract rows. Nothing is published or changed by this audit.
+
+## Exact source
+
+Static written-rule ref `c017a0d7f6a4fbc340f41c781b0493842b762b58`, written-rules blob `46a37c05d7717993d3446d5f4214353a26152e3f`. Team inputs (SHA-256):
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION.md` `adc776d9a95ec51771df3ba32eaecf26085f139b4e91d03a7a819dcf78d14282`
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION.js` `cb61f1b7d2c88b71d8dcee58fc8476f4837ee49ae11bfa34a8699e3ce1297329`
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-WHOLE-21471199.md` `2ce1a9b1a944417c3abd86536673f0b165221ac314c6a5e2fee1a4edb9abff30`
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y8-RUN.js` `5cd84fe9b5a40c913232231b8cdd169d9ce984e0e84df915ccea98767a285b09`
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y9-ONE-REOPEN.js` `a869e6a56de9b7c4f31e16167989b5a72716acadf7fa97b700debbdf060ccf3b`
+- `CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y8-OUTPUT-MANIFEST.json` `e0856ba23271837a99ffc7400f1b7aeb365a2da2d08b030eb9de8fe49f420212`
+
+Public inherited L-only check `AUDIT-CLEAN-THIN-CYLINDER-PREFIX-PRICE-ALL-MODES-L-ONLY.md` at `4929124220dcd867c94afd9843bab3a9eee2366b`, SHA-256 `ded14d33a27a1c11d2790d5ff8ec3922696039050a5f5df7972e296ddc6a5513`: confirms the 4,140 equality patterns and the older four small-alphabet Γ rows. The earlier L8 cross-mode signed proof note `CLEAN-L8-CROSS-MODE-SHORT-SHADOW.md` at `f226e7f5f1509a90d93fbb8dc625090b3f1e3064`, SHA-256 `84e3ea417dbd5be97d8a1e23230d5ee1a0ac4a84fa128872423e3b10169313db`, confirms old restoration arithmetic and other retained bounds. The four previous Y9 reopen bounds are inherited, pinned and separately audited in `AUDIT-CLEAN-Y8-Y9-LOW-GATE-21474238-FINITE`; no expensive repetition of these four or 43 historical active groups.
+
+## B: complete new L8 local arithmetic
+
+First physical L8 is fresh and costs one coin. Only actual visible replies 0 and 1 can have a correct empty or singleton stop; a second action in the restoration scope must be physically fresh (width 1…9 other than 8). Later stops with debit greater than two do not contribute. A short length-one target cannot contain digit 1; each short singleton has raw weight 40320, empty 362880. For each physical Y child label, the maximum early corrected value is the positive part of 11 times the largest eligible short weight minus 4 times the complete actual middle (lengths 2…5) weight. A stop may get only one individual correct short; an empty and a same-label singleton cannot both be collected. The positive-part zero option is a relaxation, not an asserted legal way to attain every local maximum. The L0 and L1 continuation maxima can be summed only because the first reply is truly observed.
+
+For a fixed actual named palette I and repeated names B, L0 contains all orders of supports disjoint from I. L1 with j≥1 selected names has k!/j! orders whenever their occurrence intervals are disjoint, with their order necessarily the reverse of the intervals. Any overlap creates both pair orders in q and forces the L response ≥2, so no such world is L1. The endpoint construction makes all intervals of repeated names straddle all singletons and overlap each other; this safely minimizes middle mass simultaneously for every second Y label. Adding repeat designations up to 8−|I| only removes L1 middle worlds, so bounds narrower actual repetition without relabeling the true child. Within each max-repeat role, there are actual such width-eight words. For the other modes G and L (including legal unary G) have at most two short labels total, R only one (R width one gives empty tuple); therefore their safe caps, also including direct S, are 4,435,200 on L0 and 887,040 on L1. No middle losses are credited to this relaxation.
+
+Independently generated actual (I,B) subsets from named masks first and deduplicated only the orbits of the five ordinary names {0,6,7,8,9}, never permuting the five distinguished names 1…5. This yields **488** roles. Generated each fresh physical Y coefficient vector explicitly. If fewer than three different coefficients occur among the nine legal singleton names, L1 has at most two short labels; L0 also has at most two including the empty (with no eligible zero, either there is a global zero outside eligible names leaving only one positive coefficient, or all nine legal singletons are positive and width≤9 makes all their coefficients one). Thus the remaining **64,716** vectors suffice. Independently counted all **372** legal middle support masks with literal forbidden digit k removed. In L0, unlike the author replay, reduced to coefficients on outside names only, since named palette digits are neutral; padding by one palette digit gives a legal fresh physical width if the effective sum was 0 or 8. L1 used separate precomputed exact Y bins, fresh coefficients, sorted support debits and a monotone remaining-credit cutoff. The frozen result retains all 488 reconstructed role maxima and orbit multiplicities. Independent Bell recurrence gives [1,1,2,5,15,52,203,877,4140]; this counts equality patterns, not their expensive evaluations. No bottom 4,140-case engine was rerun.
+
+| Actual distinct names | Orbit roles | Maximum safe Γ |
+|---:|---:|---:|
+| 5 | 181 | 6168960 |
+| 6 | 190 | 6320640 |
+| 7 | 101 | 6257280 |
+| 8 | 16 | 5765760 |
+
+Separate direct literal LCS witness on actual L06578906: enumerated all legal ordered targets of lengths 0…5 (18,730), and tested both frozen width-nine coefficient words. L0 gives 5322240. L1 gives 998400 with middle masses 7200, 45840, 30000 in eligible labels 0,2,4, respectively. Neither is net game score. For actual n≤4, the already audited Γ bounds 5765760/6209280/6226560/6410880 still dominate; hence the common Γ≤6410880. Replace the old uniform restoration once:
+`21493591649768 − 60000(6975360−6410880) = 21459722849768`.
+Integer raw L8≤21459722, with no second subtraction of an earlier refinement.
+
+## Y8, B and one unchanged-kernel C
+
+Three independently length/hash-verified author fragments concatenate to 95,413 bytes with SHA-256 `6b51c3e7b4febd41eb57d2f42a5af355451e68c5521d6f70d1426166cfbf2f5c`. B independently enumerated all 24,310 labelled weak compositions, exactly the 477 pinned group keys (positive sorted shape plus actual digits 2,8,9). Checked each of 157 unique activated true identities and 1,119 existing action-row meet inequalities with unchanged same-response companion sums, 4 older exact/coarse restoration formulas, and direct support counts and priced stop arithmetic at all four ranked bounds. The 51 older whole-root certificates are inherited and not a separate additive debit (nor asserted disjoint from activations). The sole C change is `21493591999999 → 21471199999999` in the previously audited team mathematical core at `4929124220dcd867c94afd9843bab3a9eee2366b`, SHA-256 `12f9595097efe93fd625c9d41ac3de6e8d02dd54f8a37eaaa6e06ecc0ca7302e`, with three skyline parts plus Y7/Y8 manifests from `a72fd3a290523b261feefd6cc394b663e7f06cde`. The bound is the actual returned peak, not the threshold. Compared the actual `win` field. **The single full C output was byte-identical** to all three independently hashed frozen fragments, including every reported arithmetic row: 95,413 bytes with the same SHA-256; it reproduced all 477 / 24,310 / 51 / 157 counts. Transformed kernel SHA-256 `1f01e1e4d6f1bf5c993877911739a867d5985089c436fa366eddd9e2ec542f3f`. Top [3,0,0,0,1,1,1,2,0,0] scaled 21471190259991, twin 21471174726420, fourth 21471172114980. Floor Y8≤21471190.
+
+## Y9, exact B reapplication of support/price/credit with shared C contract input
+
+Only group `1,1,1,1,1,2,2:0` is newly activated on the published safe physical ledger, not a choice by hidden length. Same vetted team proof Git blob `4615d94236e7a47378667698faecf9a955bdfe4d` (text SHA-256 `7c728175de6a11ef34d1b68704e67ce1e88ee5e105fe258d8510f885fd224d5f`) and three skyline feeds. On each of its 756 true roots, separately reconstructed the literal weighted support counts, G/R arity counts, physical paid width, exact ceiling restore, signed direct stop and local raw cap across all labels. Compared the signed-plus-gamma and raw-local alternatives with the existing contract entries, never counted price restoration twice, and never crossed the older internal zero-tightening gate. Independently agreed at peak **21230578201809**. No whole-kernel independent reimplementation of the underlying expensive contracts is claimed.
+
+The full named Y9 census is 48,620 roots in 97 groups: 43 inherited active groups/39,480 roots, four previous reopens/1,344 roots, 756 new, and 49 remaining/7,040 roots. The latter safe max 21468300682043; the maximum 21471199408205 of 43 older active groups is inherited and controls Y9≤21471199. A physically swept row optimum is no more than a proven upper over continuations, not an attainment claim.
+
+## Result and next action
+
+All scaled maxima use millionths of a raw payoff point, and the total raw payoff is integer, so floor, not ceiling. With inherited Y1–5 21316587, Y6 21402843, Y7 21461674, other L≤21374970, G≤21383859, R≤21191303 and S≤362880, the candidate whole upper is **21471199/10!**, controlled by Y9 and −3039 from 21474238. L8 improvement alone is not this global improvement. No canonical update here; lower 15442046/10! is unchanged. For the next tightening, audit identified maxima within the inherited 43 active Y9 groups and the Y8 separation of just nine raw points before proposing a new global value.
+
+Reproducer: use `node AUDIT-CLEAN-L8-RESTORATION-WHOLE-21471199-FINITE-INDEPENDENT.js <sky1> <sky2> <sky3> <Y7 manifest> <Y8 manifest> <Y8 shared kernel> <Y9 shared proof> <inherited cross-mode L8 markdown> <old L-only audit markdown> <Y8 output P1> <P2> <P3> [--full]`. `--l8-only` skips all other files and reruns the new finite L8. Input source hashes and expected structural differences are checked; full C need not be repeated for routine reading.
+
+Measured hosted elapsed: complete independent L8 support/role and literal witness 58614 ms (preparation 4584 ms); independent Y8 amounts and coverage 31 ms; the sole complete Y8 C 348640 ms; Y9 shared input/independent ledger 7841 ms. No second large C was run. Actual model/quota tokens not observed.
+
+Reproducer SHA-256 `6aa3b874b760ae9c7c471c5ff610f30a832b2f152eee50cc77767f0812c67618`; results `2a0221792d57dac149ef557613dc5eb866ce8c1d863158ee06a15fd538a5f149`. The latter compactly preserves each real L8 orbit’s maximizing rows and the exact matched Y8/Y9 summaries.
+
+**Portable release note:** manifest/result path fields are basenames and frozen author prose has a release-status header. The source-text SHA values refer to original files; proof scripts and raw output fragment bytes are unchanged.

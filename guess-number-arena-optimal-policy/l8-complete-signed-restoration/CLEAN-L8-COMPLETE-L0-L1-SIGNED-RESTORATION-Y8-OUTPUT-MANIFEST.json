@@ -1,0 +1,21 @@
+{
+  "bytes": 95413,
+  "sha256": "6b51c3e7b4febd41eb57d2f42a5af355451e68c5521d6f70d1426166cfbf2f5c",
+  "parts": [
+    {
+      "path": "CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y8-OUTPUT-P1.txt",
+      "bytes": 40000,
+      "sha256": "5aac06174dbd5e3ae79db1f503984fdf9e568619fea79158c13eea8c4bda4993"
+    },
+    {
+      "path": "CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y8-OUTPUT-P2.txt",
+      "bytes": 40000,
+      "sha256": "4f6b39675825c17ec971516169a5e378eb6f6573d9ee993bfbb98a0561cb83c5"
+    },
+    {
+      "path": "CLEAN-L8-COMPLETE-L0-L1-SIGNED-RESTORATION-Y8-OUTPUT-P3.txt",
+      "bytes": 15413,
+      "sha256": "2f7fdf12faf21b9eff7791e13266b6093a06b7d8832435a8b838aaacf2c0350a"
+    }
+  ]
+}
