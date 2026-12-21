@@ -1,0 +1,1 @@
+"use strict";const assert=require("node:assert/strict");const masks=Array.from({length:32},(_,x)=>[0,1,2,4,8,16].reduce((u,t)=>u^(1n<<BigInt(t^x)),0n));let counts=[0,0,0,0,0];function go(i,k,m,u){if(!k){if(u===0n)counts[m]++;return}for(let j=i;j<=32-k;j++)go(j+1,k-1,m,u^masks[j])}for(let k=1;k<=4;k++)go(0,k,k,0n);assert.deepEqual(counts,[0,0,0,0,0]);console.log(counts);

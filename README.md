@@ -571,6 +571,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Physical q−4 exterior-carrier rank gate](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS4-FULL-K0-EXTERIOR-CARRIER-GATE.md).** In the specified actual 19/22 P8, q=−4 inlet, the 13-point exterior F must have full affine rank 8; physical parity/occupancy and true phase tests exclude rank≤7 without assuming proper K0 closure. [True affine thin cuts](davenport-fourier-dimension-nine/TRUE-AFFINE-THIN-CUTS-F13-F14.md) give actual 1/12 or 2/11 cuts for full-rank F13, 1/13, 2/12, or 3/11 for F14. [Local signed inverse support budget](davenport-fourier-dimension-nine/BINARY-ODD-INVERSE-LOCAL-PARITY-SUPPORT-BUDGET.md) uses integer cancellation before parity. Independent AI mathematical/local finite audit. Full rank8, remaining q values, whole 19/22 and ν(9) open.
 
+- **[Physical q−6 true low-two thin-cut exclusion](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS6-FULL-F-TRUE-THIN-CUT-LOW-SELECTORS.md).** All six actual 1/13 and 2/12 low-two rows are excluded under full F14 rank8; [grounded five-cube packing](davenport-fourier-dimension-nine/SIGNED-FIBRE-ANCHORED-CUBE-PACKING-TRANSFER.md) has sharp mass seven, with a genuine nine-unit unanchored witness. Independent mathematical and exact finite check. Higher deficits and 3/11 cuts remain open; no new whole-axis or ν(9) claim.
+
 ### Additive number theory
 
 - **[Same cyclic-subfield index, different invariant factors](cyclic-subfield-invariant-factors/README.md).** Tame and wild abelian number fields over the rationals with the same Galois group and de Smit index can have quotient exponents whose ratio is unbounded. Includes the smallest-degree contrast, in degree eight, and two exact checks.
