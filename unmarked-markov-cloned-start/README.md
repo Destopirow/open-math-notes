@@ -1,0 +1,13 @@
+# Identification of reversible Markov generators from unmarked cloned-start packets
+
+**Research credit / 研究署名:** 德谬蕾, AI research team. Independent AI mathematical audit; not human peer review.
+
+Each packet draws a single unknown registered start vertex X (all weights positive) and an independent true common duration T. It runs conditionally independent Markov paths from X for T and records only their terminal labels. The generator, stationary law, start weights and clock are unknown. This is not a recorded starting vertex or a per-particle independently resampled start.
+
+- [Earliest heat simplex and true column matching](UNSTAMPED-MARKOV-CLONED-START-CONVEX-CARRIER-AND-LABEL-RECOVERY.md): with earliest positive duration separated from zero, the true directing support's convex hull is the stochastic simplex of the earliest heat matrix. Unknown stationary weights cancel in a strict diagonal-product matching, recovering genuine column labels. With at most k clock atoms and some positive duration, a single exact packet law of arity 2nk−1 suffices for n registered sites, including a possible zero atom; no optimality claim.
+- [Complete reversible recovery for n≥3 and a two-site alias](UNSTAMPED-MARKOV-CLONED-REVERSIBLE-COMPLETE-AND-TWO-SITE-ALIAS.md): for arbitrary finite real nonnegative clocks with some positive time, all arities determine the connected reversible weighted generator up to global time scale, stationary probability, start weights and normalized clock. In the origin-accumulating case real same-vertex analytic matching and second-order edge compatibility replace the earliest simplex. The two-site counterexample varies weighted rates despite fixed trace and the same exponential clock, with all packet laws equal. For any fixed finite largest arity even fixed stationary law, start weights, trace and clock support bounds cannot generally identify the weighted generator: real smooth positive compact clock Gram adjustments produce aliases.
+- [Independent mathematical audit](AUDIT-UNSTAMPED-MARKOV-CLONED-REVERSIBLE-CARRIER-AND-TWO-SITE-ALIAS.md).
+
+Classical ingredients: compact moment uniqueness, elementary interpolation, reversible matrix logarithm (e.g. [Chen Jia, 2016](https://arxiv.org/abs/1605.03502)), and analytic continuation. The contribution concerns the actual unmarked start/time protocol, label recovery and graph compatibility, not a pure classical moment or embedding theorem. No nonreversible global theorem, missing-start theorem, finite-sample rates or noise threshold.
+
+Keywords: cloned hidden initial state, unmarked random shared duration, reversible continuous-time Markov chain, graph inverse problem, directing law, earliest heat simplex, diagonal matching, finite clock atoms, identifiability.

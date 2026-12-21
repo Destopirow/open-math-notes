@@ -216,6 +216,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Two shared-clock circle particles and square-pair rigidity](blind-diffusion-clock-inverse/SHARED-CLOCK-TWO-CIRCLE-PARTICLES-SPARSE-SPECTRUM-RIGIDITY.md).** Sparse scalar circle spectrum defeats every finite speed menu, but the joint law of two independent full-active particles sharing a genuine clock identifies the initial law and clock up to heat delay. With known earliest support, two is sharp. A five-dimensional square-sum valuation lemma is the mathematical interface; correlated initialization gives actual aliases. Independent AI mathematical audit, no finite-sample claim.
 
+- **[Reversible Markov generator identification from unmarked cloned-start packets](unmarked-markov-cloned-start/README.md).** Actual hidden common start and time, registered terminal particles: all arities recover a connected reversible weighted generator up to time scale on ≥3 sites; two sites admit genuine fixed-trace, same-clock aliases. At most k clock atoms give finite upper arity 2nk−1 (not minimal); arbitrary clocks defeat every fixed finite arity even with calibrated start weights. Independent AI mathematical audit, not human peer review.
+
 ### Polytope volume and incidence treewidth
 
 - **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
