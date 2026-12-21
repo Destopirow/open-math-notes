@@ -58,6 +58,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Geometry, convexity and inverse measurements
 
+- **[Registered boundary-ray inverse laws and sharp rough TV stability](registered-boundary-ray-law/README.md).** Observing only actual boundary sample directions, exact scale-quotient recovery has different critical weights for rough, C¹ and polytopal priors. For q≥0 the sharp full-law TV-to-Hausdorff powers are 2/3 (d=2), 1/2 (d=3), 1/(d−1) (d≥4), and 2/(d+1) with C¹,¹ polar bounds. Real aliases and independent analytic audit; no finite-angle or negative-weight TV claim.
+
 **Reading map:** [Convex geometry through its measurements](convex-geometry-reading-map/README.md) organizes the public series by observation, theorem, counterexample, and evidence, with a Chinese starting guide and a pinned coverage index.
 
 **Random convex-body support packets:** [complex Waring rank controls exact identification; real typical rank controls noise-free stability](convex-support-packets-waring-rank/README.md). Same-body registered direction packets under a fixed finite-dimensional near-ball coefficient prior; true aliases below the exact threshold, sharp logarithmic instability with an open blind cone, positive-power modulus under a dense cone (full positive tagged design or conditional-sup). Restricted aperture and shared versus independently erased rotations change the real observation geometry. This is not a new Waring rank classification or a finite-sample statement.

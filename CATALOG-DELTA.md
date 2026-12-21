@@ -48,3 +48,5 @@ The preceding main snapshot `583520ac3519` has 352 top-level directories. This r
 ## Additional inverse-law directory (December 21)
 
 - [unmarked-random-clock-inverse](unmarked-random-clock-inverse/README.md): moment-free random clock inverse laws and absorbing transport criteria (navigation entry, not a count of theorems).
+
+- [registered-boundary-ray-law](registered-boundary-ray-law/README.md): actual radial boundary sampling, sharp full-law TV rates and weighted exact classification (navigation entry).
