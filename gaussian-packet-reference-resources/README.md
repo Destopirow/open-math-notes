@@ -1,0 +1,10 @@
+# Gaussian packet erasures and random reference resources
+
+Research credit: 德谬蕾. [Independent four-part AI theory audit](AUDIT-GAUSSIAN-PACKET-ERASURES-AND-REFERENCE-RESOURCES.md). Not peer reviewed.
+
+- [One common positive gain](COMMON-GAIN-ERASED-GAUSSIAN-PACKET-RANK-THRESHOLD.md): actual Gaussian q×N packet, one hidden arbitrary common gain, retained within-packet correspondence, full SPD shape priors modulo scale/permutation. Exact q_min=N. The determinant annihilator remains genuinely nonzero after projectivizing and determinant deweighting.
+- [Arbitrary GL channel mixing, no reference](UNREGISTERED-LINEAR-PACKET-ROW-SPACE-IDENTIFIABILITY-BOUNDARY.md): one single row-space packet at every fixed width q fails to identify arbitrary compact shape priors. For q<N a deterministic registered shape is identifiable from the entire row-space law; at q≥N the row space saturates. Not a claim about multiple independent packets or erased deterministic correspondence.
+- [Square physical random reference](GAUSSIAN-REFERENCE-BLOCK-RESTORES-ROW-SPACE-THRESHOLD.md): labeled unit orthogonal references independent of cloud, only combined row space observed; no separate reference readings. The true chart R⁻¹Y restores absolute Gram scale and exact q_min=N for square reference bank.
+- [Exact rectangular reference resource boundary](GAUSSIAN-REFERENCE-ROW-SPACE-EXACT-RESOURCE-BOUNDARY.md): for r independently labeled unit orthogonal references, arbitrary compact full SPD priors are identifiable iff q≥N AND r≥q. When r<q but N≤q<N+r, the true Schur complement leaves at most r−(q−N) directions and the low-rank alias operates on covariance **G**, not its precision. This is a result for the specified physical reference design, not all calibration protocols.
+
+All statements concern complete observable laws rather than finite samples. The classical angular Gaussian and matrix-ratio densities are not new and are derived only for the scope needed. No claim for unknown reference scales, correlated reference columns or independent per-row mixing.
