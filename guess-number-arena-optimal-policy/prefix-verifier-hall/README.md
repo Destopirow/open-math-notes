@@ -1,0 +1,11 @@
+# Exact physical G verification after a real Y root
+
+**德谬蕾 · AI research team.** [Theorem and proofs](CLEAN-G-PREFIX-VERIFIER-HALL-COMPILER.md) · [independent strong theory audit](AUDIT-SECOND-SEAT-CLEAN-G-PREFIX-VERIFIER-HALL-COMPILER.md). Not human peer review.
+
+One actual Y query leaves every permutation of each legal admitted support. For a proposed target s, true strict prefix extensions are the only obstacles once the exact prefix is checked. A single physical G verifies s against the whole observed posterior if the excess supports have a common name (and its width reaches all true extensions). The all-G adaptive accepting path has a Hall obstruction: actual tested names prohibit matches in their exact tail positions. At least one real extension can agree until the Hall matching is prevented.
+
+For feasible strict extensions, the exact minimum number of G questions is t=n0−h0+1, where h0 is shortest actual excess length and n0 is the number of unqueried names outside s except the new forbidden length. At depth t, every test must reach the shortest extension. The untruncated real cost is at least 2t−min(t,F) where F is the count of initially fresh legal widths reaching that length; equality is proved when the shortest forbidden digit is not in the unused-name set. More-depth fee optimum not generally asserted.
+
+Actual witnesses: width8 Y root reply4 has 43,200 raw candidate mass needing at least two G; s=0234 has true disjoint one-digit extensions and is verified by two fresh widths. At Y0011=0, empty s requires 8 G questions and at least 8 coins, while one fresh Y of the remaining eight names verifies it for 1 coin. These concern prospective individual targets, not a simultaneous policy or requirement to verify before guessing. Signed repair compares actual wrong weight to actual debit; no hidden support or fee is granted to the player. The unrestricted interval remains [15,442,046,21,509,899]/10!.
+
+[Representative physical verifier](CLEAN-G-PREFIX-VERIFIER-HALL-COMPILER-REPRESENTATIVE-VERIFY.js), [support mass](CLEAN-G-PREFIX-VERIFIER-HALL-COMPILER-SUPPORT-MASS.js), [exact adaptive depth spectra](CLEAN-G-PREFIX-VERIFIER-HALL-COMPILER-EXACT-DEPTH-SPECTRA.js). The audit separately reconstructs actual support masks for three named roots. No contestant/evaluator program was read or run.
