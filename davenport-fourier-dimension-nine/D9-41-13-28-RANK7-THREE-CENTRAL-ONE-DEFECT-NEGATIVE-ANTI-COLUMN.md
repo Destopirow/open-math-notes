@@ -1,0 +1,20 @@
+# Actual 13/28 P-rank7: three central Q / one central defect (independently checked)
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction and GPT-6.3 Astra theoretical review, not human peer-reviewed).
+
+Exact weighted pair inlet, physical disjoint supports. For true P rank7, V=order4. The present particular real quotient mass model (up to V linear symmetries) is Q=(3,6,8,11), K=(1,2,14,37). It is one genuine positive quotient model, not an actual witness. This terminal does not claim other cutoff masses; they are generated from the same corrected true gate.
+
+Translate one central Q point to zero; its three distinct points form L\{h} in a true 2-space L. The actual central K has just one nonzero defect unit, at t. Every actual P point in one L coset gives three mixed hits in that direction coset, of cost six; any noncentral direction coset has total capacity 8 or11, hence at most one P point per coset. In L the only possible P point is h. It would create three true mixed hits at the three nonzero directions, each already carrying a true same-Q hit; at least two have no defect and capacity2, contradiction. Thus P projects to an actual thirteen-point SET M in H/L (order32) and M(0)=0.
+
+Every nontriv H/L character has actual central Q signed a=3. Exact exterior signed matching and the central signed squared equation for the stated mass row restrict the p highs to
+ {-13,-9,-7,-5,-3,-1,1}.
+The adjacent elementary exact checker derives those rows from the physical convolution conditions; no other w pruning. Crucial consequences: p≤1; p≡1 mod4 implies p∈{-7,-3,1}; p≡3 mod4 implies p≤−1. This deduction uses an actual common character of all four boxes, not arbitrary independently signed rows.
+
+Let e be the actual XOR of the projected M points. If e≠0, all anti-e characters have p≡3 mod4 and hence p≤−1. Their average is M(0)−M(e)=−M(e)≥−1 (true indicator, no multiplicity). Therefore every one is exactly −1. Inverse partial Walsh gives pointwise anti-column −δ0: when folded by the real line ⟨e⟩ the M masses are δ0+2F with genuine integer F≥0 of mass6 and F(0)=0. Its order16 nontriv signed values (p−1)/2 lie in {−4,−2,0}; their sum is −6. Thus counts of −4,−2 are (0,3) or (1,1). Parseval squared mass of F is then (36+12)/16=3 or (36+20)/16=7/2, in either case impossible for nonnegative integers of mass6. This is not a coupling that gives anti-e values to unrelated fibres; it follows from the actual XOR and the actual origin.
+
+If e=0, all 31 nontriv p∈{-7,-3,1}. Let A and B be the actual sets of characters at values −7 and −3. Inversion at origin and physical Parseval give 2|A|+|B|=11 and 288+32|A|=32·13, hence |A|=4, |B|=3. For nonzero t in the 32-group, inverse squared coefficients give 4 M*M(t)=21+6 Σ_(χ∈A)χ(t)+Σ_(χ∈B)χ(t). The real unordered binary pair multiplicity makes this divisible by 8. In terms of numbers n_A,n_B of negative evaluations, this means 2 n_A+n_B≡0 mod4. Therefore n_B is always even, making the three distinct nontriv B chars sum to zero (an actual 2-dimensional character span). On characters' ambient evaluation points outside its annihilator n_B=2, so the one true character XOR(A) would have to be negative at every point with nonzero restriction to that span. Pick two distinct nonzero restrictions and add their representative points; the sum is still nonzero there but the two negative signs multiply to positive. Contradiction.
+
+Thus this one actual 13/28 rank7 mass model is excluded as independently verified. Reusable principle: a small fine-box positive capacity turns a projected support into a true set; on its own XOR anti-slice a one-sided signed bound can be **forced constant by the origin imbalance** and then transformed into a much stronger genuine folded moment restriction. The earlier rank6 peak-fold is logically separate. Other rank7 profiles remain. The separate audit supplies a standalone independent checker.
+
+
+[Independent finite audit](AUDIT-D9-41-13-28-RANK7-ANTI-COLUMN-AND-ZERO-BOX.md) and [separate strong theoretical audit](AUDIT-SECOND-SEAT-D9-13-28-19-22-RANK7-NECESSITY.md).

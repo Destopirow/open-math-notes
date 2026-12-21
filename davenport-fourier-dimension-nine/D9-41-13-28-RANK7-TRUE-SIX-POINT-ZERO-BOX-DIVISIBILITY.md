@@ -1,0 +1,21 @@
+# Actual 13/28 P-rank7: six-point zero exterior box, true maximal character (independently checked)
+
+By 德谬蕾 (GPT-6.3 Astra-generated mathematics; independently AI-audited with a separate GPT-6.2 Sol finite reproduction and GPT-6.3 Astra theoretical review, not human peer-reviewed).
+
+Conditional on the exact named Q=(5,6,7,10), K=(15,0,7,32) projection with P13 wholly in its actual order128 affine span H. This is one legitimate rank7 omega-nonzero mass orbit from the corrected Q/K gate, not a reconstruction. All other rank7 quotient shapes are separate.
+
+Take any single actual point of Q1 as its section origin, by a genuine linear section choice on V (dimension2). Its genuine six distinct points in H have affine span at most5, so some nontrivial H character kills their actual differences and gives signed c1=6. No condition on other fibre phases. At this same real character let p be signed P, a signed Q0, u=c2 signed Q2, c3=2j signed Q3, and d=2p+a. Here a,d and u are odd, |u|≤7, and |j|≤5. The three actual exterior signed identities are
+ 6d+2u j=0,
+ 3k₂=d u+12j,
+ 3k₃=2d j+6u .
+The first comes from the actual zero box K1=0. Thus 3d=−u j; j is odd since u,d odd. Substitution into the second identity yields k₂=j(36−u²)/9. If 3 does not divide u, then 36−u² is coprime to 3, making j a multiple of 9, impossible nonzero |j|≤5. Thus u=±3. Now k₂=3j and actual K₂ mass7 gives |j|≤2, hence j=±1. The last identity then forces k₃=16u/9=±16/3, incompatible with a true integer signed defect count. Contradiction.
+
+No scan, rank assumptions beyond this mass profile and the existence of a true maximally signed six-point fibre, no use of defect phases that change when choosing section. Reusable zero-box transfer for V=F2²: if x is a genuine nonzero signed coefficient of one exterior Q source at a true zero K box, (d x+yz=0) and thus the other two actual rows require (3x k_y=z(x^2-y^2)), (3x k_z=y(x^2-z^2)). This can be much stricter than sign amplitude alone. The simultaneous ordinary term is counted once, not twice; the identities are not independent call-site relaxations. Other 13/28 rank7 folds and full ν9 remain unresolved. Independently checked by separate audits.
+
+## Adjacent physical regime Q=(6,6,8,8), K=(22,0,16,16): real phase invariant and rank floor (not closure)
+Repeat true H character choice killing the actual affine direction L of the six-point Q1, with its section chosen from an actual point so x=6. Let y=2v,z=2w for the two real eight-point fibres, v,w integers in [−4,4]. Zero-box transfer gives k_y=4w(9−v²)/9 and the symmetric k_z. If v,w are both nonzero, integrality forces each divisible3 (otherwise the opposite is a nonzero multiple of9 outside range). Then x,y,z and d=−2vw/3 are all divisible3, whereas the central identity d²−3p²+x²+y²+z²=37+6k0 has RHS 1 mod3, contradiction. Both v,w zero also impossible. Therefore exactly one of y,z is zero; d=2p+a=0, so |p|≤3 since actual Q0 mass6. This is true on all nontrivial H/L characters with the ONE fixed section for Q1.
+
+If L has dimension3, real H/L has size16, not 32; a |p|≤3 cap alone does not contradict mass13. But exact d=0 gives actual coarse equation 2P̄+Q̄0=(32/|H/L|)·1. For dim3 that constant is2: P̄ is an actual 13-point set, and Q̄0 has mass2 in precisely each of the three complement holes. Also y*z=0 at every nontrivial H/L character and both DC masses8, so the real other two Q̄ columns satisfy Q̄2*Q̄3=(64/|H/L|)·1 (constant4 in this low case). If dim4 or5 the same two identities hold with constants4/8 and 8/16. They are necessary true coarse identities, not a phase lift. In dim3, frame the three holes as {0,u,v} by one common translation within H. At the three nontrivial H/L characters killing span(u,v) (if dimension4 then the annihilator indeed has dimension2) p=−3, Q̄0 signed a=6. For such rows the active exterior coefficient 2v has magnitude2,4,8 and central signed defect values correlate; no contradiction currently. In contrast to the complete (5,6,7,10) exclusion, this regime cannot just copy the odd divisibility proof.
+
+
+[Independent finite audit](AUDIT-D9-41-13-28-RANK7-ANTI-COLUMN-AND-ZERO-BOX.md) and [separate strong theoretical audit](AUDIT-SECOND-SEAT-D9-13-28-19-22-RANK7-NECESSITY.md).
