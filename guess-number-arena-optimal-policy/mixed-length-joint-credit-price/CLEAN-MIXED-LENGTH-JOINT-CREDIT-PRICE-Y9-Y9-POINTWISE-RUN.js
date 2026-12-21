@@ -1,0 +1,20 @@
+"use strict";
+const fs=require("node:fs"),crypto=require("node:crypto");
+const [old,kernel,...rest]=process.argv.slice(2),sky=rest.filter(x=>x!=='--to-l8'),extended=rest.includes('--to-l8');
+if(!old||!kernel||sky.length!==3)throw Error('old published JS, new kernel JS, three skyline files');
+const blob=fs.readFileSync(old);
+const git=crypto.createHash('sha1').update(Buffer.from('blob '+blob.length+'\0')).update(blob).digest('hex');
+if(git!=='4615d94236e7a47378667698faecf9a955bdfe4d')throw Error('old public blob pin');
+const CUT=require(require("node:path").resolve(kernel));
+const SELECT0=[{pt:[1,1,2,5],e9:2},{pt:[1,1,2,5],e9:5},{pt:[1,2,2,4],e9:1},{pt:[1,2,2,4],e9:4}];
+let s=blob.toString('utf8');
+function once(a,b){if(s.split(a).length!==2)throw Error("splice "+a);s=s.replace(a,b);}
+if(extended)SELECT0.push({pt:[1,1,1,1,1,2,2],e9:1},...Array.from({length:4},(_,e9)=>({pt:[1,1,2,2,3],e9})));
+once("if(BigInt(SAFE.get(pt.join()+':'+e9))<21520423000000n)continue;","if(!SELECT.length&&BigInt(SAFE.get(pt.join()+':'+e9))<21520423000000n)continue;");
+once("q=-price,lr=-price,n1=pre.reduce","q=-price,lr=-price,HIS=counts.map((M,k)=>M.get(pre[k])[r]),n1=pre.reduce");
+once("let v=t+TAX*B(short);if(v>lr)lr=v;","let v=t+TAX*B(short),jc=B(CUT(HIS,a,u))*D0-price;if(jc<v)v=jc;if(v>lr)lr=v;");
+once("'REPORT','NO_THIN',full","'REPORT','NO_THIN','CUT',full");
+once("&&pre.every((c,i)=>c===x.pre[i])","&&(!x.pre||pre.every((c,i)=>c===x.pre[i]))");
+once("pins,SAFE,[],A,ablation);","pins,SAFE,SELECT0,A,ablation,CUT);");
+once("active.slice(0,2).map","active.map");
+new Function("require","process","CUT","SELECT0","console",s)(require,{argv:["node","trusted-static-certificate",...sky]},CUT,SELECT0,console);
