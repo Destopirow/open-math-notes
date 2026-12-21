@@ -44,3 +44,7 @@ The non-recursive top-level trees at `ab7c43a5cf00` (351 directories) and `b9892
 ## Further directory addition (December 20, Gaussian energy release)
 
 The preceding main snapshot `583520ac3519` has 352 top-level directories. This release adds one new directory and removes none, for navigation only (not a theorem count): [gaussian-pair-energy-shells](gaussian-pair-energy-shells/README.md).
+
+## Additional inverse-law directory (December 21)
+
+- [unmarked-random-clock-inverse](unmarked-random-clock-inverse/README.md): moment-free random clock inverse laws and absorbing transport criteria (navigation entry, not a count of theorems).

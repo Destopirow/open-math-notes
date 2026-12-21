@@ -208,6 +208,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Analysis, optimization and algebra
 
+- **[Full-field inverse laws with unmarked random clocks](unmarked-random-clock-inverse/README.md).** Arbitrary priors and known independent nonnegative clocks: moment-free self-adjoint heat law identification, finite absorbing transport iff clock support reaches zero, and half-line finite lattice clock iff its generating polynomial is free of open-unit-disk roots. The critical two-time clock is identifiable but lacks a uniform TV inverse modulus. No general nonlattice converse, partial observation or finite-sample statement. Independent AI theory audit.
+
 ### Polytope volume and incidence treewidth
 
 - **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
