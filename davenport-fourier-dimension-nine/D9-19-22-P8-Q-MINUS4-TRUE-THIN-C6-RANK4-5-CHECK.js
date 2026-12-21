@@ -1,0 +1,23 @@
+"use strict";const T=[0,1,2,4,8,16],bits=Array.from({length:32},(_,i)=>T.reduce((r,x)=>r^(1<<(i^x)),0));let mins=Array(6).fill(32);const wt=x=>{let r=0;for(x>>>=0;x;x=(x&(x-1))>>>0)r++;return r};function go(i,k,n,b){if(!k){mins[n]=Math.min(mins[n],wt(b));return;}for(let j=i;j<=32-k;j++)go(j+1,k-1,n,b^bits[j]);}for(let n=1;n<=5;n++)go(0,n,n,0);const a=(function(){
+const T=[0,1,2,3,4,5,6,7], G=T.map(t=>+(t===0)),C=T.map(t=>6*(t===0)),cv=(a,b,t)=>T.reduce((s,x)=>s+a[x]*b[t^x],0), h=(n,k)=>k===1?[[n]]:Array.from({length:n+1},(_,x)=>h(n-x,k-1).map(z=>[x,...z])).flat();let out=[];
+const allU=h(8,8), allD=h(3,8),extras=Array.from({length:6},(_,n)=>h(n,8)), wt=a=>a.toString(2).replaceAll("0","").length,mat=T.map(c=>T.map(t=>(-1)**wt(t&c)));
+let seen=new Set(), reps=[], aut=[];
+for(let a of T.slice(1))for(let b of T.slice(1))if(a!==b)for(let c of T.slice(1))if(c!==a&&c!==b&&c!==(a^b))for(let y of T)aut.push(T.map(x=>y^((x&1)?a:0)^((x&2)?b:0)^((x&4)?c:0)));
+const cost=n=>n%2?6:n===2?4:0;
+for(let F of h(12,8)){if(![0,2].includes(F.filter(x=>x%2).length)||F.reduce((s,n)=>s+cost(n),0)>14)continue;let key=F.join(",");if(seen.has(key))continue;let z=F.findIndex(v=>v), W=new Set([0]);for(let t of T)if(F[t]&&!W.has(t^z))for(let j of [...W])W.add(j^t^z);if(W.size!==8)continue;for(let g of aut)seen.add(g.map(i=>F[i]).join(","));reps.push(F);}
+let scope=[0,0],nums=[0,0,0,0,0],surv=[];
+for(let F of reps){let type=F.filter(x=>x%2).length/2;scope[type]++;let nF=0, FA=T.map(c=>mat[c].reduce((r,x,t)=>r+x*F[t],0));for(let U of allU){let R=U.map((v,t)=>v+3*(t===0));if(T.slice(1).some(c=>(FA[c]%3===0)!==(mat[c].reduce((r,x,t)=>r+x*R[t],0)%3===0)))continue;
+let M=T.map(t=>cv(F,R,t));if(T.reduce((n,t)=>n+Math.max(0,Math.ceil((M[t]-19)/3)),0)>5)continue;nums[0]++;for(let D of allD){let low=T.map(t=>Math.max(Math.ceil((M[t]-16-D[t])/3),-Math.floor(D[t]/2),cost(F[t])/2-D[t])),n=low.reduce((a,b)=>a+b,0);if(n>4)continue;
+for(let extra of extras[4-n]){let J=extra.map((x,t)=>x+low[t]),V=T.map(t=>16+D[t]+3*J[t]-M[t]);nums[1]++;let X=T.map(t=>(cv(U,V,t)+cv(C,D,t)+F[t]+2*(cv(U,D,t)+cv(V,C,t))-32)/3);if(X.some(v=>v%1||v<0))continue;nums[2]++;let K=T.map(t=>(cv(U,U,t)+cv(V,V,t)+cv(C,C,t)+cv(D,D,t)+cv(F,F,t)+cv(G,G,t)+4*(cv(U,C,t)+cv(V,D,t))-64-37*(t===0))/6);if(K.some(v=>v%1||v<0))continue;nums[3]++;nF++;surv.push([F,U,V,D,J,X,K]);}}}nums[4]+=+(nF>0);}
+return {scope,nums,surv};})(),b=(function(){
+const T=[0,1,2,3], G=T.map(t=>+(t===0)),C=T.map(t=>6*(t===0)),cv=(a,b,t)=>T.reduce((s,x)=>s+a[x]*b[t^x],0), h=(n,k)=>k===1?[[n]]:Array.from({length:n+1},(_,x)=>h(n-x,k-1).map(z=>[x,...z])).flat();let out=[];
+const allU=h(8,4), allD=h(3,4),extras=Array.from({length:6},(_,n)=>h(n,4)), wt=a=>a.toString(2).replaceAll("0","").length,mat=T.map(c=>T.map(t=>(-1)**wt(t&c)));
+let seen=new Set(), reps=[], aut=[];
+for(let a of T.slice(1))for(let b of T.slice(1))if(a!==b)for(let c of T.slice(1))if(c!==a&&c!==b&&c!==(a^b))for(let y of T)aut.push(T.map(x=>y^((x&1)?a:0)^((x&2)?b:0)^((x&4)?c:0)));
+const cost=n=>n%2?6:0;
+for(let F of h(12,8)){if(![0,2].includes(F.filter(x=>x%2).length)||F.reduce((s,n)=>s+cost(n),0)>14)continue;let key=F.join(",");if(seen.has(key))continue;let z=F.findIndex(v=>v), W=new Set([0]);for(let t of T)if(F[t]&&!W.has(t^z))for(let j of [...W])W.add(j^t^z);if(W.size!==8)continue;for(let g of aut)seen.add(g.map(i=>F[i]).join(","));reps.push(F);}
+let scope=[0,0],nums=[0,0,0,0,0],surv=[];
+for(let F of [[6,1,5,0],[10,1,1,0]]){let type=F.filter(x=>x%2).length/2;scope[type]++;let nF=0, FA=T.map(c=>mat[c].reduce((r,x,t)=>r+x*F[t],0));for(let U of allU){let R=U.map((v,t)=>v+3*(t===0));if(T.slice(1).some(c=>(FA[c]%3===0)!==(mat[c].reduce((r,x,t)=>r+x*R[t],0)%3===0)))continue;
+let M=T.map(t=>cv(F,R,t));if(T.reduce((n,t)=>n+Math.max(0,Math.ceil((M[t]-35)/3)),0)>5)continue;nums[0]++;for(let D of allD){let low=T.map(t=>Math.max(Math.ceil((M[t]-32-D[t])/3),-Math.floor(D[t]/2),cost(F[t])/2-D[t])),n=low.reduce((a,b)=>a+b,0);if(n>4)continue;
+for(let extra of extras[4-n]){let J=extra.map((x,t)=>x+low[t]),V=T.map(t=>32+D[t]+3*J[t]-M[t]);nums[1]++;let X=T.map(t=>(cv(U,V,t)+cv(C,D,t)+F[t]+2*(cv(U,D,t)+cv(V,C,t))-64)/3);if(X.some(v=>v%1||v<0))continue;nums[2]++;let K=T.map(t=>(cv(U,U,t)+cv(V,V,t)+cv(C,C,t)+cv(D,D,t)+cv(F,F,t)+cv(G,G,t)+4*(cv(U,C,t)+cv(V,D,t))-128-37*(t===0))/6);if(K.some(v=>v%1||v<0))continue;nums[3]++;nF++;surv.push([F,U,V,D,J,X,K]);}}}nums[4]+=+(nF>0);}
+return {scope,nums,surv};})();const assert=require("node:assert/strict");assert.deepEqual(mins.slice(1),[6,8,10,8,6]);assert.deepEqual(a,{scope:[2,2],nums:[120,88,0,0,0],surv:[]});assert.deepEqual(b,{scope:[0,2],nums:[11,8,0,0,0],surv:[]});console.log(JSON.stringify({mins,a,b}));
