@@ -128,3 +128,7 @@ All four manuscripts have separate AI audits; none is human peer-reviewed. The t
 - [有几何可读标签的凸球帽](../anonymous-tagged-crown-sections/README.md)：余维1 两符号真 Gram 交叉锁定（固定样本数高置信，不是必成）；余维≥2 真实可见 matrix-Beta 密度重叠排除固定样本 a.s. 精确；有限有界 Lipschitz 实测函数给总体稳定和 root-M 上界。c=3 正交使用真实移动边界导数。仅指定标签模型，非普适匿名截面结论，独立 AI 核验。
 
 - [双标签统计锐率与实际逐截面误差](../anonymous-tagged-crown-sections/README.md#sharp-statistical-refinement-fixed-two-tagged-caps)：余维 c2–4 为 n^(-2/(c−1))、c5 为 (n log n)^(-1/2)、c≥6 为 n^(-1/2)，真实可见PSD边；指定任意逐profile噪声固定置信 rate max(ε,a_n)，不声称任意噪声或多标签下界。独立 AI 核验。
+
+## XIII. 无色匿名截面与真实偏移设计
+
+- [无标签 Gram deck 与最大内切圆内校准](../anonymous-uncolored-section-decks/README.md)：真实法向块近零消权、任意阶 rank≤k deck多重数；无实际超秩同现才有全律反向。四点互异边的二维真碰撞三维可拆；同对真凸体小偏移全律相同、大偏移三尖峰可见。真最大内切圆无需foot和offset标记，带间距裕量的非锐样本上界。非任意凸体或重复边三角多重数结论，独立 AI 核验。
