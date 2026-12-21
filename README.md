@@ -587,6 +587,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Two true q−4 2/11 low-six rows excluded](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-TRUE-PAIR-F9-TWO-LOW-SIX-ROWS.md).** The actual full F13 rank8 inlet with an actual pair exterior factor excludes the empty low C row (-1,9) and the two-point low C row (-1,-5), including both same-direction and transverse physical factors. [Signed-three positive overlap tool](davenport-fourier-dimension-nine/SIGNED-THREE-INVERSE-POSITIVE-PAIR-OVERLAP-TRANSFER.md) forces true off-anchor capacity ≥4 except for monomial pairs; cap4 is attained. Independent A/B including wider finite coverage. Other 2/11 rows, whole q−4, and ν(9) remain open.
 
+- **[Third actual q−4 2/11 low-six row excluded](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-TRUE-PAIR-F9-LOW-C4-FOUR-BRANCHES.md).** For (3,1) and true C_low=4, both actual plane and tetrahedron, in both relative pair directions, are eliminated by genuine physical parity prices and synchronized positive center/exterior equations. Independent A/B including wider covers; other 2/11 rows, whole q−4, and ν(9) remain open.
+
 - **[Physical q−6 true low-two thin-cut exclusion](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS6-FULL-F-TRUE-THIN-CUT-LOW-SELECTORS.md).** All six actual 1/13 and 2/12 low-two rows are excluded under full F14 rank8; [grounded five-cube packing](davenport-fourier-dimension-nine/SIGNED-FIBRE-ANCHORED-CUBE-PACKING-TRANSFER.md) has sharp mass seven, with a genuine nine-unit unanchored witness. Independent mathematical and exact finite check. Higher deficits and 3/11 cuts remain open; no new whole-axis or ν(9) claim.
 
 ### Additive number theory
