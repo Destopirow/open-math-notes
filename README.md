@@ -58,6 +58,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Geometry, convexity and inverse measurements
 
+- **[Blind paired ray–normal calibration](blind-paired-ray-normal-calibration/README.md).** A common unknown GL acts on true ray and oriented normal vectors. In d≥3 a linear Frobenius kernel of dimension one is necessary and sufficient for joint frame and shape identifiability; open-dense positive-curvature class and genuine near-ball aliases in every dimension. Finite first-jets certify the metric only; full registered field reconstructs shape.
+
 - **[Registered boundary-ray inverse laws and sharp rough TV stability](registered-boundary-ray-law/README.md).** Observing only actual boundary sample directions, exact scale-quotient recovery has different critical weights for rough, C¹ and polytopal priors. For q≥0 the sharp full-law TV-to-Hausdorff powers are 2/3 (d=2), 1/2 (d=3), 1/(d−1) (d≥4), and 2/(d+1) with C¹,¹ polar bounds. Real aliases and independent analytic audit; no finite-angle or negative-weight TV claim.
 
 **Reading map:** [Convex geometry through its measurements](convex-geometry-reading-map/README.md) organizes the public series by observation, theorem, counterexample, and evidence, with a Chinese starting guide and a pinned coverage index.
