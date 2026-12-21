@@ -1,0 +1,73 @@
+{
+  "out": {
+    "ordinary": 10871,
+    "recovery": 549,
+    "activeS": 1680,
+    "ordinaryUnary": 200,
+    "byK": {
+      "3": {
+        "positive": 330,
+        "signed": 921600,
+        "wrong": 2,
+        "correctZero": 4
+      },
+      "4": {
+        "positive": 1210,
+        "signed": 472560,
+        "wrong": 103,
+        "correctZero": 31
+      }
+    },
+    "oldBankMass": {
+      "0": 6600,
+      "1": 12720,
+      "2": 40320,
+      "3": 116880,
+      "4": 119880,
+      "5": 74520,
+      "6": 17520,
+      "7": 960,
+      "-1": 13800
+    },
+    "first2": 1680,
+    "earlierThanHead": 0,
+    "early": {
+      "0:L0256789": 1680,
+      "1:G20610000": 1015,
+      "1:G94210000": 490,
+      "1:G05810000": 175
+    },
+    "questionsByMode": {
+      "Y": 3907,
+      "L": 2021,
+      "G": 5482,
+      "R": 10
+    },
+    "paidWidth1Queries": 371,
+    "score": 1394160,
+    "positive": 1540,
+    "wrong": 105,
+    "correctZero": 35
+  },
+  "debt": {
+    "diff": 514560,
+    "errorGift": 156600,
+    "required": 357960,
+    "frac": 73050,
+    "integral": 73080,
+    "loads": [
+      {
+        "oldBank": 1,
+        "mass": 12720
+      },
+      {
+        "oldBank": 2,
+        "mass": 40320
+      },
+      {
+        "oldBank": 3,
+        "mass": 20010
+      }
+    ]
+  }
+}

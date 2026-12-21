@@ -1,0 +1,197 @@
+{
+  "head": {
+    "worlds": 360,
+    "byStage": [
+      140,
+      15,
+      3
+    ],
+    "labels": {
+      "3/skip": 60,
+      "2/3": 60,
+      "2/2": 60,
+      "2/1": 60,
+      "1/6": 60,
+      "1/0": 60
+    },
+    "skips": 60,
+    "featureSizes": [
+      [
+        "2:2",
+        60
+      ],
+      [
+        "1:2",
+        60
+      ],
+      [
+        "0:2",
+        60
+      ],
+      [
+        "2:1",
+        60
+      ],
+      [
+        "1:1",
+        60
+      ],
+      [
+        "0:1",
+        60
+      ]
+    ],
+    "priming": {
+      "widths": [
+        9,
+        7,
+        8
+      ],
+      "fees": [
+        1,
+        1,
+        1
+      ],
+      "bank": 7
+    },
+    "matched": {
+      "widths": [
+        5,
+        6
+      ],
+      "fees": [
+        1,
+        1
+      ],
+      "bank": 5
+    },
+    "skip": {
+      "widths": [
+        5
+      ],
+      "fees": [
+        1
+      ],
+      "bank": 6
+    }
+  },
+  "math": {
+    "language": [
+      {
+        "c": 2,
+        "r": 1,
+        "h": 1,
+        "min": 5,
+        "word": "02012",
+        "states": 18,
+        "visited": 18,
+        "prunedForbidden": 11,
+        "trueProjectionCases": 8,
+        "mandatorySetTests": 8,
+        "forbiddenSubsequences": 4
+      },
+      {
+        "c": 2,
+        "r": 2,
+        "h": 1,
+        "min": 7,
+        "word": "0230123",
+        "states": 100,
+        "visited": 98,
+        "prunedForbidden": 77,
+        "trueProjectionCases": 14,
+        "mandatorySetTests": 14,
+        "forbiddenSubsequences": 7
+      },
+      {
+        "c": 2,
+        "r": 3,
+        "h": 1,
+        "min": 9,
+        "word": "023401234",
+        "states": 648,
+        "visited": 642,
+        "prunedForbidden": 569,
+        "trueProjectionCases": 20,
+        "mandatorySetTests": 20,
+        "forbiddenSubsequences": 10
+      },
+      {
+        "c": 2,
+        "r": 2,
+        "h": 2,
+        "min": 10,
+        "word": "0232012312",
+        "states": 448,
+        "visited": 444,
+        "prunedForbidden": 390,
+        "trueProjectionCases": 38,
+        "mandatorySetTests": 38,
+        "forbiddenSubsequences": 19
+      },
+      {
+        "c": 3,
+        "r": 2,
+        "h": 1,
+        "min": 9,
+        "word": "034012342",
+        "states": 500,
+        "visited": 484,
+        "prunedForbidden": 846,
+        "trueProjectionCases": 54,
+        "mandatorySetTests": 54,
+        "forbiddenSubsequences": 58
+      }
+    ],
+    "fees": [
+      {
+        "n": 2,
+        "worst": 2,
+        "sum": 6,
+        "average": "6/4",
+        "states": 16,
+        "physicalProbes": 8
+      },
+      {
+        "n": 3,
+        "worst": 2,
+        "sum": 11,
+        "average": "11/6",
+        "states": 49,
+        "physicalProbes": 16
+      },
+      {
+        "n": 4,
+        "worst": 4,
+        "sum": 23,
+        "average": "23/8",
+        "states": 88,
+        "physicalProbes": 30
+      },
+      {
+        "n": 5,
+        "worst": 4,
+        "sum": 36,
+        "average": "36/10",
+        "states": 128,
+        "physicalProbes": 52
+      },
+      {
+        "n": 6,
+        "worst": 5,
+        "sum": 49,
+        "average": "49/12",
+        "states": 169,
+        "physicalProbes": 84
+      },
+      {
+        "n": 7,
+        "worst": 5,
+        "sum": 65,
+        "average": "65/14",
+        "states": 211,
+        "physicalProbes": 128
+      }
+    ]
+  }
+}
