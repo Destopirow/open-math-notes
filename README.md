@@ -577,6 +577,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Physical q−4 selected true low-eleven rows and ternary inverse-residue gate](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS4-TRUE-LOW11-EMPTY-PERIODIC-RANK4-AND-EVEN-FOLD.md).** Empty-C row excluded; true periodic or rank≤4 C8 in (-5,7) excluded. Common even two-space in any true low11 row is impossible by ternary inverse-residue mass14>11, not a proof every row has such a fold. Independently mathematically and finitely checked; no whole-axis or ν(9) claim.
 
+- **[Complete specified q−4 true low-eleven (-5,7) sign-row exclusion](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS4-TRUE-THIN-C-RANK6-AND-SEVEN-RESTART.md).** Physical rank5 through rank7 terminals, real kernel and two-exterior shared packing, together with the previously audited low ranks, exclude the entire stated sign row. Other three low11 sign rows and 2/11 cuts remain open; no whole q−4 or ν(9) claim. [Independent rank5/6](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-LOW11-MINUS5-7-RANK5-AND-RANK6.md) and [rank7](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-LOW11-MINUS5-7-RANK7-DOUBLE-ANCHOR.md) checks.
+
 - **[Physical q−6 true low-two thin-cut exclusion](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS6-FULL-F-TRUE-THIN-CUT-LOW-SELECTORS.md).** All six actual 1/13 and 2/12 low-two rows are excluded under full F14 rank8; [grounded five-cube packing](davenport-fourier-dimension-nine/SIGNED-FIBRE-ANCHORED-CUBE-PACKING-TRANSFER.md) has sharp mass seven, with a genuine nine-unit unanchored witness. Independent mathematical and exact finite check. Higher deficits and 3/11 cuts remain open; no new whole-axis or ν(9) claim.
 
 ### Additive number theory
