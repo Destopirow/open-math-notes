@@ -10,3 +10,5 @@ The independent B+C script takes the original public pinned kernel and five feed
 ```sh
 node AUDIT-CLEAN-Y8-ACTUAL-TIGHT-ROOT-COHORT-TWO-PEAKS-FINITE-INDEPENDENT.js KERNEL part1 part2 part3 Y7-manifest Y8-manifest
 ```
+
+**Later status (December 21):** the [synchronized lower gate](../synchronized-y8-y9-low-gate/README.md) supersedes this historical global upper with 21,474,238/10!; the two-root certificate above remains unchanged.

@@ -1,0 +1,21 @@
+{
+  "bytes": 72069,
+  "hash": "5c94b039fcdbade5448ab11cd67ea0b6fe362db3707294b48f31e6b610e20c3f",
+  "encoding": "Exact compact JSON, concatenate files in order without separators",
+  "files": [
+    [
+      "CLEAN-Y8-Y9-LOW-GATE-21474238-Y8-OUTPUT-1.jsonfrag",
+      49000,
+      "f52c2d7b83199595d418296775e55705e356d04d03fd978048c65280998751ba"
+    ],
+    [
+      "CLEAN-Y8-Y9-LOW-GATE-21474238-Y8-OUTPUT-2.jsonfrag",
+      23069,
+      "55d378ad9cd679b640d6c4536322600a1d51dc12bb5eba95874a0f2d22a4c259"
+    ]
+  ],
+  "oldGate": 51,
+  "positive": 119,
+  "physical": 24310,
+  "groups": 477
+}

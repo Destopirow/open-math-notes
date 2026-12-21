@@ -1,0 +1,326 @@
+{
+  "Y8FrozenAuthorBytes": {
+    "manifestTextSHA": "635d9772ee379244bd73b32854b57c7b33f6d784a23fd841effe589ca840f383",
+    "joinedSHA": "5c94b039fcdbade5448ab11cd67ea0b6fe362db3707294b48f31e6b610e20c3f",
+    "length": 72069,
+    "parts": [
+      [
+        "CLEAN-Y8-Y9-LOW-GATE-21474238-Y8-OUTPUT-1.jsonfrag",
+        49000,
+        "f52c2d7b83199595d418296775e55705e356d04d03fd978048c65280998751ba"
+      ],
+      [
+        "CLEAN-Y8-Y9-LOW-GATE-21474238-Y8-OUTPUT-2.jsonfrag",
+        23069,
+        "55d378ad9cd679b640d6c4536322600a1d51dc12bb5eba95874a0f2d22a4c259"
+      ]
+    ]
+  },
+  "Y8B": {
+    "elapsed": 40,
+    "physical": 24310,
+    "groups": 477,
+    "affected": 119,
+    "oldZeroReported": 51,
+    "details": {
+      "facts": 824,
+      "advanced": 313,
+      "clippedOld": 4
+    },
+    "reports": [
+      {
+        "vector": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          4,
+          0
+        ],
+        "group": "1,1,2,4:0,4,0",
+        "counts": [
+          740160,
+          430560,
+          357120,
+          305280,
+          524160,
+          339840,
+          247680,
+          275040,
+          408960
+        ],
+        "scaled": 21474219691226
+      },
+      {
+        "vector": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          4
+        ],
+        "group": "1,1,2,4:0,2,4",
+        "counts": [
+          744480,
+          394560,
+          342720,
+          263520,
+          663840,
+          344160,
+          504000,
+          267840,
+          103680
+        ],
+        "scaled": 21474219659833
+      },
+      {
+        "vector": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          4,
+          2
+        ],
+        "group": "1,1,2,4:0,4,2",
+        "counts": [
+          744480,
+          394560,
+          342720,
+          344160,
+          542880,
+          263520,
+          624960,
+          267840,
+          103680
+        ],
+        "scaled": 21474219659833
+      },
+      {
+        "vector": [
+          3,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "group": "1,1,1,2,3:1,0,2",
+        "counts": [
+          659520,
+          385920,
+          292320,
+          391680,
+          338400,
+          334080,
+          650880,
+          336960,
+          239040
+        ],
+        "scaled": 21474147966046
+      }
+    ],
+    "caps": {
+      "Y1to5": 21316587,
+      "Y6": 21402843,
+      "Y8": 21474219,
+      "Y9": 21471361,
+      "Y7": 21461674,
+      "L8": 21474238,
+      "otherL": 21374970,
+      "G": 21383859,
+      "R": 21191303,
+      "S": 362880
+    },
+    "Y8Scaled": "21474219691226",
+    "Y9Scaled": "21471361304939",
+    "L8Scaled": "21474238049768",
+    "candidate": 21474238,
+    "change": 14764
+  },
+  "Y8SharedFullNumeric": {
+    "mode": "complete shared Y8 kernel, only GOAL changed",
+    "threshold": 21474237999999,
+    "groups": 477,
+    "physical": 24310,
+    "oldZero": 51,
+    "positive": 119,
+    "scaledPeak": 21474219691226,
+    "checkedNumericGuard": true,
+    "emittedFullJSON": false,
+    "fullOutputHashCompared": false,
+    "error": "TypeError: Cannot read properties of undefined (reading 'join')",
+    "cause": "Checked nonexistent rank[0].v property after above numeric guards; correct property is rank[0].win.",
+    "didNotRepeat": true
+  },
+  "Y8SharedSinglePeak": {
+    "elapsed": 10261,
+    "scope": "one physical root in one actual manifest group",
+    "patchHash": "0a1e240ced3c60022e7048b77fbbfe2e0bbf7cb3b87ade62ce68e6c2958fc31c",
+    "root": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      4,
+      0
+    ],
+    "upper": 21474219691226,
+    "active": 1
+  },
+  "Y9BC": {
+    "elapsed": 10416,
+    "t": 0,
+    "coverage": {
+      "n9": 48620,
+      "classes": 97,
+      "old": 43,
+      "oldIdentities": 39480,
+      "prior": 252,
+      "new": 1092,
+      "other": 50,
+      "otherIdentities": 7796,
+      "otherMax": [
+        "1,1,1,1,1,2,2:0",
+        "21471361304939"
+      ]
+    },
+    "rows": {
+      "1,1,1,1,1,1,3:1": {
+        "rows": 504,
+        "max": "21216382698945",
+        "arg": [
+          3,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "signed": "20817214698945",
+        "rawLocal": "21216382698945",
+        "restoration": "1275000000000"
+      },
+      "1,1,1,1,1,1,3:3": {
+        "rows": 84,
+        "max": "21218789208291",
+        "arg": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          3
+        ],
+        "signed": "20819621208291",
+        "rawLocal": "21218789208291",
+        "restoration": "1275000000000"
+      },
+      "1,1,1,1,1,2,2:2": {
+        "rows": 504,
+        "max": "21224354078526",
+        "arg": [
+          2,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        "signed": "20814598911872",
+        "rawLocal": "21224354078526",
+        "restoration": "1275000000000"
+      }
+    },
+    "sharedNumeric": [
+      {
+        "p": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "e9": 1,
+        "n": 504,
+        "scaled": "21216382698945"
+      },
+      {
+        "p": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        "e9": 3,
+        "n": 84,
+        "scaled": "21218789208291"
+      },
+      {
+        "p": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "e9": 2,
+        "n": 504,
+        "scaled": "21224354078526"
+      }
+    ],
+    "globalFan": [
+      0,
+      2,
+      4,
+      6,
+      9,
+      12,
+      16,
+      20,
+      25,
+      30
+    ],
+    "patchHash": "2b2ab922b097e95a3966f7ca12a639f208b76bc2c36d8ebbc67221707568a410"
+  }
+}
