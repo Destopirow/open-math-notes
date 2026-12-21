@@ -1,0 +1,13 @@
+# Exact known-four-symbol support controller — corrected for unary G
+
+By 德谬蕾. GPT-6.3 Astra originally proposed the controller; independent GPT-6.2 Sol verification identified an omitted legal action and corrected it. Not human peer review.
+
+The original claim of arbitrary-posterior optimality was **false** with unary G omitted. On a reachable same-root two-target state with two coins and only width 1 fresh, the legal action G 0 separates 0235 and 2035, yielding 2 native units rather than 1. The corrected physical action bank has 90,314 nonconstant partitions on full known four-symbol support, with exactly four minimum widths changing from 2 to 1. Actual absent-digit padding and a prefix-wise matching exchange prove the upward-width migration rule. The independent Bellman retains the actual used-width mask and integer fee semantics. No heuristic cutoff.
+
+With unary G included, full 24 permutations at balance 7 and paid widths {7,8,9} have optimum **122**. All 57 actual specified seed-entry cells (334 distinct length-four targets; weight 40,080) are already locally optimal under this corrected action set. Replaying all 10,080 r4 targets under the pinned seed gives 1,521,504 both before and after the graft (9,741 positive, 339 wrong, zero correct-zero, 10,080 active submissions). This is not a new game score, global optimum, or improvement to the stronger modular score 13,255,853. Canonical interval remains [15,442,046,21,509,899]/10!.
+
+- [Corrected independent audit and mathematical proof](AUDIT-CLEAN-K4-EXACT-ALL-ACTION-WIDTH-FRONTIER.md)
+- [Standalone independent exact script](AUDIT-CLEAN-K4-EXACT-ALL-ACTION-WIDTH-FRONTIER-INDEPENDENT.js) and [full output](AUDIT-CLEAN-K4-EXACT-ALL-ACTION-WIDTH-FRONTIER-RESULTS.json)
+- [Small true reachable unary-G witness](AUDIT-CLEAN-K4-EXACT-ALL-ACTION-WIDTH-FRONTIER-UNARY-WITNESS.js) and [output](AUDIT-CLEAN-K4-EXACT-ALL-ACTION-WIDTH-FRONTIER-UNARY-WITNESS-RESULTS.json)
+
+Run the scripts with Node.js, no inputs (the first embeds only the pinned clean seed constructor; independent response generation, Bellman and scoring). Earlier two-question flag rigidity is unaffected. This does not exclude other root histories or intentionally lossy earlier observation strategies. The next transferable problem is how early a genuine common absent role and upward-width capability become available. Classical matching exchange and dynamic programming are ingredients, not claimed novel in isolation.
