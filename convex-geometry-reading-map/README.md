@@ -126,3 +126,5 @@ All four manuscripts have separate AI audits; none is human peer-reviewed. The t
 ## XII. 匿名完整中央截面与可读冠面标签
 
 - [有几何可读标签的凸球帽](../anonymous-tagged-crown-sections/README.md)：余维1 两符号真 Gram 交叉锁定（固定样本数高置信，不是必成）；余维≥2 真实可见 matrix-Beta 密度重叠排除固定样本 a.s. 精确；有限有界 Lipschitz 实测函数给总体稳定和 root-M 上界。c=3 正交使用真实移动边界导数。仅指定标签模型，非普适匿名截面结论，独立 AI 核验。
+
+- [双标签统计锐率与实际逐截面误差](../anonymous-tagged-crown-sections/README.md#sharp-statistical-refinement-fixed-two-tagged-caps)：余维 c2–4 为 n^(-2/(c−1))、c5 为 (n log n)^(-1/2)、c≥6 为 n^(-1/2)，真实可见PSD边；指定任意逐profile噪声固定置信 rate max(ε,a_n)，不声称任意噪声或多标签下界。独立 AI 核验。

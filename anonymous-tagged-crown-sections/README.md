@@ -9,3 +9,9 @@ This is a fixed finite separated tagged-cap model near a sphere, with known tags
 - [Independent theory audit](AUDIT-ANONYMOUS-CENTRAL-SECTIONS-TRUE-PAIR-CROWNS.md).
 
 Classical beta/Wishart, affine coefficient and concentration methods are credited. Scope is not arbitrary convex bodies, equal tags, erased scale/center, or anonymous scalar section sizes; no first-priority claim.
+
+## Sharp statistical refinement (fixed two tagged caps)
+
+- [Codimension Hellinger phase and sharp iid rates](ANONYMOUS-SECTION-CODIMENSION-HELLINGER-PHASE.md): with c≥2, local squared Hellinger modulus transitions from Δ^((c−1)/2) for c=2–4 to Δ²log(e/Δ) at c=5 and Δ² for c≥6. Corresponding sharp two-cap iid absolute-loss/fixed-confidence rates are n^(−2/(c−1)), (n log n)^(−1/2), n^(−1/2). Real visible moving PSD edge; the critical log uses common support, not only new mass.
+- [Bounded adversarial profile perturbations](ANONYMOUS-SECTION-ADVERSARIAL-PROFILE-NOISE-TRANSITION.md): fixed-confidence rate max(ε,a_n) for the stated arbitrary per-profile quotient sup perturbations (including allowed randomized/coupled noise in lower). At c=5 a truncated physical edge statistic plus a rounded robust pilot retains the logarithm; no adversarial expected-loss or varying-confidence theorem.
+- [Independent theory audit](AUDIT-ANONYMOUS-SECTION-HELLINGER-PHASE-AND-ADVERSARIAL-PROFILE-NOISE.md). These refine the prior root-M upper on the specific two-tag model, not the general arbitrary-body problem. Many-fixed-tag upper is possible by pairwise discard; lower in two-cap subclass only.
