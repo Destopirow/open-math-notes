@@ -19,6 +19,8 @@
 **跨领域迁移：** [双覆盖上的稳态椭圆源反演](https://github.com/Destopirow/open-math-notes/blob/cffe22772c2b38457d8a5a36ed8b2b9b88c78e27/paired-elliptic-resolvent-genus/README.md)也有拓扑强制的盲点，但这里的障碍在覆盖空间本身，而不是凸几何的余切旗丛。例如反极球面上，两次配对平均读数即可唯一辨源，指定噪声范数下却恰需四次才稳定。
 
 **随机凸体与张量秩：** [同一随机凸体的多条支撑读数](../convex-support-packets-waring-rank/README.md) 在指定有限维近球先验中，复 Waring 泛秩决定精确识别门槛，实典型秩与真频率盲锥决定无传感噪声时能否获得幂次稳定性。三元四次例六读可识别且锐对数稳定，八读以上可得幂次稳定，七读未断；限视角与共同未知旋转适用不同条件。这是随机形状分布而非固定单体的另一项逆问题。
+
+**完整剪影与点读混合：** [真实完整注册超平面剪影](../convex-support-packets-waring-rank/CONVEX-RANDOM-SILHOUETTE-PACKETS-EXACT-APERTURE-THRESHOLD.md) 由残余齐次多项式维数给出精确变量方向阈值；三维四次同体形状分布只需三幅完整剪影，相同三幅在全视角可幂次稳定，窄视角为锐对数。另有一剪影加三点、二剪影加一点的 exact 混合例。未注册各自平移的情况另论，不是有限像素结论。
 ## One common language, not one universal inverse
 
 A registered convex body is encoded by its support function `h`: a convex silhouette supplies the restriction of `h` to a viewing plane, while a single shadow area is a much smaller observation. In dimensions where it applies, `Q_h = ∇²h + hI` encodes curvature and the map from surface normal to boundary point is `X_h = hu + ∇h`. On smooth positively curved bodies this converts several **actual** image operations to known transforms: cosine transforms of even surface-area or endpoint-moment measures, Funk transforms on planar normal circles, Radon transforms of line or plane integrals, and Fourier restrictions by the slice theorem. These transforms do not interchange raw measurements: a filled image centroid is not the contour centroid, a chord midpoint is not a chord-length-weighted centroid, and a shell mean is not a complex shell trace or its intensity.
