@@ -208,7 +208,7 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Analysis, optimization and algebra
 
-- **[Full-field inverse laws with unmarked random clocks](unmarked-random-clock-inverse/README.md).** Arbitrary priors and known independent nonnegative clocks: moment-free self-adjoint heat law identification, finite absorbing transport iff clock support reaches zero, and half-line finite lattice clock iff its generating polynomial is free of open-unit-disk roots. The critical two-time clock is identifiable but lacks a uniform TV inverse modulus. No general nonlattice converse, partial observation or finite-sample statement. Independent AI theory audit.
+- **[Full-field inverse laws with unmarked random clocks](unmarked-random-clock-inverse/README.md).** Arbitrary priors and known independent nonnegative clocks: moment-free self-adjoint heat law identification, finite absorbing transport iff clock support reaches zero, and half-line finite lattice clock iff its generating polynomial is free of open-unit-disk roots. The critical two-time clock is identifiable but lacks a uniform TV inverse modulus. [Atom-plus-density extension](unmarked-random-clock-inverse/ABSORBING-TRANSPORT-ATOM-DENSITY-CLOCK-TV-CRITERION.md): exact uniform TV inverse criterion for continuous clocks and exact identification with positive atom and exponential density tail, allowing boundary zeros in the latter. No exact converse without the added conditions, partial observation or finite-sample claim. Independent AI theory audit.
 
 ### Polytope volume and incidence treewidth
 
