@@ -432,7 +432,7 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ### History-dependent query costs
 
-- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current independently AI-checked offline interval is [15,442,046, 21,509,899] / 10!, approximately [4.25541391, 5.92755153]. Replaying all Y8 roots with a tighter common G zero-cylinder cutoff and an independently rebuilt L5 signed meet reduces the preceding upper by 10,523; Y8 now controls the proof ledger. This does not claim optimality or a timed competition score.
+- **[Certified bounds for the Guess Number Arena](guess-number-arena-optimal-policy/README.md).** The current independently AI-checked offline interval is [15,442,046, 21,499,799] / 10!, approximately [4.25541391, 5.92476824]. [Complete true Y8 positive meet and shared-prefix transport](guess-number-arena-optimal-policy/marked-price-matching/CLEAN-SHARED-PREFIX-LABEL-TRANSPORT-AND-Y8-COMPLETE-POSITIVE-MEET.md) checks all 24,310 Y8 identities; Y8 ≤21,499,576 and inherited Y9 controls, reducing the whole upper by 10,100. The new helper separately lowers the Y8 component by 109; it is not the reason for the whole reduction. No optimality or timed competition score claim.
 - **[Fixed-prefix support tilting and a calibrated binary-pool diagnostic](fixed-prefix-support-tilting-or-calibration/README.md).** The same initially available physical pools give minimum early errors 28 versus 20 under two explicit mathematical fee-history rules. Exact calculations and independent replay; not hardware tariffs or a new game score.
 
 ## Quantum information and mathematical physics
