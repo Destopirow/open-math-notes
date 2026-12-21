@@ -118,3 +118,7 @@ All four manuscripts have separate AI audits; none is human peer-reviewed. The t
 ## X. Registered random interior packets and latent shape priors
 
 - [True random box and convex-body packets](../random-convex-interior-packets/README.md): two uniform interior points recover arbitrary registered axis-aligned box priors including degeneracies, sharp full-packet TV→W1 δ^(1/(2d)) for fixed q≥2. General smooth positively curved near-ball shape priors instead have genuine parity aliases for every finite q with matching exact-fibre diameter order q^(-2/(d−1)), even with unknown volume under common-inner-ball and outer-radius bounds. True physical core padding and polynomial approximate untilt preserve this exact ambiguity order; nonsharp robust upper is separate. Not a finite-sample bound. Separate AI audit included.
+
+## XI. 真实方向通量与图射线
+
+- [注册弦、倾斜图射线与行列式子式直化](../registered-directional-flux-packets/README.md)：旋转对称真 impact（包括固定非零半径）的正端点精确 Haar；标量均值剪切、向量子式矩判据与有符号 Riesz 权需分别处理。正校准有锐全包 TV 模数；一般有符号直化仅精确及极小噪声匹配。独立 AI 核验，非有限样本结论。
