@@ -8,7 +8,7 @@ const IN=f.map((p,i)=>{const a=fs.readFileSync(p);if(crypto.createHash('sha256')
 let z=a.toString('utf8'),i=z.indexOf("function stopTilt"),j=z.indexOf("const fun=");
 const old="if(BigInt(SAFE.get(pt.join()+':'+e9))<21520423000000n)continue;";
 const keys=['1,1,1,1,1,1,3:1','1,1,1,1,1,1,3:3','1,1,1,1,1,2,2:2'];
-const neo="if(BigInt(SAFE.get(pt.join()+':'+e9))<21470000000000n||!"+JSON.stringify(keys)+".includes(pt.join()+':'+e9))continue;";
+const neo="if(BigInt(SAFE.get(pt.join()+':'+e9))<21470000000000n||!"+("["+keys.map(k=>"'"+k+"'").join(",")+"]")+".includes(pt.join()+':'+e9))continue;";
 let meta=z.slice(i,j);if(!meta.includes(old))throw Error('gate splice');
 meta=meta.replace(old,neo);
 const A=new Function("inputs",meta+"\nreturn {full,SAFE,pins,sky};")(IN);
