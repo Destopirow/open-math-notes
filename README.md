@@ -469,6 +469,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 ## Quantum information and mathematical physics
 
+- **[Two true preparations certify full quantum reversibility](quantum-two-probe-reversibility/README.md).** Exact ideal output tomography of a nontracial faithful pair determines whether a general rectangular CPTP channel has a full-algebra left inverse. The actual α=2 loss controls optimal recovery in diamond norm linearly (sharp power); the separate scalar reading from noisy tomography without a spectral floor has only half-order uniform stability. Counts are preparation settings, not sample copies.
+
 ### Information theory
 
 - **[Monomial compression for encoded-state local-unitary overlap](local-unitary-monomial-compression/README.md).** Repetition blocks reduce physical single-site overlap to a monomial optimization and give fidelity at most 1/2 for distinct fixed-label encoded graphs. A companion result treats different codebooks with distinct magnitudes, without requiring a common information cut.

@@ -52,3 +52,5 @@ The preceding main snapshot `583520ac3519` has 352 top-level directories. This r
 - [registered-boundary-ray-law](registered-boundary-ray-law/README.md): actual radial boundary sampling, sharp full-law TV rates and weighted exact classification (navigation entry).
 
 - [blind-paired-ray-normal-calibration](blind-paired-ray-normal-calibration/README.md): actual common vector-frame paired directions, linear Frobenius criterion, genuine convex aliases (navigation entry).
+
+- [quantum-two-probe-reversibility](quantum-two-probe-reversibility/README.md): actual faithful probe pair, exact reversibility, linear recovery gap (navigation entry).
