@@ -1,0 +1,30 @@
+# Independent finite B: true rank-seven h7—common fibre jet followed by joint energy
+
+**PASS conditional on the specified true physical inlet.** Scope: original D9 19/22 with P affine rank 8, exterior axis q−10, normalized P19/C6/F16/K0 mass 8/K1 mass 64 and actual central K0 linear rank 7 with its sole full eight-point circuit. This B does not itself certify the upstream reduction or other h values; the [integrated independent A](AUDIT-SECOND-SEAT-D9-P8-Q-MINUS10-TRUE-RANK7-AND-AXIS-COMPLETE.md) now checks those antecedents and integrates the complete specified-axis coverage. This B does not by itself certify the full rank-seven class, the full q−10 axis, 19/22, D9, or ν(9). I did not execute/import the author's checker or use the previous 80-row filter.
+
+Input files (read-only exact SHA-256):
+- `D9-19-22-P8-Q-MINUS10-RANK7-H7-COMMON-COSET-JET-FINAL.md`: `8ff9b85024087d2df8c2302fff39db7e838bf88c842705689572c904b5c84174`.
+- `D9-19-22-P8-Q-MINUS10-RANK7-H7-COMMON-COSET-JET-FINAL-CHECK.js` (read, not run): `75c01599e5892d14a687dd89134f9589cb2e60a5129ccb31d70a934d78eb26f4`.
+- `D9-19-22-P8-Q-MINUS10-RANK7-H7-RESTART.md`: `2bf4ee730dc1835299391a9735c4e0da33256a52ccc021583002fae06fabf83b`. Used the initial positive coarse interface only, not subsequent moment screens.
+
+## Real geometry and independently regenerated coarse rows
+
+The eight true occurrences [1,2,4,8,16,32,64,127] have XOR zero; directly solved the annihilator of all point differences. It is exactly L=[0,128,127,255] in the ordered dual quotient coordinates, with defect weights [0,0,8,8]. Representatives 0,…,63 yield all 256 distinct actual characters after the four XOR-lifts. In all 64 cosets the first two lift weights equal w(x) and the last two equal **8−w(x)**. For the actual phase mask t the two quotient bits are the physical dot products against 128 and 127; in a nontrivial coset the residue phase of each lift is its fixed quotient bit phase XOR the actual representative's dot product.
+
+The loose signed scalar row counts at coarse weights zero/eight were 10 and 8, hence 640 ordered signed triples. Independently enumerated nonnegative four-cell histograms P and C and solved the three **w-specific** F squares and signed roots, then inverted for actual nonnegative integer F. I formed the exterior K1 by direct common XOR convolution, required integrality and nonnegativity, and checked the full exact coarse central identity with constant 256, origin term 37, and K0=(0,0,8,0). **114** records survive (all verify extents and actual K1). All their projected C and F XOR agree, as required by the actual pointwise residues.
+
+## Independent finite common inverse, jet and energy
+
+For every candidate coarse record and relevant phase/coset, enumerate each role's actual signed fibre sums s satisfying −m≤s≤m and s≡m mod 2 in each of its fixed physical four cells. Transform these whole signed fibre choices forward, to four labeled true lifts. Match the entire P,C,F quadruples in one exact vector of the four F squares from `(2p+c)^2+f²=85−12w+3p²` using each lift's true weight and shared phase. This produces the full common role-wise physical inverse set, not three separate fits. No part of the 80-row filter was consulted by the implementation.
+
+The bit floor((m−Xhat)/4) mod 2 is binom(n,2) mod 2, where n is the actual number of negative point occurrences for the character. It is therefore a polynomial in the same eight real character coordinates, of degree at most two and zero constant. I used 36 coefficients per role (8 linear, 28 distinct pair products), a role-major 12-bit observation for each four-lift coset, and an independent reduced row-space/nullspace calculation to form its affine identities. I tested them against every allowed joint vector before injecting them into one 108-variable system. Exact coarse character bits enter that same system. The determinant of success is merely necessary affine consistency, not a physical lift.
+
+Of 256 actual phase masks tested, exactly **64** retain a joint jet, each with two coarse records (128 mask/row pairs). The masks are exactly those with bit 7 zero and even low-seven parity, including t=0. Both records have P=(1,6,6,6), C=(2,2,0,2). The respective (F,K1) pairs are ((3,5,3,5),(20,12,20,12)) and ((5,3,5,3),(12,20,12,20)). The output retains every mask, its phase-filtered counts, emptiness versus affine inconsistency, and every survivor's actual coarse ID.
+
+Returning to the physical joint tuples without requiring the chosen bits to satisfy the jet gives a valid energy relaxation. For each of the 63 non-DC cosets, I minimized the sum of the **four** real f² values over its common P/C/F inverse set; DC coset energy is 272. The exact histogram of summed lower bounds was **6272: 56; 6528: 70; 7552: 2**. Every one exceeds the total 4096 for true F16 on H by Parseval. The result file includes the local minimum-energy distribution of every case: those individual minima are only 80 or 144. Thus even the uniform check 272+63·80=5312 would reject each of these 128 records. None of the underlying local optima is asserted to lift or to share an attained global F.
+
+## Reproduce and extension
+
+No input files are needed to run `node AUDIT-D9-19-22-P8-Q-MINUS10-RANK7-H7-COMMON-COSET-JET-FINITE-INDEPENDENT.js`. Measured hosted replay 4597 ms, including 117 ms for the coarse reconstruction. Script SHA-256 `56558646f557ec3017213a896aaa094612ab2579abf8f20a887fec75758e425b`; results `505123a6aeba50744ce50737e2bdd64f44e5a3b9d808e7180280bb2c306e75a1`.
+
+A separate A review should establish the normalization and antecedents from the original pointwise identities and the intended full case coverage. The most useful short next test is to derive a symbolic per-coset bound ≥80 from just the two retained physical coarse rows and the true complement grades; check it against the six representative weight/parity pairs without dropping any shared-role constraints. The finite uniform lower bound above is already exact as a consequence of this audit, not a general bound for other coarse rows or relation types.
