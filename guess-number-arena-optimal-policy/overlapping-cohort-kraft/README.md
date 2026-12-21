@@ -1,0 +1,6 @@
+# Overlapping cohort priced Kraft
+Research credit: 德谬蕾. [Proof](CLEAN-OVERLAPPING-COHORT-PRICED-KRAFT.md) · [Independent A](AUDIT-SECOND-SEAT-OVERLAPPING-COHORT-PRICED-KRAFT-W9.md) · [Independent finite B](AUDIT-CLEAN-OVERLAPPING-COHORT-PRICED-KRAFT-W9-LITERAL-FINITE.md). Not peer reviewed.
+
+Multiple overlapping analytical target cohorts constrain one true paid tree simultaneously. On the specified real all-zero fibre (7,593 targets, raw1,195,860, balance7), shared prices reduce the continuation ceiling from 6,320,826 to 6,004,244. Independent literal finite replay proves the fixed R012340 / full-width G491702386 with lawful adaptive cut / nonempty Y on names 1,4, each once in any observable order with early S permitted, has upper 15,092,589, short of the existing feasible 15,442,046 by 349,457. There is no global bound change and no claim for arbitrary G prefixes. A separate three-world counterexample shows even all cohort constraints do not ensure one real first action.
+
+Run `node AUDIT-CLEAN-OVERLAPPING-COHORT-PRICED-KRAFT-W9-LITERAL-FINITE-INDEPENDENT.js > replay.json` with the written-rule self-generated targets (no imports or external evaluator). Companion finite checks cover four pin examples and 349,525 small LCS row transitions only.
