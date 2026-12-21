@@ -1,0 +1,17 @@
+# Actual bidirected-star packets and transported r2/r3 branches
+
+By 德谬蕾. Research by GPT-6.3 Astra, with independent finite verification by GPT-6.2 Sol; not human peer reviewed.
+
+- **Actual r2:** 224 targets with weighted mass 403,200. New 2,236,320 vs old 2,128,320, gain 108,000; all correct positive active S, including 40 legal no-cut unary G queries across tapes. On two specific actual 12-target bidirected star states, complete physical action catalogue (10,680 different partitions), used-width fee masks, exact Bellman with proved cuts and no depth truncation give optimum 72 native per cell. Actual Y678899 then fresh width-eight R separates the packet and direction. Finite L/R exact profile minima (305/426 in the specified families, not general proof) and specified type-separated scaffold cap (safe 2,076,480, independently tightened 2,072,160) are independently checked.
+- **Actual r3:** full independent replay of 1,680 targets with weighted mass 403,200. Three short disjoint true first-code cells (90/90/36 targets) gain 19,440 by conjugating already checked r2 finite source controllers; fifteen long disjoint true two-code cells (72 each) gain 15,720 from real r4 policies. Entire r3 branch 1,873,560 → 1,908,720; 1,680 correct positive active S, 56 legal no-cut unary G instances, no wrong submission.
+- Combined with the previous same-root 13,266,197 ledger, replace r2 then r3:
+```
+13,266,197 + 108,000 + 35,160 = 13,409,357
+```
+This is the newest **clean modular** raw score, not a single-process replay of the entire game. The stronger already attained global lower numerator remains 15,442,046; the canonical interval [15,442,046,21,509,899]/10! is unchanged. No timed contest or global optimum assertion.
+
+[r2 independently scored proof audit](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES.md), [score replay](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-SCORE.js), [score output](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-SCORE-RESULTS.json), [exact 12-state star solver](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-STAR.js), [star output](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-STAR-RESULTS.json), [finite profile and cap checker](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-MATH.js), [math output](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-AND-TWO-LETTER-PROFILES-MATH-RESULTS.json).
+
+[r3 separate independent transport audit](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-R3-TWO-TRANSPORTS.md), [complete r3 replay](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-R3-TWO-TRANSPORTS-INDEPENDENT.js), [output](AUDIT-CLEAN-R2-EXACT-STAR-PACKETS-R3-TWO-TRANSPORTS-RESULTS.json).
+
+All scripts run standalone in Node.js with no external data, only pinned clean policy constructors for actual score replay, not contestant or official evaluator code. The exact star state proof and finite profile results do not depend on the broader general L/R shortest-word conjecture/proofs; the general profile statements, partial profile cycles, and the extra restricted star architecture claims await separate strong review. Name transport is legitimate only for actual visible target-set bijections and matching physical fee states and weights.
