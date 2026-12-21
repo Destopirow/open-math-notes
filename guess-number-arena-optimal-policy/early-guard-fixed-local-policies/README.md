@@ -22,3 +22,14 @@ node AUDIT-CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FINITE-INDEPENDENT.js
 ```
 
 All part and combined/decoded hashes are checked by the independent reader. The manifests contain only portable data filenames; the original audit manifest-text hashes predate this path-only portability change. The original strategy byte hashes are unchanged.
+
+### Adjacent and insertion shadows, later r7 fixed local policy
+
+[Rank and physical shadow proof](CLEAN-ADJACENT-SWAP-SHADOW-AND-RANK-DERIVATIVE.md) · [Cross-length insertion proof](CLEAN-CROSS-LENGTH-ALL-INSERTION-SHADOWS.md) · [Independent A](AUDIT-SECOND-SEAT-ADJACENT-SWAP-AND-INSERTION-SHADOWS-222277.md) · [Independent B](AUDIT-CLEAN-ADJACENT-SWAP-SHADOW-RANK-DERIVATIVE-FIXED-222277-FINITE.md). The same real r7 L17 head now scores **222,277** over 362,880 targets (+9,649 vs independently checked 212,628). All active S submissions and true prices are replayed; no whole-game lower bound or ablation attribution is certified. The local edge-count objective is not the signed game objective. The insertion relation can certify actual shared histories but cannot charge wrong worlds twice.
+
+```sh
+node AUDIT-CLEAN-ADJACENT-SWAP-SHADOW-RANK-DERIVATIVE-FIXED-222277-FINITE-INDEPENDENT.js fixed-data/CLEAN-ADJACENT-SWAP-SHADOW-AND-RANK-DERIVATIVE-FIXED-222277-MANIFEST.json
+node AUDIT-SECOND-SEAT-ADJACENT-SWAP-AND-INSERTION-SHADOWS-222277-INDEPENDENT.js
+```
+
+All 31 data part hashes and complete original tree hashes are unchanged. Manifest/result path fields were made portable; original source hashes in B predate this change. Not peer reviewed.
