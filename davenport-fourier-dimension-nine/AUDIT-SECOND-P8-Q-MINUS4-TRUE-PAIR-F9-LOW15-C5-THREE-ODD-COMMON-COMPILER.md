@@ -1,0 +1,23 @@
+# Independent theory: real q−4 low15 C5, exactly three odd e-labels
+
+Actual input only: 19/22 P8, true F affine rank8, physical thin 2/11 pair and low mass 256+3·15. Write p,c for genuine low role cardinalities. From 11(2p+c)+2(2(19−p)+(9−c))=301, one gets 9(2p+c)+94=301 and thus 2p+c=23. Setting c=5 gives (p,c,p_h,c_h)=(9,5,10,4), scalar (2p−19,2c−9)=(−1,1). Combined positive low/high role masses are 23 and 24. This is not the previous q−4 **low9** C5.
+
+Fold by the real difference e of the two thin F points and then by the direction plane W of the three genuine odd low C labels. They occupy a true triangle in a four-site box, so the one genuine doubled C_low site can project to any of the 16 macro labels. This includes the origin: exactly one fine label in the triangle box is left; a double uses that whole e-pair, not two different fine labels. Thus the exhaustive necessary B array family is B=3δ+2δ_d for d∈F₂⁴. Thick F gives the audited rank-four decorated A/H/D inlet on the same quotient: underlying e-fold rank6 from true whole affine rank8; occupancy m+d≤4; per-cell odd count b(m)=m for even m and 4−m for odd m from the actual three-point stencil; physical J budget (15−Σb)/2, support size 5 through 8. Relative labels are shared: normalize B triangle via the low roles together and translate decorated A/H/J and R jointly when moving its affine shape; this preserves every physical identity. No compatibility of independently selected orbit representatives is presumed.
+
+Use actual low L=P_l, high U=P_h and C=C_h, R=2U+C. Low is A*(2L+B)+2R=16·1+3b+6J, high is A*R+4L+2B=16·1+3K_h, with nonnegative integer defects. For the common mixed central equation, the actual terms L*U+2L*C+2B*U+B*C+2A reorganize into 2L*R+B*R+2A−3L*U; middle C_l*C_h coefficient is one. Subtract the true 16·1. For the common same central equation the role products are L²+4L*B+B² and U²+4U*C+C², along with A² and the actual upper thin contribution (2δ)²=4δ. Subtract 32·1+37δ at this stage, leaving −33δ after inclusion of 4δ. Thus same = L²+4L*B+B²+A²+R²−3U²−33δ−32·1, required nonnegative and divisible by 6; cross required nonnegative and divisible by 3. Both use the identical U and true C=R−2U, not separately selected positive centers. True U≥0, 2U≤R and |U|=10 ensure |C|=4 given |R|=24.
+
+On common nontrivial ternary characters put N=B−L, then H_low gives R̂=ÂN̂, H_high gives (Â²−1)N̂=0, cross gives Â(N̂²−1)=0. Thus the supports match and every active N̂ is ±1, trivial frequency −4≡2. Independently invert using explicit character tables (Walsh²=16≡1), lift all residues to L mass9 with L+B≤8, and enumerate every true J at fixed mass above its componentwise minimum. Raw low mass and the computation both give R mass24. For the physical center first use the safe baseline partial tests (subtracting nonnegative multiples of 3 cannot undo a failure); then enumerate U mass10 directly under pointwise 2U≤R. Unlike the author code, finite center proof recomputes both actual convolutions at every completed U rather than monotone signed-shell updates. Neither source author script nor independently reported author counts were used as input.
+
+**可拓展项.** The transfer is the same ternary+physical common-center compiler, not a proof independent of the actual odd stencil and shared center labels. Another true B support class needs its own physical weights and mass. This audit alone excludes only C5 with exactly three odd e-labels, not its one- or five-odd cases. Combining separately audited C3,C7,C9 three-odd results would exhaust this exact three-odd branch, since any low C mass c with three odd labels must be c=3,5,7,9 (parity and 3≤c≤9), and 2p+c=23 gives the corresponding true (p,c). Neither the fully low15 slab nor the whole q−4 axis follows.
+
+**核验结论 — A/B PASS solely for the actual C5 low15 exactly-three-odd subtype.** Independent finite replay concluded:
+```
+descending h:                         11     9      7      5      3
+decorated shape count                 20   107    117    122     34
+L with at least one priced J          10   524   1036   1380   1206
+(L,J) after exact positive high        0    10    119    358    380
+after common baseline center tests    0    10    119     90    128
+U after both exact positivity caps    0     0      0      0      0
+U after final same mod 6              0     0      0      0      0
+```
+All 16 B arrays included in every decorated shape; all final counts match the scoped terminal. The sum of the common baseline center row is 347; each full actual upper U is rejected by true positivity of at least one of the two common constraints before testing the stronger center divisibility, which is not a hidden extra assumption.
