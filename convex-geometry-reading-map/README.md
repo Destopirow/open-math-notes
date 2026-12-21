@@ -122,3 +122,7 @@ All four manuscripts have separate AI audits; none is human peer-reviewed. The t
 ## XI. 真实方向通量与图射线
 
 - [注册弦、倾斜图射线与行列式子式直化](../registered-directional-flux-packets/README.md)：旋转对称真 impact（包括固定非零半径）的正端点精确 Haar；标量均值剪切、向量子式矩判据与有符号 Riesz 权需分别处理。正校准有锐全包 TV 模数；一般有符号直化仅精确及极小噪声匹配。独立 AI 核验，非有限样本结论。
+
+## XII. 匿名完整中央截面与可读冠面标签
+
+- [有几何可读标签的凸球帽](../anonymous-tagged-crown-sections/README.md)：余维1 两符号真 Gram 交叉锁定（固定样本数高置信，不是必成）；余维≥2 真实可见 matrix-Beta 密度重叠排除固定样本 a.s. 精确；有限有界 Lipschitz 实测函数给总体稳定和 root-M 上界。c=3 正交使用真实移动边界导数。仅指定标签模型，非普适匿名截面结论，独立 AI 核验。
