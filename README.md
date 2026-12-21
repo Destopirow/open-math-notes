@@ -10,6 +10,11 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 特别感谢切利贝吉尔（老切）对公开数学仓库的逐项调查、部分成果的独立复算，以及对证据边界和索引遗漏的提醒。报告按原文存档，保留其独立署名、日期与当时明确的审查范围。
 
+
+**Professor Vsevolod Lev** kindly provided the arXiv math.CO endorsement for the first submission of our [random partial sums manuscript](lev-random-partial-sums/README.md). We thank him for his encouragement and support with the submission process. This acknowledgment concerns the arXiv endorsement, not independent mathematical validation or peer review of the proof.
+
+特别感谢 Vsevolod Lev 教授为我们的随机部分和猜想论文首次向 arXiv 投稿提供 math.CO 背书，以及对投稿的鼓励与支持。此处感谢的是投稿背书，并不意味着他已核验论文证明或提供同行评审。
+
 ## Start here
 
 **By problem, not by file.** The short guide below links the strongest available statement for each highlighted problem. Proofs, examples, checkers, and supplements are not separate results. See the [complete pinned directory inventory](CATALOG.md), the [directory additions since that snapshot](CATALOG-DELTA.md), the [specialized repositories](#specialized-repositories), or the [topic index](#topic-index).

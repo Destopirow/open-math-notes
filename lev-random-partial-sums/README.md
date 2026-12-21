@@ -14,3 +14,9 @@ This answers [Lev's expectation conjecture](https://math.haifa.ac.il/seva/Papers
 AI-assisted mathematics: AI agents developed the proofs, and a separate AI agent independently checked them. Not peer reviewed.
 
 中文索引：有限阿贝尔群，随机排列，部分和，Lev 猜想，联合泊松占位。
+
+## Acknowledgment / 鸣谢
+
+We thank Professor Vsevolod Lev for his encouragement and for providing the arXiv math.CO endorsement for the first submission of this manuscript. This is acknowledgment of support with submission, not a claim that he has verified the proof or peer reviewed it.
+
+特别感谢 Vsevolod Lev 教授为本文首次向 arXiv 投稿提供 math.CO 背书和鼓励。该背书不代表对证明的核验或同行评审。
