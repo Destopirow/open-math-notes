@@ -6,7 +6,7 @@ The exact same coupled support gate applies to N=B−L, now with actual trivial 
 
 The real low outside R is **even** because the high C role is empty: R=2U. At every site, compute the least J satisfying nonnegativity in R=cap+3J−A*L and adjust to the unique parity making that R even. The common J total is then attainable only from this pointwise minimum by adding pairs of units. Enumerate those pairs, test exact high A*R+4L+2B−16·1 nonnegative and divisible by three. Number of actual L surviving the common even-low price, for h=11,9,7,5,3, is 0,0,0,42,210; each low survivor has exactly one J completion. The actual exact high test rejects all. No central split or signed inverse used. -CHECK.js is standalone.
 
-This closes the actual **three-odd low C** subtype in C9, not all of C9. Combining with the separate C5 three-odd compiler exhausts **the two physically possible exactly-three-odd low C rows** of low15. The other actual low C counts are 1, 2, and 6; none can have exactly three odd labels. No claim for more odd labels or other branches.
+This closes the actual **three-odd low C** subtype in C9, not all of C9. **Scope correction (2026-12-22):** the previously stated exhaustion of the physical three-odd entry rows was incorrect. The true mass relation is $11(2p+c)+2(2(19-p)+(9-c))=301$, so $2p+c=23$. The five possible low-role pairs $(p,c)$ are $(7,9),(8,7),(9,5),(10,3),(11,1)$. In particular, C7 and C3 must not be discarded from the three-odd analysis. This does not change the stated C9 exclusion, its finite checks, or its independent audit. The separately studied C5 subtype and other low-fifteen subtypes are not certified by this note.
 
 ## Reusable algebra without diagonalization
 
