@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto');
+const [base,...f]=process.argv.slice(2);if(f.length!==3)throw Error('published Y9 proof JS, three skyline JSONs');
+const a=fs.readFileSync(base),b=crypto.createHash('sha1').update('blob '+a.length+'\0').update(a).digest('hex');
+if(b!=='4615d94236e7a47378667698faecf9a955bdfe4d')throw Error('published Y9 blob');
+const hashes=["32ef53227d619746e215895a51ae072bc5239235221c161729388daecec6acbf","8519d25126b4cae4481a297db03a49cf9db6b29b4e979e054394331fc69e74a4","e642bf0bd18b93ed2cc14dc903eea0e762511c926e627d606b050c2959dcb8fd"];
+const IN=f.map((p,i)=>{const a=fs.readFileSync(p);if(crypto.createHash('sha256').update(a).digest('hex')!==hashes[i])throw Error('sky '+i);return JSON.parse(a);});
+let z=a.toString('utf8'),i=z.indexOf("function stopTilt"),j=z.indexOf("const fun=");
+const old="if(BigInt(SAFE.get(pt.join()+':'+e9))<21520423000000n)continue;";
+const neo="if(BigInt(SAFE.get(pt.join()+':'+e9))<21493592000000n||pt.join()!=='1,1,1,1,1,1,3'||e9!==0)continue;";
+let meta=z.slice(i,j);if(!meta.includes(old))throw Error('gate splice');
+meta=meta.replace(old,neo);
+const A=new Function("inputs",meta+"\nreturn {full,SAFE,pins,sky};")(IN);
+const REPORT=[],r=new Function('sky','TAX','FIX','SAFE','SELECT','REPORT','NO_THIN',A.full)(A.sky,660000n,A.pins,A.SAFE,[],REPORT,false).filter(x=>x.n);
+const rest=[...A.SAFE.entries()].filter(([k,v])=>v<'21520423000000'&&k!=='1,1,1,1,1,1,3:0').sort((a,b)=>a[1]>b[1]?-1:1);
+if(r.length!==1||r[0].n!==252||String(r[0].t)!=='21234916816788'||rest.length!==53||rest[0][1]!=='21488500641015')throw Error('coverage or peak');
+console.log(JSON.stringify({group:r[0],inheritedInactive:rest.length,remainingMax:rest[0],inheritedOther43ActiveMax:"21471199408205"}));
