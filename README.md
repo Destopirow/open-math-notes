@@ -589,6 +589,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Third actual q−4 2/11 low-six row excluded](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-TRUE-PAIR-F9-LOW-C4-FOUR-BRANCHES.md).** For (3,1) and true C_low=4, both actual plane and tetrahedron, in both relative pair directions, are eliminated by genuine physical parity prices and synchronized positive center/exterior equations. Independent A/B including wider covers; other 2/11 rows, whole q−4, and ν(9) remain open.
 
+- **[Complete actual q−4 2/11 low-six family excluded](davenport-fourier-dimension-nine/AUDIT-SECOND-P8-Q-MINUS4-TRUE-PAIR-F9-LOW6-C8-C6-COMPLETE.md).** All five scalar rows under true P8/F8 have passed independent mathematical and exact finite checking, using the remaining C8 ranks3–7 and C6 ranks3–5. True simplex odd images, short kernels and the circuit cap-two regular-neighbor obstruction give analytic terminals for high ranks. [Complete scoped map](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS4-TRUE-PAIR-F9-LOW6-CLOSURE-MAP.md). No low0/9/15 or whole q−4 claim; ν(9) remains open.
+
 - **[Physical q−6 true low-two thin-cut exclusion](davenport-fourier-dimension-nine/D9-19-22-P8-Q-MINUS6-FULL-F-TRUE-THIN-CUT-LOW-SELECTORS.md).** All six actual 1/13 and 2/12 low-two rows are excluded under full F14 rank8; [grounded five-cube packing](davenport-fourier-dimension-nine/SIGNED-FIBRE-ANCHORED-CUBE-PACKING-TRANSFER.md) has sharp mass seven, with a genuine nine-unit unanchored witness. Independent mathematical and exact finite check. Higher deficits and 3/11 cuts remain open; no new whole-axis or ν(9) claim.
 
 ### Additive number theory

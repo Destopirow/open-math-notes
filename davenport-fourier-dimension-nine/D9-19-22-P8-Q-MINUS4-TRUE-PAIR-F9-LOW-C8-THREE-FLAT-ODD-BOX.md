@@ -1,0 +1,16 @@
+# True low C8 rank-three flat: shared saturated boxes and a genuine parity complement (author)
+Exact scope q=-4 true P8 2/11 low-six (p,c)=(7,-7), true P_low=6,C_low=8,P_high=13,C_high=1, F0=11,F1 real 2-point direction e. Assume C_low is true affine rank3, hence full actual 3-flat with direction W. Anchor actual F1 pair and C_low affine support by ordinary common normalization. Actual low exterior parity is union of full W-cells over odd F0 mass cells, toggled by one actual e-pair from F1*C_high. Since F0 has odd mass, at least one full W-cell appears. Low E mass6 forces exactly one odd F0 W-cell, with both pair sites in it, hence e∈W and E precisely its six parity sites. In particular E is truly e-periodic. C_low and F1 genuinely periodic, so true e-anti exterior forces F0^-*P_low^-=0. The actual F0 integer Walsh coefficients in this sector are odd and nonzero from true mass11, so P_low is e-periodic. No signed lift assumption.
+
+Fold e on U onto 64 labels; A=F0bar, low Pbar=2R with genuine R a three-set, low Cbar=2·1_W' where W' true two-plane; high Pbar=U, high Cbar=δ_z. Choose relative quotient origin so the unique odd A/W' cell and z lie in W' (permissible common shear with low C anchor restored). Ebar/2=B=1_W'−δ_z. Exact low equation divided by2:
+    A*(2R+1_W')+2U+δ_z=2+3B.
+A*1_W' literally equals A cell mass. At z its cap is 1, so odd cell mass exactly1. Elsewhere every other true cell mass even and at most2; therefore exactly five doubled W'-cells with macro labels S, and A*1_W'=1_W'+2·1_{union of those five cells}. Rearranging gives
+    A*R+U=1+1_W'−1_{double cells}−2δ_z.
+In particular no A*R hits any double cell. The actual projected macro labels of R therefore avoid S∪(S+S) at every one of its three points: the real one A point in the odd zero box and all five real occupied double boxes independently forbid those translates. The actual F0 projection to U/<e> rank≥6 (full F folds to rank7, its F1 pair collapses to singleton); quotient further by W' leaves rank4, so {0}∪S spans all F2^4.
+
+The true central cross is e-periodic (all its products contain an e-periodic factor), with Kcross mass24; folded correction D=Kcrossbar/2 mass12. Same A and R satisfy
+    R*U+2R*δ_z+2U*1_W'+1_W'*δ_z+A=2+3D.
+Reduce mod2 using R²=δ0 (odd), substitute actual folded exterior for U, cancel the real A:
+    D parity = 1+1_W' + R*1_{W'∪double cells}.
+Every term is constant on actual W'-cells. Since D mass12, resulting parity on the actual 16 macro labels must have weight≤3.
+
+Normalize the five S points by choosing four independent axes and one extra w of weight 2,3 or4; then S={1,2,4,8,w} with w=3,7,15. The allowed macro labels r not in S∪(S+S) are respectively {13,14,15}, {11,13,14}, ∅. This exhausts true frames. The macro parity of R has odd cardinality and is supported in that allowed set; either a singleton (any of those labels) or all3. The displayed complement on 16 then has weight respectively 9 or5 in both cases. This contradicts ≤3, independently of any hidden pair signs or occupations within the true cells. A short exact replay follows in the sibling checker. This is only true C8 rank3 for scalar (7,-7); rank4–7 actual C8 still open. Another use of shared odd-centre cancellation following exact positive saturation, not of independent spectral profiles.
