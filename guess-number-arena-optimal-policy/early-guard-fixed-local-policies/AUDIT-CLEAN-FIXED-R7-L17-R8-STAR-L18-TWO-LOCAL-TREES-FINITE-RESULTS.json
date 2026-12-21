@@ -1,0 +1,747 @@
+[
+  {
+    "manifestTextSha256": "cb6e2fb7f3e301fad31fef296c4aa315e1a599836790f1dfa4347c6564fbd7a0",
+    "manifest": {
+      "bytes": 3751698,
+      "sha256": "85726b57fd676c8883d826637b5fb8f5329b6031c8db031e807f43d9b91a6578",
+      "encoding": "LZ77-base64; listed parts concatenated exactly; use paired G-star FIXED-104098-DECODE.js",
+      "compressedBytes": 1421888,
+      "compressedSha256": "9765a1797163205a210decca5b8f595f4177c29ec890b1827fe7835131060946",
+      "files": [
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C01.b64",
+          49000,
+          "2a9fe3d302f754240fb28928bd2713466479ed5eea296a6b43c43236c78dbceb"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C02.b64",
+          49000,
+          "9b49251439fb6b3f63f05f4bebb63fbc527b6e13e8ba8f34277832677a9d27e2"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C03.b64",
+          49000,
+          "bd1e4e70fdca3b05fd77147bb8659f1b1f9fb16e847cf456e68a5e01a65c7cd2"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C04.b64",
+          49000,
+          "2976e09e6a7ce5a0ee458a19d696f75242abfd5b0c5dabcb16fb1e6a1bef9483"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C05.b64",
+          49000,
+          "48ff094022e85558e7b7f7edda6d3d1611425522e9f945015171f2766060deeb"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C06.b64",
+          49000,
+          "04d0dc9a0bc357e7a5f268e5fbb1a9b98fdf6505668955830caf65b9e73d32ef"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C07.b64",
+          49000,
+          "0dd310466567a116df091d6c43abeb4044500dac00401271e12a2cc78c96fabe"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C08.b64",
+          49000,
+          "be881fccca98841eb9099afa2cd2cf07d88ed7f4cd06fbccde5064489851f4c9"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C09.b64",
+          49000,
+          "e58da4a17b1f6b086a95eaec82fe00f4415c624b4d0513cd0377cf589c24f904"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C10.b64",
+          49000,
+          "100e5830de6756864cc108d6f1c1dc7084ecd8e107a820e459c851a8767ee253"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C11.b64",
+          49000,
+          "694448cd6aa8d9538b86c3fb0917ae470fda54e8f782d352c738ced228868a8f"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C12.b64",
+          49000,
+          "49f3bd2d75beefb79282c5394047de770b6f333306b4b1f5ebfb60f6edeba6a5"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C13.b64",
+          49000,
+          "23401219b3e8c3e65e84ed28dcc793e432bf1063940ece7c745e39607c4f0b56"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C14.b64",
+          49000,
+          "fbbe18a5c72fa84b54ce8ccf20e830b3bf1a3f63574e5b4b524d51e7635fa5d9"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C15.b64",
+          49000,
+          "f2d47a134c5deb74b1c4e4a3b530d2807e64b25cab58cf4d5d50510305454caa"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C16.b64",
+          49000,
+          "e8a2c86594f3cd0dce509d9092f1bf5c2b0e19d53010606101202cf3186114a3"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C17.b64",
+          49000,
+          "a2fe914ad103131d4e523479c768eef1dac5d38fcb45cb2d53b9bf49bec4c2eb"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C18.b64",
+          49000,
+          "b888ad91f331a9af528b5a3c14d3a554fcd16313eaaf0ad2a06674575fdfebbf"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C19.b64",
+          49000,
+          "5e7decc9d83ca7f3e3cb769d14b1edee90c7ef5c4b570f969e20d21bcd6fac8d"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C20.b64",
+          49000,
+          "2643aad627d3a66230567a7944234072f525c082ed221e5d786c4128a521dd59"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C21.b64",
+          49000,
+          "e3bcd7b3b5d57fb6562be14e13802ec3b8110c58dce29949de625a6ef8057f41"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C22.b64",
+          49000,
+          "401d2857c52845ef95236f7f0f0afdc00ea0db27351c9cf39186df22deadc6b9"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C23.b64",
+          49000,
+          "1d365a885062510bf56194272506126bc43e498de1806acbd1ca285e094445af"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C24.b64",
+          49000,
+          "a7ae24fb6dc33ee07e1d7afad46ca84fbf3b07149396d97b091b159a67d72364"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C25.b64",
+          49000,
+          "ca536a49722eab4b2056d0ee070d7bf3f1e971e72aab0927f4294f1408a47256"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C26.b64",
+          49000,
+          "e6b9347bf44774fb27709723e0620ea6f29aa9a18cbb1c3c7a224bdb6a562a34"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C27.b64",
+          49000,
+          "fb727302f41894528cb458e8106c2b2226eddb39ff571672e9fcf0145377aa84"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C28.b64",
+          49000,
+          "2be9acb2415b08323d5d57da74c6ba26865396cba3497319400e41f15c6c0e67"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C29.b64",
+          49000,
+          "1104f96c4fcbcb7eed4ded824e0cab83b300a15a5b1a0c22bdeaaab67f1a2972"
+        ],
+        [
+          "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C30.b64",
+          888,
+          "d2608cacccbf3a7b43cf389624411e2910feb14d18fb29d1ee2f067edac7b236"
+        ]
+      ]
+    },
+    "observedFrozenPartsExactly": [
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C01.b64",
+        49000,
+        "2a9fe3d302f754240fb28928bd2713466479ed5eea296a6b43c43236c78dbceb"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C02.b64",
+        49000,
+        "9b49251439fb6b3f63f05f4bebb63fbc527b6e13e8ba8f34277832677a9d27e2"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C03.b64",
+        49000,
+        "bd1e4e70fdca3b05fd77147bb8659f1b1f9fb16e847cf456e68a5e01a65c7cd2"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C04.b64",
+        49000,
+        "2976e09e6a7ce5a0ee458a19d696f75242abfd5b0c5dabcb16fb1e6a1bef9483"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C05.b64",
+        49000,
+        "48ff094022e85558e7b7f7edda6d3d1611425522e9f945015171f2766060deeb"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C06.b64",
+        49000,
+        "04d0dc9a0bc357e7a5f268e5fbb1a9b98fdf6505668955830caf65b9e73d32ef"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C07.b64",
+        49000,
+        "0dd310466567a116df091d6c43abeb4044500dac00401271e12a2cc78c96fabe"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C08.b64",
+        49000,
+        "be881fccca98841eb9099afa2cd2cf07d88ed7f4cd06fbccde5064489851f4c9"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C09.b64",
+        49000,
+        "e58da4a17b1f6b086a95eaec82fe00f4415c624b4d0513cd0377cf589c24f904"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C10.b64",
+        49000,
+        "100e5830de6756864cc108d6f1c1dc7084ecd8e107a820e459c851a8767ee253"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C11.b64",
+        49000,
+        "694448cd6aa8d9538b86c3fb0917ae470fda54e8f782d352c738ced228868a8f"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C12.b64",
+        49000,
+        "49f3bd2d75beefb79282c5394047de770b6f333306b4b1f5ebfb60f6edeba6a5"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C13.b64",
+        49000,
+        "23401219b3e8c3e65e84ed28dcc793e432bf1063940ece7c745e39607c4f0b56"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C14.b64",
+        49000,
+        "fbbe18a5c72fa84b54ce8ccf20e830b3bf1a3f63574e5b4b524d51e7635fa5d9"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C15.b64",
+        49000,
+        "f2d47a134c5deb74b1c4e4a3b530d2807e64b25cab58cf4d5d50510305454caa"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C16.b64",
+        49000,
+        "e8a2c86594f3cd0dce509d9092f1bf5c2b0e19d53010606101202cf3186114a3"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C17.b64",
+        49000,
+        "a2fe914ad103131d4e523479c768eef1dac5d38fcb45cb2d53b9bf49bec4c2eb"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C18.b64",
+        49000,
+        "b888ad91f331a9af528b5a3c14d3a554fcd16313eaaf0ad2a06674575fdfebbf"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C19.b64",
+        49000,
+        "5e7decc9d83ca7f3e3cb769d14b1edee90c7ef5c4b570f969e20d21bcd6fac8d"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C20.b64",
+        49000,
+        "2643aad627d3a66230567a7944234072f525c082ed221e5d786c4128a521dd59"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C21.b64",
+        49000,
+        "e3bcd7b3b5d57fb6562be14e13802ec3b8110c58dce29949de625a6ef8057f41"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C22.b64",
+        49000,
+        "401d2857c52845ef95236f7f0f0afdc00ea0db27351c9cf39186df22deadc6b9"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C23.b64",
+        49000,
+        "1d365a885062510bf56194272506126bc43e498de1806acbd1ca285e094445af"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C24.b64",
+        49000,
+        "a7ae24fb6dc33ee07e1d7afad46ca84fbf3b07149396d97b091b159a67d72364"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C25.b64",
+        49000,
+        "ca536a49722eab4b2056d0ee070d7bf3f1e971e72aab0927f4294f1408a47256"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C26.b64",
+        49000,
+        "e6b9347bf44774fb27709723e0620ea6f29aa9a18cbb1c3c7a224bdb6a562a34"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C27.b64",
+        49000,
+        "fb727302f41894528cb458e8106c2b2226eddb39ff571672e9fcf0145377aa84"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C28.b64",
+        49000,
+        "2be9acb2415b08323d5d57da74c6ba26865396cba3497319400e41f15c6c0e67"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C29.b64",
+        49000,
+        "1104f96c4fcbcb7eed4ded824e0cab83b300a15a5b1a0c22bdeaaab67f1a2972"
+      ],
+      [
+        "CLEAN-EARLY-L-GUARD-RANK-GAP-FIXED-212628-C30.b64",
+        888,
+        "d2608cacccbf3a7b43cf389624411e2910feb14d18fb29d1ee2f067edac7b236"
+      ]
+    ],
+    "independent": {
+      "r": 7,
+      "head": [
+        "L",
+        "17",
+        0
+      ],
+      "all": 986410,
+      "fullRaw": 3628800,
+      "retained": 362880,
+      "counts": {
+        "questions": 44900,
+        "terminals": 110937,
+        "fallbackMacros": 33885,
+        "queryKinds": {
+          "Y": 18983,
+          "G": 18715,
+          "L": 497,
+          "R": 6705
+        },
+        "allMinWidth": 1,
+        "allMaxWidth": 8
+      },
+      "totals": {
+        "n": 362880,
+        "raw": 403200,
+        "score": 212628,
+        "positive": 110937,
+        "zero": 244237,
+        "wrong": 7706,
+        "wrongRaw": 7993,
+        "positiveGross": 220621,
+        "activeS": 362880,
+        "questions": 10070949,
+        "recovery": 244237,
+        "recoveryQuestions": 7250724,
+        "explicitS": 118643
+      },
+      "headBreakdown": {
+        "0": {
+          "n": 40320,
+          "raw": 80640,
+          "score": 57266,
+          "positive": 16779,
+          "zero": 23254,
+          "wrong": 287,
+          "wrongRaw": 574,
+          "positiveGross": 57840,
+          "activeS": 40320,
+          "questions": 906521,
+          "recovery": 23254,
+          "recoveryQuestions": 593406,
+          "explicitS": 17066
+        },
+        "1": {
+          "n": 181440,
+          "raw": 181440,
+          "score": 79621,
+          "positive": 48135,
+          "zero": 129953,
+          "wrong": 3352,
+          "wrongRaw": 3352,
+          "positiveGross": 82973,
+          "activeS": 181440,
+          "questions": 5175124,
+          "recovery": 129953,
+          "recoveryQuestions": 3761028,
+          "explicitS": 51487
+        },
+        "2": {
+          "n": 141120,
+          "raw": 141120,
+          "score": 75741,
+          "positive": 46023,
+          "zero": 91030,
+          "wrong": 4067,
+          "wrongRaw": 4067,
+          "positiveGross": 79808,
+          "activeS": 141120,
+          "questions": 3989304,
+          "recovery": 91030,
+          "recoveryQuestions": 2896290,
+          "explicitS": 50090
+        }
+      },
+      "bonusBins": {
+        "7/7": 4,
+        "6/6": 140,
+        "5/5": 1080,
+        "3/3": 16531,
+        "4/4": 4990,
+        "2/2": 39829,
+        "1/1": 65142,
+        "0/0": 267491,
+        "2/-1": 6400,
+        "3/-1": 1593
+      },
+      "types": {
+        "Y": 3203223,
+        "G": 1813164,
+        "L": 4877908,
+        "R": 176654
+      },
+      "novel": 2790091,
+      "reuse": 7280858,
+      "maxDepth": 48,
+      "validatedL": 8488,
+      "validatedR": 641,
+      "milliseconds": 8924,
+      "decodeHashMs": 4784
+    }
+  },
+  {
+    "manifestTextSha256": "9315fa6afeeac99dec5448155f1fee1cb4f68226a6d40c8f986578dc9b98591f",
+    "manifest": {
+      "bytes": 2114023,
+      "sha256": "1b5bf5a299277aae7bef198f8f6db185aaf8f5757d00ca37fd1a50830cf10cd7",
+      "encoding": "LZ77-base64; listed parts concatenated exactly, no delimiters; -DECODE.js",
+      "compressedBytes": 876440,
+      "compressedSha256": "16da6f64756b1cbd3de47fe714df87276f329e688480763af4db22885dff9b88",
+      "files": [
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C01.b64",
+          49000,
+          "c928432558d661e43959af2593e0a1517d1d9a487e61ecf3797614803d89f47d"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C02.b64",
+          49000,
+          "4f67a04bbf46a6d3460eb8c5ba9a41844af43f7eaf99467730fb120f20283b2a"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C03.b64",
+          49000,
+          "5782668ebe1bfbd2f18ee07c8cd38971c4b71d376f4907569aa3e28cd9320c57"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C04.b64",
+          49000,
+          "44315b14b06486334c14e6a023a277e9c4c74d2d9f62a8fa94fe8e5e35a73566"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C05.b64",
+          49000,
+          "a20997fcdb40c4211fb34c77065071ed73d7567c10bd4ce96210f449279e28d3"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C06.b64",
+          49000,
+          "0150ff6181bcc38da0ca09e25e01ec779d1f0fcacf51975c058ccfa08dd23d08"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C07.b64",
+          49000,
+          "199f3409fb4c3b4874f17d3af1f034af81afefd1b6282d221c3eaf093077de33"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C08.b64",
+          49000,
+          "980cbedc84c684b627c0e73cabe26ff2934fa1548bd0f95d41958f57ac5b03ab"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C09.b64",
+          49000,
+          "4ad6441b7dc99ca8166d081a7656ec2865a74c1cbd0ce5dd1182b9811bd41026"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C10.b64",
+          49000,
+          "f66bdc29f84e7e9d6a107e1387c3f77196c032f770a85b55432d46839c3cace9"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C11.b64",
+          49000,
+          "e4cdd289fd4f5077f23c962a5a4d20a489cf3e25b2eea071606f1a8bfc962a97"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C12.b64",
+          49000,
+          "2d4a584087fd2813add55f83f3530e6f831d693da9dfddccce0c0d47ce36907a"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C13.b64",
+          49000,
+          "0afaabd54508ed09badcbef2abd42f34db71c3cb5f26144bf9d52f2f85fbf763"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C14.b64",
+          49000,
+          "eac11e1e5c08b29f942c4d63e5bb728de4f96ecdda8d2844b5b5e70e6c19d2f1"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C15.b64",
+          49000,
+          "2dde3d62507ebe4d85cd1b9488c8b946af83d09fa47a1401627aa333f6f4a550"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C16.b64",
+          49000,
+          "8120fd3c51224961c049d7a4582df500e90eee618eec210efe16ca574fdcfd93"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C17.b64",
+          49000,
+          "c4417007b8c7e6f372107b0fe46b3fc38975016f995b9d64dd400bcd67b82cd6"
+        ],
+        [
+          "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C18.b64",
+          43440,
+          "faa5ace214d3b4aed5813eb3733b2c6c9fde8133a873a7ea60e925166ce93394"
+        ]
+      ]
+    },
+    "observedFrozenPartsExactly": [
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C01.b64",
+        49000,
+        "c928432558d661e43959af2593e0a1517d1d9a487e61ecf3797614803d89f47d"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C02.b64",
+        49000,
+        "4f67a04bbf46a6d3460eb8c5ba9a41844af43f7eaf99467730fb120f20283b2a"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C03.b64",
+        49000,
+        "5782668ebe1bfbd2f18ee07c8cd38971c4b71d376f4907569aa3e28cd9320c57"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C04.b64",
+        49000,
+        "44315b14b06486334c14e6a023a277e9c4c74d2d9f62a8fa94fe8e5e35a73566"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C05.b64",
+        49000,
+        "a20997fcdb40c4211fb34c77065071ed73d7567c10bd4ce96210f449279e28d3"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C06.b64",
+        49000,
+        "0150ff6181bcc38da0ca09e25e01ec779d1f0fcacf51975c058ccfa08dd23d08"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C07.b64",
+        49000,
+        "199f3409fb4c3b4874f17d3af1f034af81afefd1b6282d221c3eaf093077de33"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C08.b64",
+        49000,
+        "980cbedc84c684b627c0e73cabe26ff2934fa1548bd0f95d41958f57ac5b03ab"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C09.b64",
+        49000,
+        "4ad6441b7dc99ca8166d081a7656ec2865a74c1cbd0ce5dd1182b9811bd41026"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C10.b64",
+        49000,
+        "f66bdc29f84e7e9d6a107e1387c3f77196c032f770a85b55432d46839c3cace9"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C11.b64",
+        49000,
+        "e4cdd289fd4f5077f23c962a5a4d20a489cf3e25b2eea071606f1a8bfc962a97"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C12.b64",
+        49000,
+        "2d4a584087fd2813add55f83f3530e6f831d693da9dfddccce0c0d47ce36907a"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C13.b64",
+        49000,
+        "0afaabd54508ed09badcbef2abd42f34db71c3cb5f26144bf9d52f2f85fbf763"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C14.b64",
+        49000,
+        "eac11e1e5c08b29f942c4d63e5bb728de4f96ecdda8d2844b5b5e70e6c19d2f1"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C15.b64",
+        49000,
+        "2dde3d62507ebe4d85cd1b9488c8b946af83d09fa47a1401627aa333f6f4a550"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C16.b64",
+        49000,
+        "8120fd3c51224961c049d7a4582df500e90eee618eec210efe16ca574fdcfd93"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C17.b64",
+        49000,
+        "c4417007b8c7e6f372107b0fe46b3fc38975016f995b9d64dd400bcd67b82cd6"
+      ],
+      [
+        "CLEAN-GUARD-EXCLUSIVE-STAR-R-PHYSICAL-PACKET-FIXED-104098-C18.b64",
+        43440,
+        "faa5ace214d3b4aed5813eb3733b2c6c9fde8133a873a7ea60e925166ce93394"
+      ]
+    ],
+    "independent": {
+      "r": 8,
+      "head": [
+        "R",
+        "10809090",
+        0
+      ],
+      "all": 986410,
+      "fullRaw": 3628800,
+      "retained": 403200,
+      "counts": {
+        "questions": 17974,
+        "terminals": 65106,
+        "fallbackMacros": 28012,
+        "queryKinds": {
+          "Y": 0,
+          "G": 10231,
+          "L": 360,
+          "R": 7383
+        },
+        "allMinWidth": 1,
+        "allMaxWidth": 9
+      },
+      "totals": {
+        "n": 403200,
+        "raw": 403200,
+        "score": 104098,
+        "positive": 65106,
+        "zero": 333394,
+        "wrong": 4700,
+        "wrongRaw": 4700,
+        "positiveGross": 108798,
+        "activeS": 403200,
+        "questions": 14705638,
+        "recovery": 333394,
+        "recoveryQuestions": 11647965,
+        "explicitS": 69806
+      },
+      "headBreakdown": {
+        "1": {
+          "n": 110880,
+          "raw": 110880,
+          "score": 35943,
+          "positive": 21809,
+          "zero": 87148,
+          "wrong": 1923,
+          "wrongRaw": 1923,
+          "positiveGross": 37866,
+          "activeS": 110880,
+          "questions": 3889232,
+          "recovery": 87148,
+          "recoveryQuestions": 3097614,
+          "explicitS": 23732
+        },
+        "2": {
+          "n": 5040,
+          "raw": 5040,
+          "score": 7629,
+          "positive": 3373,
+          "zero": 1483,
+          "wrong": 184,
+          "wrongRaw": 184,
+          "positiveGross": 7813,
+          "activeS": 5040,
+          "questions": 88162,
+          "recovery": 1483,
+          "recoveryQuestions": 54360,
+          "explicitS": 3557
+        },
+        "": {
+          "n": 277200,
+          "raw": 277200,
+          "score": 45874,
+          "positive": 33376,
+          "zero": 241705,
+          "wrong": 2119,
+          "wrongRaw": 2119,
+          "positiveGross": 47993,
+          "activeS": 277200,
+          "questions": 10565445,
+          "recovery": 241705,
+          "recoveryQuestions": 8402569,
+          "explicitS": 35495
+        },
+        "1.1": {
+          "n": 10080,
+          "raw": 10080,
+          "score": 14652,
+          "positive": 6548,
+          "zero": 3058,
+          "wrong": 474,
+          "wrongRaw": 474,
+          "positiveGross": 15126,
+          "activeS": 10080,
+          "questions": 162799,
+          "recovery": 3058,
+          "recoveryQuestions": 93422,
+          "explicitS": 7022
+        }
+      },
+      "bonusBins": {
+        "6/6": 56,
+        "5/5": 343,
+        "4/4": 1639,
+        "3/3": 7245,
+        "2/2": 22627,
+        "2/-1": 3770,
+        "0/0": 333394,
+        "3/-1": 930,
+        "1/1": 33195,
+        "7/7": 1
+      },
+      "types": {
+        "Y": 4176453,
+        "G": 1585630,
+        "L": 8156323,
+        "R": 787232
+      },
+      "novel": 3070455,
+      "reuse": 11635183,
+      "maxDepth": 55,
+      "validatedL": 16753,
+      "validatedR": 3345,
+      "milliseconds": 13223,
+      "decodeHashMs": 2805
+    }
+  }
+]
