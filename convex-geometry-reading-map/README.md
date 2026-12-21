@@ -23,6 +23,8 @@
 **完整剪影与点读混合：** [真实完整注册超平面剪影](../convex-support-packets-waring-rank/CONVEX-RANDOM-SILHOUETTE-PACKETS-EXACT-APERTURE-THRESHOLD.md) 由残余齐次多项式维数给出精确变量方向阈值；三维四次同体形状分布只需三幅完整剪影，相同三幅在全视角可幂次稳定，窄视角为锐对数。另有一剪影加三点、二剪影加一点的 exact 混合例。未注册各自平移的情况另论，不是有限像素结论。
 
 **未知平移：** [各幅完整剪影可各自平移，以及标量点读共用一个未知平移](../convex-support-packets-waring-rank/CONVEX-ODD-SILHOUETTES-UNREGISTERED-TRANSLATIONS.md) 是不同真实协议。三维及以上奇次近球形状的独立平移剪影仍保精确读数门槛，平面各自居中剪影却完全丢失奇部；共用平移的标量点读一般仍保复秩门槛，二元三次需三点。窄视角、全正带标签和噪声率需分别满足具体条件。
+
+**匿名椭球的三种真读数：** [独立随机方向、只控制正交框架、已知真实体积](../anonymous-ellipsoid-support-packets/README.md) 都不记录绝对角度，但可辨识性和稳定性不同。一般实/复紧谱先验需同一椭球的 d 次独立读数，已知 trace 的正交框架 d−1 条；二维复数独立对锐平方根，正交对与已知真实行列式单读在实际无传感噪声模型中锐 Lipschitz（包括重根）。这不是已知方向的测量。
 ## One common language, not one universal inverse
 
 A registered convex body is encoded by its support function `h`: a convex silhouette supplies the restriction of `h` to a viewing plane, while a single shadow area is a much smaller observation. In dimensions where it applies, `Q_h = ∇²h + hI` encodes curvature and the map from surface normal to boundary point is `X_h = hu + ∇h`. On smooth positively curved bodies this converts several **actual** image operations to known transforms: cosine transforms of even surface-area or endpoint-moment measures, Funk transforms on planar normal circles, Radon transforms of line or plane integrals, and Fourier restrictions by the slice theorem. These transforms do not interchange raw measurements: a filled image centroid is not the contour centroid, a chord midpoint is not a chord-length-weighted centroid, and a shell mean is not a complex shell trace or its intensity.
