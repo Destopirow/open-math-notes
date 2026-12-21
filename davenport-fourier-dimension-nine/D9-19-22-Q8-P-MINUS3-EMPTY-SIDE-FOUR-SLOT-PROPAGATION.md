@@ -1,0 +1,11 @@
+# Author exclusion: genuine (0,8) split of A, Q8 p=−3, F rank7
+Use independently checkable prior inlet D9-19-22-Q8-P-MINUS3-EXTERIOR-PARITY-TAX.md: two actual 128-cosets have weighted mass26 and defect10. If A is absent from one, that side has the genuine equation 2F*C=2+3K where C is that 13-point Q side, viewed in the 128 subgroup by translation. Thus K is even and F*C=1+3Z with Z nonnegative integer of total 5. Both are sets, of masses 11 and 13, not abstract multiplicity arrays.
+
+## General short positive propagation
+In any elementary abelian two-group, if two indicators satisfy F*C=1+3Z with Z≥0 integral of total 5, contradiction:
+* A nonordinary slot t has matching set M_t={f∈F:t+f∈C}, of size 1+3Z(t). Any nonzero d∈M_t+M_t propagates overload to t+d: two genuinely opposite matches f and f+d cross, giving at least two at t+d, hence at least four.
+* If Z(t)≥2, then |M_t|≥7; translating one fixed point gives at least six distinct nonzero difference directions. These force at least six other defect units, exceeding five.
+* Hence each defect slot has Z(t)=1 and four distinct matches. If they are affinely independent, all six unordered differences are distinct; impossible. Thus M_t is an actual affine plane (a rank-two four-set). Its three nonzero differences with zero give an entire actual affine plane of four defect slots through t.
+* The true support then has size five and every point must lie in an affine plane completely in that support. Two distinct planes meet in at most two points and have union at least six. Therefore all such planes must equal one plane and cannot cover point five.
+
+This propagates multiplicity through actual common matches; it does not hold for arbitrary aggregated real arrays. It excludes only A split (0,8) for F rank7. Unlike hypothetical existence of six directions, every crossing appears in the same physical pair convolution and occupies a different true defect slot. No actual center law needed. For (2,6) the odd sites in F*A can shelter some crossed slots; for (4,4) both sides shelter; F rank8 doesn't give this slice. These are independent open cases. Candidate only, no publication or whole-axis assertion.
