@@ -1,0 +1,99 @@
+[
+  {
+    "n": 4,
+    "W": 64,
+    "rho": 1,
+    "zMass": 15,
+    "base": 39,
+    "stats": {
+      "Z": 816,
+      "passesFactors": 92,
+      "negativeOnlyF": 40,
+      "nonintegralOnlyF": 0,
+      "bothF": 0,
+      "mixedRows": 52,
+      "centralTries": 1664,
+      "mixedRowsWithSplit": 52,
+      "mixedRowsWithoutSplit": 0,
+      "anyNegative": 576,
+      "anyNotDivisibleBy6": 1664,
+      "anyOddAfterAtom": 0,
+      "negativeOnly": 0,
+      "nondivisibleOnly": 1088,
+      "bothCentral": 576,
+      "centralSurvivors": 0,
+      "smallestResidual": -118,
+      "largestResidual": 352
+    },
+    "distinctF": 52,
+    "distinctS": 52,
+    "byZMultiset": {
+      "0,3,3,9": 12,
+      "0,3,6,6": 12,
+      "1,2,5,7": 24,
+      "3,3,3,6": 4
+    }
+  },
+  {
+    "n": 8,
+    "W": 32,
+    "rho": 2,
+    "zMass": 11,
+    "base": 14,
+    "stats": {
+      "Z": 31824,
+      "passesFactors": 1296,
+      "negativeOnlyF": 1288,
+      "nonintegralOnlyF": 0,
+      "bothF": 0,
+      "mixedRows": 8,
+      "centralTries": 288,
+      "mixedRowsWithSplit": 8,
+      "mixedRowsWithoutSplit": 0,
+      "anyNegative": 0,
+      "anyNotDivisibleBy6": 288,
+      "anyOddAfterAtom": 0,
+      "negativeOnly": 0,
+      "nondivisibleOnly": 288,
+      "bothCentral": 0,
+      "centralSurvivors": 0,
+      "smallestResidual": 10,
+      "largestResidual": 104
+    },
+    "distinctF": 8,
+    "distinctS": 8,
+    "byZMultiset": {
+      "1,1,1,1,1,1,1,4": 8
+    }
+  },
+  {
+    "n": 16,
+    "W": 16,
+    "rho": 1,
+    "zMass": 11,
+    "base": 7,
+    "stats": {
+      "Z": 7726160,
+      "passesFactors": 29248,
+      "negativeOnlyF": 29248,
+      "nonintegralOnlyF": 0,
+      "bothF": 0,
+      "mixedRows": 0,
+      "centralTries": 0,
+      "mixedRowsWithSplit": 0,
+      "mixedRowsWithoutSplit": 0,
+      "anyNegative": 0,
+      "anyNotDivisibleBy6": 0,
+      "anyOddAfterAtom": 0,
+      "negativeOnly": 0,
+      "nondivisibleOnly": 0,
+      "bothCentral": 0,
+      "centralSurvivors": 0,
+      "smallestResidual": null,
+      "largestResidual": null
+    },
+    "distinctF": 0,
+    "distinctS": 0,
+    "byZMultiset": {}
+  }
+]
