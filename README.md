@@ -214,6 +214,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Blind diffusion clock inversion from terminal particle marginals](blind-diffusion-clock-inverse/README.md).** Two physical speeds identify an unknown state distribution and time law on divergent distinct active spectra; compact dependent block clocks need coordinate coverage, arbitrary dependent clocks need the real log-speed span to meet the positive orthant under full product spectral hypotheses. Positive fractional-derivative alias constructions include irrational mixed speed ratios. Independent AI mathematical audit; no finite-data stability claim.
 
+- **[Two shared-clock circle particles and square-pair rigidity](blind-diffusion-clock-inverse/SHARED-CLOCK-TWO-CIRCLE-PARTICLES-SPARSE-SPECTRUM-RIGIDITY.md).** Sparse scalar circle spectrum defeats every finite speed menu, but the joint law of two independent full-active particles sharing a genuine clock identifies the initial law and clock up to heat delay. With known earliest support, two is sharp. A five-dimensional square-sum valuation lemma is the mathematical interface; correlated initialization gives actual aliases. Independent AI mathematical audit, no finite-sample claim.
+
 ### Polytope volume and incidence treewidth
 
 - **[Deterministic volume approximation for nonnegative packing at fixed incidence treewidth](fixed-incidence-width-packing-volume/README.md).** A relative FPTAS for bounded rational packing bodies, including untruncated fractional graph and hypergraph matching at fixed incidence width, without bounding degrees or edge sizes. Signed constraints and unrestricted incidence width are not addressed.
