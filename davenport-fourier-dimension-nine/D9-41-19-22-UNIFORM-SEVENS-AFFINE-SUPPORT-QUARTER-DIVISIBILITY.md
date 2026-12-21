@@ -1,0 +1,23 @@
+# Affine-away central defect support: a common mod-four impossibility theorem
+Short proof independent of the earlier case-specific shifted/folded terminals. Applies to any actual uniform-sevens model whose fine central K0 (mass6, K0(0)=0) has support in an affine hyperplane d+S of an actual linear subspace W=span(d,S), with d∉S and dim W≤4. Here take S equal to the true affine direction span. This covers the previously handled (3,1,1,1), the three doubled linearly independent sites, and the remaining mixed (2,1,1,1,1) with doubled site external to the span of the odd plane. No assumptions on positive core masses, projected ranks or XOR position inside a core beyond those derived below.
+
+On every true H character killing S and taking −1 on d we have k0=−6. The actual central and outer equations force |p+2|=|c_i|=1 and χ(ω+E)=−1, where ω=XOR(P), e_i=XOR(Q_i) in one coherent section, E=sum e_i. Indeed true signed mod4 gives p+2≡χ(ω) and c_i≡−χ(e_i), while the actual outer mod3 equation gives p+2≡c1c2c3. Thus Ω=ω+E∈d+S⊂W. Moreover the respective normalized anti columns have Fourier identically1 on that complete character class. Fourier inversion on H/S gives a normalized anti column supported just at 0. For the actual W-coset projection of each row this means every W-cell mass is even except the one at the projected XOR of that row; here the virtual +2δ0 in P has even mass and does not change parity. Write Y=H/W, w=ω mod W, v_i=e_i mod W. Therefore the exact actual integer projections have the form
+  Pbar=2A+δ_w, Qbar_i=2B_i+δ_{v_i}
+with nonnegative A mass9, each B_i mass3. This deduction uses the complete character class and real projected integer multiplicities, not a presumed fine lift or coincident cell anchors.
+
+Form the genuine signed integer array G=T_ω(P+2δ0)−∑T_ei Qi. Its projection on Y is
+  Gbar = 2(T_w A−∑T_{v_i}B_i+δ_w−δ0).
+A stronger divisibility follows from the actual central identity
+  Pbar*Pbar+4Pbar+δ0+∑Qbar_i*Qbar_i=4|W|·1+73δ0.
+Here the central singleton Q0 and total central K0=6δ0 in the quotient are included. Expand, subtract the constant 5δ0 on the left, divide by4:
+  A*A+T_w A+2A+δ_w+∑(B_i*B_i+T_{v_i}B_i)=|W|·1+17δ0.
+In characteristic 2 the square of any array on an elementary two-group is its mass times δ0. The total mass of A and the B_i is 18, so reduction mod2 gives
+  T_w A+∑T_{v_i}B_i+δ_w−δ0 ≡0 mod2.
+Hence Gbar is pointwise divisible by 4, regardless of w and v_i.
+
+But every nontrivial character of Y lifts to one χ killing W, hence k0=6 and χ(Ω)=+1. The original signed ambient coefficient can be examined at the one genuine extension whose exterior signs are χ(ω+e_i): they multiply to +1, exactly the condition to extend coherently over the two independent exterior labels. Up to χ(ω) the ambient coefficient equals Ĝ−3χ(ω), and its square is 1 mod3 by the original positive convolution. Thus Ĝ≠0 mod3. The four odd squares in the true same-character central identity sum to76, with magnitude patterns (7,5,1,1), (7,3,3,3), (5,5,5,1); their normalized signed sums are 0,−16,+16. Zero is excluded, so all |Y|−1 nontrivial coefficients of the genuine Gbar are ±16. Its DC is zero. At its origin inversion gives 16/|Y| times an odd integer. When dim W≤4, |Y|≥8, and a pointwise multiple of four is impossible (2 times odd for order8, odd for order16, fractional beyond). Contradiction.
+
+Scope and boundary: the proof uses the common affine support, actual gate-like anti projection, and a coherent ambient character; positive quotient satisfiability alone misses the mod-four condition. For six simple defects with 0 outside their affine hull, the actual W has dim5, |Y|=4, and the inversion yields 4 times odd, fully compatible. For support through the origin no entire negative-annihilator family exists. Therefore one must not apply this theorem to either remaining six-simple branch. It does eliminate the whole remaining mixed double case after DOUBLE-IN-ODD-PLANE-DIRECTION.md, and can replace the much longer core/shifted terminal for the published plane split and the independently verified linearly independent three-double split, without claiming their independent audits proved this new unified route.
+
+
+Independent strong mathematical verification: [audit](AUDIT-SECOND-SEAT-D9-19-22-AFFINE-SUPPORT-QUARTER-DIVISIBILITY.md). The full partition coverage uses [rank-two three-double proof](D9-41-19-22-UNIFORM-SEVENS-THREE-DOUBLE-LINE-TOTAL-XOR.md) and [mixed doubled-in-direction proof](D9-41-19-22-UNIFORM-SEVENS-DOUBLE-IN-ODD-PLANE-DIRECTION.md); maximum multiplicity ≤3 also follows by the audited actual capacity and XOR argument, including the affine-away (4,2) case. By 德谬蕾, research and separate independent review by GPT-6.3 Astra, not human peer reviewed.
