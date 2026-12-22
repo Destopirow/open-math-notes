@@ -1,0 +1,23 @@
+function patch(s,a,b){if(s.split(a).length!==2)throw Error(a);return s.replace(a,b);}
+for(let [a,b]of [["let best=-1n,w,mc=0,profiles=0;","let best=-1n,w,mc=0,profiles=0;const live=[];"],["group.push([q,Number(v/D)]);","group.push([q,r,String(v)]);if(r>=5){\n const gate=21441001000000n+60000n*BigInt(6975360-[0,5765760,6209280,6226560,6053760,6168960,6320640,6257280,5765760][r]);\n if(v>=gate){\n function emit(k,S,z,p){\n  if(z+solve(k,S)[0]+rest-(GAIN[r]??0n)<gate)return;\n  if(k===10){live.push({q,p,v:String(z+rest-(GAIN[r]??0n))});return;}\n  let c=pop(S);if(10-k>c)emit(k+1,S,z+X[0][k],[...p,0]);\n  for(let b=S;b;b&=b-1){const t=b&-b,j=32-Math.clz32(t);emit(k+1,S^t,z+X[j][k],[...p,j]);}\n }\n emit(0,end,0n,[]);\n }\n}"],["profiles,bound:Number(best/D),w","profiles,bound:Number(best/D),w,group,live"]])base=patch(base,a,b);let res;
+new Function('console',base)({log:x=>res=JSON.parse(x)});
+if(res.result.profiles!==4140||res.result.group.length!==4140||res.result.w.subpoints!=='21493591649768')throw Error('base mismatch');
+const G=[0,5765760,6209280,6226560,6053760,6168960,6320640,6257280,5765760];
+let rankLo=0n;for(let [q,r,v]of res.result.group)if(r<=4){const x=BigInt(v)-60000n*BigInt(6975360-G[r]);if(x>rankLo)rankLo=x;}
+
+const oldGate=21445000000000n, gate=21441001000000n;
+const NEW=res.result.live.filter(x=>{
+ const r=new Set(x.q).size;return BigInt(x.v)-60000n*BigInt(6975360-G[r])<oldGate;});
+const OLD=res.result.live.length-NEW.length;
+const liveKey=x=>x.q+":"+x.p.join(",");
+const oldKeys=new Set(res.result.live.filter(x=>{
+ const r=new Set(x.q).size;return BigInt(x.v)-60000n*BigInt(6975360-G[r])>=oldGate;
+}).map(liveKey));
+const previousKeys=new Set(prevRows.map(([q,p])=>q+":"+p.join(",")));
+if(previousKeys.size!==868||oldKeys.size!==868||[...oldKeys].some(k=>!previousKeys.has(k)))throw Error("old 868 named identities");
+const priorPeak=prevRows.reduce((a,[q,p,g,newV])=>BigInt(newV)>a?BigInt(newV):a,0n);
+if(priorPeak!==21440268587382n)throw Error("wrong older exact peak");
+let c=new Function('INPUT',"\"use strict\";\nconst F=[1,1,2,6,24,120,720,5040,40320,362880];\nconst N=1024, full=N-1, K=Array(N).fill(0);\nfor(let m=1;m<N;m++)K[m]=1+K[m&(m-1)];\nconst mid=[];for(let m=1;m<N;m++){let k=K[m];if(k>=2&&k<=5&&!(m>>k&1))mid.push(m);}\nconst all=[];let A=Array(10).fill(0);\nfunction gen(i,n){if(i===10){if(n===9||n===1)return;\n let seen=0;for(let d=0;d<10;d++)if(d!==1)seen|=1<<A[d];if(K[seen]<3)return;\n let Y=new Uint8Array(N);for(let m=1;m<N;m++){let b=m&-m;Y[m]=Y[m^b]+A[31-Math.clz32(b)];}\n all.push({A:[...A],Y});return;}\n for(let a=0;a<=n;a++){A[i]=a;gen(i+1,n-a);}\n}gen(0,9);\nconst memo=new Map;\nfunction qmax(I,B,r,E){\n const key=I+' '+B+' '+r+' '+(E?E.join(','):'');if(memo.has(key))return memo.get(key);\n const elig=(r?I:full^I)&~2;\n const U=[];\n for(const m of mid){let k=K[m],j=K[m&I];if(r?(!j||(j>1&&E.some(p=>(m&p)===p))):j)continue;U.push([m,4*F[k]*F[9-k]/F[j]]);}\n // Direct S or relaxed G/L/R: at most two short labels including empty if eligible; R at most one.\n let best=r?887040:4435200, via=null, trials=0;\n for(const {A,Y} of all){\n  let ls=0;for(let b=elig;b;b&=b-1)ls|=1<<A[31-Math.clz32(b&-b)];\n  const up=(K[ls]-(r?0:ls&1))*443520+(r?0:3991680);if(up<=best)continue;\n  trials++;\n  const credit=new Int32Array(10);for(let b=ls;b;b&=b-1)credit[31-Math.clz32(b&-b)]=443520;\n  if(!r)credit[0]=3991680;\n  let v=up;for(const [m,w] of U){const j=Y[m],debit=Math.min(credit[j],w);credit[j]-=debit;v-=debit;if(v<=best)break;}\n  if(v>best){best=v;via=A;}\n }\n let z={best,via,trials};memo.set(key,z);return z;\n}\n\nconst gate=21445000000000n, rows=[];\nfor(let {q,p,v}of INPUT){\n let physical=[...q].map(x=>p.indexOf(+x+1)),nm=[0,6,7,8,9],mp=new Map;let word=physical.map(x=>{if(x>=1&&x<=5)return x;if(!mp.has(x))mp.set(x,nm[mp.size]);return mp.get(x);}),I=word.reduce((a,x)=>a|1<<x,0);\n let E=[];for(let a of word)for(let b of word)if(a<b&&word.indexOf(a)<word.lastIndexOf(b)&&word.indexOf(b)<word.lastIndexOf(a))E.push((1<<a)|(1<<b));\n E=[...new Set(E)].sort((a,b)=>a-b);\n let H0=qmax(I,0,0,null),H1=qmax(I,0,1,E),g=H0.best+H1.best;\n rows.push({q,p,word,I,E,H0,H1,g,old:v,new:String(BigInt(v)-60000n*BigInt(6975360-g))});\n}\nreturn rows;\n")(NEW);if(OLD!==868||rankLo!==21429610641494n)throw Error("L8 exact candidate gate");
+const comp=c.map(x=>[x.q,x.p,x.g,x.new]),N=c.reduce((a,x)=>BigInt(x.new)>a?BigInt(x.new):a,0n);
+if(rankLo>=gate)throw Error("L8 low ranks");
+return {total:res.result.live.length,old:OLD,priorPeak:String(priorPeak),newCount:NEW.length,newShapes:new Set(NEW.map(r=>r.q)).size,rankLo:String(rankLo),newPeak:String(N),comp};
