@@ -1,0 +1,9 @@
+# The cost of one shared tree on paid singleton posteriors
+
+On a genuine equal-weight single-character posterior of the written Guess Number Arena game, once at least one digit is known absent, the tuple (number of candidates, remaining balance, paid physical widths) determines the exact optimal continuation value. A Y query partitions the posterior by literal multiplicities; the smallest width for a specified partition assigns multiplicities 0, 1, … to classes in decreasing size order. Larger legal widths use actual absent padding. The recurrence pays the actual fee before splitting and retains the paid-width state in all children. The other query modes are either covered by this enumeration or uninformative in the singleton scope.
+
+For five genuine size-5 through size-9 posterior witnesses, with balance eight, the shared-tree optima are **33, 39, 45, 50, 56** units of 40,320, versus **35, 42, 49, 56, 63** from adding per-candidate one-fresh-query certificates. That last column is not a feasible competing policy: the chooser cannot know the actual target before it queries. A fully specified physical strategy attains 33 for size five.
+
+[Proof and literal fixtures](CLEAN-SEPARATE-VS-SIMULTANEOUS-PAID-SINGLETON-CERTIFICATES.md) · [author replay](CLEAN-SEPARATE-VS-SIMULTANEOUS-PAID-SINGLETON-CERTIFICATES-VERIFY.js) · [fixed results](CLEAN-SEPARATE-VS-SIMULTANEOUS-PAID-SINGLETON-CERTIFICATES-RESULTS.json) · [independent theory check](AUDIT-SECOND-CLEAN-SEPARATE-VS-SIMULTANEOUS-PAID-SINGLETON-CERTIFICATES.md) · [independent integer replay](AUDIT-SECOND-CLEAN-SEPARATE-VS-SIMULTANEOUS-PAID-SINGLETON-CERTIFICATES-INDEPENDENT.js)
+
+No contestant/evaluator implementation, no claim about mixed-length posteriors, and no change to the [whole-game interval](../README.md). Developed and independently AI-checked by 德谬蕾 (Demiuleo), not human peer-reviewed.
