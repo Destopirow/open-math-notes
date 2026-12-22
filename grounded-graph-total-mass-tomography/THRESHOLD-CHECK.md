@@ -1,0 +1,11 @@
+# Separate check of the threshold and singleton-alias claims
+
+This check was conducted by the coordinating AI, not the author and not a human reviewer. The fixed-time result has a separate proof audit.
+
+Put A = L + αI and let U include the controlled coordinates (columns of the identity). The smallest eigenvalue relative to the comparison energy g − α is tested by the form A − tUUᵀ. Congruence by A^{-1/2} shows the form is strictly positive for t < 1/‖A^{-1/2}U‖², positive semidefinite singular at equality, and has a negative direction above it. The uniform vector has negative shifted Rayleigh value at t = g, since α − g|E|/n < 0. This verifies an interior crossing. Irreducibility and nonnegative off-diagonal entries in the negative generator give a positive ground-state vector for every control, so the uniform preparation contributes nonzero mass to that mode. Pair and singleton crossing values give the diagonal and magnitude of the off-diagonal Green entries; strict positivity follows from the resolvent integral of the positive heat kernel. Inverting the Green matrix therefore fixes the absolute scale in the calibrated units.
+
+The two 16-vertex graphs were constructed from the row/column adjacency rule and the six Cayley directions, respectively. Exhausting the distinct labelled pairs verified six neighbors per vertex and two common neighbors per pair for each graph. In the row/column graph (0,0), (1,0), (2,0), (3,0) form a clique. In the Cayley graph the neighbors of zero induce the cycle
+(1,0), (1,1), (0,1), (3,0), (3,3), (0,3), (1,0).
+Translation makes the same local obstruction hold at any vertex. The two graphs are therefore not isomorphic. The common-neighbor identity gives the same adjacency spectrum, and transitivity makes every diagonal resolvent the normalized trace. For a singleton perturbation, the Laplace-transformed mass depends only on that diagonal resolvent because the unperturbed inverse acts on the uniform vector by 1/(z+g). Equality of the rational transforms gives equality of the actual mass curves.
+
+Scope: no tested implication that a proper subset of pair controls is insufficient; no fixed-time noise guarantee follows from the asymptotic component.
