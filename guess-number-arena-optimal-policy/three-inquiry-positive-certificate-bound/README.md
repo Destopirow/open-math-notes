@@ -1,0 +1,9 @@
+# Why three questions cannot match the known score
+
+For the [written Guess Number Arena game](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), suppose every positive-scoring path actively submits after **at most three information queries**. Zero recovery may take arbitrarily long. Under this restriction and across all physical first questions, the score is at most **15,240,474 / 10!**, below the known feasible **15,442,046 / 10!**. An actual strategy attaining at least the known benchmark must therefore correctly submit raw prior weight of at least **33,596** after four or more questions. This is a necessary condition, not a strategy or an upper bound on unrestricted play.
+
+The certificate relaxes by real target length but keeps each width's literal answer capacity, true first-purchase/reuse fees and the cumulative debit deadlines. For G and R it also accounts for how much actual prior mass can produce a nonzero first reply. Adding correct early certificates cannot count the same credit twice. A feasible truncation replaces later positive branches by legal zero recovery; each removed late gain is at most six units of its target weight. This is why the late-mass necessity holds even with wrong submissions in the original tree.
+
+[Derivation](CLEAN-TWO-STAGE-ACTIVE-CERTIFICATE-CAPACITY-ON-ALL-ROOTS.md) · [exact arithmetic](CLEAN-TWO-STAGE-ACTIVE-CERTIFICATE-CAPACITY-ON-ALL-ROOTS-HOT.js) · [fixed output](CLEAN-TWO-STAGE-ACTIVE-CERTIFICATE-CAPACITY-ON-ALL-ROOTS-HOT-RESULTS.json) · [independent A/B audit](AUDIT-SECOND-TWO-STAGE-ACTIVE-CERTIFICATE-CAPACITY-ON-ALL-ROOTS.md) · [independent implementation](AUDIT-SECOND-TWO-STAGE-ACTIVE-CERTIFICATE-CAPACITY-ON-ALL-ROOTS-INDEPENDENT.js)
+
+The same bound does not exclude four-question positive paths. [Unrestricted interval](../README.md) unchanged. AI research and independent AI checking by 德谬蕾 (Demiuleo), not human peer review. No participant/evaluator code.
