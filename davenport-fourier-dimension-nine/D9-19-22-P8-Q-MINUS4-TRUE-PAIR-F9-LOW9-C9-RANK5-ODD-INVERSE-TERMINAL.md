@@ -1,0 +1,10 @@
+# True rank5 C9 low-nine: odd inverse kills all same-source macro completions (author)
+Exact actual low9 (7,-9) true P8 2/11, low P6,C9, other P13,C empty, F0=11, F1 real pair, actual F affine rank8. Assume actual low C9 affine rank5. Fold genuine W=dir C into four physical 32-site labels and use four real equations in ...LOW9-C9-ODD-WEIGHTED-CAPACITY-RESTART.md. True projected A=F0bar must have at least two occupied labels (otherwise F1 additions cannot make H/W rank3), none of them singleton: one would consume all E9 parity budget while any other real occupied W-cell has nonzero C-parity product since odd C inverse. A odd anchor label0, G=2δ0 if e∈W else δ0+δ2, with actual span(supp A,b)=the full macro group from true F rank. These are simultaneous legitimate common shear choices.
+
+Sibling -CHECK.js runs all real nonnegative integer A of mass11, true B=(Ebar−parity A)/2, L of mass6 and U of mass13 on four shared labels, imposing true low, central cross, same, high rows in order. With e transverse: [11242,180,0,0]. With e in W: [3212,171,33,33], and their sorted actual cell pairs [A mass, Ebar mass] are exactly
+    [[2,2],[3,1],[6,6]] ×6;
+    [[3,1],[3,1],[5,7]] ×9;
+    [[2,2],[3,1],[3,1],[3,5]] ×9;
+    [[2,6],[3,1],[3,1],[3,1]] ×3;
+    [[2,4],[4,2],[5,3]] ×6.
+These were real necessary integer macro rows, not point lifts. The first four have a genuine 3-point F0 cell with one low E unit. Its local E parity is a singleton, because C_high empty, so local F0 must exactly equal a translate of actual C9 by true odd involution, impossible mass3. In the last there is an actual 4-point F0 cell with only two E units. Its true nonzero even parity product D must exactly be a pair. But its even binary inverse C9*D has weight 18−2|C9∩(C9+d)|≡2 mod4, because a true nonzero direction pairs the intersection (even). Cannot be mass4. Thus all actual rank5 impossible. No assumption on affine types of C9 inside support or local kernel approximations. This and rank6 are author candidates; rank4/7 remain for this scalar low9. Does not extend to other low budgets.

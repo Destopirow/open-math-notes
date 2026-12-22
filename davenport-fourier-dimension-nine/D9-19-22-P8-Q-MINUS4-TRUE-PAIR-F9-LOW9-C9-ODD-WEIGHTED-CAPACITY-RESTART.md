@@ -1,0 +1,12 @@
+# Next real low-nine entrance: low C9 / opposite C empty, odd folded mass (author restart; not an exclusion)
+Exact physical q=-4 2/11 low9 scalar (7,-9): low P6,C9, other P13,C0, true F0=11, F1 real pair, actual K center cross mass26. Let W be the actual affine direction of C9. On actual W-fold of U=128 let N=2^(7−rank C9), unit=128/N, A=F0bar,L=P_lowbar,U'=P_highbar. Anchor C_low to 9δ and F1 to genuine projected G=δ0+δ_b (b=0 allowed with weight2); an actual odd A label0 can be set independently by common shear, using the other empty C label for free translation. As C9 is odd, F0*C9 binary convolution is an actual unit action on each W-coset. In particular with E real low mass9 and high C empty, Ebar mod2=A mod2=H; Ebar=H+2B and A=H+2J, B true mass(9−|H|)/2. Exact same physical four rows become
+    A*L+G*U' = unit·1−3H+3B−9J;
+    2A*U'+2G*L+9G = 2 unit·1+3Ehigh;
+    L*U'+18U'+A*G = 2 unit·1+3Kcross;
+    L²+(U')²+36L+A²+G²+44δ = 4 unit·1+6Ksame.
+All actual corrections integral nonnegative. Combined true affine rank in this quotient requires span(dir supp A,b) to be the entire W-fold group (other actual thin label raises dimension by one); no affine overclaim. If A has at least two occupied W-cosets, it has no singleton cell: a true singleton multiplies C9 to precisely nine odd sites, consuming all real E, while another nonzero coset must also have nonzero parity product because C9 is an odd group-ring unit. That additional genuine property was used in the test below.
+
+Important negative boundary: these common macro four equations do NOT close the physical rank6 C9 case (two W labels). Exact scalar enumeration with the no-singleton and rank conditions gives ten genuine necessary rows for b=0 and ten for b=1 after all four equations, e.g.
+- b=0: A=(5,6), L=(1,5), U'=(7,6), B=(2,2). Cross residual numerators (45,33), same (0,78), high (36,36).
+- b=1: A=(5,6), L=(3,3), U'=(5,8), B=(1,3). Cross residual numerators (12,66), same (66,12), high (39,33).
+These are NOT real P,C,F point configurations. Need use true within-W parity product and exact local positive box caps, not repeat macro scans. At b=1 the signed macro row gives A*(L0−L1) plus genuine 9 A anti contribution, perhaps useful with true e lift. Broader rank4 e-out relaxed brute macro scan was intentionally terminated before a terminal; no result claimed. The most useful next route may instead use rank4 actual affine C9 shapes and the true parity tariff per occupied coset, or the true weighted folded-origin conditions in smaller C1/3 low9 rows.
