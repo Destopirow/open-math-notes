@@ -1,7 +1,7 @@
 # Current certified offline interval
 
-**[15,442,046, 21,441,000] / 10!**, approximately [4.25541391, 5.90856481].
+**[15,442,046, 21,402,843] / 10!**, approximately [4.25541391, 5.89804977].
 
-The upper numerator drops by 3,426 from the previously published 21,444,426. The feasible lower is unchanged. Independent mathematical/arithmetic audit and scoped shared-core replay passed; this is not human peer review.
+The upper numerator decreases by 38,157 from the previously published 21,441,000. The feasible lower is unchanged. Independent mathematical/physical A/B audit and scoped shared-core C replay passed; this is not human peer review or an attained score claim.
 
-[Current proof, replay data and audit](synchronized-y9-l8-gate-21441000/README.md). Historical README entries retain their original version numbers.
+[Current complete proof chain, replay data and audits](synchronized-y9-l8-gate-21402843/README.md). Historical README entries retain their original version numbers.

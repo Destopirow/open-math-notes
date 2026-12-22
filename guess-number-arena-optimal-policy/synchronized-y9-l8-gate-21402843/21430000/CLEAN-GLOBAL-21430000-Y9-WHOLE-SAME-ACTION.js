@@ -1,0 +1,15 @@
+function y9Replay(src,ker,bank,ledger){
+const B=[["u:String(u),LOCAL","u:String(u),LOCAL,LR:String(LR)"],["&&pre.every((c,i)=>c===x.pre[i])","&&(!x.pre||pre.every((c,i)=>c===x.pre[i]))"],["pins,SAFE,[],A,ablation);","pins,SAFE,SELECT0,A,ablation);"],["if(SELECT.length||u>=21520423000000n)REPORT","if(SELECT.length&&u>=21445001000000n)REPORT"],["safe:String(safe),gates:A.length","safe:String(safe),gates:A.length,A"]], N=[["q=-price,lr=-price,n1=pre.reduce","q=-price,lr=-price,rr=-price,ur=-price,HIS=counts.map((M,k)=>M.get(pre[k])[r]),n1=pre.reduce"],["if(raw>lr)lr=raw;","if(raw>lr)lr=raw;if(raw>rr)rr=raw;if(raw>ur)ur=raw;"],["let v=t+TAX*B(short);if(v>lr)lr=v;","let v=t+TAX*B(short),o=v,bb=B(CUT(HIS,a,u))*D0-price,sn=v;if(bb<v)v=bb;if(v>ur)ur=v;if(sn<v)v=sn;if(o>rr)rr=o;if(v>lr)lr=v;"],["LR+=lr;SAVE+=","LR+=lr;DETAIL.push([r,String(rr),String(ur),String(lr)]);SAVE+="],["function f(k,pre){if(k===10){size++;let x=C,y=C,SAVE=0n,LR=C,LOCAL=[],ax","function f(k,pre){if(SELECT.length&&!SELECT.some(z=>z.e9===e9&&z.pt.join()===ptype.join()&&pre.every((c,i)=>c===z.pre[i])))return;if(k===10){size++;let x=C,y=C,SAVE=0n,LR=C,LOCAL=[],DETAIL=[],ax"],["u:String(u),LOCAL","u:String(u),LOCAL,DETAIL,LR:String(LR)"],["'REPORT','NO_THIN',full","'REPORT','NO_THIN','CUT','NEW',full"],["pins,SAFE,[],A,ablation);","pins,SAFE,SELECT0,A,ablation,CUT,NEW);"],["safe:String(safe),gates:A.length","safe:String(safe),gates:A.length,A"]];
+
+ const gate="21430001000000n", groups=[...[0,1,2,3].map(e9=>({e9,pt:[1,1,1,1,2,3]})),{e9:0,pt:[1,1,1,2,4]}, {e9:2,pt:[1,1,1,2,4]},{e9:4,pt:[1,1,1,2,4]},{e9:1,pt:[1,1,2,5]},{e9:2,pt:[1,2,2,4]}], tied=[{e9:1,pt:[1,1,1,6]},{e9:6,pt:[1,1,1,6]},{e9:2,pt:[2,2,2,3]},{e9:3,pt:[2,2,2,3]}];
+ const root=src.replace("BigInt(SAFE.get(pt.join()+':'+e9))<21520423000000n","BigInt(SAFE.get(pt.join()+':'+e9))<"+gate);
+ if(root===src)throw Error("SAFE prefilter");
+ const labels=new Set([...groups,...tied].map(({pt,e9})=>pt.join()+":"+e9));
+ if(new Set(ledger.Y9Ledger.map(r=>r[0])).size!==97||ledger.Y9Ledger.length!==97||[...labels].some(k=>!ledger.Y9Ledger.some(x=>x[0]===k)))throw Error("ledger identities");
+ const inherited=ledger.Y9Ledger.filter(r=>!labels.has(r[0])).map(r=>r[1]).sort().at(-1);
+ function run(s,part,a,C){for(const [x,y]of part){if(s.split(x).length!==2)throw Error(x);s=s.replace(x,y.replace("21445001000000n",gate));}let z;
+  new Function("require","process","CUT","NEW","SELECT0","console",s)(n=>({readFileSync:i=>bank[+i]}),{argv:["node","clean","0","1","2"]},C,()=>1e9,a,{log:x=>z=JSON.parse(x)});return z;}
+ const T=run(root,B,tied), A=run(root,B,groups), CUT=new Function("module",ker+";return CUT;")({});let n=0;
+ const Z=run(src,N,A.A,(...a)=>{n++;return CUT(...a);});
+ return {n,per:Z.A.reduce((a,x)=>{let k=x.pt.join()+':'+x.e9, z=a[k]??[0,'0']; z[0]++; if(x.u>z[1])z[1]=x.u; a[k]=z; return a;},{}),physical:A.physical,gates:A.gates,peak:Z.A.map(x=>x.u).sort().at(-1),tied:{physical:T.physical,top:T.top,gates:T.gates},inherited,base:A.A.map(({pt,e9,pre,u})=>({pt,e9,pre,u})),meet:Z.A.map(({pt,e9,pre,u})=>({pt,e9,pre,u}))};
+}
