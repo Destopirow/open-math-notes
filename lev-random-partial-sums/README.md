@@ -20,3 +20,11 @@ AI-assisted mathematics: AI agents developed the proofs, and a separate AI agent
 We thank Professor Vsevolod Lev for his encouragement and for providing the arXiv math.CO endorsement for the first submission of this manuscript. This is acknowledgment of support with submission, not a claim that he has verified the proof or peer reviewed it.
 
 特别感谢 Vsevolod Lev 教授为本文首次向 arXiv 投稿提供 math.CO 背书和鼓励。该背书不代表对证明的核验或同行评审。
+
+## Public arXiv preprint / arXiv 预印本
+
+Weiming Kong, *On Lev's conjecture on random partial sums in finite abelian groups*, [arXiv:2612.33544v1](https://arxiv.org/abs/2612.33544v1) (math.CO). Submitted 20 December 2026, 18:19:45 UTC, as recorded by arXiv. The preprint presents the expectation proof. It is AI-generated with a separate AI check; publication on arXiv is not peer review. The repository's supplemental results are distinct from the arXiv v1 scope.
+
+**Related independent preprint:** Andrei Brasoveanu, [arXiv:2612.33393v1](https://arxiv.org/abs/2612.33393v1), submitted 20 December 2026, 15:32:30 UTC, reports a sharper expectation estimate, a second-order term, a variance asymptotic and Lean 4 formalization. We record the publicly reported claims without asserting that we have audited the formalization or establishing a priority claim from arXiv dates alone.
+
+中文导读：把群的 n 个元素各用一次，随机排列后依次累加，数一数出现了多少种不同的部分和。本文证明这一数量的期望渐近于 0.632n，而非每一次排列都恰好如此。核心是多个区块的联合估计、短间隙控制和容斥。以上两篇为公开预印本，不能据此等同人工同行评审；此前仓库历史保留为研究过程证据。
