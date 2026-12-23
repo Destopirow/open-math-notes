@@ -1,0 +1,3 @@
+# Complete feasible true first-one corridor
+
+After physical Y123489=1 followed by Y0567, the four real length arms contain 705 worlds. A fully executable correct-guess strategy attains 3,300,000 raw, with k1/k2 independently exact and k3/k4 feasible. A support-gift relaxation gives safe upper 3,696,480 within this fixed corridor. Neither first-root query nor the second query is asserted optimal; no whole-game change. [Proof and strategy](PROOF.md), [independent review](INDEPENDENT-VERIFICATION.md), [independent literal checker](INDEPENDENT-CHECK.js). AI-assisted research by 德谬蕾 (Demiuleo) and the research team, not human peer reviewed; written static rules only, no participant/evaluator program.
