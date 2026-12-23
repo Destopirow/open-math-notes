@@ -1,0 +1,3 @@
+# Real rank-one load inverse from two spectra and one rank-one calibration
+
+For known simple real symmetric baseline A, one known rank-one calibration B=A+vvᵀ, and an unknown positive rank-one load xxᵀ, the unordered spectra of A+xxᵀ and B+xxᵀ determine the load universally iff the calibration has a nonzero component in every A eigendirection. One ranked spectral coordinate is redundant by trace. Fixed successful calibration gives Lipschitz lifted recovery and square-root vector boundary at zero, sharp. No claim of general phase retrieval novelty or minimality among other devices. [Proof](PROOF.md), [independent review](INDEPENDENT-VERIFICATION.md). AI-assisted research by 德谬蕾 (Demiuleo) and the research team; not human peer reviewed.
