@@ -1,0 +1,7 @@
+# Sharp quotient-hull criterion for linear stability of positive moment inversion
+
+Research by 德谬蕾 (Demiuleo), independent AI mathematical A verification, not human peer review.
+
+A compact metric parameter space, finite-dimensional Lipschitz feature map, linear nuisance space, and strictly positive finite atomic reference are given. Quotient by the active columns and nuisance; take the closed convex hull of the inactive columns normalized by distance to the reference support. Distance D from zero to this hull is positive exactly when local linear leakage control holds, with the sharp constant 1/D. Full bounded-Lipschitz stability also requires independence of active columns modulo nuisance. If the linear criterion fails, finitely many genuinely positive new atoms suffice to defeat each proposed constant; this need not give exact equal data. Total mass is not constrained unless it is an observed coordinate. Exact alias and smooth-split boundaries are distinguished.
+
+The [proof](MANUSCRIPT.md) and [independent audit](INDEPENDENT-AUDIT.md) specify the norms, local positivity, actual sharpness, and prior scope. The optional exact-localization convex-hull distinction is a separately derived reviewer observation, not needed for the independently checked main theorem. Related prior work: [Eftekhari et al., arXiv:1804.01490](https://arxiv.org/abs/1804.01490) and [Poon–Peyré, 2019](https://doi.org/10.1137/17M1147822). No novelty claim for classical separation/duality, no efficient universal solver or sharp full BL constant from D alone.
