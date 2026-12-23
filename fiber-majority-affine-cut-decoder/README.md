@@ -1,0 +1,3 @@
+# Physical fiber-majority affine-code cut decoder
+
+A physical affine-cut minimization over fibers can be written exactly as weighted decoding of a single affine evaluation code, rather than independent favorable signs in projected fibers. Application: every actual two-plane W in the genuine full-affine-rank-eight F14 thin-triangle/no-1-or-2-cut inlet has at least three odd F11 cosets, and W=L (the thin triangle plane) has at least five. Independent of C masks and the second cut. Does not classify all o3 or prove the upstream inlet or global D9. [Proof](PROOF.md), [independent proof review](INDEPENDENT-VERIFICATION.md). AI-assisted mathematics by 德谬蕾 (Demiuleo) and the research team, not human peer reviewed.
