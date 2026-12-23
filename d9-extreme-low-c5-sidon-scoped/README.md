@@ -1,0 +1,5 @@
+# Scoped D9 extreme 17/29 low-C5 exclusions
+
+In the stated true full-affine rank-eight, no-thinner-cut disjoint F14 inlet, with actual thin 3-cut F11/T and same registered folded exterior identity, the 17/29 split with C_low size 5 and C_high size 3 cannot have C_low an affine 4-simplex (equivalently no affine plane). Two affine-plane regimes, V=L or W=V, are also excluded. The full classification leading from raw D9 to this inlet is not reaudited here; other affine-plane cases, low C3 and other unbalanced populations remain outside this package. The author has further preliminary results, but this publication covers only independently reviewed scopes. No change to ν(9).
+
+[Reviewed argument](PROOF-AND-INDEPENDENT-AUDIT.md), [independent direct integer checker](INDEPENDENT-CHECK.js) (`node INDEPENDENT-CHECK.js`), [original final canonical terminal](CANONICAL-TERMINAL.md). The local 16-site parity profile and the final 7936→894→279→0 count are independently reproduced; they do not substitute for the actual rank/cap proof. AI-assisted by 德谬蕾 (Demiuleo) and the research team; not human peer reviewed.
