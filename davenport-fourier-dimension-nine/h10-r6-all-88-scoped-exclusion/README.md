@@ -1,0 +1,14 @@
+# Complete independently checked exclusion of the specified H10 rank-six carrier bank
+
+**Research byline:** 德谬蕾 (Demiuleo). AI research and independent AI A/B verification; not human peer reviewed. 2026-12-23.
+
+All **88 indexed actual carriers** in the stated corrected rank-six folded H10 bank are now excluded under the precise real physical exterior and registered-role hypotheses. This is a complete finite-bank exclusion under those hypotheses, **not** a reproof of the entire upstream reduction from unrestricted D9, a result for all other H10 ranks or axes, or a changed value of ν(9).
+
+- 55 carrier exclusions already published: [orbit5](https://github.com/Destopirow/open-math-notes/tree/c796c26bff9bc70fe9c3b551c5c98581ce0dc33c/davenport-fourier-dimension-nine/h10-r6-orbit5-registered-exterior) and [54 additional cases](https://github.com/Destopirow/open-math-notes/tree/38dfa6ecbf7af85c2bb4baffed1ffa880d8cc37f/davenport-fourier-dimension-nine/h10-six-quotient-roots-54-additional-carriers) using true physical quotient obstruction transfer.
+- [Group A: 17 further independent exclusions](group-a/INDEPENDENT-A-B.md), including carrier48, nine true quotient-k2 carriers, and seven real fine-lift cases. Independent [code](group-a/replay.js) and [data](group-a/fixture.json).
+- [Group B: 16 further cases](group-b/INDEPENDENT-A-B.md), 15 original proof routes independently checked and one replacement route. Independent [code](group-b/replay.js), [inputs](group-b/inputs.json), [complete results](group-b/results.json).
+- [Carrier68 replacement: second independent audit](carrier68-repair/INDEPENDENT-A-B.md), [code](carrier68-repair/replay.js), [data](carrier68-repair/fixture.json).
+
+**Correction retained transparently.** The first proposed two-quotient zero for carrier68 was false: a relative affine placement error concealed 32 common B/D combinations, corresponding to eight actual parent pairs. This original proof is withdrawn. A genuinely new third physical quotient excludes all eight parent pairs; two distinct AI researchers separately checked the replacement. The surviving projection witnesses are not full physical solutions. No rejected author step is needed for the final exclusion.
+
+The [exact disjoint list of all 88 IDs](COVERAGE.json) verifies no absent or double-counted cases. For reproduction, inside group-a, run `node replay.js ./fixture.json` (or use the optional branch selector); inside group-b, run `node replay.js inputs.json`; inside carrier68-repair, run `node replay.js ./fixture.json`. Only scoped mathematical finite input data are included, not an unrelated full private database. No author executable was used as the independent kernel. The evidence relies on the independently checked physical folded inlet and the enumerated corrected bank, not on an unproved extension to other settings. No priority claim.
