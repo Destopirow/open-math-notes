@@ -1,0 +1,2 @@
+const root='023456789';let W=[],C=[0,0,0,0];function g(s,t,k){if(t.length===k){C[0]++;if(Array.from(t).filter(x=>root.includes(x)).length!==7)return;C[1]++;if(t.includes('7')||t.includes('8'))return;C[2]++;let q='0234568',L=0,R=0;for(let i=0;i<7;i++)if(t[i]===q[i])i<6?L++:R++;if(L!==6||R!==0)return;C[3]++;W.push(t);return;}for(let i=0;i<s.length;i++)g(s.slice(0,i)+s.slice(i+1),t+s[i],k)}for(let k=0;k<=9;k++)g('0123456789'.replace(String(k),''),'',k);
+const A=W,B=W.filter(t=>t.includes('1'));return {C,A,B,costs:{common:[1,1,1],toA:[2,2,2],toB:[1,1,1,1,1]}};
