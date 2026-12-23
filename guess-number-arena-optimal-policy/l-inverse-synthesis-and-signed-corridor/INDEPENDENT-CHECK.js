@@ -1,0 +1,18 @@
+// Independent literal finite checks, no input or imports.
+const n=4, edges=[]; for(let x=0;x<n;x++)for(let y=0;y<n;y++)if(x!==y)edges.push([x,y]);
+const pc=x=>x.toString(2).replace(/0/g,'').length;
+function dag(N,E){const out=Array.from({length:N},()=>[]),ind=Array(N).fill(0);for(const [x,y] of E){out[x].push(y);ind[y]++}const q=ind.flatMap((d,i)=>d?[]:[i]);let c=0;while(q.length){let i=q.pop();c++;for(const j of out[i])if(!--ind[j])q.push(j)}return c===N}
+const mins=new Map;
+for(let w=n;w<=2*n;w++)for(let z=0;z<n**w;z++){let q=z,f=Array(n).fill(w),l=Array(n).fill(-1);for(let i=0;i<w;i++){let x=q%n;q=Math.floor(q/n);f[x]=Math.min(f[x],i);l[x]=i}if(l.includes(-1))continue;let m=edges.reduce((s,[x,y],j)=>s|((f[x]<l[y])<<j),0);if(!mins.has(m))mins.set(m,w)}
+for(let m=0;m<1<<edges.length;m++){let E=Array.from({length:n},(_,x)=>[2*x,2*x+1]);edges.forEach(([x,y],j)=>E.push(m>>j&1?[2*x,2*y+1]:[2*y+1,2*x]));const valid=dag(2*n,E);if(valid!==mins.has(m))throw Error('feasibility');if(!valid)continue;const has=(x,y)=>Boolean(m>>edges.findIndex(([a,b])=>x===a&&y===b)&1),inc=(x,y)=>has(x,y)&&has(y,x),e=Array(n).fill(true);for(let x=0;x<n;x++){let nb=Array.from({length:n},(_,i)=>i).filter(y=>x!==y&&inc(x,y));for(let y of nb)for(let z of nb)if(y!==z&&!inc(y,z))e[x]=false}let best=0;for(let s=0;s<1<<n;s++){const xs=Array.from({length:n},(_,i)=>i).filter(i=>s>>i&1);if(xs.every(x=>e[x]&&xs.every(y=>x===y||!inc(x,y))))best=Math.max(best,xs.length)}if(2*n-best!==mins.get(m))throw Error('width')}
+for(let req=0;req<1<<edges.length;req++){let actual=Infinity;for(const [m,w] of mins)if((m&req)===req)actual=Math.min(actual,w);let tau=n;for(let s=0;s<1<<n;s++){const es=edges.filter(([x,y],j)=>req>>j&1&&!(s>>x&1)&&!(s>>y&1));if(dag(n,es))tau=Math.min(tau,pc(s))}if(n+tau!==actual)throw Error('positive width')}
+function targets(k){const a=[];function rec(p){if(p.length===k){a.push(p);return}for(let v=0;v<4;v++)if(!p.includes(v))rec([...p,v])}rec([]);return a}
+function subseq(q,t){let i=0;for(const x of q)if(x===t[i])i++;return i===t.length}
+const qA=[1,1,0,2,1,3,2],qB=[1,0,1,2,1,3,2];for(let k of [2,3])for(const t of targets(k))if(subseq(qA,t)!==subseq(qB,t))throw Error('triple boundary');if(subseq(qA,[0,1,2,3])||!subseq(qB,[0,1,2,3]))throw Error('four pattern');
+const ts=[targets(3),targets(4)].map(a=>a.map(t=>t.slice(0,-1).reduce((m,x,i)=>m|1<<(x*4+t[i+1]),0)));
+function label(q,m){let a=0,r=0;for(let i=1;i<q.length;i++){let x=q[i-1],y=q[i];if(x<4&&y<4&&(m>>(x*4+y)&1))r++;else if(r){a+=1<<(4*(r-1));r=0}}if(r)a+=1<<(4*(r-1));return a}
+const counts=[],ar=[[],[]];for(let w=1;w<=9;w++){let c=0,max=[0,0];function rec(p,m){if(p.length===w){c++;for(let k=0;k<2;k++)max[k]=Math.max(max[k],new Set(ts[k].map(t=>label(p,t))).size);return}rec([...p,4],m);for(let x=0;x<Math.min(m+1,4);x++)rec([...p,x],Math.max(m,x+1))}rec([],0);counts.push(c);ar[0].push(max[0]);ar[1].push(max[1])}
+if(mins.size!==207||counts.join()!=='2,5,15,52,202,855,3845,18002,86472'||ar[0].join()!=='1,2,3,4,5,6,6,7,8'||ar[1].join()!=='1,2,3,5,5,7,8,9,11')throw Error('rank count');
+const named=['050567056','056076705'].map(s=>s.split('').map(x=>['0','5','6','7'].indexOf(x)));
+if(new Set(ts[0].map(t=>label(named[0],t))).size!==8||new Set(ts[1].map(t=>label(named[1],t))).size!==11)throw Error('named examples');
+console.log({realizedPairProfiles:mins.size,positiveMasks:4096,counts,arities:ar,signedCorridor:2903040+1128960+181440+28800+7680});
