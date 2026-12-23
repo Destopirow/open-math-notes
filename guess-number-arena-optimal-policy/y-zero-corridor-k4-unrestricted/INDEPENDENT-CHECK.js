@@ -1,0 +1,10 @@
+const targets=[];function rec(p){if(p.length===4){targets.push(p);return}for(let x of "0567")if(!p.includes(x))rec(p+x)}rec("");
+function R(q,t){let e=new Set;for(let i=1;i<t.length;i++)e.add(t.slice(i-1,i+1));let run=0,ls=[];for(let i=1;i<q.length;i++){if(e.has(q.slice(i-1,i+1)))run++;else if(run){ls.push(run);run=0}}if(run)ls.push(run);return ls.sort((a,b)=>a-b).join(",")}
+let tm=targets.map(t=>[...t].slice(0,-1).reduce((m,x,i)=>m|1<<("0567".indexOf(x)*4+"0567".indexOf(t[i+1])),0));
+function label(q,m){let a=0,r=0;for(let i=1;i<q.length;i++){let x=q[i-1],y=q[i];if(x<4&&y<4&&(m>>(x*4+y)&1))r++;else if(r){a+=1<<(4*(r-1));r=0}}if(r)a+=1<<(4*(r-1));return a}
+let RR=[];for(let w=1;w<=9;w++){let max=0;function gen(p,m){if(p.length===w){let counts=new Map;for(let t of tm){let l=label(p,t);counts.set(l,(counts.get(l)||0)+1)}max=Math.max(max,[...counts.values()].filter(x=>x===1).length);return}gen([...p,4],m);for(let v=0;v<Math.min(m+1,4);v++)gen([...p,v],Math.max(m,v+1))}gen([],0);RR.push(max)}
+let gmax=0;for(let w=1;w<=4;w++)for(let j=0;j<5**w;j++){let q=[],v=j;for(let i=0;i<w;i++){q.push("05679"[v%5]);v=Math.floor(v/5)}for(let cut=0;cut<=w;cut++){let counts=new Map;for(let t of targets){let a=0,b=0;for(let i=0;i<w;i++)if(q[i]===t[i])i<cut?a++:b++;let l=a+","+b;counts.set(l,(counts.get(l)||0)+1)}gmax=Math.max(gmax,[...counts.values()].filter(x=>x===1).length)}}
+let parent=new Map;for(let t of targets){let l=R("056056705",t);if(!parent.has(l))parent.set(l,[]);parent.get(l).push(t)}let table={"1":["R","50670570"],"":["R","0750650"],"1,2":["G","5"],"1,1,2":["G","6"]};let score=0,rows=[];
+for(let [r,S] of parent){if(S.length===1){score+=7;rows.push({r,targets:S});continue}let [m,q]=table[r],labels=S.map(t=>m==="R"?R(q,t):+(t[0]===q));if(new Set(labels).size!==S.length||[4,6,9].includes(q.length))throw Error("not injective or paid");score+=6*S.length;rows.push({r,m,q,targets:S,labels})}
+if(RR.join()!=="0,0,0,2,2,4,4,5,6"||gmax!==4||score!==150)throw Error("bound");
+console.log({RR,gmax,score,raw:score*120,rows});
