@@ -1,0 +1,1 @@
+function JOINT(v,r,mode,a,p){const shape=p.join(",");if(r!==0||(shape!=="1,1,1,3"&&shape!=="1,1,2,2"))return -1;if(a===6)return 0;const k=v.map(c=>+(c===0)).join("");if(!tables[k])throw Error(k);return tables[k].best[mode][a];}

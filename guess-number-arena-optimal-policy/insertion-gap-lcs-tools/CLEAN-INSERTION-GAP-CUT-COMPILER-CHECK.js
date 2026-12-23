@@ -1,0 +1,5 @@
+const base='0234567', W=[], p=(s,t)=>{if(!s.length){W.push(t);return}for(let i=0;i<s.length;i++)p(s.slice(0,i)+s.slice(i+1),t+s[i])}; p('02345679','');p('012345678','');
+function L(t,q){let a=Array(t.length+1).fill(0);for(const x of q){let z=0;for(let i=1;i<a.length;i++){let old=a[i];a[i]=t[i-1]===x?z+1:Math.max(a[i],a[i-1]);z=old;}}return a.at(-1)}
+const r=[0,0,0], signs=[0,1,0,1,0,1,0,1], pref=[...base].filter((_,j)=>signs[j]<signs[j+1]).join(''),suf=[...base].filter((_,j)=>signs[j]>signs[j+1]).join(''), q=pref+'9'+suf;
+const stats={k8:[0,0],k9:[0,0]};for(const t of W){if([...t].filter(x=>x!=='1').length!==8||L(t,base)!==7)continue;let gap=t.indexOf('9'), expected=gap<0?4:(4+signs[gap]);if(L(t,q)!==expected)throw Error(t);stats['k'+t.length][expected-4]++;}
+return {scan:W.length,q,stats};

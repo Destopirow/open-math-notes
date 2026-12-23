@@ -1,0 +1,5 @@
+const A='0234567',roots='023456789', W=[], p=(s,t)=>{if(!s.length){W.push(t);return}for(let i=0;i<s.length;i++)p(s.slice(0,i)+s.slice(i+1),t+s[i])};p('02345679','');p('012345678','');
+function L(t,q){let a=Array(t.length+1).fill(0);for(const x of q){let z=0;for(let i=1;i<a.length;i++){let y=a[i];a[i]=x===t[i-1]?z+1:Math.max(a[i],a[i-1]);z=y}}return a.at(-1)}
+const tests=[['03518246',6,g=>[1,3,5].includes(g),true],['5183',3,g=>g<=2||g>=5,false]];const answer=tests.map(([q])=>[q,{},{}]);
+for(const t of W){if([...t].filter(x=>roots.includes(x)).length!==8||L(t,A)!==7)continue;const [u,v]=['1','8'].map(m=>t.indexOf(m));const [g,h]=[u,v].map(i=>[...t.slice(0,Math.max(0,i))].filter(x=>A.includes(x)).length);
+tests.forEach(([q,max,mask,isolated],i)=>{const ell=L(t,q);const pos=u>=0&&u<v&&Array.from({length:Math.max(0,h-g+1)},(_,n)=>g+n).every(mask);if((ell===max)!==pos)throw Error(t+' '+q);const out=answer[i][t.length===8?1:2];out[ell]=(out[ell]||0)+1;});}return {worlds:W.length,answer};

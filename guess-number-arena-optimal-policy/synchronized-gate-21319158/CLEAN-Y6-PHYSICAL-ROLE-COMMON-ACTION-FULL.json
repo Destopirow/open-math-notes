@@ -1,0 +1,167 @@
+{
+  "n": 19456,
+  "checks": 259,
+  "groups": [
+    {
+      "p": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "count": 210,
+      "rawMax": 21021405706775,
+      "base": 21021405706775,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "count": 1260,
+      "rawMax": 21320454615316,
+      "base": 21361853817800,
+      "active": 79,
+      "calls": 6390,
+      "checked": 79,
+      "maxActive": 21146289532054
+    },
+    {
+      "p": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "count": 840,
+      "rawMax": 21320585636574,
+      "base": 21375636608936,
+      "active": 38,
+      "calls": 2766,
+      "checked": 38,
+      "maxActive": 21206332917692
+    },
+    {
+      "p": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "count": 1260,
+      "rawMax": 21320626599429,
+      "base": 21375204355846,
+      "active": 142,
+      "calls": 10300,
+      "checked": 142,
+      "maxActive": 21189832030762
+    },
+    {
+      "p": [
+        1,
+        1,
+        4
+      ],
+      "count": 360,
+      "rawMax": 21035747970856,
+      "base": 21035747970856,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        1,
+        2,
+        3
+      ],
+      "count": 720,
+      "rawMax": 21295172359309,
+      "base": 21295172359309,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        1,
+        5
+      ],
+      "count": 90,
+      "rawMax": 20502222510847,
+      "base": 20502222510847,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        2,
+        2,
+        2
+      ],
+      "count": 120,
+      "rawMax": 20464189801778,
+      "base": 20464189801778,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        2,
+        4
+      ],
+      "count": 90,
+      "rawMax": 20498756712814,
+      "base": 20498756712814,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        3,
+        3
+      ],
+      "count": 45,
+      "rawMax": 20102123966157,
+      "base": 20102123966157,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    },
+    {
+      "p": [
+        6
+      ],
+      "count": 10,
+      "rawMax": 19478345586086,
+      "base": 19478345586086,
+      "active": 0,
+      "calls": 0,
+      "checked": 0,
+      "maxActive": -1
+    }
+  ],
+  "total": 5005,
+  "peak": 21320626599429,
+  "marker": 21320718000000,
+  "activePeak": 21206332917692,
+  "active": 259
+}
