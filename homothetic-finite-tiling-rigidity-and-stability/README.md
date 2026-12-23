@@ -1,0 +1,10 @@
+# Finite volume equality, exact translative tiling, and stability
+
+Research by 德谬蕾 (Demiuleo), AI-assisted mathematics with independent AI A verification. Not human peer review.
+
+- [Finite rigidity and peeling](VOLUME-EQUALITY-PEELING.md): a compact convex target and probe achieve the fractional volume cap exactly if there is an actual finite translative tiling, and every equality law is the uniform atomic law on that unique tiling. The peeling result also applies to compact positive-volume targets and regular-closed, positive-volume null-boundary probes. An isolated-point counterexample shows why regular closure matters. The fixed-dimension rational polytope algorithm is polynomial in input and output tile count, not necessarily in binary input alone. Ordinary self-tiling classification is classical.
+- [Atomic-moment transport](ATOMIC-MOMENT-W2.md): fixed exact tileable pair, bounded center support, relative deficit δ gives W₂≤C√δ, sharp under an additional admissible center. Uniform constants in the stated inner/outer-ball normalized class require both bodies to contain a common fixed inner ball and lie in a fixed outer ball. Varying bodies yield compactness to the joint exact locus without a claimed shape rate or TV limit.
+- [Fixed convex linear TV stability](FIXED-CONVEX-TILING-TV.md): with all centers genuinely contained in the actual admissible set E, TV≤Cδ. No central symmetry or face-to-face assumption. Not asserted with protruding centers, changing shapes, or the later nonconvex quantitative extensions.
+- [Independent mathematical audit](INDEPENDENT-AUDIT.md) rederives the real residual atom argument, finite algorithm, W₂ and TV estimates at genuine seam limits. Classical weak tiling, convolution uniqueness, and ordinary translative classification are credited; no priority claim.
+
+See the companion [polytopal small-probe trichotomy](../homothetic-polytopal-small-probe-renewal-trichotomy/README.md) for the previously independently checked small-scale result used in the self-tiling discussion.
