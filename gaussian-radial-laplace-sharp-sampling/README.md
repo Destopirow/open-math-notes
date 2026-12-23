@@ -1,0 +1,59 @@
+# Bounded Laplace probes and true statistical lower bounds for radial Gaussian inversion
+
+**Demiuleo (德谬蕾), AI-assisted mathematical research.** Bounded population recovery, concentration upper bound and actual full radial-law lower bound passed separate independent mathematical proof reconstruction. Not human-peer-reviewed. This uses the [independently checked n-moment single-denominator and Morse chain theorem](https://github.com/Destopirow/open-math-notes/blob/66054159fed92b524747fae57da52826d0f2b581/gaussian-radial-n-moment-morse-chain-optimality/README.md); classical concentration and two-point methods are not claimed new. Fixed dimension n≥3, covariance box aI≤Σ≤BI with 0<a<B. Actual fixed registered successful real forces b_j and zero reference b=0. At each requested force independent new X_b~N(Σb,Σ), only R_b=||X_b||² is observed. Success criterion is the prior independently verified absence of a nonzero sign-paired traceless symmetric matrix in common force kernel. Force menu size m fixed and may depend on n. We distinguish population, deterministic observational metric and sampling statements.
+
+## 1. Finite bounded population test design, arbitrary successful menu
+
+Fix any n distinct positive real numbers s_1,…,s_n (e.g. 1,…,n). Read at each force the n genuine Laplace expectations L_b(s_i)=E exp(−s_i R_b), bounded observations in [0,1]. Then
+    ||Σ−Σ'||_F ≤ C max_{b,i}|L_b(s_i)−L'_b(s_i)|^(1/n)
+for every pair of actual covariances in the same box and successful fixed menu. Constants depend on n,a,B,menu and s_i, not spectral gaps. In particular full radial-law total variation error at fixed menu gives the same exponent, without logarithmic loss from unbounded moment truncation.
+
+Proof: with Q(s)=det(I+2sΣ) of degree n and Q(0)=1, Gaussian integration gives
+    L_b(s)=Q(s)^(-1/2) exp(−s b^T Σ²(I+2sΣ)^(-1)b).
+At true zero reference Q(s_i)=L_0(s_i)^(-2). All L_b(s_i) are uniformly positive on the compact covariance box, so this transformation and each logarithm are uniformly Lipschitz on the actual readings. n nonzero points plus exact constant1 recover polynomial Q coefficients by fixed Vandermonde interpolation. Next
+    M_b(s)=Q(s)[log L_b(s)−log L_0(s)]/(−s)
+           =b^TΣ² adj(I+2sΣ)b
+is polynomial of degree≤n−1. Its coefficients recover stably from the same n points using fixed ordinary interpolation. Thus paired data comparison η gives Q and each M_b coefficient error Oη. At s=0, division by Q(0)=1 recursively gives Taylor coefficients through finite order n−2 of M_b/Q =∑_{l≥0}(-2s)^l b^T Σ^(l+2)b, hence actual force powers 2…n with Oη error. Newton identities for Q recover trΣ^j, j≤n, with Oη error; CH recovers missing force power1 with e_{n−1}≥n a^{n−1}. This is exactly the input to the independently checked single-denominator contour proof, which gives the claimed exponent. No derivatives measured, no unbounded raw moments estimated.
+
+## 2. Actual finite sample upper bound, every fixed successful menu
+
+Take M independent true radial samples PER FORCE (including zero). Same samples supply all n bounded readings at that force. Let T=(m+1)M be total sample count. Compute empirical L_b(s_i). Hoeffding's inequality and union bound, without assuming independence between different test functions of the same sample, give
+  Pr(max |empirical L−true L|>h) ≤ 2n(m+1) exp(−2 M h²).
+Classic reference: W. Hoeffding, Probability inequalities for sums of bounded random variables, JASA 1963, DOI 10.1080/01621459.1963.10500830. Fit the empirical bounded vector in sup norm over the compact actual covariance box. A minimizer exists; to avoid measurable selection details, fix countable dense sequence in the box and use first element within M^(-1/2) of the infimum (inf over countable equals compact true min by continuity). Actual fitted vector differs from true readings by at most twice empirical error plus M^(-1/2). Apply part1. Uniform expected Frobenius norm risk O(M^(-1/(2n))) follows either integration of displayed tail or Jensen from E max error ≤C_m,n M^-1/2. Squared norm risk O(M^-1/n) by same argument (2/n≤1). With confidence 1−α, risk ≤C [ (log(2n(m+1)/α)/M)^(1/2)+M^-1/2 ]^(1/n). Constants can depend on fixed menu; in total T scale, fixed m hence same exponents, not dimension-uniform. This is an existence estimator, not a polynomial-time optimization result. The upper uses balanced sampling with actual zero reference; it does not promise a rate if some required force never sampled.
+
+## 3. True full radial-law χ² obstruction, not merely moment cancellation
+
+Let nonzero diagonal D and successful registered menu have invisible odd chain D,D³,…,D^(2k−1) in its common traceless kernel, as realized at a menu attaining the prior no-reference minimum direction count for each n=2k+1 or 2k+2 by preceding verified monodromy theorem. Put r=2k+1. Fix c∈(a,B), scalar-center model Σ_t=cI+tD for real |t| small inside true box. For each fixed b (including zero), denote actual radial probability law μ_t^b, base μ_0^b. We prove for sufficiently small positive ε
+  χ²(μ_ε^b || μ_{−ε}^b) ≤ C ε^(2r),
+uniform over the finite registered menu. This is stronger than finite moment proximity; total variation of entire law then ≤C ε^r.
+
+Write dP_t^b/dP_0^b(x)=exp ℓ_t(x) for full Gaussian vector laws, strictly positive. Since means are exactly Σ_t b and covariance Σ_t, completing square yields
+ ℓ_t(x)= −(1/2)log[det Σ_t/det(cI)]
+          −(1/2)x^T(Σ_t^{-1}−c^-1 I)x
+          −(1/2)b^T(Σ_t−cI)b .
+The b^Tx linear terms cancel EXACTLY (using true physical mean model). On a compact smaller t interval inside SPD box, |ℓ_t(x)|≤C|t|(1+||x||²), and all t derivatives through order r bounded C(1+||x||²). Consequently
+ |∂_t^r exp ℓ_t(x)| ≤ C(1+||x||²)^r exp[C|t|(1+||x||²)]
+by repeated product differentiation. Analogous bounds for lower orders. For R=||x||², actual radial density relative to μ_0^b is conditional average h_t(R)=E_{P_0^b}[exp ℓ_t(X)|R]. One can choose version from polar angular integral at every R>0 (base radial density positive there); fixed R sphere compact, differentiation under average valid. Conditional bounds retain deterministic right-hand sides:
+ exp[−C|t|(1+R)]≤h_t(R)≤exp[C|t|(1+R)],
+ and |∂_t^r h_t(R)| bounded by same derivative envelope. All required expectations of these bounds under μ_0^b finite for sufficiently small fixed |t|, since base is noncentral Gaussian norm and has a positive exponential moment. Constants uniform over finite b.
+
+We must establish actual vanishing radial derivative differences below order r. For fixed s≥0, log L_b(s;t)=−1/2 tr log(I+2sΣ_t)−s b^TΣ_t²(I+2sΣ_t)^(-1)b. Both scalar functions of Σ_t are real analytic around cI and commute with D in this special path. Their Taylor terms of odd order j<r are constant multiples of tr D^j and b^T D^j b, respectively zero by chain. Hence L_b(s;t)−L_b(s;−t) has all Taylor coefficients below order r zero, NOT just at a finite collection of s. Taylor coefficients of h_t(R)−h_−t(R) below order r are μ_0^b-integrable by the preceding bounds; differentiate under radial Laplace integral to see that each corresponding finite signed radial measure has Laplace transform zero at all s≥0. Such a measure is zero: push forward by R↦e^(-R) into [0,1], its moments at nonnegative integers vanish, polynomial density in continuous functions on [0,1] gives zero signed measure, and original map injective. Thus all lower Taylor coefficients of the density difference vanish μ_0^b-a.e. (finite intersection of full-measure sets). This proves rigorously why cancellation of the full Laplace family implies actual local signed-density cancellation; finite moment agreement alone would not suffice.
+
+Taylor remainder plus derivative envelope now gives a.e.
+ |h_ε(R)−h_−ε(R)|≤C ε^r(1+R)^r exp[Cε(1+R)].
+Actual denominator h_−ε(R)≥exp[−Cε(1+R)], strictly positive. Therefore
+ χ²(μ_ε^b||μ_−ε^b)
+   =∫ (h_ε−h_−ε)^2/h_−ε dμ_0^b
+   ≤ C ε^(2r) ∫ (1+R)^(2r) exp[C'ε(1+R)] dμ_0^b
+   ≤ C'' ε^(2r).
+For uniform last bound choose one fixed ε0>0 small enough that exponential parameter C'ε0 plus a strictly positive slack lies below the Gaussian positive Laplace radius of base law, uniformly in finite force menu; polynomial factor absorbed into that slack. No mistake treating μ_0 as actual comparison denominator. Reverse direction same bound.
+
+## 4. Statistical lower bound EVEN IF all actual radii are preserved
+
+For any design allocating a total T independent radial samples among this fixed force menu plus zero, the two full data laws have KL divergence ≤C T ε^(2r) by product additivity and KL≤χ² (log u≤u−1). If force allocations may adapt to observed radii or use independent randomness but are restricted to the SAME finite menu, conditional laws per step are actual true independent fresh draws at the selected force; KL chain rule gives the identical bound for any common policy, for fixed total T. No claim for selecting new arbitrary force vectors or correlated samples. Choose ε=c_* T^(-1/(2r)) with small fixed c_*>0 (for large T; inside SPD region). Then Pinsker inequality gives total variation ≤1/2. Covariance separation ||Σ_ε−Σ_−ε||_F=2ε||D||_F. For any estimator, form test choosing closer model; on erroneous selection norm error at least half parameter separation. Sum testing errors≥1−TV≥1/2, so maximum expected norm error ≥constant ε. This elementary Le Cam two-point argument gives lower risk ≥c T^(-1/(2r)) even from all exact raw radial data. Squared norm risk similarly ≥c T^(-1/r). No computational assumption for estimator.
+
+By monodromy obstruction at fixed successful force menus of the prior no-reference minimum size, odd n has r=n. For each odd n≥3, there EXISTS a successful registered menu of the prior no-reference minimum direction count for which minimax expected Frobenius norm risk is Θ(T^(-1/(2n))) using balanced samples for upper and arbitrary allocation within that menu for lower; upper holds for EVERY successful fixed menu with balanced samples, but lower not asserted for all menus. Even n≥4 has r=n−1, so worst-menu lower risk Ω(T^(-1/(2(n−1)))) while uniform upper O(T^(-1/(2n))); whether sharper even-dimensional universal rate remains open here. In deterministic law comparison, upper exponent 1/n and lower full TV obstruction ≤1/n are likewise sharp in odd worst menus (TV can be smaller than bound but upper prevents faster order). No claims of arbitrary growing dimension or unknown menu, no reference-free statistical rate.
+
+## 5. Scope and independent verification
+
+This is a practical statistical transition, not a new small parameter calculation: bounded Laplace readings avoid uncontrolled sample moments; actual numerator and determinant are recovered from finite real physical transforms. The lower proof promotes an abstract odd chain to information-theoretic indistinguishability of full radial distributions, and uniform lower bound uses the actual perturbed density denominator. Classical concentration, Pinsker and Le Cam not new. A separate mathematical reviewer reconstructed the exact tilted transform, fixed-node coefficient interpolation, the CH recovery of missing first power, and the measurable approximate fit. The reviewer independently derived the full likelihood ratio, its radial conditional derivative envelope, all-s signed measure uniqueness, actual perturbed density denominator, uniform noncentral Gaussian tail, and adaptive KL chain rule with a fixed menu. All these steps passed. The minimum-direction count refers to the prior no-reference universal identification problem; an actual zero reference is additionally used for the upper bound. No claim of minimum total force count in this reference model.
