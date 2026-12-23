@@ -1,0 +1,9 @@
+'use strict';
+const cat=a=>a.flat(), seq=n=>Array.from({length:n},(_,i)=>i);
+function perms(a,f,i=0){if(i===a.length){f(a);return;}for(let j=i;j<a.length;j++){[a[i],a[j]]=[a[j],a[i]];perms(a,f,i+1);[a[i],a[j]]=[a[j],a[i]]}}
+function lcs(a,b){let d=new Uint16Array(b.length+1);for(const x of a){let p=0;for(let j=1;j<=b.length;j++){let z=d[j];d[j]=x===b[j-1]?p+1:Math.max(d[j],d[j-1]);p=z}}return d[b.length]}
+function run(r,t){let pos=t.map((_,i)=>i);t.forEach((x,i)=>pos[x]=i);let m=r.slice(1).map((x,i)=>+(pos[x]===pos[r[i]]+1)),s=0,R=[];for(const k of [...m,0])if(k)s++;else if(s){R.push(s);s=0}return [m,R.sort((a,b)=>a-b).join(',')]}
+function cap(m){let z=0,blocks=seq(2*m).map(i=>seq(i+2).map(()=>z++)),T=z,y=z++,x=z++,n=m*T+2,ext=seq(n-z).map(i=>i+z),A=blocks.slice(0,m),B=blocks.slice(m),L=cat(seq(m).map(()=>cat(A))).concat(cat(seq(m).map(()=>cat(B))),[y,x]),L2=[x,...ext],R3=blocks.flatMap((b,i)=>i?[x,...b]:b),R4=A.flatMap(a=>B.flatMap(b=>a.concat(b))),sum=new Map(),hits={};
+let possible=0;perms(seq(m),a=>perms(seq(m),b=>{let t=cat(a.map(i=>A[i])).concat(cat(b.map(i=>B[i])),[y,x],ext);if(lcs(L,t)!==T+2||lcs(L2,t)!==L2.length||run(R3,t)[1]!==seq(2*m).map(i=>i+1).join(','))throw Error('false preparation');possible++;let [u,v]=run(R4,t);sum.set(v,(sum.get(v)||0)+1);let k=u.reduce((acc,x)=>acc+x,0)-(m*T-2*m*m);hits[k]=(hits[k]||0)+1}));return {n,widths:[L.length,L2.length,R3.length,R4.length],possible,fan:sum.size,freq:[...new Set(sum.values())],hits}}
+function repeat(){let R1=[0,1],R2=[1,2,1,3,1],R3=[1,2,1,0,1,3,1],cells={};let total=0;perms(seq(7),t=>{if(run(R1,t)[1]==='1'&&run(R2,t)[1]==='1'){total++;let v=run(R3,t)[1];cells[v]=(cells[v]||0)+1}});return {n:7,total,cells}}
+console.log(JSON.stringify([cap(2),cap(3),repeat()]));

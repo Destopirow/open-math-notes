@@ -1,0 +1,7 @@
+'use strict';
+const seq=n=>Array.from({length:n},(_,i)=>i), pos=a=>Object.fromEntries(a.map((u,i)=>[u,i]));
+function arcs(w){return w.slice(1).map((b,i)=>[w[i],b])}
+function perms(a,f,i=0){if(i===a.length){f(a);return}for(let j=i;j<a.length;j++){[a[i],a[j]]=[a[j],a[i]];perms(a,f,i+1);[a[i],a[j]]=[a[j],a[i]]}}
+function check(n){let z=0,deg=0;perms(seq(n),t=>{let p=pos(t),a=(i,j)=>+(p[j]===p[i]+1);if(!a(0,1))return;let batches=n===4?seq(n*n).map(i=>[[i%n,i/n|0]]):seq(13).map(k=>[[k%n,(k*3)%n],[(k*5)%n,(k*3)%n]]);for(const b of batches){let lit=b.flatMap(([i,j])=>[0,i,j,1]);let expected=b.reduce((s,[i,j])=>s+a(i,j)+(i===1)+(j===0),0);if(arcs(lit).reduce((s,[i,j])=>s+a(i,j),0)!==expected)throw Error('anchor');z++}});return z}
+function euler(n){let S=[0],edges=seq(n).map(a=>seq(n).filter(b=>a!==b)),walk=[];while(S.length){let v=S.at(-1);if(edges[v].length)S.push(edges[v].pop());else walk.push(S.pop())}walk.reverse();let keys=new Set();for(let i=0;i<n;i++){let w=walk.slice(i*(n-1),(i+1)*(n-1)+1);if(w.length!==n)throw Error('width');for(let [v,u] of arcs(w))if(v===u||keys.has(v*n+u))throw Error('arc');else keys.add(v*n+u)}if(keys.size!==n*(n-1))throw Error('cover');return keys.size}
+console.log(JSON.stringify({compared:[check(4),check(8)],euler:seq(13).map(x=>euler(x+4))}));
