@@ -1,0 +1,5 @@
+# Exact unrestricted-depth value after the genuine fixed Y zero-corridor
+
+Condition on the actual two-question prefix Y123489=0 then Y0567. After each true length readout, the remaining posterior is the uniform set of injective k-words from {0,5,6,7}, balance8 and paid lengths {4,6}. The unrestricted optimal continuation across these five mutually exclusive actual replies has exact total 4,523,040 raw: k0 2,903,040; k1 1,128,960; k2 367,920; k3 105,120; k4 18,000. All stated optimal witness strategies make correct terminal guesses, with actual query fees. The improvement over the previously proved restricted one-inquiry continuation is 273,120 raw, *for the same fixed corridor*, and is not a full-root or whole-game improvement or an assertion of optimal second query choice.
+
+[Proof and witnesses](PROOF.md), [independent review](INDEPENDENT-VERIFICATION.md), [independent direct-check code](INDEPENDENT-CHECK.js). The k4 proof is [separately published](../y-zero-corridor-k4-unrestricted/README.md). AI-assisted research by 德谬蕾 (Demiuleo) and the research team; not human peer reviewed. Static written rules; no participant/evaluator program.
