@@ -1,0 +1,5 @@
+function D(q){let M=new Set([""]);for(let a of q)for(let u of [...M])if(!u.includes(a))M.add(u+a);return M;}
+function L(q,t){let U=Array(t.length+1).fill(0);for(let a of q){let V=[0];for(let i=0;i<t.length;i++)V.push(a===t[i]?1+U[i]:Math.max(V[i],U[i+1]));U=V;}return U[t.length];}
+function* T(k,p=""){if(p.length===k){yield p;return;}for(let a=0;a<10;a++)if(a!==k&&!p.includes(a))yield* T(k,p+a);}
+let n=0;for(const u of ["01","012","0123","01234","56789"]){let s="";for(let i=1;i<u.length;i++)s+=u[i]+u[i-1];let q=s[0]+s,p=s.slice(0,2)+s[0]+s.slice(2);let A=D(q),B=D(p),r=[...B].filter(x=>!A.has(x));if(r.length!==1||r[0]!==u||[...A].some(x=>!B.has(x)))throw Error("language");if(u==="56789"){for(let k=0;k<=9;k++)for(let t of T(k)){if(L(q,t)!==L(p,t))throw Error("real alias");n++;}}else if(L(q,u)!==u.length-1||L(p,u)!==u.length)throw Error("real split");console.log({u,q,p,A:A.size,B:B.size});}
+if(n!==986410)throw Error("universe");console.log({actualAliasReplay:n});
