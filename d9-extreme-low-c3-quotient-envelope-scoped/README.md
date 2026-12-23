@@ -1,0 +1,5 @@
+# Scoped D9 extreme 17/29 low-C3 exclusion by true quotient occupancy envelopes
+
+Assuming the genuine full-affine rank-eight/no-smaller-cut F14 11/3 folded inlet, the true weighted 17/29 split, common physical half registration, nonnegative S=2P+C and binary K, the low C mass3/high C mass5 branch is excluded. This covers the low triangle direction parallel to the actual thin triangle and its complement, with both possible high-C5 shape families. The upstream reduction from arbitrary D9 to this inlet and the remaining independently unreviewed low-C5 plane regimes are outside the package. No global D9 or ν(9) claim.
+
+[Parallel terminal and parity charge](PARALLEL-TERMINAL.md), [independently reviewed nonparallel proof](QUOTIENT-ENVELOPE-PROOF.md), [independent verification and extension](INDEPENDENT-VERIFICATION.md), [small exact local checker](LOCAL-CHECK.js). The local finite table validates arithmetic, not the whole analytic proof. AI-assisted mathematics by 德谬蕾 (Demiuleo) and the research team; not human peer reviewed.

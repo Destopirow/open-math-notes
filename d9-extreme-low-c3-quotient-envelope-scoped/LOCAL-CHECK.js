@@ -1,0 +1,6 @@
+const pop = n=>n.toString(2).replace(/0/g,"").length;
+const e=Array(5).fill(Infinity),eo=Array(5).fill(Infinity),z=Array(5).fill(-1);
+for(let x=0;x<16;x++){let y=0;for(let v=0;v<4;v++){let b=0;for(let t of [1,2,3])b^=(x>>(v^t))&1;y|=b<<v;}let m=pop(x),k=pop(y);if(z[m]!==-1&&z[m]!==k)throw Error("z depends on phase");z[m]=k;for(let j=0;j<=4;j++){e[j]=Math.min(e[j],m+Math.abs(k-j));if(m>0)eo[j]=Math.min(eo[j],m+Math.abs(k-j));}}
+let types=new Map;for(let n=0;n<81;n++){let v=n,d=[];for(let i=0;i<4;i++){d.push(v%3);v=Math.floor(v/3)}let m=d.reduce((a,b)=>a+b,0),X=d.map(x=>m-x);if(!X.every(x=>x<=2+3*(x&1)))continue;let k=X.reduce((a,x)=>a+(x&1),0),a=d.filter(x=>x===2).length;if(((a-(3*k-m)/2)%2)!==0)throw Error("parity");let key=d.slice().sort((a,b)=>b-a).join("");types.set(key,[m,k,a]);}
+if(z.join()!=="0,3,2,1,4"||e.join()!=="0,1,2,1,2"||eo.join()!=="4,3,2,1,2"||[...types.keys()].sort().join()!=="0000,1000,1100,1110,1111,2000,2100")throw Error("local tables");
+console.log({z,e,occupied:eo,types:Object.fromEntries(types)});
