@@ -387,7 +387,7 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - **[Sharp threshold for connected three-vertex inseparability](connected-three-block-threshold/README.md).** Answers Devine Problem 7.2 for k=3: the exact maximum without a connected inseparable triple is floor((3n−4)/2), for n≥2. The previously known sharp constructions and the 2-connected minimum-degree subcase are credited.
 
-- **[Minimum degree four forces a 4-block](minimum-degree-four-block/README.md).** Answers Devine Problem 7.1 for k=4 by reducing the old all-graph upper bound from five to the sharp four. The previously known 3-connected theorem and cubic lower witness are credited. Does not require the witness to induce a connected subgraph.
+- **[Minimum degree four forces a 4-block](minimum-degree-four-block/README.md).** Answers Devine Problem 7.1 for k=4 by reducing the old all-graph upper bound from five to the sharp four. The previously known 3-connected theorem and cubic lower witness are credited. Does not require the witness to induce a connected subgraph. Public preprint: [arXiv:2612.39459v1](https://arxiv.org/abs/2612.39459v1).
 
 ## Probability, statistical mechanics and testing
 
