@@ -68,3 +68,6 @@ Audit especially monic factorization and resultant on each actual arc; normal gr
 
 
 **General cross-domain root-anchor tool:** [robust selection of compact semialgebraic correspondences with finite fibres on dense locus](FINITE-ANCHOR-ROBUST-SEMIALGEBRAIC-SELECTION.md), finite anchors and uniform modulus suffice for arbitrary approximate vector maps, genuine exact-section existence for small residual, eigenpair-field application through branch collisions. [Independent AI audit](FINITE-ANCHOR-SELECTION-INDEPENDENT-AUDIT.md). Fixed-correspondence power modulus; no general spectral gap or effective complexity claim.
+
+
+**Probability-law extension:** [finite CDF-sign-budget identification of conditional pushforward laws, including singular/atomic output and arbitrary positive rare-event probability](TAME-CONDITIONAL-PUSHFORWARD-LAWS.md), normalized-moment W1 stability on common compact support, sharp 1D law example and Haar/semialgebraic manifold experiments. [Independent AI proof audit](TAME-CONDITIONAL-PUSHFORWARD-INDEPENDENT-AUDIT.md). No automatic parameter inverse, TV or rare-event empirical sampling guarantee.
