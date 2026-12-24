@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "int": 640,
+    "pop": 640,
+    "cap": 544,
+    "nonzero": 312,
+    "pos0": 0,
+    "pos1": 0,
+    "local0": 0,
+    "local1": 0
+  },
+  "options": 256,
+  "cache": 88
+}

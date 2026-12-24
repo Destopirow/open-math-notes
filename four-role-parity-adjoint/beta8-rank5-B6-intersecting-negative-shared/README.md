@@ -15,3 +15,5 @@ Certificates: [independent code](INDEPENDENT-AUDIT.js) and [results](INDEPENDENT
 
 ## Subsequent h1 results
 [Coupled marginal parity and first mixed-line population closure](H1-MARGINAL-PARITY-AUDIT.md): all nine h1 b-in, nine pure-axis b-out populations analytically excluded, and three mixed b-out D2 populations independently finite-checked. Six mixed b-out Dleft6/10 rows remain; no change to ν(9).
+
+- [Exact sign gauge](PLUS-RECIPROCAL-ALPHA-SIGN-GAUGE.md) and [mixed Dleft10 closure](H1-MIXED-D10.md) / [independent audit](H1-MIXED-D10-AUDIT.md): all three Dleft10 actual populations excluded, nonzero reverse branch by independent finite check and zero branch analytically. Three mixed Dleft6 rows remain; ν(9) unchanged.
