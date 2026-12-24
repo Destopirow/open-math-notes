@@ -1,0 +1,83 @@
+{
+  "p": 2,
+  "Lq": "0457540",
+  "rows": [
+    {
+      "t": 0,
+      "k": 6,
+      "n": 2160,
+      "raw": 12960,
+      "supports": 3,
+      "base": 16848,
+      "mixed": 26316,
+      "em": [
+        {
+          "l": 4,
+          "n": 720,
+          "base": 6282,
+          "mixed": 11268
+        },
+        {
+          "l": 3,
+          "n": 1440,
+          "base": 10566,
+          "mixed": 15048
+        }
+      ]
+    },
+    {
+      "t": 1,
+      "k": 5,
+      "n": 4320,
+      "raw": 103680,
+      "supports": 36,
+      "base": 84144,
+      "mixed": 127200,
+      "em": [
+        {
+          "l": 2,
+          "n": 2160,
+          "base": 46848,
+          "mixed": 63600
+        },
+        {
+          "l": 1,
+          "n": 2160,
+          "base": 37296,
+          "mixed": 63600
+        }
+      ]
+    },
+    {
+      "t": 2,
+      "k": 4,
+      "n": 72,
+      "raw": 8640,
+      "supports": 3,
+      "base": 33480,
+      "mixed": 33480,
+      "em": [
+        {
+          "l": 0,
+          "n": 72,
+          "base": 33480,
+          "mixed": 33480
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "nodes": 15100,
+    "questions": 983126
+  },
+  "chunks": [
+    "shards/P2-0.txt",
+    "shards/P2-1.txt",
+    "shards/P2-2.txt",
+    "shards/P2-3.txt",
+    "shards/P2-4.txt",
+    "shards/P2-5.txt",
+    "shards/P2-6.txt",
+    "shards/P2-7.txt"
+  ]
+}
