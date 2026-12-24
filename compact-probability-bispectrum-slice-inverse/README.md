@@ -8,3 +8,7 @@ The complete complex function B_t(ξ)=φ(t)φ(ξ)φ(−ξ−t) for one registere
 
 ## A different width-free menu criterion
 [Exact dense-frequency criterion](DENSE-MENU.md) · [Independent audit](DENSE-MENU-AUDIT.md): finite nonzero marks identify all compact probabilities up to translation iff their integer span is dense, with minimal conditional menu d+1. Every fixed finite menu admitting zeros can fail even if B0 is supplied. Deterministic adaptive shrinking with additional scalar nonzero tests guarantees termination pointwise.
+
+
+## Real slices with separately observed full power spectrum
+[Exact two-color menu criterion](REAL-SLICES.md) · [Independent audit](REAL-SLICES-AUDIT.md): each real slice globally fixes a choice between a complex slice and its reflected counterpart. The exact universal menu condition up to translation and reflection is that every bipartition has a spanning side in the sharp small-width class, or a dense-group side without width restrictions. Minimal conditional counts 2d−1 and 2d+1 respectively. Requires full B0 as additional data; no real-slice-alone claim. Classical complement property credited.
