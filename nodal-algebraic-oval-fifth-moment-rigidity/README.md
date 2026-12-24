@@ -56,3 +56,6 @@ Audit especially monic factorization and resultant on each actual arc; normal gr
 
 
 **Uniform planar sequel:** [explicit uniform moment order N=max(2d,m(m−1)+4), m=d(d+1)/2](UNIFORM-PLANAR-ALGEBRAIC-CONVEX-MOMENT-BOUND.md) for any convex plane body with a degree-d polynomial vanishing on its boundary, arbitrary convex rival. [Independent AI audit](UNIFORM-PLANAR-INDEPENDENT-AUDIT.md). Pair-sum collision polynomial controls actual chord difference sign changes; no generic simple roots assumption, no higher-dimensional extrapolation.
+
+
+**All-dimensional and cross-domain uniform sequel:** [uniform finite moment determination of fixed constructible density families and convex bodies with degree-bounded algebraic boundary in every dimension](TAME-FAMILY-UNIFORM-MOMENT-DETERMINATION.md), via corrected classical parameterized integration and o-minimal sign budgets. [Independent AI audit](TAME-FAMILY-INDEPENDENT-AUDIT.md). Uniform order existential; no explicit higher-dimensional bound, general definable integration, or noisy rate claimed.
