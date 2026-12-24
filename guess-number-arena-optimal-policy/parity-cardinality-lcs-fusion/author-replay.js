@@ -1,0 +1,10 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880];
+function L(w,q){let d=Array(q.length+1).fill(0);for(let x of w){let p=0;for(let j=1;j<=q.length;j++){let v=d[j];d[j]=x===q[j-1]?p+1:Math.max(d[j-1],v);p=v;}}return d.at(-1);}
+function response(w,q){if(q.m==='L')return L(w,q.w);if(q.m==='Y'){let y=0;for(let x of q.w)if(w.includes(x))y++;return y;}if(q.m==='G'){let a=0,c=0;for(let j=0;j<q.w.length;j++)if(w[j]===q.w[j]){if(j<q.c)a++;else c++;}return a*16+c;}let r=0,ls=[];for(let j=1;j<q.w.length;j++){if(w.indexOf(q.w[j-1]+q.w[j])>=0)r++;else if(r){ls.push(r);r=0;}}if(r)ls.push(r);return ls.sort((a,b)=>a-b).join(',');}
+function check(T){if(!T)return;if(T.g!==undefined){let w=T.g,k=w.length;if(k>9||new Set(w).size!==k||w.includes(String(k)))throw Error('bad S');return;}let q=T.q;if(q.w.length<1||q.w.length>9||!/^[0-9]+$/.test(q.w))throw Error('bad width');if(q.m==='G'&&(q.c<1||q.c>Math.max(1,q.w.length-1)))throw Error('bad cut');for(let t of Object.values(T.ch))check(t);}
+let stats=[{score:0,win:0,wrong:0,zero:0,arr:[]},{score:0,win:0,wrong:0,zero:0,arr:[]}],trees=[input.baseline,input.mixed];trees.forEach(check);
+let N=0,coarsen=0,by={};for(let k=0;k<=9;k++){function rec(w,m){if(w.length===k){N++;let y=response(w,{m:'Y',w:'0145633'});if(y===3){let l=L(w,'01456014'),d=w.includes('3'),c=response(w,{m:'Y',w:'2789'});if((l===1)!==d||![1,2,3].includes(l))throw Error('coarsening');coarsen++;by[l]??={n:0,raw:0,short:0,shortRaw:0};by[l].n++;by[l].raw+=F[9-k];if(!c){by[l].short++;by[l].shortRaw+=F[9-k];}}
+ for(let i=0;i<2;i++){let t=trees[i],b=10,p=0;while(t&&t.q){let q=t.q,wd=q.w.length;b=Math.max(0,b-(p>>wd&1?2:1));p|=1<<wd;t=t.ch[response(w,q)]??null;}let z=!t?0:t.g===w?b:-1,d=stats[i];d.score+=z*F[9-k];if(z>0)d.win++;else if(z<0)d.wrong++;else d.zero++;d.arr[k]??=[0,0,0,0];d.arr[k][0]+=z*F[9-k];d.arr[k][z>0?1:z<0?2:3]++;}
+ return;}for(let x=0;x<10;x++)if(x!==k&&!(m>>x&1))rec(w+x,m|1<<x);}rec('',0);}
+if(stats[0].score!==input.a.score||stats[1].score!==input.b.score||stats.some(d=>d.win!==70||d.wrong!==0))throw Error('score');
+console.log(JSON.stringify({N,coarsen,by,stats,gain:stats[1].score-stats[0].score}));
