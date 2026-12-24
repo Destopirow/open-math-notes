@@ -205,3 +205,23 @@ Compared content snapshots `cda546752967` to `801e9aa9b90f`: [5 new project READ
 - [`overlapping-subspace-convolution-rigidity/EXPOSED-CAP-EXTRACTION.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/overlapping-subspace-convolution-rigidity/EXPOSED-CAP-EXTRACTION.md)
 - [`rational-stieltjes-fantappie-direction-and-curvature/ELLIPSOIDAL-SUPPORT-SHARP-RATIONAL-STIELTJES-ORDER-NULL-BOUNDARY-WEIGHT.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/rational-stieltjes-fantappie-direction-and-curvature/ELLIPSOIDAL-SUPPORT-SHARP-RATIONAL-STIELTJES-ORDER-NULL-BOUNDARY-WEIGHT.md)
 - [`rational-stieltjes-fantappie-direction-and-curvature/POSITIVE-RATIONAL-STIELTJES-HYPERBOLIC-SUPPORT-AND-CURVATURE-ORDER-OBSTRUCTION.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/rational-stieltjes-fantappie-direction-and-curvature/POSITIVE-RATIONAL-STIELTJES-HYPERBOLIC-SUPPORT-AND-CURVATURE-ORDER-OBSTRUCTION.md)
+
+## December 24 — 18:33 Beijing content snapshot
+
+Compared content snapshots `801e9aa9b90f` to `d3455469c062`: [6 new project README paths and 6 new supplementary proof notes](https://github.com/Destopirow/open-math-notes/compare/801e9aa9b90fbeed8fca31ed9f70e57701b9f910...d3455469c062601d5f9e0e3928c7aa5384c35933). Navigation only, not a count of theorems. Certificates/audits included within corresponding project directories.
+
+### New project README paths
+- [`controlled-deconvolution-invariant-covariance`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/controlled-deconvolution-invariant-covariance/README.md)
+- [`four-role-parity-adjoint`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/four-role-parity-adjoint/README.md)
+- [`guess-number-arena-optimal-policy/clean-deletion-insertion-run-hierarchy`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/guess-number-arena-optimal-policy/clean-deletion-insertion-run-hierarchy/README.md)
+- [`guess-number-arena-optimal-policy/support-first-uniform-order-profile`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/guess-number-arena-optimal-policy/support-first-uniform-order-profile/README.md)
+- [`odd-cover-parity-adjoint`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/odd-cover-parity-adjoint/README.md)
+- [`unknown-entire-id-noise-compact-signal`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/unknown-entire-id-noise-compact-signal/README.md)
+
+### New supplementary proof notes
+- [`controlled-deconvolution-invariant-covariance/FINITE-MOMENT-RESONANCE.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/controlled-deconvolution-invariant-covariance/FINITE-MOMENT-RESONANCE.md)
+- [`controlled-deconvolution-invariant-covariance/QUANTITATIVE-LOCAL-BOUND.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/controlled-deconvolution-invariant-covariance/QUANTITATIVE-LOCAL-BOUND.md)
+- [`controlled-deconvolution-invariant-covariance/UNIFORM-STABILITY.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/controlled-deconvolution-invariant-covariance/UNIFORM-STABILITY.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/PURE30-EVEN-DEFECT-HOMOMETRIC-TYPES.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/davenport-fourier-dimension-eight-exact-thirty/PURE30-EVEN-DEFECT-HOMOMETRIC-TYPES.md)
+- [`four-role-parity-adjoint/CUT11-Z7-PAIRED-ANTI-LOCAL-INVERSE.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/four-role-parity-adjoint/CUT11-Z7-PAIRED-ANTI-LOCAL-INVERSE.md)
+- [`unknown-entire-id-noise-compact-signal/GLOBAL-GROWTH-ENVELOPE-STABILITY.md`](https://github.com/Destopirow/open-math-notes/blob/d3455469c062601d5f9e0e3928c7aa5384c35933/unknown-entire-id-noise-compact-signal/GLOBAL-GROWTH-ENVELOPE-STABILITY.md)
