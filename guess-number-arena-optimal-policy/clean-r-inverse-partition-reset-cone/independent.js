@@ -1,0 +1,13 @@
+console.log(JSON.stringify((function(){function verify(){
+const T=['03614725','03615724','04613725','04615723','05613724','05614723'],U=['012','021','102','120','201','210'],partitions=n=>{let a=[];function go(x,m){if(x.length===n){a.push(x);return}for(let j=0;j<=m+1;j++)go([...x,j],Math.max(m,j))}go([0],0);return a};
+function hist(w,q){let edges=new Set;for(let i=1;i<w.length;i++)edges.add(w.slice(i-1,i+1));let a=[],r=0;for(let i=1;i<q.length;i++){if(edges.has(q.slice(i-1,i+1)))r++;else if(r){a.push(r);r=0}}if(r)a.push(r);return a.sort((x,y)=>x-y).join(",")}
+function construct(F,P){let K=F[0].length,blocks=[];F.forEach((w,i)=>{for(let j=0;j<P[i];j++)blocks.push(w)});for(let l=K-1;l>=2;l--){let A=[...new Set(F.flatMap(t=>Array.from({length:K-l+1},(_,i)=>t.slice(i,i+l))))];let count=new Map(A.map(x=>[x,0]));for(let b of blocks)for(let i=0;i+l<=b.length;i++){let x=b.slice(i,i+l);if(count.has(x))count.set(x,count.get(x)+1)}let m=Math.max(...count.values());for(let x of A)for(let j=count.get(x);j<m;j++)blocks.push(x)}return blocks.length?blocks.join("9")+"9":"9"}
+let family=[];for(let F of [T,U]){let parts=partitions(6),max=0,wsum=0;for(let p of parts){let q=construct(F,p),h=F.map(w=>hist(w,q));for(let i=0;i<F.length;i++)for(let j=0;j<F.length;j++)if((p[i]===p[j])!==(h[i]===h[j]))throw Error("partition");max=Math.max(max,q.length);wsum+=q.length}family.push({partitions:parts.length,max,wsum})}
+const adj=T.map(w=>new Set(Array.from({length:w.length-1},(_,i)=>w.slice(i,i+2)))), alphabet="012345678", n=T.length;
+let msk={};for(let a of alphabet)for(let b of alphabet)msk[a+b]=adj.map(s=>s.has(a+b));
+let states=new Set([...alphabet].map(a=>a+"|"+Array(n).fill("0").join("|"))), report=[];
+function done(s){let r=s[0], h=s.slice(1);return r==="0"?h:(h+r).split("").sort().join("")}
+for(let w=1;w<=9;w++){let win=null;for(let k of states){let a=k.split("|").slice(1).map(done);if(a[0]===a[3]&&a[0]===a[4]&&a[1]===a[2]&&a[1]===a[5]&&a[0]!==a[1]){win=k;break}}report.push({w,states:states.size,win});if(win||w===9)break;let next=new Set;for(let k of states){let [last,...h]=k.split("|");for(let b of alphabet){let act=msk[last+b],o=h.map((s,i)=>{let r=s.charCodeAt(0)-48,old=s.slice(1);if(act[i])return String(r+1)+old;if(r)return "0"+(old+r).split("").sort().join("");return s});next.add(b+"|"+o.join("|"))}}states=next}
+let parityq=[T[0],T[3],T[4]].join(""),labels=T.map(w=>hist(w,parityq)),arcs=new Set(T.flatMap(w=>[...new Set(Array.from({length:w.length-1},(_,i)=>w.slice(i,i+2)))]));let equalMarginals=[...arcs].every(e=>[0,3,4].filter(i=>adj[i].has(e)).length===[1,2,5].filter(i=>adj[i].has(e)).length);
+return {family,report,parityq,labels,arcCount:arcs.size,equalMarginals}}
+return verify();})(),null,2));

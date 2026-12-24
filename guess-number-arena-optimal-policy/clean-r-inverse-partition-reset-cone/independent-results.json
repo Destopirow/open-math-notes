@@ -1,0 +1,72 @@
+{
+  "family": [
+    {
+      "partitions": 203,
+      "max": 19080,
+      "wsum": 1797337
+    },
+    {
+      "partitions": 203,
+      "max": 106,
+      "wsum": 10465
+    }
+  ],
+  "report": [
+    {
+      "w": 1,
+      "states": 9,
+      "win": null
+    },
+    {
+      "w": 2,
+      "states": 26,
+      "win": null
+    },
+    {
+      "w": 3,
+      "states": 137,
+      "win": null
+    },
+    {
+      "w": 4,
+      "states": 529,
+      "win": null
+    },
+    {
+      "w": 5,
+      "states": 1843,
+      "win": null
+    },
+    {
+      "w": 6,
+      "states": 6525,
+      "win": null
+    },
+    {
+      "w": 7,
+      "states": 20841,
+      "win": null
+    },
+    {
+      "w": 8,
+      "states": 63913,
+      "win": null
+    },
+    {
+      "w": 9,
+      "states": 188884,
+      "win": null
+    }
+  ],
+  "parityq": "036147250461572305613724",
+  "labels": [
+    "1,1,1,1,7",
+    "1,1,2,3,4",
+    "1,1,2,3,4",
+    "1,1,1,1,7",
+    "1,1,1,1,7",
+    "1,1,2,3,4"
+  ],
+  "arcCount": 17,
+  "equalMarginals": true
+}
