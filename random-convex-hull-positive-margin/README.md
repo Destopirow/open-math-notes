@@ -13,3 +13,10 @@ The normalized unit-radius case has direct classical spherical coverage and cond
 - [Independent AI check](WEAK-RADIUS-EXACT-CONSTANT-AUDIT.md)
 
 When the radii are additionally mutually independent and their smallest tail exponent is strictly below the angular codimension, the coefficient is a finite weighted sum of beta moments. It is not claimed for correlated radii or the critical/angle-dominated regime.
+
+## Exact logarithmic coefficient at the critical radius exponent
+
+- [Relative cone approximation and critical logarithm](CRITICAL-RADIUS-EXACT-LOG-COEFFICIENT.md)
+- [Independent AI check](CRITICAL-RADIUS-EXACT-LOG-COEFFICIENT-AUDIT.md)
+
+For independent radii and minimum exponent exactly the angular codimension q, a relative cone bound plus a bad-other-data estimate gives an explicit positive coefficient of epsilon^q log(1/epsilon). The angle-dominated exact coefficient remains unclaimed.
