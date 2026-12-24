@@ -45,3 +45,5 @@ The underlying O(d) vs SO(d) orbit geometry, Haar invariance, independent produc
 Audit targets: SO extension with proper span; actual independent frames, label consistency; deterministic marker stabilizer; radius bands and exact d reconstruction; smoothing preserving fixed-list invariance, strict exchangeable density, ordered deconvolution under affine isometry, finite weak tests. Gaussian pair exact covariance fibre is in [separate companion](SKEW-GAUSSIAN-PAIR-SINGLE-ANCHOR-EXACT-FIBRE.md).
 
 [Independent audit and prior context](AUDIT.md) · [Skew-Gaussian exact fibre](SKEW-GAUSSIAN-PAIR-SINGLE-ANCHOR-EXACT-FIBRE.md).
+
+**Adaptive lower bound completion:** [Continuous random field finite-FDD adaptivity transfer](CONTINUOUS-RANDOM-FIELD-FINITE-FDD-ADAPTIVITY-TRANSFER.md) proves the same indistinguishability for every Borel adaptive protocol of at most d−1 same-realization anchors, including independent randomization and early stopping. This strengthens the fixed-list statement without asserting one universally sufficient d-anchor adaptive policy.
