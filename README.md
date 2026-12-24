@@ -728,3 +728,6 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 
 **h1 further reduction:** [Coupled marginal parity and mixed D2 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MARGINAL-PARITY-AUDIT.md): all h1 b-in and pure-axis b-out populations analytically excluded, mixed b-out D2 three rows independently checked; six mixed D6/10 populations open in this template. No ν(9) change.
+
+
+- **[Random row spectral lower-tail power, log degree and exact constants](random-row-spectral-tail-volume-pivot/README.md).** Classical volume-pivot selection used for actual random angular rank loss under independent Gaussian/spherical directions and positive independent or monomial-coupled scales. Exact fixed-dimensional powers/log degrees via finite pivot complements, and strict scale-dominated leading coefficient for the sum of r smallest eigenvalues. No high-dimensional uniform or angular-critical coefficient claim.
