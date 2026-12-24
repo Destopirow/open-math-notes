@@ -1,0 +1,9 @@
+function checkDensity(){
+function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a}const Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]},add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>Q(-a[0],a[1]),sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,h)=>Q(a[0]**BigInt(h),a[1]**BigInt(h)),one=Q(1),str=a=>a[0]+"/"+a[1];
+function v(n,p=2n){if(!n)return Infinity;let a=0;while(n%p===0n){n/=p;a++}return a}const val=(x,p=2n)=>v(x[0],p)-v(x[1],p),lt=(a,b)=>a[0]*b[1]<b[0]*a[1],f=x=>div(x,pow(add(x,one),2));
+let y=Q(3,13),left=f(Q(3,2)),right=f(Q(16,9));if(!(lt(right,y)&&lt(y,left)))throw Error("interior");let out=[];for(let h=1;h<=12;h++){let Y=pow(y,h),A=pow(f(Q(3,2)),h),B=pow(f(Q(4,3)),h),N=Q(2n**BigInt(h)),w=div(mul(N,sub(Y,B)),sub(A,B)),u=sub(N,w);if(val(sub(A,B))!==h||val(w)<0||val(u)<0)throw Error("restricted");let C=pow(f(one),h),D=pow(f(Q(2)),h),z=div(sub(Y,D),sub(C,D));if(val(sub(C,D))!==-2*h||val(z)<0||val(sub(one,z))<0)throw Error("global");out.push({h,restricted:[w,u].map(str),global:[z,sub(one,z)].map(str)})}
+let bumps=[];for(let p of [2n,3n,5n])for(let r=-2;r<=2;r++)for(let e=r-2;e<=r+2;e++){let P=Q(p),t=e>=0?Q(p**BigInt(e)):Q(1,p**BigInt(-e)),c=1-2*r,a=c>=0?Q(p**BigInt(c)):Q(1,p**BigInt(-c)),g=div(one,add(one,mul(a,pow(t,2))));if((val(g,p)>0)!==(e<r))throw Error("affine");}
+for(let p of [2n,3n,5n])for(let r=-1;r<=1;r++)for(let e=-2;e<=2;e++)for(let f=-2;f<=2;f++){let L=4,t=e>=0?Q(p**BigInt(e)):Q(1,p**BigInt(-e)),u=f>=0?Q(p**BigInt(f)):Q(1,p**BigInt(-f));const pp=n=>n>=0?Q(p**BigInt(n)):Q(1,p**BigInt(-n));let g=div(one,add(one,add(mul(pp(1-L*r),pow(t,L)),mul(pp(2-L*r),pow(u,L)))));if((val(g,p)>0)!==(Math.min(e,f)<r))throw Error("projective");bumps.push(1)}
+return {target:str(y),insideValues:[str(left),str(right)],weights:out,projectiveChecks:bumps.length,affineChecks:75};
+}
+console.log(JSON.stringify(checkDensity(),null,2));
