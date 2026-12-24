@@ -1,0 +1,14 @@
+# Independent exact audit: last nonzero reverse branch
+
+Research collective 德谬蕾 (Demiuleo), 2026-12-24. AI independent verification; not human peer review.
+
+From the independently matched actual reverse norm bank (24 pattern records), pure E g1 has only zero case already excluded. Remaining g4 and g5 carry respectively 84 and 28 nonzero records per sign. For each, the compulsory left P and right Q singleton positions are genuine signs; apply both ordinary equations at all 64 coordinates to their unsigned singleton loads. Enumerate actual right C2 and C3 mass 4 by a combination of zero, two or four singleton positions, positive subset of half the singleton count, and disjoint remaining full pairs. Equal sign overlap with right Q or any full pair overlap with Q impossible. The independent implementation uses exact Walsh character checks (rather than the author direct high-mode loops and split convolution). Every real signed and ordinary placement compatible with the compulsory data appears. Check both positive residual vectors before and after combining the cells. Compute Y_left from the actual full 64-point signed alpha-beta kernel by Walsh inversion and form Q_left=2δ−Y_left; with scaled inverse denominator 256 this subtracts from 512 at the actual origin, no separate phase convention. All singleton signs must be ±1 or0; reject equal sign co-location with actual left P. Deposit every actual required left Q singleton in both residual arrays, using 2A/B0 respectively; omission of possible other full pairs makes this a necessary relaxation only. No fill survives.
+
+| per alpha sign | local right opts0/opts1 | joint partials | actual reciprocal Q integer and physical disjoint | both ordinary caps |
+|---|---:|---:|---:|---:|
+| g4 pure F |2088 / 2088|61776|1728|0|
+| g5 mixed |648 / 648|16976|448|0|
+
+All 16 pattern counts exactly equal direct-convolution author results. No cutoff; 630016 joint cases and 17408 integer/disjoint actual Q cases over all patterns, zero ordinary survivors. Uses independently regenerated reverse bank JSON, no hidden population assignments. By previous independent h2 terminal, crossing h1 and three separate h1 population gates (zero reverse, D4D2, two-lane), the mixed transverse two-plane rank5 B6 signed template is now fully excluded. Scope: **not all rank5 B6 sign/shape templates, not rank5 closure, not dimension-nine closure.** ν(9) remains {41,44}.
+
+Independent script: `node last-nonzero-independent.js` uses the previously published `last-reverse-results.json`. The author script is preserved as a function body receiving INPUTS. Transfer: real reciprocal determination of compulsory singleton orientations plus exact joint ordinary load, combined with reverse small norm, can terminate before optional-pair enumeration.
