@@ -1,0 +1,20 @@
+{
+  "p": 1,
+  "rows": [
+    {
+      "type": 3,
+      "n": 384,
+      "raw": 46080,
+      "supports": 16,
+      "base": 126720,
+      "mixed": 145920
+    }
+  ],
+  "stats": {
+    "nodes": 1920,
+    "questions": 42872
+  },
+  "chunks": [
+    "P1-0.txt"
+  ]
+}
