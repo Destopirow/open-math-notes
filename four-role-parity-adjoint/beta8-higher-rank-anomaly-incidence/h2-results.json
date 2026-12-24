@@ -1,0 +1,98 @@
+[
+  {
+    "a": 1,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 2,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 4,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 7,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 8,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 11,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 13,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  },
+  {
+    "a": 14,
+    "norm2": 0,
+    "norm4": 18,
+    "norm4cap": 8,
+    "tests": 126976,
+    "integers": 392,
+    "disjoint": 344,
+    "lowcap": 24,
+    "highcap": 0,
+    "both": 0
+  }
+]
