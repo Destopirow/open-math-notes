@@ -61,13 +61,15 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **New necessary crossed spectral parity gate:** [Crossed spectral quadratic divisibility](beta8-higher-rank-anomaly-incidence/RANK5-B6-CROSSED-SPECTRAL-QUADRATIC-DIVISIBILITY.md) on the actual intersecting-plane negative shared-point rank5 B6 template gives two global integer parity alternatives via mixed-axis spectral zeros, independently checked; neither a complete template exclusion nor a ν(9) change.
 
 
-**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.
+**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remained open at this checkpoint; see later updates below. ν(9) remains {41,44}.
 
 
 **h1 further reduction:** [Coupled marginal parity and mixed D2 terminal](beta8-rank5-B6-intersecting-negative-shared/H1-MARGINAL-PARITY-AUDIT.md): all h1 b-in and pure-axis b-out populations analytically excluded, mixed b-out D2 three rows independently checked; at that checkpoint six mixed D6/10 populations remained. No ν(9) change.
 
-**h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remain. No ν(9) change.
+**h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remained at this checkpoint (later closed). No ν(9) change.
 
 **Complete negative-shared rank5 B6 intersecting-plane sign class:** [final mixed Dleft6 exclusion](beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D6-AUDIT.md) completes h1/h2 for this particular class. [Unified all-rank5-B6 plus-fold high anomaly theorem](beta8-higher-rank-anomaly-incidence/ALL-RANK5-B6-PLUS-HIGH-ANOMALY-UNIFICATION.md) with [independent audit](beta8-higher-rank-anomaly-incidence/ALL-RANK5-B6-PLUS-HIGH-ANOMALY-AUDIT.md) gives necessary reciprocal equations for every signed class, not further whole-class exclusion. Other rank5 B6/B8 and rank6/7 remain; ν(9)={41,44}.
 
 **Both intersecting-plane max6 signs now excluded:** [negative-nonshared class h1/h2](beta8-rank5-B6-intersecting-negative-nonshared/README.md), altered signed kernel independently recomputed across all relative geometry, marginal parity via translation; combined with prior negative-shared closure covers the [1,1,3,3] support's two max6 sign classes, not its B8 class or other rank5 forms. ν(9) unchanged.
+
+**Pair-pair-tetra [0,2,2,4] rank5 B6:** [spectral triangle and zero-span registration](beta8-rank5-B6-pair-pair-tetra/README.md), both h2 sign classes closed, h1 b-in and nine of fifteen b-out lines each closed. Six h1 b-out directions in each class remain. No ν(9) change.

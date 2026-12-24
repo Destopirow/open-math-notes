@@ -724,7 +724,7 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 **Physical R unknown-gap path cover:** [Exact path-cover profile and sharp native robust boundary](guess-number-arena-optimal-policy/r-unknown-gap-path-cover-fusion/README.md): with at least one external name, native width ≤9 forces nonzero across all orders only for a full bidirected triple and one external name. Independent full 986410-target replay verifies Y/L/R scores 453240/462120/466320 on the selected root, no wrong guesses; local, not a canonical bound change.
 
-**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.
+**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remained open at this checkpoint; see later updates below. ν(9) remains {41,44}.
 
 
 **h1 further reduction:** [Coupled marginal parity and mixed D2 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MARGINAL-PARITY-AUDIT.md): all h1 b-in and pure-axis b-out populations analytically excluded, mixed b-out D2 three rows independently checked; at that checkpoint six mixed D6/10 populations remained. No ν(9) change.
@@ -741,6 +741,19 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 - [Injective-subsequence Möbius projection compiler](guess-number-arena-optimal-policy/injective-subsequence-mobius-projection/): weighted projection-law inversion, sharpness and certificate hardness; separate exact overlap-interleaving census and scoped L/Y adaptive name oracle; no unrestricted score update.
 
-**h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remain. No ν(9) change.
+**h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remained at this checkpoint (later closed). No ν(9) change.
 
 - [Gaussian mixing affine-carrier threshold](gaussian-mixing-affine-carrier/): arbitrary rank≤r covariance mixing; exact population group sizes r (known mean) and r+1 (unknown mean), sharp compact smooth counterexamples using determinantal differential annihilator. Carrier extracted from sample span, no moments/common subspace required; independently AI checked.
+
+## 2026-12-25 04:28 UTC+8 — proof navigation update
+
+All scopes are as of the pinned proof tree [db4b5e5d5abb](https://github.com/Destopirow/open-math-notes/tree/db4b5e5d5abbe704a4111070b1a02806a0db8e9a).
+
+- **Rank5 B6:** both [intersecting-plane negative-shared](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md) and [negative-nonshared](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-nonshared/README.md) max6 sign classes closed in h1/h2. The [all-rank5 B6 high-anomaly theorem](four-role-parity-adjoint/beta8-higher-rank-anomaly-incidence/ALL-RANK5-B6-PLUS-HIGH-ANOMALY-UNIFICATION.md) yields common necessary reciprocal plus equations. [Pair-pair-tetra B6](four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/README.md) excludes both h2 signs completely and all h1 b-in, as well as 9/15 h1 b-out lines per sign; six line directions remain. Other B6/B8/rank6/7 cases remain, ν(9)={41,44}.
+- **[Gaussian affine-carrier mixing](gaussian-mixing-affine-carrier/README.md):** sharp group size, plus [known radial-noise Fourier shadow gate](gaussian-mixing-affine-carrier/RADIAL-NOISE-SPECTRAL-GATE.md).
+- **[Holonomic geometric probes](random-convex-body-holonomic-probe-alias/README.md):** finite-depth exact smooth mixing aliases despite deterministic distinguishability; unbounded probe menu is different.
+- **[Nonlinear algebraic probes](nonlinear-algebraic-probe-annihilator/README.md):** local differential annihilators for bounded-complexity transform families, with exact positive compact mixing aliases and geometry applications.
+- **[Random CTMC generator occupation-law depth](ctmc-random-generator-occupation-depth/README.md):** exact aliases when k<n−1, even endpoint-marked and fixed successive windows. No critical-depth sufficiency claim.
+- **[Named adjacency projection](guess-number-arena-optimal-policy/named-adjacency-projection-quotient/README.md)** and **[anchored bands / paid mixed projection](guess-number-arena-optimal-policy/anchored-adjacency-band-oracle/README.md):** exact counting and restricted stronger oracle decision algorithms. Actual canonical interval remains [15,442,046,21,318,993]/10!, no unrestricted score update.
+
+These are AI-assisted proofs with separate AI checks, not human peer review.

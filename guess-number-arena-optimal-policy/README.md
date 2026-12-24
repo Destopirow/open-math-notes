@@ -166,3 +166,5 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 - [Injective-subsequence Möbius projection](injective-subsequence-mobius-projection/README.md): exact shared projection law, sharp moment degree, variable-alphabet saturated-certificate hitting-set hardness, and independent merged-root/local projection census reproducing all M1–6 oracle caps. Fixed real L012 root and L/Y only <=6 postroot names ceiling 9,226,416; canonical unchanged.
 
 - [Named adjacency projection and batch insertion algebra](named-adjacency-projection-quotient/README.md): exact Y/R forest and Y/R/L ordered-block oracle, independent full census and dense DP; scoped Y/R first≥5 and ≤8 positive-path names ceiling 15,328,800 below incumbent. Unrestricted interval unchanged.
+
+- [Anchored adjacency bands and paid mixed-projection oracle](anchored-adjacency-band-oracle/README.md): exact subexponential labelled interval packing, single-exponential optimal decision Bellman for the stronger paid reveal model and order upgrade, independently checked. Fixed three-query native replay confirms counting only, canonical [15442046,21318993]/10! unchanged.
