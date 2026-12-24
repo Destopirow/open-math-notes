@@ -725,3 +725,6 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 **Physical R unknown-gap path cover:** [Exact path-cover profile and sharp native robust boundary](guess-number-arena-optimal-policy/r-unknown-gap-path-cover-fusion/README.md): with at least one external name, native width ≤9 forces nonzero across all orders only for a full bidirected triple and one external name. Independent full 986410-target replay verifies Y/L/R scores 453240/462120/466320 on the selected root, no wrong guesses; local, not a canonical bound change.
 
 **Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.
+
+
+**h1 further reduction:** [Coupled marginal parity and mixed D2 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MARGINAL-PARITY-AUDIT.md): all h1 b-in and pure-axis b-out populations analytically excluded, mixed b-out D2 three rows independently checked; six mixed D6/10 populations open in this template. No ν(9) change.

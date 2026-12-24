@@ -228,3 +228,6 @@ Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique
 
 
 **Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](../four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.
+
+
+**h1 further reduction:** [Coupled marginal parity and mixed D2 terminal](../four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MARGINAL-PARITY-AUDIT.md): all h1 b-in and pure-axis b-out populations analytically excluded, mixed b-out D2 three rows independently checked; six mixed D6/10 populations open in this template. No ν(9) change.
