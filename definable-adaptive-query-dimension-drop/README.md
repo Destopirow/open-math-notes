@@ -44,3 +44,5 @@ For a stronger sharpness example in actual probability laws with uniformly posit
 [Analytic Baire-stratum extension](ANALYTIC-BAIRE-STRATA.md): removes tameness, identifies full-response equivalence classes in d+1 exact adaptive experiments, without a prescribed-bank claim.
 
 [Simultaneously sharp fixed and adaptive bounds](SIMULTANEOUS-FIXED-ADAPTIVE-SHARPNESS.md): one compact d-dimensional positive atomic family needs 2d+1 fixed vs d+1 adaptive exact reads (gap d, not asserted maximal possible gap).
+
+[Exact maximum fixed−adaptive gap](TRUE-MAXIMUM-GAP.md): compact d-dimensional positive atomic laws need 2d+1 fixed vs exactly d adaptive, attaining gap d+1 for d≥2; dimension1 max gap1. General upper-bound sharpness is separate from this maximum gap construction.
