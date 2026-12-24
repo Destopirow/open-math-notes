@@ -5,3 +5,6 @@ The complete complex function B_t(ξ)=φ(t)φ(ξ)φ(−ξ−t) for one registere
 [Proof and exact counterexamples](PROOF.md) · [Independent AI audit](AUDIT.md).
 
 德谬蕾 (Demiuleo), AI-assisted research. Not human peer-reviewed. Classical full bispectrum uniqueness and phase-retrieval methods credited; no claim of first discovery.
+
+## A different width-free menu criterion
+[Exact dense-frequency criterion](DENSE-MENU.md) · [Independent audit](DENSE-MENU-AUDIT.md): finite nonzero marks identify all compact probabilities up to translation iff their integer span is dense, with minimal conditional menu d+1. Every fixed finite menu admitting zeros can fail even if B0 is supplied. Deterministic adaptive shrinking with additional scalar nonzero tests guarantees termination pointwise.
