@@ -1,0 +1,12 @@
+# Independent AI audit: PASS on exact parity-code weight enumeration
+
+The prior lattice result supplies the 29 coefficient degrees of freedom; the independent cubic map is injective by nondegenerate alternating basis, the quartic term is not changed by translation. Under translation by t the additional cubic coefficient on triple I is the sum of the three coordinates outside I, equivalently ∑_{i∈I}(t_i+∑_j t_j) in characteristic two. The map t ↦ t+(∑ t_j)1 is an involution because the dimension is six and hence even. For sigma=0 symplectic basis change sends any nonzero ell to the chosen canonical nonzero covector, and polynomial substitution can only add arbitrary lower terms. Thus the numbers of sectors of the three types are 1,63,64, and each represents a disjoint set of 2^22 labels. We do NOT apply a symplectic change to the quartic polynomial.
+
+I separately generated 64-bit polynomial truth tables as two signed 32-bit masks, enumerated all quadratic coefficient masks by ordinary low-bit recursion, and XORed with each of the 64 affine linear masks; popcount and complement give each weight directly. The three tables each sum to 4,194,304 weights, 12,582,912 words tested in total; each histogram is exactly equal to the author Walsh result. In particular low-weight bins are
+- zero high-degree part: (0,1), (16,2604);
+- nonzero cubic: (12,32), (16,384);
+- quartic: (8,1), (14,56), (16,266).
+
+The known 8-point support has indicator with high-degree terms sigma=1 and cubic zero (evaluate Möbius coefficients over subsets: for triple 4 points, quartet 5, quintet 6, entire 6-set 8). Its translates have all 64 distinct cubic tensors, one per sector; the enumerated weight-eight coefficient one therefore exhausts the equality supports. The previously established physical b-fold singleton relation implies only weights 0/8/12/14/16 for the symmetric difference under the given <=16 weight bound. This does not prove that any such weights lift or that rank7 is closed. Other ranks unchanged.
+
+Reed–Muller quadratic coset weight enumerators and Walsh transforms are classical, e.g. [Canteaut et al., first-order Reed–Muller coset weight distributions](https://www.rocq.inria.fr/secret/Anne.Canteaut/Publications/Canteaut01a.pdf). No novelty claim for the general enumeration method; the result concerns this explicit shell-lattice subcode and its registered equality supports. A useful next step is imposing actual ordinary-band and shared physical incidence conditions on the finite weight 8/12/14/16 masks, not treating them as independent.
