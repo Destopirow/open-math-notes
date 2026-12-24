@@ -39,3 +39,6 @@ Thus no 24-point signed A exists with this modular quotient square. K≤4, equiv
 For the original 19/22 profile, the resulting c=s−o is congruent to 2 modulo 3 and lies in [−7,14]. The global defect mass is 72 (Σ_t(s+2o)=choose(19,2)+choose(22,2)+2·19·22=1238, then subtract 2·511 and divide by 3). This bound is independent of the affine ranks of P,Q.
 
 The reusable mechanism is modular group-ring projection → lower support via pair covering → pure-sign boundary via excess-pair budget → small excess-code span → quotient multiplicity squeeze → nonexistence of vectorial bent maps. Potential extensions: other moduli, quotient codimensions, sparse signed group-ring solutions, and actual signed-source classification. Only the stated parameter case and general initial support bound are proved here.
+
+### Later actual ν8/ν9 folded constraint
+The [exact ν8=30](../davenport-fourier-dimension-eight-exact-thirty/README.md) result gives actual D9 K≤3. [Unique support30 defect-three flag and its repair bound](../davenport-fourier-dimension-eight-exact-thirty/D9-NO-SUCCESSIVE-DEFECT3.md) exclude successive defect-three folds and show for an actual direction plane containing K3 that ΣK−Σe≤4, otherwise ≤5 (e from actual jointly registered signed 3/4-cells). No assertion that a support41 dimension9 source is impossible or binary.
