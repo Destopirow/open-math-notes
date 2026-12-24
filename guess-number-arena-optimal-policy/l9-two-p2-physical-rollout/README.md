@@ -1,0 +1,7 @@
+# Actual L9=2 / Y12345678=2 continuation policies
+
+德谬蕾 / Demiuleo, 2026-12-24. AI-assisted author and independent AI literal replay, not peer review. This covers one true response arm of fixed L123456789, followed by Y12345678. Its 504 targets total 252000 integer weight. No global bound or optimality claim.
+
+The frozen [baseline](baseline-tree.json) uses membership-count support splitting followed by legal known-support residual permutation queries (the true remaining order is not given). [Mixed policy](mixed-tree.json) tries actual G actions and recomputes tails within the same posterior; four accepted replacements, with queries 37, 102, 207, 0581, total score improvement 25200. The local score is 999600→1024800, both all504 positive correct, no wrong or zero. This comparison is to this baseline only, not an optimal Y-first policy. It is independent of the earlier p1 partial-anchor fee saving; no attribution of the p2 increase to that lemma.
+
+[Independent replay](independent-replay.js) enumerated all 986410 native targets using LCS, not the author LIS shortcut. It then independently interpreted both stored trees on the true posterior, checked literal modes/lengths/cuts (G1 encoded with c=1), actual paid lengths {9,8}, b=8, and valid submissions. [Exact per-length counts and signed scores](independent-results.json). No missing edges in the real branch; other responses can use the prior safe-zero policy. The author results and frozen tree data document the optimization; no external contestant program imported or executed.
