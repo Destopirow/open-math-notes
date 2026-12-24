@@ -59,3 +59,6 @@ Audit especially monic factorization and resultant on each actual arc; normal gr
 
 
 **All-dimensional and cross-domain uniform sequel:** [uniform finite moment determination of fixed constructible density families and convex bodies with degree-bounded algebraic boundary in every dimension](TAME-FAMILY-UNIFORM-MOMENT-DETERMINATION.md), via corrected classical parameterized integration and o-minimal sign budgets. [Independent AI audit](TAME-FAMILY-INDEPENDENT-AUDIT.md). Uniform order existential; no explicit higher-dimensional bound, general definable integration, or noisy rate claimed.
+
+
+**Quantitative inverse sequel:** [sign-budget Newton interpolation yields linear smooth-test stability, uniform deterministic Wasserstein and (with BV/essential density cap) L1 Hölder stability for tame families](SIGN-BUDGET-NEWTON-MOMENT-STABILITY.md). Sharp one-dimensional examples; no unbounded-density uniform L1 inverse, no multivariate optimal rate, no approximate-gate claim for arbitrary convex rivals. [Independent AI proof audit](SIGN-BUDGET-NEWTON-INDEPENDENT-AUDIT.md).
