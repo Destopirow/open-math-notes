@@ -1,6 +1,8 @@
 # Chiral random point clouds indistinguishable at any d−1 joint anchors, separated by d
 
-Independently AI-audited mathematical note; not human peer reviewed. Random finite point processes, dependent samples (NOT iid), actual same-realization joint distance observations. 2026-12-24.
+Independently AI-audited mathematical note; not human peer reviewed.
+
+**Completion:** [Sharp all-lists threshold d, with universal far-anchor reconstruction and generic fixed-menu variant](ALL-ANCHOR-LIST-SHARP-DIMENSION-THRESHOLD.md). This companion proves the matching upper bound for every a.s. finite random multiset, not merely the chiral examples below. Random finite point processes, dependent samples (NOT iid), actual same-realization joint distance observations. 2026-12-24.
 
 ## Main theorem
 For every d≥2 and m≥1, there exist 2^m pairwise nonisometric finite simple random point process laws in R^d with same fixed number N=md+d+1 of points, having strictly positive C∞ *exchangeable* joint densities after uniform random labeling on (R^d)^N, such that:
@@ -9,7 +11,7 @@ For every d≥2 and m≥1, there exist 2^m pairwise nonisometric finite simple r
 * There exists ONE predetermined list of d anchor locations for which all 2^m laws have pairwise distinct joint distance-multiset distributions.
 * All laws pairwise nonisometric: no Euclidean isometry sends any one law to another. They can be chosen arbitrarily fine-noise perturbations of bounded-support configurations; positive density itself has unbounded support after Gaussian smoothing. Noise not measurement noise; part of the data-generating point process.
 
-This shows worst-case at least d jointly measured anchors may be necessary for dependent clouds, and d suffice to separate this constructed family; does NOT claim d anchors universally identify all random clouds, nor adaptive-anchor or global all-anchor-process equivalence. For any same predetermined list with ≤d−1 centers, equality holds even before forgetting labels (with natural labels). In particular d=2 gives genuine single-center all-radius aliases.
+This gives the sharp lower half of [the exact all-anchor-list threshold d](ALL-ANCHOR-LIST-SHARP-DIMENSION-THRESHOLD.md). In this constructed family one fixed d-anchor list separates every sign law. The upper theorem uses all predetermined lists of d anchors, or an appropriate distant-anchor sequence, not one universal d-anchor menu. No claim about adaptive-anchor or global all-anchor-process equivalence. For any same predetermined list with ≤d−1 centers, equality holds even before forgetting labels (with natural labels). In particular d=2 gives genuine single-center all-radius aliases.
 
 ## 1. Elementary chirality invisibility lemma
 Let (Z_1,…,Z_n) random vectors in R^d whose joint law invariant under common action of all S∈SO(d). Fix orientation-reversing orthogonal R (e.g. diag(−1,1,…,1)). Reflected configuration RZ has same joint law of all LABELED distances to any fixed anchor list a_1,…,a_r whose linear span has dimension <d. Indeed set V=span anchors. The linear isometry R^{-1}|_V:V→R^{-1}V extends to an orientation-preserving orthogonal S on R^d: start any orthogonal extension (R^{-1} itself), if determinant negative compose on its domain with reflection in a unit vector of V^⊥ (exists because proper span), which fixes V pointwise and changes determinant. Thus S a_j=R^{-1}a_j all j. Then
