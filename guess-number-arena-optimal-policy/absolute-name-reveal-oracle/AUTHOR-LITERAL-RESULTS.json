@@ -1,0 +1,35 @@
+{
+  "N": 986410,
+  "out": [
+    {
+      "Q": 1,
+      "checked": 100,
+      "nonempty": 54
+    },
+    {
+      "Q": 3,
+      "checked": 550,
+      "nonempty": 199
+    },
+    {
+      "Q": 263,
+      "checked": 7150,
+      "nonempty": 1022
+    },
+    {
+      "Q": 335,
+      "checked": 50050,
+      "nonempty": 2303
+    },
+    {
+      "Q": 351,
+      "checked": 114400,
+      "nonempty": 2428
+    },
+    {
+      "Q": 511,
+      "checked": 486200,
+      "nonempty": 1528
+    }
+  ]
+}

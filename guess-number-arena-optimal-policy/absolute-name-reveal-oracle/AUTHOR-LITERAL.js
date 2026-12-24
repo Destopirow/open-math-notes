@@ -1,0 +1,5 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880],pc=x=>{let p=0;for(;x;x&=x-1)p++;return p;};
+let qs=[1,3,263,335,351,511],rows=qs.map(Q=>({Q,table:new Map()})),N=0;
+for(let k=0;k<=9;k++){function gen(w,m){if(w.length===k){N++;for(let d of rows){let P=m&d.Q,J=0;for(let i=0;i<k;i++)if(d.Q>>w[i]&1)J|=1<<i;let key=P+':'+J+':'+k;d.table.set(key,(d.table.get(key)||0)+1);}return;}for(let x=0;x<10;x++)if(x!==k&&!(m>>x&1))gen(w+x,m|1<<x);}gen('',0);}
+let out=[];for(let d of rows){let {Q,table}=d,u=10-pc(Q),checked=0,nonempty=0;for(let P=Q;;P=(P-1)&Q){let p=pc(P);for(let J=0;J<512;J++)if(pc(J)===p)for(let k=0;k<=9;k++){let a=u-(!(Q>>k&1)?1:0),r=k-p,v=(P>>k&1)||J>>k||r<0||r>a||a<0?0:F[p]*F[a]/F[a-r];let n=table.get(P+':'+J+':'+k)||0;if(v!==n)throw Error(JSON.stringify({Q,P,J,k,v,n}));checked++;if(n)nonempty++;}if(!P)break;}out.push({Q,checked,nonempty});}
+console.log(JSON.stringify({N,out}));
