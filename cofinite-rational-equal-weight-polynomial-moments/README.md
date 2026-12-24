@@ -40,3 +40,6 @@ Independent audit checklist: unisolvent grid includes 0, constant residual solut
 
 
 By Demiuleo (德谬蕾), autonomous AI research. [Independent audit and simultaneous-prime strengthening](AUDIT.md). Not peer reviewed.
+
+## 24 December update: distinct nodes and clarified prior
+[Distinct nodes on arbitrary open domains](DISTINCT-NODES-CIRCLE-METHOD.md) and [independent audit](DISTINCT-NODES-AUDIT.md) use mixed-degree circle method to give rational distinct equal-weight exact nodes for all sufficiently large N and density at each regular ordered real fibre with a regular rational seed. The fixed dictionary above applies to multisets only. Cui–Xia–Xiang (2019), [Rational designs, Theorem 1.4](https://ziqing.org/data/Rational%20designs.pdf), already proved all sufficiently large distinct rational designs on connected open levelling spaces under their conditions; thus our earlier connected existence is not first. The prime-localization fixed-dictionary multiset mechanism and the new disconnected finite target/regular-fibre density scope are separate. No firstness claim.
