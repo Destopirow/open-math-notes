@@ -72,3 +72,21 @@ Combine with the independently checked [strict-interior rational interpolation](
 ## Prior and scope
 
 The primary [HHMWW preprint](https://web.math.princeton.edu/~huh/Realizations.pdf), arXiv:2505.08881v2, p.3 conjectures equality for exact rational single-polytopes. Their Theorem1.4 gives real existence and Proposition4.1 one symmetric real construction; the fixed symmetric t=0 normal lemma is a precursor, not proof of forced centrality. Classical congruent-number equivalences, rational Plücker coordinates, diagonal transformation and Fermat's obstruction are prior. Our internal independent audit checks the new real rigidity, the rational criterion and the explicit equal-cross geometry; the prior exact counterexample is a special case. No claim of firstness, human peer review, or consequences for the algebraic homology conjectures or already true mixed-area theorem. Further independent scrutiny is appropriate for this explicit replacement of the rational conjecture.
+
+## 7. Equivalent elliptic-curve criterion on every positive unequal boundary
+
+For positive rational P>Q, the two-square condition is equivalent to the smooth elliptic curve
+```
+E_{P,Q}: y²=x(x−P)(x−Q)
+```
+having a rational affine point with y≠0 (equivalently, its rational group is not just its rational 2-torsion subgroup including identity). This is classical elliptic duplication used in a new exact geometric setting; it does not assert positive rank or a decision algorithm.
+
+If W²−P=A² and W²−Q=B², then when W²>P the point (W²,WAB) is rational with nonzero y. When W²=P, a=W=√P>0, b=√(P−Q)>0, the point (a(a+b),ab(a+b)) has nonzero y: x−P=ab, x−Q=b(a+b), and product is a²b²(a+b)². Thus the 2-torsion boundary case also yields a non-2-torsion point.
+
+Conversely, take any rational (x,y) with y≠0 and double by the tangent formula to get finite rational affine abscissa X. For any root e∈{0,P,Q}, translate z=x−e and write y²=z(z²+A z+B) where B=(e−e_j)(e−e_k) for the other two roots. Then slope m=(3z²+2Az+B)/(2y), and the doubled translated abscissa is m²−A−2z. Direct algebra gives
+```
+4y²(m²−A−2z)=(3z²+2Az+B)²−4z(z²+Az+B)(A+2z)=(z²−B)².
+```
+Hence X, X−P, X−Q are all rational squares. In particular X≥P>0, W=√X is rational and satisfies the exact geometric condition. This direct independent algebra covers additional rational torsion and positive rank alike, without invoking rank computations or any unproved arithmetic conjecture.
+
+Changing the rational kernel generator c→λc in the diagonal normalization scales every d_i by 1/|λ| and transformed q by 1/λ², a positive rational square. Such a scaling preserves both square and elliptic criteria (scale x,y by rational square/cube respectively). Therefore the choice of rational generator has no effect. The entire rational d4 realization classification is thus described by unconditional zero/strict/equal strata and an explicit elliptic rational-point condition for the transformed unequal boundary; this is a necessary-and-sufficient mathematical description, not an asserted algorithm for resolving all such curves.
