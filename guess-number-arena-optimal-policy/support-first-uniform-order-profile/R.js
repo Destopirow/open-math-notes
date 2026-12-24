@@ -1,0 +1,11 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880],A=input.A,counts=Array.from({length:10},()=>Array(10).fill(0)),seen=A.map(r=>r.map(ls=>new Set(ls.map(x=>x.h.join(',')))));
+function better(x,y){let a=0,b=0;for(let i=0;i<Math.max(x.length,y.length);i++){a+=x[i]||0;b+=y[i]||0;if(a>b)return false;}return true;}
+function put(k,w,h,q){h=h.filter(x=>x).sort((a,b)=>b-a);if(h.reduce((x,y)=>x+y,0)!==F[k])throw Error('mass');let key=h.join(',');if(seen[k][w].has(key))return;seen[k][w].add(key);counts[k][w]++;let ls=A[k][w];if(ls.some(x=>better(x.h,h)))return;A[k][w]=ls.filter(x=>!better(h,x.h));A[k][w].push({h,q:q.slice(),mode:'R',c:0});}
+let Rnum=0,patterns=0;const byWidth=[];
+for(let w=1;w<=9;w++){let q=[],nPat=0;function rec(t){if(q.length===w){nPat++;let edges=[],slots=[];for(let j=0;j<w-1;j++){let u=q[j],v=q[j+1];if(u<0||v<0||u===v){slots.push(-1);continue;}let a=edges.findIndex(([x,y])=>x===u&&y===v);if(a<0){a=edges.length;edges.push([u,v]);}slots.push(a);}
+let m=edges.length,lim=1<<m,feas=Array(lim).fill(false),pop=Array(lim).fill(0),bad=edges.map(([u,v],i)=>edges.reduce((s,[a,b],j)=>i!==j&&(a===u||b===v)?s|1<<j:s,0)),keys=Array(lim);feas[0]=true;
+for(let s=1;s<lim;s++){let bit=s&-s,i=31-Math.clz32(bit),r=s^bit;pop[s]=pop[r]+1;if(!feas[r]||(r&bad[i]))continue;let[u,v]=edges[i],x=v;while(x!==u){let j=edges.findIndex(([a,b],j)=>(r>>j&1)&&a===x);if(j<0)break;x=edges[j][1];}if(x!==u)feas[s]=true;}
+for(let s=0;s<lim;s++){if(!feas[s])continue;let a=[],l=0;for(let i of slots)if(i>=0&&(s>>i&1))l++;else if(l){a.push(l);l=0;}if(l)a.push(l);keys[s]=a.sort((x,y)=>x-y).join(',');}
+for(let k=t;k<=9;k++){let c=feas.map((ok,s)=>ok?F[k-pop[s]]:0);for(let j=0;j<m;j++)for(let s=0;s<lim;s++)if(!(s>>j&1))c[s]-=c[s|1<<j];let h=new Map();for(let s=0;s<lim;s++){if(c[s]<0)throw Error('neg');if(!c[s])continue;if(!feas[s])throw Error('feas');h.set(keys[s],(h.get(keys[s])||0)+c[s]);}put(k,w,[...h.values()],q);Rnum++;}
+return;}q.push(-1);rec(t);q.pop();for(let x=0;x<=t&&x<9;x++){q.push(x);rec(Math.max(t,x+1));q.pop();}}rec(0);patterns+=nPat;byWidth.push(nPat);}
+console.log(JSON.stringify({A,counts,Rnum,patterns,byWidth}));

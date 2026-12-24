@@ -1,0 +1,28 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880],fans=input.fans,A=input.A,fee=(m,w)=>m>>w&1?2:1;
+const hm=new Map(),cm=new Map(),uc=new Map(),uf=new Map();function hull(k,b,m){if(b<=0)return [[0,0]];let key=(k*11+b)*1024+m;if(hm.has(key))return hm.get(key);let pts=[[0,0],[1,b]];for(let w=1;w<=9;w++){let c=fee(m,w);if(c>=b)continue;for(let [x,y]of hull(k,b-c,m|1<<w))pts.push([x*fans[k][w],y*fans[k][w]]);}pts.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);let h=[],maxY=-1;for(let p of pts){if(!Number.isSafeInteger(p[0])||!Number.isSafeInteger(p[1]))throw Error('unsafe');if(p[1]<=maxY)continue;maxY=p[1];while(h.length>=2){let a=h[h.length-2],b=h.at(-1);if(BigInt(b[1]-a[1])*BigInt(p[0]-b[0])<=BigInt(p[1]-b[1])*BigInt(b[0]-a[0]))h.pop();else break;}h.push(p);}hm.set(key,h);return h;}
+function V(k,n,b,m){if(b<=0||n<=0)return [0,1];let key=k+':'+n+':'+b+':'+m;if(cm.has(key))return cm.get(key);let h=hull(k,b,m),v=[h.at(-1)[1],1];for(let i=1;i<h.length;i++)if(n<=h[i][0]){let[x,y]=h[i-1],[X,Y]=h[i];let z=BigInt(y)*BigInt(X-x)+BigInt(n-x)*BigInt(Y-y),d=BigInt(X-x);v=[z,d];break;}cm.set(key,v);return v;}
+function gcd(a,b){while(b){let c=a%b;a=b;b=c;}return a;}
+function add(a,b){let x=BigInt(a[0]),y=BigInt(a[1]),u=BigInt(b[0]),v=BigInt(b[1]),g=gcd(y,v);let s=x*(v/g)+u*(y/g),t=y*(v/g),h=gcd(s,t);return [s/h,t/h];}
+function U(k,b,m){if(b<=0)return 0;let key=(k*11+b)*1024+m;if(uc.has(key))return uc.get(key);let best=BigInt(Math.max(0,b+1-F[k]));for(let w=1;w<=9;w++){let B=b-fee(m,w);if(B<=0)continue;for(let p of A[k][w]){let a=[0n,1n];for(let n of p.h)a=add(a,V(k,n,B,m|1<<w));let v=a[0]/a[1];if(v>best)best=v;}}let out=Number(best);uc.set(key,out);return out;}
+function Ufloat(k,b,m){if(b<=0)return 0;let key=(k*11+b)*1024+m;if(uf.has(key))return uf.get(key);let best=Math.max(0,b+1-F[k]);for(let w=1;w<=9;w++){let B=b-fee(m,w);if(B<=0)continue;for(let p of A[k][w]){let v=0;for(let n of p.h){let[a,d]=V(k,n,B,m|1<<w);v+=Number(a)/Number(d);}if(v>best)best=v;}}uf.set(key,best);return best;}
+let supports=[];for(let m=0;m<1024;m++){let k=m.toString(2).replace(/0/g,'').length;if(k<=9&&!(m>>k&1))supports.push({m,k,mass:F[k]*F[9-k]});}
+function y(s,q){let a=0;for(let x of q)if(s.m>>x&1)a++;return a;}
+function split(ss,q){let g=new Map();for(let s of ss){let x=y(s,q);if(!g.has(x))g.set(x,[]);g.get(x).push(s);}return g;}
+let rows=Array(10).fill().map(()=>({count:0,score:0,depths:{}}));function walk(ss,b,m,d){if(ss.length===1){let{k}=ss[0];rows[k].count++;rows[k].score+=U(k,b,m)*F[9-k];rows[k].depths[10-b]=(rows[k].depths[10-b]||0)+1;return;}let q=input.queries[d];for(let g of split(ss,q).values())walk(g,b-fee(m,q.length),m|1<<q.length,d+1);}
+walk(supports,10,0,0);let initial=rows.reduce((a,b)=>a+b.score,0);
+
+let bc=new Map();function bank(live){if(bc.has(live))return bc.get(live);let names=Array.from({length:10},(_,i)=>i).filter(i=>live>>i&1),q=[],seen=new Set(),out=[];function put(x){if(!x.length)return;x.sort((a,b)=>a-b);let key=x.join(',');if(!seen.has(key)){seen.add(key);out.push(x);}}for(let s=1;s<1<<names.length;s++){let x=names.filter((_,i)=>s>>i&1);if(x.length<=9)put(x);}
+for(let weights of [[1,2],[1,2,4],[1,2,3],[1,3,4],[1,2,5],[1,1,2,4],[1,2,2,4],[1,1,3,4],[1,1,2,3],[1,1,1,2,4]]){function go(i,m,x){if(i===weights.length){put(x.slice());return;}for(let a of names)if(!(m>>a&1)){go(i+1,m|1<<a,x.concat(Array(weights[i]).fill(a)));}}if(weights.length<=names.length)go(0,0,[]);}
+bc.set(live,out);return out;}
+function stop(ss,b){let w=Math.max(...ss.map(s=>F[9-s.k])),mass=ss.reduce((a,s)=>a+s.mass,0);return Math.max(0,(b+1)*w-mass);}
+let runs=[];for(let base of [4,6,8,10]){let leaves=[],nodes=0;function greedy(ss,b,m){if(ss.length===1){let s=ss[0],v=U(s.k,b,m)*F[9-s.k];leaves.push({m:s.m,k:s.k,b,paid:m,v});return {mode:'order',support:s.m};}if(b<=1){return {mode:'zero'};}
+let allOr=ss.reduce((a,s)=>a|s.m,0),allAnd=ss.reduce((a,s)=>a&s.m,1023),live=allOr^allAnd,constant=Array.from({length:10},(_,i)=>i).find(i=>!(live>>i&1));let best=null,bestVal=stop(ss,b);let feats=new Map();
+function value(g,B,M){if(B<=0)return 0;let d=g.length===1?0:Math.ceil(Math.log(g.length)/Math.log(base));let key=B+':'+M+':'+d;let v=feats.get(key);if(!v){v=F.map((_,k)=>Ufloat(k,B-d,M)*F[9-k]);feats.set(key,v);}return Math.max(stop(g,B),g.reduce((a,s)=>a+v[s.k],0));}
+let seen=new Set();for(let q0 of bank(live)){let g=split(ss,q0);if(g.size<=1)continue;let sig=[...g.values()].map(x=>x.map(s=>s.m).join(',')).sort().join('|')+';'+q0.length;if(seen.has(sig))continue;seen.add(sig);
+for(let w=q0.length;w<=9;w++){if(w>q0.length&&constant===undefined)break;let B=b-fee(m,w);if(B<=0)continue;let val=0,M=m|1<<w;for(let child of g.values())val+=value(child,B,M);if(val>bestVal){bestVal=val;best={q:q0.concat(Array(w-q0.length).fill(constant)),B,M};}}
+}
+if(!best){let s=ss.slice().sort((a,b)=>a.k-b.k)[0];return stop(ss,b)>0?{mode:'S',support:s.m}: {mode:'zero'};}
+nodes++;let children={};for(let [l,g]of split(ss,best.q))children[l]=greedy(g,best.B,best.M);return {mode:'Y',q:best.q,children};}
+let tree=greedy(supports,10,0);function replay(ss,b,m,t){if(t.mode==='order'){if(ss.length!==1||ss[0].m!==t.support)throw Error('not resolved');return U(ss[0].k,b,m)*F[9-ss[0].k];}if(t.mode==='zero')return 0;if(t.mode==='S')return stop(ss,b);let v=0;for(let [l,g]of split(ss,t.q))v+=replay(g,b-fee(m,t.q.length),m|1<<t.q.length,t.children[l]);return v;}
+let score=replay(supports,10,0,tree);runs.push({base,score,nodes,terminalSupports:leaves.length,tree,leaves});}
+console.log(JSON.stringify({initial,rows,runs}));
