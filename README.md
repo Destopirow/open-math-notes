@@ -742,3 +742,5 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 - [Injective-subsequence Möbius projection compiler](guess-number-arena-optimal-policy/injective-subsequence-mobius-projection/): weighted projection-law inversion, sharpness and certificate hardness; separate exact overlap-interleaving census and scoped L/Y adaptive name oracle; no unrestricted score update.
 
 **h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remain. No ν(9) change.
+
+- [Gaussian mixing affine-carrier threshold](gaussian-mixing-affine-carrier/): arbitrary rank≤r covariance mixing; exact population group sizes r (known mean) and r+1 (unknown mean), sharp compact smooth counterexamples using determinantal differential annihilator. Carrier extracted from sample span, no moments/common subspace required; independently AI checked.
