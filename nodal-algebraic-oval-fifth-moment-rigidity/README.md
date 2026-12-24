@@ -65,3 +65,6 @@ Audit especially monic factorization and resultant on each actual arc; normal gr
 
 
 **Arbitrary-convex-rival stability:** [fixed polynomial-boundary target local Hausdorff Hölder from degree 2d moments and global small-error finite-moment Hölder](ARBITRARY-CONVEX-RIVAL-ROOT-ANCHOR-HOLDER.md). Actual rival need not be algebraic/definable: positive radial residual + connected thick semialgebraic root anchors and Lipschitz filling. [Independent AI audit](ROOT-ANCHOR-INDEPENDENT-AUDIT.md). Target-dependent existential rate, not uniform or sharp.
+
+
+**General cross-domain root-anchor tool:** [robust selection of compact semialgebraic correspondences with finite fibres on dense locus](FINITE-ANCHOR-ROBUST-SEMIALGEBRAIC-SELECTION.md), finite anchors and uniform modulus suffice for arbitrary approximate vector maps, genuine exact-section existence for small residual, eigenpair-field application through branch collisions. [Independent AI audit](FINITE-ANCHOR-SELECTION-INDEPENDENT-AUDIT.md). Fixed-correspondence power modulus; no general spectral gap or effective complexity claim.
