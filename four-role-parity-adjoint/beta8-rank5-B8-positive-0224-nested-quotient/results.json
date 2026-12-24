@@ -1,0 +1,64 @@
+{
+  "b": 16,
+  "B16": [
+    2,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "BH": [
+    8,
+    4,
+    4,
+    4,
+    0,
+    4,
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    -4,
+    0,
+    0,
+    0
+  ],
+  "rows": [
+    320,
+    264,
+    216
+  ],
+  "ordinaryScopes": [
+    32,
+    96
+  ],
+  "h1Nonzero": 192,
+  "h1Zero": 72,
+  "h1SignedRegistrations": 504,
+  "h1CoarseRows": 32,
+  "h1CoarseProfiles": 80,
+  "h1SurvivingTypes": [
+    "1,6,4,4/10,0,2,2",
+    "3,4,2,6/4,2,8,0",
+    "3,4,6,2/4,2,0,8",
+    "5,2,4,4/2,8,2,2"
+  ],
+  "h1LiftCellOptions": 4736,
+  "h1LiftBlockPairs": 9472,
+  "h1LiftJoins": 0,
+  "h2Registrations": 9984,
+  "h2JoinedRegistrations": 0
+}

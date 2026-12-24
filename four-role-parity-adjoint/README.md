@@ -80,3 +80,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **05:30 Beijing:** [h0 antipodal parity closure](beta8-rank5-B8-three-pairs-double-plus-h0/README.md) independently completes this one positive B8 support template together with the previous h1/h2 proofs. No global ν(9) change.
 
 **06:11 Beijing:** [Positive [1,1,3,3] axial capacity and marginal proof](beta8-rank5-B8-positive-intersecting-1133-axial/README.md) excludes this true rank-five positive B8 template in all three h cases. 800 registered rows, exact projected terminal checks, independent replay; no automatic transfer to [0,2,2,4] or higher ranks, ν(9) remains {41,44}.
+
+
+**06:44 Beijing, final rank-five positive template:** [nested spectral quotient [0,2,2,4]](beta8-rank5-B8-positive-0224-nested-quotient/README.md) and [independent audit](beta8-rank5-B8-positive-0224-nested-quotient/AUDIT.md) exclude all h=0,1,2. The four positive B8 rank-five support types of the affine signed classification are consequently closed; combining the prior Bmax4 and Bmax6 exclusions closes the actual rank-five beta-weight-eight inlet of the specified z=−4 tetrahedral branch. Higher ranks and other branches are not resolved; ν(9)={41,44}.
