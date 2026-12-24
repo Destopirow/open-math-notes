@@ -782,3 +782,9 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 - [Inverse R partition and additive reset circulation](guess-number-arena-optimal-policy/clean-r-inverse-partition-reset-cone/README.md): arbitrary partitions of equal-length injective targets, and polynomial decision for homogeneous equality/inequality partitions on finite rooted additive walks. Physical widths can exceed legal native nine; independent 406 partitions and width≤9 parity obstruction, no global interval change.
 - [Shared edge hold labels](ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-EXACT-PATH-COVER.md): exact grouped depth for a fixed known semi-Markov support as a labelled task path cover under two structural conditions; equivalent Set Cover / NP-complete. Unknown-support exact depth separately open with an explicit gap example. Internal independent AI audit, not human peer review.
+
+
+## 25 December 06:11 Beijing — two checked continuation results
+
+- [Positive B8 intersecting [1,1,3,3] template](four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/README.md): actual rank-five h=0,1,2 excluded by mixed Walsh zeros, ordinary four-point capacity and exact small marginal terminals. Other positive templates and ranks 6/7 remain open; ν(9) unchanged.
+- [Finite-catalogue shared-hold rank](ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/README.md): exact depth-one joint-law identification iff sufficiently label-rich prefix likelihoods span the candidate-index space; four absorbing graphs give a 1→2 depth separation. Not arbitrary continuous unknown kernels. Internal independent AI checks, not human peer review.

@@ -588,3 +588,17 @@ Proof pin `ab967d5be514193aeac8fcf3a213e94c668c0062`: 10 new proof/support files
 - [`guess-number-arena-optimal-policy/clean-r-inverse-partition-reset-cone/independent-results.json`](https://github.com/Destopirow/open-math-notes/blob/ab967d5be514193aeac8fcf3a213e94c668c0062/guess-number-arena-optimal-policy/clean-r-inverse-partition-reset-cone/independent-results.json)
 - [`ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-EXACT-PATH-COVER.md`](https://github.com/Destopirow/open-math-notes/blob/ab967d5be514193aeac8fcf3a213e94c668c0062/ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-EXACT-PATH-COVER.md)
 - [`ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/ab967d5be514193aeac8fcf3a213e94c668c0062/ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-AUDIT.md)
+
+
+## Two continuation results — 25 Dec 2026 06:11 Beijing
+
+Proof pin `2312019e44a82b39a51430ff2e1a72ff2e046b2f`: 8 new proof/support files, not a theorem count.
+
+- [`ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/README.md`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/README.md)
+- [`ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/check-example.js`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/check-example.js)
+- [`ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/INDEPENDENT-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/INDEPENDENT-AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/README.md`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/README.md)
+- [`four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/verify.cjs`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/verify.cjs)
+- [`four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/results.json`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/results.json)
+- [`four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/INDEPENDENT-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/INDEPENDENT-AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/independent-results.json`](https://github.com/Destopirow/open-math-notes/blob/2312019e44a82b39a51430ff2e1a72ff2e046b2f/four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/independent-results.json)
