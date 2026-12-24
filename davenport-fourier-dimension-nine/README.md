@@ -225,3 +225,6 @@ Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique
 **General nonzero-XOR direction alignment:** [Plücker and real bent-product support](../four-role-parity-adjoint/PLUCKER-REAL-BENT-PRODUCT-DIRECTION-ALIGNMENT.md) identify the actual half-bent support plane containing the projected XOR, forcing integer singleton plus/minus folds, at distinct sites if half-bent. Applicable to every even beta weight under the actual tetra reduction; not by itself a new template exclusion.
 
 **New necessary crossed spectral parity gate:** [Crossed spectral quadratic divisibility](../four-role-parity-adjoint/beta8-higher-rank-anomaly-incidence/RANK5-B6-CROSSED-SPECTRAL-QUADRATIC-DIVISIBILITY.md) on the actual intersecting-plane negative shared-point rank5 B6 template gives two global integer parity alternatives via mixed-axis spectral zeros, independently checked; neither a complete template exclusion nor a ν(9) change.
+
+
+**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](../four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.

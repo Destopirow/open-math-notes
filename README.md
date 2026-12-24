@@ -720,3 +720,8 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 ### Benchmark deductions with explicit dependencies
 
 - **[PMB-001: integer iteration](pmb-001-integer-iteration/README.md).** Salazar’s public benchmark problem, separate from Question 12.2 on projective measurements. The eventual bound uses three pinned public OpenAI results; the deduction was checked independently by a separate AI agent, but the upstream proofs were not checked here.
+
+
+**Physical R unknown-gap path cover:** [Exact path-cover profile and sharp native robust boundary](guess-number-arena-optimal-policy/r-unknown-gap-path-cover-fusion/README.md): with at least one external name, native width ≤9 forces nonzero across all orders only for a full bidirected triple and one external name. Independent full 986410-target replay verifies Y/L/R scores 453240/462120/466320 on the selected root, no wrong guesses; local, not a canonical bound change.
+
+**Actual intersecting-plane negative shared-point rank5 B6, h=2:** [Complete b-out and b-in template exclusion](four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/README.md). Independent unsigned-to-signed bank reproduction, reciprocal Walsh and ordinary full-pair checks exclude the 56-record h=2 branch; h=1 and other shapes remain open. ν(9) remains {41,44}.
