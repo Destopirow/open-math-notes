@@ -1,0 +1,21 @@
+{
+  "initial": {
+    "opts0": 3200,
+    "opts1": 64,
+    "pairs": 18048,
+    "int": 3584,
+    "pop": 2544,
+    "cap": 1310
+  },
+  "ordinary": {
+    "local0": 64,
+    "local1": 128,
+    "nonempty0": 32,
+    "nonempty1": 48,
+    "join": 16
+  },
+  "terminal": {
+    "signs": 288,
+    "int": 0
+  }
+}

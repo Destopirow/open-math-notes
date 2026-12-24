@@ -17,3 +17,5 @@ Certificates: [independent code](INDEPENDENT-AUDIT.js) and [results](INDEPENDENT
 [Coupled marginal parity and first mixed-line population closure](H1-MARGINAL-PARITY-AUDIT.md): all nine h1 b-in, nine pure-axis b-out populations analytically excluded, and three mixed b-out D2 populations independently finite-checked. Six mixed b-out Dleft6/10 rows remain; no change to ν(9).
 
 - [Exact sign gauge](PLUS-RECIPROCAL-ALPHA-SIGN-GAUGE.md) and [mixed Dleft10 closure](H1-MIXED-D10.md) / [independent audit](H1-MIXED-D10-AUDIT.md): all three Dleft10 actual populations excluded, nonzero reverse branch by independent finite check and zero branch analytically. Three mixed Dleft6 rows remain; ν(9) unchanged.
+
+- [Mixed Dleft6 closure](H1-MIXED-D6.md) / [independent audit](H1-MIXED-D6-AUDIT.md): all three final actual populations excluded; the whole **negative-shared [1,1,3,3] rank5 B6 intersecting-plane** sign class is now closed (h1 and h2). Other B6 sign classes/templates, B8 and rank6/7 remain open; ν(9)={41,44} unchanged.
