@@ -562,3 +562,14 @@ Comparison from navigation snapshot `2ae02a0a8d55d5bc4a7ba23638cb583dc51d66a4` t
 - [`guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/INDEPENDENT.js`](https://github.com/Destopirow/open-math-notes/blob/3a484a61231f5d9ebd1675c03a40da13fa5c9736/guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/INDEPENDENT.js)
 - [`guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/PROOF.md`](https://github.com/Destopirow/open-math-notes/blob/3a484a61231f5d9ebd1675c03a40da13fa5c9736/guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/PROOF.md)
 - [`guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/README.md`](https://github.com/Destopirow/open-math-notes/blob/3a484a61231f5d9ebd1675c03a40da13fa5c9736/guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/README.md)
+
+## H0 proof-file addition — 25 Dec 2026 05:30 Beijing
+
+Proof pin `82a421ff514b9e7daec07ff1700b1d55093bdc44`: 6 files, newly complete h0; not a change to canonical ν(9).
+
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/README.md`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/README.md)
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/INDEPENDENT-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/INDEPENDENT-AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/author.js`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/author.js)
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/author-results.json`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/author-results.json)
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/independent.js`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/independent.js)
+- [`four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/independent-results.json`](https://github.com/Destopirow/open-math-notes/blob/82a421ff514b9e7daec07ff1700b1d55093bdc44/four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/independent-results.json)
