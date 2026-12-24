@@ -1,0 +1,205 @@
+{
+  "patterns": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "output": [
+    {
+      "i": 158,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 159,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 168,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 170,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 173,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 187,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 232,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 326,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 342,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 349,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 356,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 358,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 518,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 540,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 605,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 638,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 647,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 656,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 662,
+      "type": "min-weight",
+      "nodes": 0,
+      "positions": 0,
+      "livePatterns": 0,
+      "domains": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "i": 696,
+      "type": "min-weight",
+      "nodes": 0,
+      "positions": 0,
+      "livePatterns": 0,
+      "domains": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "i": 716,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 739,
+      "type": "min-weight",
+      "nodes": 0,
+      "positions": 0,
+      "livePatterns": 0,
+      "domains": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "i": 753,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 762,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 771,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 772,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 821,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 823,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 833,
+      "type": "UNKNOWN"
+    }
+  ],
+  "summary": {
+    "UNKNOWN": 26,
+    "min-weight": 3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "stats": [
+    {
+      "rank": 6,
+      "raw": 5643461,
+      "valid": 1587078,
+      "mod": 51303,
+      "classes": 839,
+      "bins": 839,
+      "checks": 50464
+    }
+  ],
+  "bijection": 839,
+  "physical": 839
+}
