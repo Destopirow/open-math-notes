@@ -54,3 +54,22 @@ The preceding main snapshot `583520ac3519` has 352 top-level directories. This r
 - [blind-paired-ray-normal-calibration](blind-paired-ray-normal-calibration/README.md): actual common vector-frame paired directions, linear Frobenius criterion, genuine convex aliases (navigation entry).
 
 - [quantum-two-probe-reversibility](quantum-two-probe-reversibility/README.md): actual faithful probe pair, exact reversibility, linear recovery gap (navigation entry).
+
+
+## Recent verified additions (December 24, 10:29–11:26 Beijing)
+
+The pinned comparison [`afbd2a34…0ce03b90`](https://github.com/Destopirow/open-math-notes/compare/afbd2a34a1bc5d7a939ec64c0ed810348fba2274...0ce03b90c5043343e83923573e50dec48c657b53) contains the following newly added README entries. This is a selective time-window supplement (including nested project notes), not a complete inventory of all intervening directory changes or a theorem count. See each README for precise scope and verification.
+
+- [`d4-exact-rational-projection-area-arithmetic-classification`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d4-exact-rational-projection-area-arithmetic-classification/README.md)
+- [`d4-exact-rational-projection-area-counterexample`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d4-exact-rational-projection-area-counterexample/README.md)
+- [`d4-rational-projection-boundary-cross-slice-extreme-necessity`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d4-rational-projection-boundary-cross-slice-extreme-necessity/README.md)
+- [`d9-minimum-three-exterior-inlet-complete`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d9-minimum-three-exterior-inlet-complete/README.md)
+- [`d9-q-minus6-full-central-singleton-inlet-complete`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d9-q-minus6-full-central-singleton-inlet-complete/README.md)
+- [`d9-true-2-12-low12-reciprocal-proper-rank-gate`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d9-true-2-12-low12-reciprocal-proper-rank-gate/README.md)
+- [`d9-true-2-12-low12-sign-production-registry`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d9-true-2-12-low12-sign-production-registry/README.md)
+- [`d9-weighted-min3-c8-affine-flat-moment-jet`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/d9-weighted-min3-c8-affine-flat-moment-jet/README.md)
+- [`exact-rational-mixed-volume-disjoint-normal-patches`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/exact-rational-mixed-volume-disjoint-normal-patches/README.md)
+- [`fibrewise-rational-moment-projective-volume`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/fibrewise-rational-moment-projective-volume/README.md)
+- [`guess-number-arena-optimal-policy/prefix-count-forest-anchored-mask`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/guess-number-arena-optimal-policy/prefix-count-forest-anchored-mask/README.md)
+- [`guess-number-arena-optimal-policy/saturated-pin-matching-parallel-lanes`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/guess-number-arena-optimal-policy/saturated-pin-matching-parallel-lanes/README.md)
+- [`projective-common-centre-quartic-fibre-energy`](https://github.com/Destopirow/open-math-notes/blob/0ce03b90c5043343e83923573e50dec48c657b53/projective-common-centre-quartic-fibre-energy/README.md)
