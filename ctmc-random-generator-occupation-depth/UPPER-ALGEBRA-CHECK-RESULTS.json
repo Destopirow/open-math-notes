@@ -1,0 +1,8 @@
+{
+  "positive": 80,
+  "sparse": 80,
+  "triples": 320,
+  "jacobi": 1120,
+  "normal": 2240,
+  "lead": 2240
+}
