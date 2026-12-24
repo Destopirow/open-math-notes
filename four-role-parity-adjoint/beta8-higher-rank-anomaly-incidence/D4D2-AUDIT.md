@@ -1,0 +1,17 @@
+# Independent audit of three actual B6 h1 populations
+
+Research collective 德谬蕾 (Demiuleo), AI-assisted independent verification, not human peer-reviewed.
+
+Use the true reciprocal equations and signed physical positions from the earlier elimination, not a proxy support. Independently enumerate signed support sets using combinations and positive subsets; build Y as 2 at the origin minus each signed Q0 singleton, Y1 as negative signed Q1. The high restriction four characters evaluate to zero; norm bound 8 follows from C2+C3. This produces 2305 and 97 banks, 64225 norm pairs for each registered shared line and bent sign. Compute the full 64-point reciprocal via integer Walsh transform of the signed alpha-beta convolution kernel, rather than the author's split 32-point direct convolution. Inversion divides by 64*4=256. Reject any nonzero output not equal to ±256 before division. Every actual signed singleton is represented; ordinary coefficients are true nonnegative group convolutions, so dropping the still-unknown full pairs is safe only as a necessary capacity condition.
+
+Enumerate actual C0 and C1 via combinations of distinct signed singleton positions and complementary full-pair positions, preserving occupancy of compulsory opposite-color singletons (overlap at an opposite sign allowed, equal sign or any full pair forbidden). Check actual high modes and both ordinary residual arrays jointly. Independently compute reciprocal Q2/3 by the same 64-point Walsh method; Q=-Y on those cells with no offset. Subtract actual compulsory loads for both arrays. For every one of the 3 population tuples, the remaining physical full pairs are exactly the count deficits divided by two. If residuals are not both even, no completion. Otherwise recurse over all positions in each of six roles using the correct positive kernel, preserving occupancy across colors and ordering identical full pairs; a genuine lift must pass this exhaustive search. No cutoff. The counts agree exactly with the original direct-convolution program:
+
+| shared line representative | patterns | norm pairs / pattern | signed integer pairs | ordinary capacity | joint actual partials | population residuals | DFS nodes | fills |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 (pure E) | 8 | 64225 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 4 (pure F) | 8 | 64225 | 132 | 24 | 432 | 1296 | 6096 | 0 |
+| 5 (mixed) | 8 | 64225 | 6 | 4 | 136 | 408 | 1368 | 0 |
+
+Total 59712 exact residual DFS nodes, zero fillings. The crossing direction is already excluded by the preceding h1 proof. This closes precisely D0=4,D1=2 with three C2/C3 allocations. The other three h1 populations are NOT excluded by this certificate, and no new global nu(9) or other template assertion follows. Transfer: separate reciprocal-norm small banks, jointly constrained actual signed placements and exact residual pair tiling offer an independently testable terminal method.
+
+Independent standalone JavaScript: run node d4d2-independent.js, compare to d4d2-independent-results.json. The two author functions are preserved as raw function-body sources (evaluate via Function(source)(), terminal via Function("INPUTS",source)(inputs)); the JSONs supply their expected outputs.
