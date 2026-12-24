@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "n": 2,
+      "checked": 8,
+      "unique": 8,
+      "coreCount": 0,
+      "good": 0,
+      "zeroGood": 0,
+      "two": 0
+    },
+    {
+      "n": 3,
+      "checked": 30,
+      "unique": 20,
+      "coreCount": 1,
+      "good": 1,
+      "zeroGood": 4,
+      "two": 0
+    },
+    {
+      "n": 4,
+      "checked": 128,
+      "unique": 62,
+      "coreCount": 9,
+      "good": 6,
+      "zeroGood": 20,
+      "two": 2
+    },
+    {
+      "n": 5,
+      "checked": 650,
+      "unique": 241,
+      "coreCount": 61,
+      "good": 13,
+      "zeroGood": 54,
+      "two": 2
+    },
+    {
+      "n": 6,
+      "checked": 3912,
+      "unique": 1230,
+      "coreCount": 381,
+      "good": 22,
+      "zeroGood": 112,
+      "two": 2
+    },
+    {
+      "n": 7,
+      "checked": 27398,
+      "unique": 7901,
+      "coreCount": 2332,
+      "good": 33,
+      "zeroGood": 200,
+      "two": 2
+    },
+    {
+      "n": 8,
+      "checked": 219200,
+      "unique": 60223,
+      "coreCount": 14337,
+      "good": 46,
+      "zeroGood": 324,
+      "two": 2
+    }
+  ],
+  "native": [
+    {
+      "n": 3,
+      "total": 67200,
+      "proper": 67200,
+      "k9": 0,
+      "k9good": 0
+    },
+    {
+      "n": 4,
+      "total": 151200,
+      "proper": 84000,
+      "k9": 0,
+      "k9good": 0
+    },
+    {
+      "n": 5,
+      "total": 204960,
+      "proper": 35616,
+      "k9": 0,
+      "k9good": 0
+    },
+    {
+      "n": 6,
+      "total": 213360,
+      "proper": 9968,
+      "k9": 0,
+      "k9good": 0
+    },
+    {
+      "n": 7,
+      "total": 186560,
+      "proper": 2128,
+      "k9": 0,
+      "k9good": 0
+    },
+    {
+      "n": 8,
+      "total": 143370,
+      "proper": 370,
+      "k9": 129033,
+      "k9good": 324
+    }
+  ],
+  "worlds": 986410,
+  "total": 966650,
+  "proper": 199282
+}
