@@ -1,0 +1,28 @@
+[
+  {
+    "worlds": 65,
+    "checks": 28404,
+    "orderChecks": 28917,
+    "compressedMemo": 2436,
+    "orderedMemo": 2460,
+    "literalMemo": 7302,
+    "initial": [
+      0,
+      0,
+      12
+    ]
+  },
+  {
+    "worlds": 326,
+    "checks": 381465,
+    "orderChecks": 389520,
+    "compressedMemo": 11988,
+    "orderedMemo": 12294,
+    "literalMemo": 59850,
+    "initial": [
+      0,
+      0,
+      0
+    ]
+  }
+]
