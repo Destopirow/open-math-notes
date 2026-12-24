@@ -1,0 +1,43 @@
+# Sharp number of arbitrary fixed real moment queries for lognormal mixtures: nested-parabola envelope and exact correction
+
+Independent root AI proof audit passed; see [AUDIT.md](AUDIT.md). Strengthens previously independently audited sharp 4k−2 for consecutive ordinary moments and arbitrary-real-order upper to **every** fixed nonadaptive menu. Lower proof entirely different from previous palindrome exponential-polynomial construction: use nested dominance intervals of quadratic exponents and solve exact finite crossing equations by a uniform decoupled limit.
+
+## Theorem
+Fix k>=1. A probability mixture of at most k univariate lognormal laws is uniquely determined as a law (hence merged component parameters) by its values E[X^{t_j}] at any 4k−2 distinct nonzero real exponents, with mass1 known. Conversely, for **every** collection of at most 4k−3 distinct nonzero real exponents, there exist two distinct probability mixtures each with exactly k strictly positive weights and k distinct positive-variance lognormal components, having equal moments at all those exponents. Thus optimal cardinality in fixed nonadaptive real-order menu is exactly 4k−2; no special choice of signed/fractional/sparse orders decreases worst-case number. Not a claim about adaptive moment choices depending on previous actual answers, nor generic parameter recovery or bounded parameter-box lower.
+
+Upper proof is the independently audited earlier result: any signed difference of two positive-variance k-lognormal mixtures has at most 4k−2 sign changes by established Gaussian sign-crossing bound in log coordinate; at actual sign-change nodes match r zeros by nonzero linear combination of r+1 of the available real exponentials in log variable, Chebyshev bound forces all zeros simple/no others, sign matches, contradiction to equality. Include order0 for mass. Degenerate zero variance handled by common log-Gaussian convolution multiplying each queried s-moment by exp(epsilon s²/2), preserving equalities, then deconvolution after positive-variance theorem. This is prior transfer scope as noted earlier.
+
+## Lower: arbitrary prescribed menu via nested parabola envelope
+
+Let m=2k, J=2(m−1)=4k−2. Enlarge if needed any given <=4k−3 nonzero orders to exactly J−1 nonzero distinct real orders, include 0, and sort all J as t_1<...<t_J. For i=1,...,m−1 denote left endpoint p_i=t_i, right endpoint q_i=t_{J+1−i}. These are strictly nested nondegenerate intervals, outer to inner:
+(p_1,q_1) strictly contains (p_2,q_2), ... strictly contains (p_{m−1},q_{m−1}).
+Define base quadratic Q_1(s)=m s² and
+Q_{i+1}(s)=Q_i(s)−(s−p_i)(s−q_i).
+Their respective quadratic leading coefficients m,m−1,...,1 all strictly positive and pairwise distinct. For any endpoint t_j, let i(j)=min(j,J+1−j). At s=t_j, increments Q_{i+1}−Q_i are positive for i<i(j) because t_j lies strictly in those outer intervals, zero for i=i(j), and negative for i>i(j) because it lies outside those inner intervals. Thus the two adjacent functions Q_{i(j)} and Q_{i(j)+1} are exactly tied for the largest value, all remaining Q_l strictly below their common value. This gives J genuine separate crossing sites of alternating dominant signs, not approximate moment matches yet. For m=2 there are no nonadjacent terms; argument still holds.
+
+### Controlled exact correction of every crossing
+For a large real K>0 (can take integer) perturb each endpoint separately by p_i(z,K)=t_i+z_i/K, q_i(z,K)=t_{J+1−i}+z_{J+1−i}/K, with z∈R^J in a fixed small cube or Euclidean ball around0. Let Q_i(s;z,K) use these perturbed endpoints and same quadratic base. Perturbations change constant/linear terms only, leading coefficient unchanged. Consider actual alternating exponential sum
+S(s;z,K)=sum_{l=1}^m (-1)^l exp(K Q_l(s;z,K)).
+For each endpoint index j with paired index j*=J+1−j, i=i(j), divide the equation S(t_j)=0 by nonzero real (-1)^i exp(K Q_i(t_j;z,K)), obtaining equivalent equation
+F_{j,K}(z)=1−exp(K [Q_{i+1}−Q_i](t_j;z,K)) + sum_{l not i,i+1} (-1)^{l−i} exp(K[Q_l−Q_i](t_j;z,K))=0.
+Direct expansion, for both left and right endpoints, yields 
+K[Q_{i+1}−Q_i](t_j;z,K) = (t_j−t_{j*}) z_j − z_j z_{j*}/K.
+In particular c_j=t_j−t_{j*}!=0. For each of finitely many j,l nonadjacent at z=0, [Q_l−Q_i](t_j)≤−gamma for some fixed gamma>0 (choose min across nonempty family; m=2 no terms). Uniform on bounded z, perturbation changes each Q by O(1/K) and its partial derivatives in z by O(1/K), with constants depending on fixed menu and cube. Thus those nonadjacent exponential terms and all first z-derivatives tend uniformly to zero exponentially in K. The adjacent exponential term and its derivatives converge uniformly to exp(c_j z_j). Hence F_K:R^J→R^J converges in C¹ on any fixed bounded cube to diagonal map
+F_infty(z)_j=1−exp(c_j z_j).
+Its unique zero is 0, derivative at0 = diag(−c_j) invertible. For rigorous existence without assuming genericity, let D=DF_infty(0). Choose small closed Euclidean ball radius r>0 such that ||I−D^{-1}DF_infty(z)||<=1/4 on ball, possible continuity. For all sufficiently large K, same norm for F_K <=1/2 and |D^{-1}F_K(0)|<=r/2. The map T_K(z)=z−D^{-1}F_K(z) has Lipschitz<=1/2 by derivative bound and convexity of ball, maps ball into itself by bound at0. Banach fixed point gives z(K) actual real fixed point, equivalently F_K(z)=0 all J equations. Thus all specified moments will match EXACTLY, not just asymptotically or by floating point. Could instead use multivariate intermediate value theorem Poincaré–Miranda because each limiting component has opposite signs on its corresponding faces. No test of additional orders needed.
+
+### Actual probability laws
+For this fixed (large K, z(K)), write
+K Q_l(s;z,K)=a_l s²+b_l s+d_l
+with a_l=K(m−l+1)>0, pairwise distinct. Let L_l=Law(exp N(b_l,2a_l)) (second Gaussian argument variance). Then E_{L_l} X^s=exp(a_l s²+b_l s), all real s finite. Define signed coefficient w_l=(-1)^l exp(d_l), nonzero alternating. Then S(s;z,K)=sum w_l E_{L_l} X^s. Since 0 is one of the target menu orders and S(0)=0, positive coefficient sum W equals negative magnitude sum W>0. Define
+mu= sum_{l even} (|w_l|/W)L_l, nu= sum_{l odd} (|w_l|/W)L_l .
+Each has exactly k positive weights and k distinct positive-variance components; all 2k component variances mutually distinct. At every target real order t_j, moment difference S(t_j)/W=0. The laws are different: in log coordinates their Gaussian mgfs could not be identical since unique largest variance term dominates as real s→+infty (linear/constant terms lower order); equivalently the same S(s) nonzero for sufficiently large positive s. Thus genuine aliases at arbitrary prescribed menu. No parameter bounds: K large and q exponent coefficients may yield extremely small mixing weights; all strictly positive. 
+For k=1 works with two different variance components and arbitrary one nonzero moment along with mass; exact alias simpler but included.
+This completes lower for every menu by enlargement; if menu orders repeat omit duplicates, if includes0 redundant mass.
+
+## Scope and transfer
+- Not only consecutive raw moments: first 4k−2 are worst-case sharp, and **arbitrary fixed menu** of 4k−2 distinct real powers is sufficient and optimal. A posteriori moment powers can be chosen negative, fractional, far separated, same conclusion.
+- Does not prove lower for adaptive protocols: constructing aliases after a fixed menu does not ensure common previous transcript follows a given adaptive rule, so explicitly leave adaptive unresolved.
+- Distinct from standard lower for centered Gaussian ordinary polynomial moments, and previous lognormal palindrome lower for consecutive integers. This quadratic-dominance mechanism prescribes every exact crossing via independent root correction, may transfer to other exponential-family finite data constraints; probability interpretation requires quadratic positive coefficient here.
+- Earlier Gaussian sign theorem prior KMV STOC2010 author PDF Prop1 (distinct variance) and Moitra author text Lemma7.5.4 general; full lognormal mixture identifiability known. No direct prior of arbitrary real-order menu sharpness found in quick targeted searches of lognormal finite moments, no firstness claim. This new lower uses only elementary exponent dominance and Banach contraction.
+Independent A check: indexing nested endpoints i(j), all genuine nonadjacent gaps, exact sign formula in K delta for both sides, uniform first derivative asymptotics, contraction maps closed ball, strictly positive distinct variances, mass normalization at queried order0, true different laws, no adaptive/parameter-box claim.
