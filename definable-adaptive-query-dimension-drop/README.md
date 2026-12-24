@@ -42,3 +42,5 @@ For each d≥1, take Θ=S^d in R^{d+1} and Q(θ,t)=Σ_{j=0}^d θ_j t^j with T=R.
 For a stronger sharpness example in actual probability laws with uniformly positive weights and open Euclidean parameter chart, see [positive atomic laws](POSITIVE-ATOMIC-SHARPNESS.md).
 
 [Analytic Baire-stratum extension](ANALYTIC-BAIRE-STRATA.md): removes tameness, identifies full-response equivalence classes in d+1 exact adaptive experiments, without a prescribed-bank claim.
+
+[Simultaneously sharp fixed and adaptive bounds](SIMULTANEOUS-FIXED-ADAPTIVE-SHARPNESS.md): one compact d-dimensional positive atomic family needs 2d+1 fixed vs d+1 adaptive exact reads (gap d, not asserted maximal possible gap).
