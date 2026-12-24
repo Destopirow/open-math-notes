@@ -1,0 +1,6 @@
+const NEG=Number(process.argv[2]);if(![1,2].includes(NEG))throw Error('provide 1 or 2');
+const n=32,A=[0,5,16,21],B=[0,0,1,2,3,4,8,12];
+function W(a){a=a.slice();for(let h=1;h<n;h*=2)for(let i=0;i<n;i+=2*h)for(let j=i;j<i+h;j++){let u=a[j],v=a[j+h];a[j]=u+v;a[j+h]=u-v}return a}
+const alpha=Array(n).fill(0),beta=Array(n).fill(0);for(const a of A)alpha[a]=a===0?-1:1;for(const b of B)beta[b]++;beta[NEG]-=2;const ah=W(alpha),bh=W(beta);
+const conv=(x,s)=>Array.from({length:n},(_,i)=>s.reduce((v,j)=>v+x[i^j],0));const sum=x=>x.reduce((s,v)=>s+v,0);let r={int:0,pop:0,cap:0,survivors:[]};
+for(let i=0;i<16;i++)for(let j=i;j<16;j++){let d=Array(n).fill(0);d[i]++;d[j]++;let y=d.map(v=>-v);y[0]+=2;let p=W(W(y).map((v,t)=>v*ah[t]*bh[t]));if(p.some(v=>v%128||Math.abs(v)>256))continue;r.int++;let c=p.map(v=>Math.abs(v)/128),u=sum(c.slice(0,16)),v=sum(c.slice(16));if(![[2,6],[4,4],[6,2]].some(([a,b])=>a>=u&&b>=v&&(a-u)%2===0&&(b-v)%2===0))continue;r.pop++;let ad=conv(d,A),bc=conv(c,B),ac=conv(c,A),bd=conv(d,B);if(ad.some((v,i)=>8+3*Number(A.includes(i))-2*v-2*bc[i]<0)||ac.some((v,i)=>8-v-bd[i]<0))continue;r.cap++;r.survivors.push({i,j,nonzero:p.some(v=>v!==0)})}console.log(JSON.stringify(r));

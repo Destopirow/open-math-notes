@@ -1,0 +1,120 @@
+{
+  "D2": [
+    {
+      "neg": 1,
+      "data": {
+        "int": 8,
+        "pop": 2,
+        "cap": 1,
+        "survivors": [
+          {
+            "i": 0,
+            "j": 0,
+            "nonzero": false
+          }
+        ]
+      }
+    },
+    {
+      "neg": 2,
+      "data": {
+        "int": 8,
+        "pop": 2,
+        "cap": 1,
+        "survivors": [
+          {
+            "i": 0,
+            "j": 0,
+            "nonzero": false
+          }
+        ]
+      }
+    }
+  ],
+  "D6": [
+    {
+      "neg": 1,
+      "data": {
+        "initial": {
+          "opts0": 3200,
+          "opts1": 64,
+          "pairs": 18048,
+          "int": 3528,
+          "pop": 640,
+          "cap": 310
+        },
+        "ordinary": {
+          "local0": 0,
+          "local1": 0,
+          "nonempty0": 0,
+          "nonempty1": 0,
+          "join": 0
+        },
+        "terminal": {
+          "signs": 0,
+          "int": 0
+        }
+      }
+    },
+    {
+      "neg": 2,
+      "data": {
+        "initial": {
+          "opts0": 3200,
+          "opts1": 64,
+          "pairs": 18048,
+          "int": 3580,
+          "pop": 640,
+          "cap": 310
+        },
+        "ordinary": {
+          "local0": 0,
+          "local1": 0,
+          "nonempty0": 0,
+          "nonempty1": 0,
+          "join": 0
+        },
+        "terminal": {
+          "signs": 0,
+          "int": 0
+        }
+      }
+    }
+  ],
+  "D10": [
+    {
+      "neg": 1,
+      "data": {
+        "stats": {
+          "int": 384,
+          "pop": 320,
+          "cap": 260,
+          "nonzero": 28,
+          "pos0": 0,
+          "pos1": 0,
+          "local0": 0,
+          "local1": 0
+        },
+        "options": 256,
+        "cache": 12
+      }
+    },
+    {
+      "neg": 2,
+      "data": {
+        "stats": {
+          "int": 448,
+          "pop": 320,
+          "cap": 260,
+          "nonzero": 28,
+          "pos0": 0,
+          "pos1": 0,
+          "local0": 0,
+          "local1": 0
+        },
+        "options": 256,
+        "cache": 12
+      }
+    }
+  ]
+}
