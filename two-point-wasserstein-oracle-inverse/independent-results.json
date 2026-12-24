@@ -1,0 +1,454 @@
+[
+  {
+    "n": 3,
+    "pairs": 3,
+    "dirs": 3,
+    "edgeAdjacencies": 3,
+    "witnesses": [
+      {
+        "s4": 4,
+        "pairCount": 3,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 5,
+        "pairCount": 3,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 6,
+        "pairCount": 3,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 7,
+        "pairCount": 3,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 8,
+        "pairCount": 3,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "pairs": 6,
+    "dirs": 6,
+    "edgeAdjacencies": 12,
+    "witnesses": [
+      {
+        "s4": 4,
+        "pairCount": 6,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 5,
+        "pairCount": 6,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 6,
+        "pairCount": 6,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 7,
+        "pairCount": 6,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 8,
+        "pairCount": 6,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 9,
+        "pairCount": 6,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 10,
+        "pairCount": 6,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 11,
+        "pairCount": 6,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 12,
+        "pairCount": 6,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "pairs": 10,
+    "dirs": 10,
+    "edgeAdjacencies": 30,
+    "witnesses": [
+      {
+        "s4": 8,
+        "pairCount": 10,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 9,
+        "pairCount": 10,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 10,
+        "pairCount": 10,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 11,
+        "pairCount": 10,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 12,
+        "pairCount": 10,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "pairs": 15,
+    "dirs": 15,
+    "edgeAdjacencies": 60,
+    "witnesses": [
+      {
+        "s4": 8,
+        "pairCount": 15,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 9,
+        "pairCount": 15,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 10,
+        "pairCount": 15,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 11,
+        "pairCount": 15,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 12,
+        "pairCount": 15,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 13,
+        "pairCount": 15,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 14,
+        "pairCount": 15,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 15,
+        "pairCount": 15,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 16,
+        "pairCount": 15,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "pairs": 21,
+    "dirs": 21,
+    "edgeAdjacencies": 105,
+    "witnesses": [
+      {
+        "s4": 12,
+        "pairCount": 21,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 13,
+        "pairCount": 21,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 14,
+        "pairCount": 21,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 15,
+        "pairCount": 21,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 16,
+        "pairCount": 21,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "pairs": 28,
+    "dirs": 28,
+    "edgeAdjacencies": 168,
+    "witnesses": [
+      {
+        "s4": 12,
+        "pairCount": 28,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 13,
+        "pairCount": 28,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 14,
+        "pairCount": 28,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 15,
+        "pairCount": 28,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 16,
+        "pairCount": 28,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 17,
+        "pairCount": 28,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 18,
+        "pairCount": 28,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 19,
+        "pairCount": 28,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 20,
+        "pairCount": 28,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "pairs": 36,
+    "dirs": 36,
+    "edgeAdjacencies": 252,
+    "witnesses": [
+      {
+        "s4": 16,
+        "pairCount": 36,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 17,
+        "pairCount": 36,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 18,
+        "pairCount": 36,
+        "scaleNumerators": [
+          2
+        ],
+        "asymmetric": false
+      },
+      {
+        "s4": 19,
+        "pairCount": 36,
+        "scaleNumerators": [
+          1,
+          3
+        ],
+        "asymmetric": true
+      },
+      {
+        "s4": 20,
+        "pairCount": 36,
+        "scaleNumerators": [
+          4
+        ],
+        "asymmetric": true
+      }
+    ]
+  }
+]
