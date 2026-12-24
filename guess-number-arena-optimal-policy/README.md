@@ -160,3 +160,5 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 
 - **[Mixed R schema, L parity and physical G frontier](mixed-r-block-parity-g-frontier/README.md).** True joint observation compiler with repeated physical adjacency slots; all 986410 targets independently checked. Actual same-width R refinement and state-saving when schema rigid, but contraction can lose prefix sharing earlier. Exact posterior counting, no new whole-game score or bound.
+
+- [Root-independent absolute-name reveal oracle](absolute-name-reveal-oracle/README.md): all four modes, arbitrary depth, <=7 distinct literal names on every positive path yields 14,878,080 with committed first batch and second fee, strictly below feasible 15,442,046; required positive raw mass >=62,663 uses >=8 names, and >=693,559 uses >=7. Independent entire M1–9 and 967 first-mask exact replay. Restricted architecture, not unrestricted upper; canonical unchanged.

@@ -736,3 +736,5 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 - **[Mixed R schema, L parity and physical G frontier](guess-number-arena-optimal-policy/mixed-r-block-parity-g-frontier/README.md).** True joint observation compiler with repeated physical adjacency slots; all 986410 targets independently checked. Actual same-width R refinement and state-saving when schema rigid, but contraction can lose prefix sharing earlier. Exact posterior counting, no new whole-game score or bound.
 
 - [Random convex hull positive-margin projection comparison](random-convex-hull-positive-margin/): fixed dimension, arbitrary correlated strictly positive radii independent of Haar directions; finite product-tail sandwich and sharp power/log order outside the Wendel zero atom. Direct unit-radius prior credited; independently AI checked.
+
+- [All-mode absolute-name position-reveal oracle](guess-number-arena-optimal-policy/absolute-name-reveal-oracle/): first-batch-committed positive-history name-budget restriction, independent exact census and required raw positive target mass; canonical Guess Number Arena interval unchanged.
