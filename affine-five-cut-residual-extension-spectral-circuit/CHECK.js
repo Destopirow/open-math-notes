@@ -1,0 +1,9 @@
+function residualExtension(B){
+let par=x=>{let s=0;while(x){x&=x-1;s^=1}return s};
+for(let b of B){let W=Array.from({length:256},(_,k)=>Math.abs(b.F.reduce((s,y)=>s+1-2*par(k&y),0)));b.M3=W.map((w,k)=>w===8?k:null).filter(k=>k!==null);b.M4=W.map((w,k)=>w===6?k:null).filter(k=>k!==null);if(Math.max(...W.slice(1))!==8)throw Error('min3')}
+let circuits=[];for(let a=1;a<16;a++)for(let b=a+1;b<16;b++)for(let c=b+1;c<16;c++)for(let d=c+1;d<16;d++){let e=a^b^c^d;if(e>d){let span=[0];for(let x of [a,b,c,d])if(!span.includes(x))span=span.concat(span.map(y=>y^x));if(span.length===16)circuits.push((1<<a)|(1<<b)|(1<<c)|(1<<d)|(1<<e))}}
+let pc=Array.from({length:1<<16},(_,m)=>circuits.reduce((s,c)=>s+((c&m)===0),0)),out=B.map(x=>({i:x.i,r3W:0,r3choices:0,r4W:0,r4choices:0,sample3:null,sample4:null})),counts={};
+for(let k of [4,5]){let total=0;
+function bases(piv,start){if(piv.length===k){let free=[];for(let i=0;i<8;i++)if(!piv.includes(i))free.push(i);let vars=[];for(let j=0;j<k;j++)for(let f of free)if(f>piv[j])vars.push([j,f]);for(let m=0;m<1<<vars.length;m++){let R=piv.map(x=>1<<x);for(let t=0;t<vars.length;t++)if(m>>t&1)R[vars[t][0]]|=1<<vars[t][1];let map=new Uint8Array(256);for(let x=0;x<256;x++){let y=x;for(let j=0;j<k;j++)if(y>>piv[j]&1)y^=R[j];for(let j=0;j<free.length;j++)if(y>>free[j]&1)map[x]|=1<<j}total++;for(let j=0;j<B.length;j++){let b=B[j],u=out[j],forbid=0,ok=true;for(let x of b.M3){let t=map[x];if(!t){ok=false;break}forbid|=1<<t}if(!ok||b.M4.some(x=>!map[x]))continue;if(k===5){u.r3W++;let n=0;for(let t=1;t<8;t++)if(!(forbid>>t&1))n++;u.r3choices+=n;if(n&&!u.sample3)u.sample3={R,free,forbid}}else{u.r4W++;let n=pc[forbid];u.r4choices+=n;if(n&&!u.sample4)u.sample4={R,free,forbid,circuit:circuits.find(c=>!(c&forbid))}}}}return}for(let p=start;p<=8-(k-piv.length);p++)bases(piv.concat(p),p+1)}bases([],0);counts[k]=total}
+return {counts,circuits:circuits.length,out}
+}
