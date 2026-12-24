@@ -152,3 +152,5 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 
 - [Mountain LCS parity ladder](mountain-lcs-parity-ladder/README.md) gives sharp all-subset mountain response and width 2n−1 for four-subset robustness, exact support-neutral order split, and a real shared-root three-arm net gain 497928 (new r2/r4 independently verified +395856, prior r3 +102072). The 36.8%-prior root-subtree result is not a whole-game graft or canonical bound update. [Current bound](CURRENT-BOUND.md) remains [15442046,21318993]/10!. [Previous complete odd long arm](parity-cardinality-full-long-arm/README.md); [same-fee cardinality fusion](parity-cardinality-lcs-fusion/README.md).
+
+**Separate conditional three-type root:** [Conditional three-type omission and nonconstant padding](conditional-three-type-fusion-width-swap/README.md): distinct root Y045678899=4 (410400/10! prior), equal-fee realized width6↔7 transport pointwise identical, full native replay gain 200902; not additive to other roots and no new global bound.
