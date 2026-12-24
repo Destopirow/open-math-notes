@@ -234,4 +234,4 @@ Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique
 
 **h1 mixed Dleft10 closed:** [Sign gauge and D10 terminal](../four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-shared/H1-MIXED-D10-AUDIT.md) independently excludes all three Dleft10 populations, including analytic zero branch; three true Dleft6 mixed b-out populations remained at this checkpoint (later closed). No ν(9) change.
 
-**Current scoped B6 update, 2026-12-25.** Both [intersecting-plane max6 signed classes](../four-role-parity-adjoint/beta8-rank5-B6-intersecting-negative-nonshared/README.md) are closed. [Common reciprocal high-anomaly theorem](../four-role-parity-adjoint/beta8-higher-rank-anomaly-incidence/ALL-RANK5-B6-PLUS-HIGH-ANOMALY-UNIFICATION.md). [Pair-pair-tetra](../four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/README.md): both h2 classes and h1 b-in, 9/15 b-out lines excluded. Remaining six h1 b-out lines per sign, other B6/B8 and rank6/7 remain. ν(9)={41,44}.
+**

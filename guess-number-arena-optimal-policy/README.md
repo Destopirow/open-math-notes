@@ -168,3 +168,5 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 - [Named adjacency projection and batch insertion algebra](named-adjacency-projection-quotient/README.md): exact Y/R forest and Y/R/L ordered-block oracle, independent full census and dense DP; scoped Y/R first≥5 and ≤8 positive-path names ceiling 15,328,800 below incumbent. Unrestricted interval unchanged.
 
 - [Anchored adjacency bands and paid mixed-projection oracle](anchored-adjacency-band-oracle/README.md): exact subexponential labelled interval packing, single-exponential optimal decision Bellman for the stronger paid reveal model and order upgrade, independently checked. Fixed three-query native replay confirms counting only, canonical [15442046,21318993]/10! unchanged.
+
+- [Clean R matching width forcing](clean-r-matching-width-forcing/README.md): literal exact separable matrix compiler, total-width forcing theorem (not native coins), and true six-world native value33, single 22. No global bound update.

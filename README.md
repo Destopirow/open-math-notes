@@ -757,3 +757,13 @@ All scopes are as of the pinned proof tree [db4b5e5d5abb](https://github.com/Des
 - **[Named adjacency projection](guess-number-arena-optimal-policy/named-adjacency-projection-quotient/README.md)** and **[anchored bands / paid mixed projection](guess-number-arena-optimal-policy/anchored-adjacency-band-oracle/README.md):** exact counting and restricted stronger oracle decision algorithms. Actual canonical interval remains [15,442,046,21,318,993]/10!, no unrestricted score update.
 
 These are AI-assisted proofs with separate AI checks, not human peer review.
+
+## 2026-12-25 04:46 UTC+8 — proof navigation update
+
+All scopes are as of pinned proof tree [872855865902](https://github.com/Destopirow/open-math-notes/tree/872855865902d7c03e7e758247f703c02d318ae9).
+
+- **Rank5 B6:** [Pair-pair-tetra B6](four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/README.md) both max6 signs now completely excluded at h1/h2. The [last rank5 B6 template [2,2,2,2]](four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/README.md) is completely excluded at h2 by the real double plus fold, with 53,054 registered mass profiles independently checked; h1 reduced by the triangle reciprocal and defect registration but not closed. Rank5 B8 and rank6/7 remain. ν(9)={41,44}.
+- **[Random CTMC mixture depth](ctmc-random-generator-occupation-depth/README.md):** the exact sufficient depth is bounded above by n²−n+1 for strictly positive generators, n=2 one group sharp; sparse irreducible generators have a finite upper bound. For the controlled-start family of allowed support graphs, finite universal identifying group depth exists iff each allowed graph has ≤1 actual edge leaving each SCC. If violated, arbitrary finite depth even of full paths can fail. Positive n≥3 threshold remains [n−1,n²−n+1].
+- **[Physical R matching width](guess-number-arena-optimal-policy/clean-r-matching-width-forcing/README.md):** actual separated-slot count matrix, precise width closure under G/Y, exact known forcing/query depth transformed to literal widths, single-shot width obstacle and the native six-target signed local value 33. The global interval remains [15,442,046,21,318,993]/10!.
+
+All new scopes independently checked by AI, not human peer review.

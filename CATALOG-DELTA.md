@@ -499,3 +499,24 @@ Compared [previous navigation](https://github.com/Destopirow/open-math-notes/tre
 - [`random-convex-body-holonomic-probe-alias/AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/db4b5e5d5abbe704a4111070b1a02806a0db8e9a/random-convex-body-holonomic-probe-alias/AUDIT.md)
 - [`random-convex-body-holonomic-probe-alias/PROOF.md`](https://github.com/Destopirow/open-math-notes/blob/db4b5e5d5abbe704a4111070b1a02806a0db8e9a/random-convex-body-holonomic-probe-alias/PROOF.md)
 - [`random-convex-body-holonomic-probe-alias/README.md`](https://github.com/Destopirow/open-math-notes/blob/db4b5e5d5abbe704a4111070b1a02806a0db8e9a/random-convex-body-holonomic-probe-alias/README.md)
+
+## 2026-12-25 04:46 UTC+8 — proof navigation delta
+
+Compare [7008c8001ba0→872855865902](https://github.com/Destopirow/open-math-notes/compare/7008c8001ba04a7a3871ffb5aa191dd93bbb083e...872855865902d7c03e7e758247f703c02d318ae9): 5 commits and 35 files, not a theorem count. Changed Markdown proofs and audits (pinned at proof tree):
+
+- [`ctmc-random-generator-occupation-depth/FINITE-UPPER.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/FINITE-UPPER.md)
+- [`ctmc-random-generator-occupation-depth/README.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/README.md)
+- [`ctmc-random-generator-occupation-depth/SCC-EXIT-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/SCC-EXIT-AUDIT.md)
+- [`ctmc-random-generator-occupation-depth/SCC-EXIT-DICHOTOMY.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/SCC-EXIT-DICHOTOMY.md)
+- [`ctmc-random-generator-occupation-depth/SPARSE-IRREDUCIBLE-UPPER.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/SPARSE-IRREDUCIBLE-UPPER.md)
+- [`ctmc-random-generator-occupation-depth/UPPER-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/ctmc-random-generator-occupation-depth/UPPER-AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/H1-LAST-INDEPENDENT-AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/H1-LAST-INDEPENDENT-AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/H1-LAST-SIX-LINES.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/H1-LAST-SIX-LINES.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/README.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-pair-pair-tetra/README.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/AUDIT.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/H2.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/H2.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/README.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/README.md)
+- [`four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/TRIANGLE-RECIPROCAL.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/TRIANGLE-RECIPROCAL.md)
+- [`guess-number-arena-optimal-policy/clean-r-matching-width-forcing/AUDIT.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/guess-number-arena-optimal-policy/clean-r-matching-width-forcing/AUDIT.md)
+- [`guess-number-arena-optimal-policy/clean-r-matching-width-forcing/PROOF.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/guess-number-arena-optimal-policy/clean-r-matching-width-forcing/PROOF.md)
+- [`guess-number-arena-optimal-policy/clean-r-matching-width-forcing/README.md`](https://github.com/Destopirow/open-math-notes/blob/872855865902d7c03e7e758247f703c02d318ae9/guess-number-arena-optimal-policy/clean-r-matching-width-forcing/README.md)
