@@ -1,0 +1,162 @@
+{
+  "ct": 986410,
+  "full": 2651190,
+  "rankHist": [
+    171775,
+    327891,
+    279893,
+    142701,
+    49455,
+    12115,
+    2177,
+    368,
+    34,
+    1
+  ],
+  "massHist": [
+    1799161,
+    1079500,
+    496683,
+    183355,
+    54841,
+    12631,
+    2224,
+    370,
+    34,
+    1
+  ],
+  "rows": [
+    {
+      "k": 0,
+      "words": 1,
+      "full": 3265920
+    },
+    {
+      "k": 1,
+      "words": 9,
+      "full": -161280
+    },
+    {
+      "k": 2,
+      "words": 72,
+      "full": -40320
+    },
+    {
+      "k": 3,
+      "words": 504,
+      "full": -22320
+    },
+    {
+      "k": 4,
+      "words": 3024,
+      "full": -21120
+    },
+    {
+      "k": 5,
+      "words": 15120,
+      "full": -31128
+    },
+    {
+      "k": 6,
+      "words": 60480,
+      "full": -42678
+    },
+    {
+      "k": 7,
+      "words": 181440,
+      "full": -66776
+    },
+    {
+      "k": 8,
+      "words": 362880,
+      "full": -98979
+    },
+    {
+      "k": 9,
+      "words": 362880,
+      "full": -130129
+    }
+  ],
+  "stats": [
+    {
+      "r": 1,
+      "bad": 814635,
+      "badRaw": 1829639,
+      "truncated": 3053880,
+      "descriptors": 1738,
+      "replays": 1738
+    },
+    {
+      "r": 2,
+      "bad": 486744,
+      "badRaw": 750139,
+      "truncated": 3053880,
+      "descriptors": 7948,
+      "replays": 7948
+    },
+    {
+      "r": 3,
+      "bad": 206851,
+      "badRaw": 253456,
+      "truncated": 2844358,
+      "descriptors": 20677,
+      "replays": 20677
+    },
+    {
+      "r": 4,
+      "bad": 64150,
+      "badRaw": 70101,
+      "truncated": 2714637,
+      "descriptors": 34589,
+      "replays": 34589
+    },
+    {
+      "r": 5,
+      "bad": 14695,
+      "badRaw": 15260,
+      "truncated": 2665918,
+      "descriptors": 41269,
+      "replays": 41269
+    },
+    {
+      "r": 6,
+      "bad": 2580,
+      "badRaw": 2629,
+      "truncated": 2653776,
+      "descriptors": 42782,
+      "replays": 42782
+    },
+    {
+      "r": 7,
+      "bad": 403,
+      "badRaw": 405,
+      "truncated": 2651594,
+      "descriptors": 42942,
+      "replays": 42942
+    },
+    {
+      "r": 8,
+      "bad": 35,
+      "badRaw": 35,
+      "truncated": 2651225,
+      "descriptors": 42951,
+      "replays": 42951
+    },
+    {
+      "r": 9,
+      "bad": 1,
+      "badRaw": 1,
+      "truncated": 2651191,
+      "descriptors": 42951,
+      "replays": 42951
+    },
+    {
+      "r": 10,
+      "bad": 0,
+      "badRaw": 0,
+      "truncated": 2651190,
+      "descriptors": 42951,
+      "replays": 42951
+    }
+  ]
+}
