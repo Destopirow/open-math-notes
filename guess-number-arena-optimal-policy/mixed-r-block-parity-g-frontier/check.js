@@ -1,0 +1,34 @@
+// True hybrid support/arc-mask/contracted-L3 parity/G-hit compiler, with uncontracted schema-sharing comparator.
+const F=[1,1,2,6,24,120,720,5040,40320,362880],pc=x=>{let z=0;for(;x;x&=x-1)z++;return z;};
+const H=[{m:'L',w:'012',l:2},{m:'R',w:'0123456',l:'1'},{m:'R',w:'456454',l:'1,1'},{m:'G',w:'00123456',c:4,l:16},{m:'L',w:'3345',l:2}];
+function lab(w,q){if(q.m==='L'){let d=Array(q.w.length+1).fill(0);for(let x of w){let p=0;for(let j=1;j<=q.w.length;j++){let v=d[j];d[j]=x===q.w[j-1]?p+1:Math.max(d[j-1],v);p=v;}}return d.at(-1);}if(q.m==='G'){let a=0;for(let i=0;i<q.w.length;i++)if(w[i]===q.w[i])a+=i<q.c?16:1;return a;}let r=0,ls=[];for(let i=1;i<q.w.length;i++)if(w.includes(q.w[i-1]+q.w[i]))r++;else if(r){ls.push(r);r=0;}if(r)ls.push(r);return ls.sort((a,b)=>a-b).join(',');}
+function schema(S,Rs){let edges=[...new Set(Rs.flatMap(q=>Array.from({length:q.w.length-1},(_,i)=>q.w.slice(i,i+2))))].filter(e=>e[0]!==e[1]&&[...e].every(x=>S.includes(x))),bank=[];
+if(edges.length>=31)throw Error('R schema bitmask capacity');
+for(let m=0;m<1<<edges.length;m++){let good=true;for(let q of Rs){let r=0,ls=[];for(let j=1;j<q.w.length;j++){let i=edges.indexOf(q.w[j-1]+q.w[j]);if(i>=0&&(m>>i&1))r++;else if(r){ls.push(r);r=0;}}if(r)ls.push(r);if(ls.sort((a,b)=>a-b).join(',')!==q.l){good=false;break;}}if(!good)continue;
+let next={},prev={};for(let i=0;i<edges.length;i++)if(m>>i&1){let[a,b]=edges[i];if(next[a]!==undefined||prev[b]!==undefined){good=false;break;}next[a]=b;prev[b]=a;}if(!good)continue;
+let blocks=[];for(let a of S)if(prev[a]===undefined){let s=a,x=a;while(next[x]!==undefined){x=next[x];s+=x;}blocks.push(s);}if(blocks.reduce((s,x)=>s+x.length,0)!==S.length)continue;bank.push({m,blocks});}
+return {edges,bank};}
+function parity(blocks,Ls){let n=blocks.length,loc={};blocks.forEach((s,i)=>{for(let p=0;p<s.length;p++)loc[s[p]]=[i,p];});let C=n*n,par=Array.from({length:C+1},(_,i)=>i),delta=new Uint8Array(C+1),bad=false;function find(x){if(par[x]===x)return[x,0];let [r,d]=find(par[x]);delta[x]^=d;par[x]=r;return[r,delta[x]];}
+function join(a,b,d){let[x,u]=find(a),[y,v]=find(b);if(x===y){if((u^v)!==d)bad=true;return;}par[x]=y;delta[x]=u^v^d;}
+function before(a,b){let[i,p]=loc[a],[j,q]=loc[b];if(i===j)return[C,p<q?1:0];return[Math.min(i,j)*n+Math.max(i,j),i<j?0:1];}
+function pin(a,b,v){let[x,d]=before(a,b);join(x,C,d^v);}
+for(let q of Ls){let eff=q.w.replace(/(.)\1+/g,'$1');if(eff.length>3||new Set(eff).size!==eff.length)throw Error('requires adjacent-run collapse to a distinct triple or shorter');let a=[...new Set(q.w)].filter(x=>loc[x]!==undefined);if(a.length<2){if(q.l!==a.length)return null;continue;}if(a.length===2){if(q.l!==1&&q.l!==2)return null;pin(a[0],a[1],q.l===2?1:0);}else if(q.l===2){let[x,d]=before(a[1],a[0]),[y,e]=before(a[1],a[2]);join(x,y,d^e);}else if(q.l===1||q.l===3){for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)pin(a[i],a[j],q.l===3?1:0);}else return null;}
+if(bad)return null;let[r0,v0]=find(C),ids=new Map(),pair=Array.from({length:n},()=>Array(n)),free=0,total=[];
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let[r,d]=find(i*n+j),a;if(r===r0)a={pin:d^v0};else{if(!ids.has(r)){ids.set(r,free++);total.push(0);}let k=ids.get(r);a={k,bit:1n<<BigInt(k),d};total[k]++;}pair[i][j]=pair[j][i]=a;}
+let live=Array(1<<n);for(let m=0;m<1<<n;m++){let cnt=Array(free).fill(0),B=0n;for(let i=0;i<n;i++)if(m>>i&1)for(let j=i+1;j<n;j++)if(m>>j&1){let p=pair[i][j];if(p.pin===undefined)cnt[p.k]++;}for(let k=0;k<free;k++)if(cnt[k]&&cnt[k]<total[k])B|=1n<<BigInt(k);live[m]=B;}
+function step(m,B,v){let known=live[m],bits=B,z=m^(1<<v);for(let j=0;j<n;j++)if(z>>j&1){let p=pair[v][j],x=v<j?1:0;if(p.pin!==undefined){if(x!==p.pin)return null;continue;}let d=x^p.d;if(known&p.bit){if(Number(!!(bits&p.bit))!==d)return null;}else{known|=p.bit;if(d)bits|=p.bit;}}return{m:z,B:bits&live[z]};}
+return{step};}
+function countDP(S,blocks,Ls,Gs,edges,bank,single){let P=parity(blocks,Ls);if(!P)return{count:0,calls:0};let n=blocks.length,all=(1<<n)-1,len=Array(1<<n).fill(0);for(let m=1;m<=all;m++){let a=m&-m,i=31-Math.clz32(a);len[m]=len[m^a]+blocks[i].length;}
+let init=Gs.flatMap(q=>[Math.floor(q.l/16),q.l%16]),memo=new Map(),calls=0;
+let initBank=(1n<<BigInt(bank.length))-1n;
+function filter(A,last,v,done=false){if(single){let B=0n;for(let i=0;i<bank.length;i++)if(A>>BigInt(i)&1n){let m=bank[i].m,good=true;for(let j=0;j<edges.length;j++){let[a,b]=edges[j],resolve=done?a===last:(b===v||a===last);if(resolve&&!!(m>>j&1)!==(!done&&a===last&&b===v)){good=false;break;}}if(good)B|=1n<<BigInt(i);}return B;}if(done||last==='')return A;let i=edges.indexOf(last+v);return i>=0&&!(bank[0].m>>i&1)?0n:A;}
+function go(m,B,last,g,A){let key=m+':'+B+':'+last+':'+g.join(',')+':'+A;if(memo.has(key))return memo.get(key);calls++;let val=0;
+if(!m)val=g.every(x=>x===0)&&filter(A,last,'',true)?1:0;
+else for(let v=0;v<n;v++)if(m>>v&1){let U=P.step(m,B,v);if(!U)continue;let w=blocks[v],a=filter(A,last,w[0]);if(!a)continue;let z=g.slice(),pos=S.length-len[m];for(let j=0;j<Gs.length;j++){let q=Gs[j];for(let i=0;i<w.length;i++)if(w[i]===q.w[pos+i])z[2*j+(pos+i<q.c?0:1)]--;}if(z.some(x=>x<0))continue;val+=go(U.m,U.B,w.at(-1),z,a);}memo.set(key,val);return val;}
+return{count:go(all,0n,'',init,initBank),calls};}
+let stages=[],maps=[];
+for(let j=1;j<=H.length;j++){let h=H.slice(0,j),Ls=h.filter(x=>x.m==='L'),Rs=h.filter(x=>x.m==='R'),Gs=h.filter(x=>x.m==='G'),rows={},stats={j,count:0,raw:0,support:0,schemas:0,contractStates:0,uncontractStates:0};for(let m=0;m<1024;m++){let k=pc(m);if(k>9||m>>k&1)continue;let S=[...'0123456789'].filter(x=>m>>x&1).join(''),{edges,bank}=schema(S,Rs);if(!bank.length)continue;let U=countDP(S,[...S],Ls,Gs,edges,bank,true),count=0,calls=0;for(let s of bank){let z=countDP(S,s.blocks,Ls,Gs,edges,[s],false);count+=z.count;calls+=z.calls;}if(count!==U.count)throw Error(JSON.stringify({j,S,count,U}));if(!count)continue;rows[m]=count;stats.count+=count;stats.raw+=count*F[9-k];stats.support++;stats.schemas+=bank.length;stats.contractStates+=calls;stats.uncontractStates+=U.calls;}
+stages.push(stats);maps.push(rows);}
+let literal=H.map(()=>({count:0,raw:0,rows:{}})),N=0,coarsening={};for(let k=0;k<=9;k++){function gen(w,m){if(w.length===k){N++;if(lab(w,H[0])===2&&lab(w,H[1])==='1'){let r=lab(w,H[2]),a=w.includes('45');if(a!==(['1,1','1,2'].includes(r)))throw Error('arc refinement');let z=coarsening[r]??=[0,0];z[0]++;z[1]+=F[9-k];}for(let i=0;i<H.length;i++){if(lab(w,H[i])!==H[i].l)return;let z=literal[i];z.count++;z.raw+=F[9-k];z.rows[m]=(z.rows[m]||0)+1;}return;}for(let x=0;x<10;x++)if(x!==k&&!(m>>x&1))gen(w+x,m|1<<x);}gen('',0);}
+for(let i=0;i<H.length;i++){let a=stages[i],b=literal[i];if(a.count!==b.count||a.raw!==b.raw||JSON.stringify(maps[i])!==JSON.stringify(b.rows))throw Error(JSON.stringify({i,a,b}));}
+console.log(JSON.stringify({N,H,stages,maps,coarsening}));

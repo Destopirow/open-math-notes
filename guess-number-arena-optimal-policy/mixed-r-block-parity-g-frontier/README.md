@@ -1,0 +1,48 @@
+# Joint mixed-history R block contraction, L3 parity and physical G frontier
+
+This is an exact mixed support/order observation compiler, not a new point score or a general practical complexity claim. It combines physically repeated R-slot schemas with actual unknown-support L3 constraints and position-sensitive G replies, preserving all actual labels and shared width fees. It also exhibits a high-volume actual R refinement of an adjacency probe and a genuine contraction failure boundary.
+
+## 1. Exact R schema and block contraction
+
+Fix a candidate full support S (actual own length excluded, and any earlier Y records imposed, not gifted to any strategy). Collect union E of distinct directed nonloop ordered pairs appearing in every actual R physical word, retaining only pairs in S. Each Boolean active schema A⊆E says which pairs are actual target adjacencies. For each actual R reply, activate all its physical slots whose ordered pair lies in A; compare exact sorted positive consecutive run lengths, not just sum and not collapsed unique arcs. A schema is possible only if active graph has in/out-degree≤1 and no directed cycle (distinct linear target); then it is a disjoint union of directed paths including isolated names. Contract these forced paths into literal ordered blocks. Every actual target realizing A is exactly a permutation of these blocks where any cross-block boundary whose ordered pair lies in E\A is forbidden. All required adjacencies internal; all other queried pairs can be active only if the actual last/first names meet at a block boundary, and prohibiting those pairs handles exactly the negative arcs. Conversely any such block order realizes the schema and every R label. Different schemas give disjoint target sets, so summation is exact. Repeat arcs across or within queries use one active Boolean but every physical slot in every label calculation. This is a safe abstraction of jointly visible R labels, not an oracle revealing the schema to the strategy.
+
+Enumerate schemas by 2^{|E|} (or use actual per-query mask intersection to prune; no universal poly claim). Support masks with no schema rejected. This combines previous separate R path contraction and L3 parity tools, rather than claiming classical contraction itself new.
+
+## 2. Exact reduction of comparison parity to block variables
+
+Every L word whose sequence after collapsing consecutive repetitions consists of at most three pairwise distinct symbols projects onto S. Nonconsecutive repeated symbols are excluded from this triple rule. The earlier exact triple-L table supplies pins or one XOR relation among pair comparisons (when full triple reply2, chosen middle lies outside endpoints). For a pair of names in the same contracted block the comparison is already constant (physical internal order). Across distinct blocks, comparison equals the associated unordered block pair Boolean, possibly complemented according to chosen canonical block indexing. Substitute these into pins/XOR and solve via parity union-find with constant node; inconsistency rejects schema. This is exact because a permutation of blocks has all interblock pair signs identical. No hypothesis that different actual R masks have equal support/order posterior, nor that they can be selected independently.
+
+Construct block order from left to right. Remaining block set M fixes total remaining length, hence actual next physical target position. When placing block v, all comparisons v before the other unplaced blocks become determined; check their parity components, and retire a free component when no future pair belongs to it (as in independently checked triple-L frontier). Only the components containing both a resolved pair and a pair internal to M require a stored bit. Track actual last symbol of previous block to reject a forbidden boundary arc. For each G query keep residual required hits in its two physical lanes; placing complete block word at exact offset (k minus sum of remaining lengths) subtracts literal position hits, reject negative, require zero at end. No need to gift G slots or guess target order. This obtains exact count for each support and active schema; can rank/unrank by memoized child counts and combine raw priors. For fixed schema with a active distinct edges, k-a blocks; a bound poly(k) * sum over remaining block subsets 2^{live cut components} times last-symbol and residual G capacities. Total schema enumeration may dominate. Arbitrary L (nontriple) can in principle attach its ordinary subsequence-DP row updated by each block's symbols; not implemented here and not promised small.
+
+## 3. Fair uncontracted comparator and actual failure boundary
+
+One need not enumerate schemas independently: construct single-symbol permutation with same comparison parity frontier and G residual products, keeping a set of still-feasible complete R schemas. When appending symbol v after last u, resolve all queried edges entering v (active iff predecessor equals corresponding start), and all outgoing from u (active iff new v is endpoint); at end resolve all outgoing from final symbol as false. Delete incompatible schemas, reject if none. This is an exact common-history uncontracted DP sharing identical prefixes across candidate schemas, not a weaker fictitious independent-R method. Both variants count fixed support under the same real joint history. With one ambiguous R, contraction can lose sharing and be worse; when repeated labels pin a unique long graph, block contraction can save states. No blanket advantage claim. Actual memo counts include last-symbol state even when R absent, so compare only these two implementations, not earlier standalone parity frontier counts.
+
+## 4. A physical repeated-slot R refinement, rigid real label and genuine high-mass mixed history
+
+For distinct a,b,c, actual q=abcaba has physical arc slots [ab,bc,ca,ab,ba]. For a distinct target:
+- if ab active then ba impossible, bc/ca at most one (both would make cycle); label either (1,1) (ab alone, two separate slots) or (1,2) (ab+one nuisance, contiguous two plus singleton);
+- if ab absent, feasible remaining active sets: none; one of bc,ca,ba; or both bc,ca (path b,c,a). bc+ba impossible by same outvertex, ca+ba by same invertex. Labels respectively zero,(1),(2).
+Thus actual R abcaba **exactly recovers ab adjacency bit**, plus additional physical order information, no assumed support. Its label(1,1) rigidly implies actual ab and no other queried arc. This is a true same-width refinement of q'=abbbbb (R only first arc ab possible). It provides nontrivial actual order information while occupying fresh width6; can emulate any baseline q' continuation pointwise with identical true fees/masks. It is not a claim this is the first adjacency code or minimal length.
+
+Actual non-saturated high-volume history (each physical width fresh):
+1. L012=2 (width3, b9), 590735 true worlds/raw1048320.
+2. R0123456=(1) (width7,b8), 199204 worlds/raw354754.
+3. R456454=(1,1) (abcaba with a4,b5,c6, width6,b7), 27270 worlds/raw35286. By rigid code, 45 active and other arcs off. Previous R1=(1) also includes45, so exactly this one active arc across both actual R queries: common unique schema for every feasible support, contract block45. The duplicate45 slots in R2 are both physically active. For all stage2 worlds, real new R2 coarsening to same-width R455555 verified literally, full distribution:
+zero 110469/raw245666; (1) 52445/raw63746; (2) 4510/raw5028; (1,1) 27270/raw35286; (1,2) 4510/raw5028. True actual positive arc bit split is strict refinement on raw354754, not only chosen label. This is an information/physical-mask improvement, not a report of achieved signed score.
+4. G00123456 cut4=(1,0) (width8,b6), 7183 worlds/raw10510.
+5. L3345=2 (width4,b5, effective L345), 4775 worlds/raw7462.
+Both L histories non-saturated triple semantics with unknown actual support; no gifted length, order, or G pins. All five actual questions and paid{3,4,6,7,8}.
+
+Full literal native word check independent-style within author, **all 986410** legal distinct words and every support mask at every stage exactly matches both mixed compilers. Actual feasible-support state counts:
+|stage|supports|R schemas over feasible supports|contracted memo states|uncontracted schema-sharing memo states|
+|1|254|254|36700|36700|
+|2|227|487|48187|47349|
+|3|48|48|7017|8207|
+|4|48|48|9274|10694|
+|5|48|48|7218|9702|
+These counts sum only states computed for supports with nonzero count (exclude rejected support preprocessing); not walltime, nor uniform compression bound. Stage2 demonstrates actual contraction loss 838 states, despite valid compression; stage5 saves 2484 (~25.6%). State dimensions changed when adding G/L constraints; do not infer monotonic state counts from posterior size. No sign-prize, lower/upper bound change or cross-root score claimed.
+
+Files check.js and results.json include exact per-support arbitrary mask counts plus all stage summaries and adjacency coarsening distribution. Separate audit below verifies these aspects by a distinct full-domain traversal and independent response implementations. A useful extension is true higher-balance multi-action optimization from this exact posterior representation; not asserted complete or automatic. Canonical unchanged.
+
+Research credit: 德谬蕾 (Demiuleo). Separate AI verification, not human peer review. Supplied native code uses 32-bit R arc masks and only the demonstrated small histories; mathematical schema enumeration is not subject to this fixed-size implementation restriction. It must be generalized or explicitly guarded for ≥31 distinct edges.
