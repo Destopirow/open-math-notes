@@ -1,6 +1,6 @@
 # Nine-dimensional binary Fourier sparsity and six exact Davenport constants
 
-**Latest scoped reductions (24 Dec):** [complete actual beta4 tetra h0/1/2](zminus4-beta4-tetra-transverse/README.md), [both signed zero-XOR beta6 including positive](../four-role-parity-adjoint/CUT12-TETRA-BETA6-POSITIVE-COMPLETE-QUOTIENT.md), and [uniform small-carrier projection](../four-role-parity-adjoint/CUT12-UNIFORM-SMALL-CARRIER-PROJECTION.md). These do not close the other beta6 nonzero-XOR, beta8 or all combined-cut12 scalar branches. ν(9)={41,44} remains unchanged.
+**Latest scoped reductions (24 Dec):** [complete actual beta4 tetra h0/1/2](zminus4-beta4-tetra-transverse/README.md), [both signed zero-XOR beta6 including positive](../four-role-parity-adjoint/CUT12-TETRA-BETA6-POSITIVE-COMPLETE-QUOTIENT.md), and [uniform small-carrier projection](../four-role-parity-adjoint/CUT12-UNIFORM-SMALL-CARRIER-PROJECTION.md). [Actual rank5 nonzero-XOR beta6 simplex now fully excluded](../four-role-parity-adjoint/beta6-simplex-rank5-norm-bank/ANTI-ENERGY-TERMINAL.md) by affine-circuit parity and coupled double-fold energy; lower-rank nonzero-XOR beta6, beta8 and other combined-cut12 scalar branches remain. ν(9)={41,44} remains unchanged.
 
 **Next step:** [the dimension-ten obstruction](dimension-ten-bound.md) gives $\nu(10)\ge51$ and, from the same nine-dimensional witness, three further exact Davenport values at ranks 37–39. The note below is the original nine-dimensional result.
 

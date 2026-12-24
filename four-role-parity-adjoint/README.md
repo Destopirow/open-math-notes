@@ -42,3 +42,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **Positive sign-product β6 XOR0:** [spectral anomaly dichotomy](CUT12-TETRA-BETA6-POSITIVE-CIRCUIT-ANOMALY-DICHOTOMY.md) gives actual high-mode anomalies m=0 or8 by shared Parseval and parity. Exact true equation in m0, actual support restrictions m8. Necessary only, not full exclusion.
 
 **All zero-XOR β6 closed:** [positive sign-product full actual quotient and zero-output lane divisibility](CUT12-TETRA-BETA6-POSITIVE-COMPLETE-QUOTIENT.md), [independent A/B audit](BETA6-POSITIVE-INDEPENDENT-AUDIT.md). Negative class already excluded; remaining β6 nonzero XOR, β4 tetra, β8 open. [Uniform actual cut12 small-carrier projection](CUT12-UNIFORM-SMALL-CARRIER-PROJECTION.md) gives necessary joint affine rank≥6 for all scalar profiles and explicit quotient population tables, not physical lifts.
+
+## 24 December: rank5 actual beta6 simplex
+[Affine-circuit spectral parity code](BETA6-SIMPLEX-DOUBLE-FOLD-CIRCUIT-PARITY-CODE.md) → [136 registered necessary populations](beta6-simplex-rank5-norm-bank/README.md) → [coupled anti energy terminal](beta6-simplex-rank5-norm-bank/ANTI-ENERGY-TERMINAL.md), all independently checked, complete affine rank5 class exclusion. Lower ranks and beta8 remain, not ν(9) closure.
