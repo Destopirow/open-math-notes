@@ -1,0 +1,183 @@
+{
+  "out": [
+    {
+      "i": 158,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 159,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 168,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 173,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 187,
+      "type": "NO",
+      "domains": [
+        0,
+        64,
+        64,
+        0,
+        0
+      ],
+      "nodes": 98352,
+      "poscount": 560
+    },
+    {
+      "i": 232,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 326,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 342,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 349,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 356,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 358,
+      "type": "NO",
+      "domains": [
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      "nodes": 2936,
+      "poscount": 56
+    },
+    {
+      "i": 605,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 638,
+      "type": "NO",
+      "domains": [
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      "nodes": 2040,
+      "poscount": 56
+    },
+    {
+      "i": 647,
+      "type": "NO",
+      "domains": [
+        0,
+        64,
+        64,
+        0,
+        0
+      ],
+      "nodes": 42480,
+      "poscount": 560
+    },
+    {
+      "i": 656,
+      "type": "NO",
+      "domains": [
+        0,
+        64,
+        64,
+        0,
+        0
+      ],
+      "nodes": 44592,
+      "poscount": 560
+    },
+    {
+      "i": 753,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 762,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 771,
+      "type": "NO",
+      "domains": [
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      "nodes": 2040,
+      "poscount": 56
+    },
+    {
+      "i": 772,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 821,
+      "type": "NO",
+      "domains": [
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      "nodes": 2744,
+      "poscount": 56
+    },
+    {
+      "i": 833,
+      "type": "NO",
+      "domains": [
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      "nodes": 2360,
+      "poscount": 56
+    }
+  ],
+  "NO": 8,
+  "unknown": [
+    158,
+    159,
+    168,
+    173,
+    232,
+    326,
+    342,
+    349,
+    356,
+    605,
+    753,
+    762,
+    772
+  ],
+  "all": [
+    0,
+    39680,
+    1984,
+    64,
+    1
+  ]
+}
