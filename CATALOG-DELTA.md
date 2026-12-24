@@ -137,3 +137,20 @@ The pinned comparison from 0ce03b90c504 to 63907ffa30cd adds 35 README paths, in
 - [`single-direction-rogers-shephard-polar-two-face-carrier`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/single-direction-rogers-shephard-polar-two-face-carrier/README.md)
 - [`two-probe-quartic-irrational-volume-maximizers`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/two-probe-quartic-irrational-volume-maximizers/README.md)
 - [`two-probe-rational-maximum-field-classification`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/two-probe-rational-maximum-field-classification/README.md)
+
+## Additional note paths through c92847fe1a8a (24 December 2026)
+
+[Compare fixed snapshots](https://github.com/Destopirow/open-math-notes/compare/9b94fc79b59a771853cdef323f408ffa9d7664bf...c92847fe1a8a1bd916ac173e86da079c810bf8e8). Newly added 12 README note paths, including nested paths, not a theorem count. Major scoped developments: actual minP5 Q21/1 signed spectrum and Q19/3 B815 physical exclusion, full/full remains; separated-hook joint Q/support readout and two-chain metric, native unrestricted bracket unchanged; exact fixed-probe global interior and planar arithmetic, proper-span rational cofactor stabilization and single multiaffine density. All internal AI checks, not human peer review.
+
+- [`affine-five-cut-residual-extension-spectral-circuit`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/affine-five-cut-residual-extension-spectral-circuit/README.md)
+- [`affine-residual-code-zero-sum-parity-check`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/affine-residual-code-zero-sum-parity-check/README.md)
+- [`d9-fullfull-minp5-q19-3-b815-signed-parametric-complete`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/d9-fullfull-minp5-q19-3-b815-signed-parametric-complete/README.md)
+- [`d9-fullfull-minp5-q21-1-signed-spectral`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/d9-fullfull-minp5-q21-1-signed-spectral/README.md)
+- [`global-interior-rational-mixed-surface-volume-realization`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/global-interior-rational-mixed-surface-volume-realization/README.md)
+- [`guess-number-arena-optimal-policy/separated-hook-q-readout-two-chain-matching`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/guess-number-arena-optimal-policy/separated-hook-q-readout-two-chain-matching/README.md)
+- [`mixed-surface-lower-volume-extremum-planar-rational-minima`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/mixed-surface-lower-volume-extremum-planar-rational-minima/README.md)
+- [`multiaffine-rational-density-singular-points`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/multiaffine-rational-density-singular-points/README.md)
+- [`plane-mixed-surface-rational-feasibility-fan-quadric-classification`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/plane-mixed-surface-rational-feasibility-fan-quadric-classification/README.md)
+- [`rational-affine-orbit-cofactor-rank-one-calibration`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/rational-affine-orbit-cofactor-rank-one-calibration/README.md)
+- [`subspace-mixed-surface-arithmetic-stabilization-cofactor-lift`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/subspace-mixed-surface-arithmetic-stabilization-cofactor-lift/README.md)
+- [`three-dimensional-three-probe-field-classification`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/three-dimensional-three-probe-field-classification/README.md)
