@@ -1,0 +1,310 @@
+[
+  {
+    "n": 3,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 4,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 4,
+    "k": 2,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 4,
+    "k": 3,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 5,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 5,
+    "k": 2,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 5,
+    "k": 3,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 5,
+    "k": 4,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 6,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 6,
+    "k": 2,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 6,
+    "k": 3,
+    "g": 3,
+    "different": true,
+    "dimension": 3
+  },
+  {
+    "n": 6,
+    "k": 4,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 6,
+    "k": 5,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 2,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 3,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 4,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 5,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 7,
+    "k": 6,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 8,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 8,
+    "k": 2,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 8,
+    "k": 3,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "g": 4,
+    "different": true,
+    "dimension": 5
+  },
+  {
+    "n": 8,
+    "k": 5,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 8,
+    "k": 6,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 8,
+    "k": 7,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 2,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 3,
+    "g": 3,
+    "different": true,
+    "dimension": 3
+  },
+  {
+    "n": 9,
+    "k": 4,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 5,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 6,
+    "g": 3,
+    "different": true,
+    "dimension": 3
+  },
+  {
+    "n": 9,
+    "k": 7,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 9,
+    "k": 8,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 10,
+    "k": 1,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 10,
+    "k": 2,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 10,
+    "k": 3,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 10,
+    "k": 4,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 10,
+    "k": 5,
+    "g": 5,
+    "different": true,
+    "dimension": 7
+  },
+  {
+    "n": 10,
+    "k": 6,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 10,
+    "k": 7,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  },
+  {
+    "n": 10,
+    "k": 8,
+    "g": 2,
+    "different": true,
+    "dimension": 1
+  },
+  {
+    "n": 10,
+    "k": 9,
+    "g": 1,
+    "different": false,
+    "dimension": 0
+  }
+]
