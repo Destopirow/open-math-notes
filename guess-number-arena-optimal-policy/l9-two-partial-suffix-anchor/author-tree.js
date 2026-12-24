@@ -1,0 +1,9 @@
+const input=JSON.parse(require('fs').readFileSync(require('path').join(__dirname,'author-census.json'),'utf8'));
+const W=input.W;function Y(w,q){return [...q].filter(x=>w.includes(x)).length;}function G(w,q,c){let a=0,b=0;for(let j=0;j<q.length;j++)if(w[j]===q[j]){if(j<c)a++;else b++;}return a+','+b;}
+function word(a,p){let s=String(a)+'9';return p<0?s:s.slice(0,p)+'0'+s.slice(p);}
+function finish(k,p,knownslot){let names=Array.from({length:8},(_,i)=>i+1).filter(a=>a!==k),sing=names.slice(0,3),group=names.slice(3),q=sing.map((a,i)=>String(a).repeat(i+1)).join(''),children={};
+function tail(a){if(knownslot||k===2)return {g:word(a,k===2?-1:p)};let q={m:'G',w:'0'+a+'9',c:1},ch={};for(let j=0;j<3;j++)ch[G(word(a,j),q.w,1)]={g:word(a,j)};return {q,ch};}
+for(let i=0;i<3;i++)children[i+1]=tail(sing[i]);let q2=group.map((a,i)=>String(a).repeat(i)).join('')+k,ch={};for(let i=0;i<4;i++)ch[i]=tail(group[i]);children[0]={q:{m:'Y',w:q2,c:0},ch};return {q:{m:'Y',w:q,c:0},ch:children};}
+let A={q:{m:'G',w:'090',c:1},ch:{'0,1':finish(2,-1,true),'1,0':finish(3,0,true),'0,0':finish(3,1,true),'0,2':finish(3,2,true)}},B={q:{m:'Y',w:'0',c:0},ch:{0:finish(2,-1,false),1:finish(3,-1,false)}};
+function replay(tree){let score=0,win=0,wrong=0,zero=0,byK={};for(let t of W){let u=tree,b=8,p=768;while(u.q){let q=u.q;b-=p>>q.w.length&1?2:1;p|=1<<q.w.length;u=u.ch[q.m==='Y'?Y(t.w,q.w):G(t.w,q.w,q.c)];}let v=u.g===t.w?b:-1;score+=v*t.raw;byK[t.k]=(byK[t.k]||0)+v*t.raw;if(v>0)win++;else if(v<0)wrong++;else zero++;}return {score,win,wrong,zero,byK,tree};}
+let a=replay(A),b=replay(B);if(a.score!==273600||b.score!==258480)throw Error(JSON.stringify({a,b}));console.log(JSON.stringify({a,b,gain:a.score-b.score}));
