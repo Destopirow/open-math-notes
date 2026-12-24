@@ -1,0 +1,71 @@
+{
+  "words": 986410,
+  "raw": 245097,
+  "score": 335139,
+  "win": 7039,
+  "wrong": 20,
+  "zero": 979351,
+  "winRaw": 131001,
+  "groups": [
+    {
+      "key": "4,1",
+      "words": 1050,
+      "raw": 42000,
+      "score": 131400,
+      "win": 1050,
+      "wrong": 0,
+      "zero": 0,
+      "winRaw": 42000
+    },
+    {
+      "key": "5,2",
+      "words": 21952,
+      "raw": 188160,
+      "score": 168816,
+      "win": 3086,
+      "wrong": 20,
+      "zero": 18846,
+      "winRaw": 74064
+    },
+    {
+      "key": "5,1",
+      "words": 1372,
+      "raw": 11760,
+      "score": 29544,
+      "win": 1372,
+      "wrong": 0,
+      "zero": 0,
+      "winRaw": 11760
+    },
+    {
+      "key": "6,1",
+      "words": 1064,
+      "raw": 2660,
+      "score": 4494,
+      "win": 1064,
+      "wrong": 0,
+      "zero": 0,
+      "winRaw": 2660
+    },
+    {
+      "key": "7,1",
+      "words": 450,
+      "raw": 500,
+      "score": 800,
+      "win": 450,
+      "wrong": 0,
+      "zero": 0,
+      "winRaw": 500
+    },
+    {
+      "key": "8,1",
+      "words": 17,
+      "raw": 17,
+      "score": 85,
+      "win": 17,
+      "wrong": 0,
+      "zero": 0,
+      "winRaw": 17
+    }
+  ]
+}

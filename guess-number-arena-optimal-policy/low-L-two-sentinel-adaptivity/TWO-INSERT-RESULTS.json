@@ -1,0 +1,37 @@
+[
+  {
+    "k": 3,
+    "targets": 6,
+    "distinct": 6
+  },
+  {
+    "k": 4,
+    "targets": 12,
+    "distinct": 12
+  },
+  {
+    "k": 5,
+    "targets": 20,
+    "distinct": 20
+  },
+  {
+    "k": 6,
+    "targets": 30,
+    "distinct": 30
+  },
+  {
+    "k": 7,
+    "targets": 42,
+    "distinct": 42
+  },
+  {
+    "k": 8,
+    "targets": 56,
+    "distinct": 56
+  },
+  {
+    "k": 9,
+    "targets": 72,
+    "distinct": 72
+  }
+]
