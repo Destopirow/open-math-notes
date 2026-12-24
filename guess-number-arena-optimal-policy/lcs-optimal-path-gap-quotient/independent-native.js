@@ -1,0 +1,7 @@
+const F=[1];for(let i=1;i<=9;i++)F[i]=F[i-1]*i;
+function lcs(a,b){let d=new Uint8Array(b.length+1);for(const x of a){let prev=0;for(let j=1;j<=b.length;j++){const old=d[j];d[j]=x===b[j-1]?prev+1:Math.max(d[j],d[j-1]);prev=old}}return d[b.length]}
+const total=Array.from({length:9},()=>({raw:0,bank:0,worlds:0})),masks=Array.from({length:9},(_,n)=>Array.from({length:n+1},()=>new Set)),classes=new Set,perms=Array.from({length:9},(_,n)=>Array(n+1).fill(0));let N=0,n8l3=0;
+function visit(t,k,sm){N++;const ref=Array.from({length:9},(_,i)=>i+1).filter(i=>sm>>i&1),ell=lcs([1,2,3,4,5,6,7,8,9],t),z=sm&1,n=ref.length;let m=-1;if(z){m=0;for(let j=0;j<=n;j++){let q=ref.slice();q.splice(j,0,0);const a=lcs(q,t);if(a===ell+1)m|=1<<j;else if(a!==ell)throw Error('invalid feedback');}if(!m)throw Error('invalid mask');masks[n][ell].add(m);if(n===8&&ell===3)n8l3++;}else if((sm&~1)===(2**(n+1)-2))perms[n][ell]++;
+ const row=total[ell];row.raw+=F[9-k];row.worlds++;const key=[sm,ell,m].join(',');if(!classes.has(key)){classes.add(key);row.bank+=F[9-k];}}
+for(let k=0;k<=9;k++){function gen(t,sm){if(t.length===k){visit(t,k,sm);return}for(let i=0;i<10;i++)if(i!==k&&!(sm>>i&1))gen([...t,i],sm|1<<i)}gen([],0)}
+const result={N,classes:classes.size,n8l3,counts:masks.map(a=>a.map(x=>x.size)),total:total.map((r,ell)=>({ell,...r,gift:9*r.bank})),gift:9*total.reduce((s,r)=>s+r.bank,0)};console.log(JSON.stringify(result));
