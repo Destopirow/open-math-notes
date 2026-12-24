@@ -1,0 +1,3 @@
+function dp2(o,r,n){let d0=(9-n)/2,tab=Object.entries(o).filter(([k,v])=>v).map(([k,v])=>[...k.split(',').map(Number),v]),dp=new Map([["0,0,0",0]]);
+for(let i=0;i<Math.min(6,1<<(7-r));i++){let nd=new Map(dp);for(let [k,v] of dp){let [a,b,c]=k.split(',').map(Number);for(let [x,y,z] of tab){if(c+z>6)continue;let key=(a+x)+','+(b+y)+','+(c+z),u=v+(x>0?1:0);if(!nd.has(key)||nd.get(key)<u)nd.set(key,u)}}dp=nd;}
+let hits=[];for(let p=0;p<=3;p++)for(let q=0;q<=10;q++)for(let m=0;m<=3-p;m++){let e=(d0-1+p+q+2*m)/3;if(!Number.isInteger(e)||e<0||e>3)continue;let a=10-2*p,b=20-2*q-m,h=-1;for(let c=0;c<=6-2*(p+m);c++)h=Math.max(h,dp.get(a+','+b+','+c)??-1);if(h>=Math.max(0,8-r-d0-p))hits.push({p,q,m,h,need:8-r-d0-p,budget:6-2*(p+m)});}return hits}

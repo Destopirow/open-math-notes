@@ -1,0 +1,1 @@
+{"small":[{"n":5,"r":3,"N":16,"out":{"integer":16},"good":[]},{"n":7,"r":5,"N":4,"out":{"integer":4},"good":[]},{"n":7,"r":4,"N":8,"out":{"integer":8},"good":[]},{"n":9,"r":6,"N":2,"out":{"integer":2},"good":[]}],"alpha3":{"rels":57,"hist":{"integer":1316,"zero":508},"unknown":[]}}

@@ -1,0 +1,82 @@
+[
+  {
+    "n": 7,
+    "d": 0,
+    "raw": 1,
+    "valid": 1,
+    "gl": 1,
+    "signed": 1,
+    "exactMatch": true,
+    "actualRelationCheck": 1
+  },
+  {
+    "n": 7,
+    "d": 1,
+    "raw": 8,
+    "valid": 2,
+    "gl": 1,
+    "signed": 4,
+    "exactMatch": true,
+    "actualRelationCheck": 4
+  },
+  {
+    "n": 7,
+    "d": 2,
+    "raw": 120,
+    "valid": 4,
+    "gl": 6,
+    "signed": 5,
+    "exactMatch": true,
+    "actualRelationCheck": 5
+  },
+  {
+    "n": 7,
+    "d": 3,
+    "raw": 3432,
+    "valid": 1,
+    "gl": 168,
+    "signed": 2,
+    "exactMatch": true,
+    "actualRelationCheck": 2
+  },
+  {
+    "n": 9,
+    "d": 1,
+    "raw": 10,
+    "valid": 3,
+    "gl": 1,
+    "signed": 6,
+    "exactMatch": true,
+    "actualRelationCheck": 6
+  },
+  {
+    "n": 9,
+    "d": 2,
+    "raw": 220,
+    "valid": 17,
+    "gl": 6,
+    "signed": 17,
+    "exactMatch": true,
+    "actualRelationCheck": 17
+  },
+  {
+    "n": 9,
+    "d": 3,
+    "raw": 11440,
+    "valid": 148,
+    "gl": 168,
+    "signed": 22,
+    "exactMatch": true,
+    "actualRelationCheck": 22
+  },
+  {
+    "n": 9,
+    "d": 4,
+    "raw": 1307504,
+    "valid": 1135,
+    "gl": 20160,
+    "signed": 12,
+    "exactMatch": true,
+    "actualRelationCheck": 12
+  }
+]

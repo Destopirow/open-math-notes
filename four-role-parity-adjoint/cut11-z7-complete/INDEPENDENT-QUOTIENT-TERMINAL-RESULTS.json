@@ -1,0 +1,38 @@
+{
+  "small": [
+    {
+      "n": 5,
+      "r": 3,
+      "pass": 0,
+      "integerOnly": 2,
+      "zeroAny": 14
+    },
+    {
+      "n": 7,
+      "r": 5,
+      "pass": 0,
+      "integerOnly": 4,
+      "zeroAny": 0
+    },
+    {
+      "n": 7,
+      "r": 4,
+      "pass": 0,
+      "integerOnly": 8,
+      "zeroAny": 0
+    },
+    {
+      "n": 9,
+      "r": 6,
+      "pass": 0,
+      "integerOnly": 2,
+      "zeroAny": 0
+    }
+  ],
+  "alpha3": {
+    "rels": 57,
+    "pass": 0,
+    "integerOnly": 125,
+    "zeroAny": 1699
+  }
+}
