@@ -38,3 +38,5 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **All bent β4 closed:** [parallel and line-intersection exclusion](CUT12-TETRA-BENT-BETA-NONTRANSVERSE-EXCLUSION.md) independently verified, preserving actual transform offset and same-half w pair capacity. Combined with transverse result, no true bent β4 plane remains in z−4 tetra; β4 affine tetra, β6/8 remain open.
 
 **Six anti-support negative zero-XOR circuit excluded:** [complete true β6 XOR-zero negative-product exclusion](CUT12-TETRA-BETA6-ZERO-XOR-NEGATIVE-CIRCUIT.md) with exact finite inversion, joint signed populations and ordinary-role quotient check; [independent A/B audit](BETA6-NEGATIVE-INDEPENDENT-AUDIT.md). Other β6, β8 and β4 tetra still open.
+
+**Positive sign-product β6 XOR0:** [spectral anomaly dichotomy](CUT12-TETRA-BETA6-POSITIVE-CIRCUIT-ANOMALY-DICHOTOMY.md) gives actual high-mode anomalies m=0 or8 by shared Parseval and parity. Exact true equation in m0, actual support restrictions m8. Necessary only, not full exclusion.
