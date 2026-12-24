@@ -1,0 +1,150 @@
+{
+  "hist": {
+    "4,0,4": 384,
+    "5,0,4": 3840,
+    "5,0,8": 320,
+    "5,1,4": 3760,
+    "5,1,8": 264,
+    "5,1,6": 72,
+    "5,2,4": 4832,
+    "5,2,8": 216,
+    "5,2,6": 56,
+    "6,1,4": 900,
+    "6,1,6": 76,
+    "6,1,8": 152,
+    "6,2,4": 818,
+    "6,2,6": 42,
+    "6,2,8": 140,
+    "7,2,4": 36,
+    "7,2,6": 10,
+    "7,2,8": 14
+  },
+  "n": 15932,
+  "manifest": {
+    "4-4": {
+      "n": 384,
+      "rowLength": 22,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-4-4-0.txt",
+          "start": 0,
+          "count": 384
+        }
+      ]
+    },
+    "5-4": {
+      "n": 12432,
+      "rowLength": 14,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-4-0.txt",
+          "start": 0,
+          "count": 3142
+        },
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-4-3142.txt",
+          "start": 3142,
+          "count": 3142
+        },
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-4-6284.txt",
+          "start": 6284,
+          "count": 3142
+        },
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-4-9426.txt",
+          "start": 9426,
+          "count": 3006
+        }
+      ]
+    },
+    "5-8": {
+      "n": 800,
+      "rowLength": 14,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-8-0.txt",
+          "start": 0,
+          "count": 800
+        }
+      ]
+    },
+    "5-6": {
+      "n": 128,
+      "rowLength": 14,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-5-6-0.txt",
+          "start": 0,
+          "count": 128
+        }
+      ]
+    },
+    "6-4": {
+      "n": 1718,
+      "rowLength": 10,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-6-4-0.txt",
+          "start": 0,
+          "count": 1718
+        }
+      ]
+    },
+    "6-6": {
+      "n": 118,
+      "rowLength": 10,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-6-6-0.txt",
+          "start": 0,
+          "count": 118
+        }
+      ]
+    },
+    "6-8": {
+      "n": 292,
+      "rowLength": 10,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-6-8-0.txt",
+          "start": 0,
+          "count": 292
+        }
+      ]
+    },
+    "7-4": {
+      "n": 36,
+      "rowLength": 8,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-7-4-0.txt",
+          "start": 0,
+          "count": 36
+        }
+      ]
+    },
+    "7-6": {
+      "n": 10,
+      "rowLength": 8,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-7-6-0.txt",
+          "start": 0,
+          "count": 10
+        }
+      ]
+    },
+    "7-8": {
+      "n": 14,
+      "rowLength": 8,
+      "files": [
+        {
+          "path": "shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-7-8-0.txt",
+          "start": 0,
+          "count": 14
+        }
+      ]
+    }
+  }
+}
