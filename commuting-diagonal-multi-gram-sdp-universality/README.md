@@ -42,3 +42,6 @@ Rational SDP feasible sets can have no rational points, well-known; e.g. primary
 
 
 **Sharp single-dependency feature threshold:** [Common-quadratic rational density in feature size ≤2 and explicit six-bound 4D obstruction](SINGLE-MATRIX-INTERVAL.md); [sharp size 3 by quadratic Galois active normals with six lower/six upper rational bounds](THREE-DIMENSIONAL-GALOIS-ACTIVE-NORMALS.md). [Independent AI proof audit](SINGLE-MATRIX-INTERVAL-INDEPENDENT-AUDIT.md). Not a minimal control-count theorem or external peer review.
+
+
+**Arithmetic characterization:** [totally real algebraic parameters are exactly the isolated parameters that can be forced on a rational affine matrix line](TOTALLY-REAL-LOEWNER-AFFINE-LINES.md); explicit split dimension at most 2n for degree n via rational trace seeds and balanced active normals. [Independent AI audit](TOTALLY-REAL-LOEWNER-INDEPENDENT-AUDIT.md). Does not restrict arbitrary multivariable SDP singleton fields.
