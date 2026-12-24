@@ -1,0 +1,51 @@
+[
+  {
+    "s": 0,
+    "targets": 1,
+    "queries": 1,
+    "pass": 1,
+    "fail": 0
+  },
+  {
+    "s": 1,
+    "targets": 1,
+    "queries": 2,
+    "pass": 2,
+    "fail": 0
+  },
+  {
+    "s": 2,
+    "targets": 2,
+    "queries": 5,
+    "pass": 5,
+    "fail": 0
+  },
+  {
+    "s": 3,
+    "targets": 6,
+    "queries": 16,
+    "pass": 10,
+    "fail": 6
+  },
+  {
+    "s": 4,
+    "targets": 24,
+    "queries": 65,
+    "pass": 17,
+    "fail": 48
+  },
+  {
+    "s": 5,
+    "targets": 120,
+    "queries": 326,
+    "pass": 26,
+    "fail": 300
+  },
+  {
+    "s": 6,
+    "targets": 720,
+    "queries": 1957,
+    "pass": 37,
+    "fail": 1920
+  }
+]

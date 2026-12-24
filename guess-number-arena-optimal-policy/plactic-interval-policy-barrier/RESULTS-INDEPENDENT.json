@@ -1,0 +1,161 @@
+{
+  "lrChecks": 337693,
+  "skewRows": 35695,
+  "worlds": 986410,
+  "whole": 15092240,
+  "rows": [
+    {
+      "k": 0,
+      "words": 1,
+      "classes": 1,
+      "labels": 1,
+      "raw": 362880,
+      "cap": 3628800
+    },
+    {
+      "k": 1,
+      "words": 9,
+      "classes": 9,
+      "labels": 6,
+      "raw": 362880,
+      "cap": 3628800
+    },
+    {
+      "k": 2,
+      "words": 72,
+      "classes": 72,
+      "labels": 30,
+      "raw": 362880,
+      "cap": 3628800
+    },
+    {
+      "k": 3,
+      "words": 504,
+      "classes": 336,
+      "labels": 63,
+      "raw": 362880,
+      "cap": 2298240
+    },
+    {
+      "k": 4,
+      "words": 3024,
+      "classes": 1260,
+      "labels": 132,
+      "raw": 362880,
+      "cap": 1300320
+    },
+    {
+      "k": 5,
+      "words": 15120,
+      "classes": 3276,
+      "labels": 189,
+      "raw": 362880,
+      "cap": 501984
+    },
+    {
+      "k": 6,
+      "words": 60480,
+      "classes": 6384,
+      "labels": 324,
+      "raw": 362880,
+      "cap": 98784
+    },
+    {
+      "k": 7,
+      "words": 181440,
+      "classes": 8352,
+      "labels": 341,
+      "raw": 362880,
+      "cap": 5760
+    },
+    {
+      "k": 8,
+      "words": 362880,
+      "classes": 6876,
+      "labels": 247,
+      "raw": 362880,
+      "cap": 684
+    },
+    {
+      "k": 9,
+      "words": 362880,
+      "classes": 2620,
+      "labels": 78,
+      "raw": 362880,
+      "cap": 68
+    }
+  ],
+  "profiles": [
+    {
+      "k": 0,
+      "tableaux": 1,
+      "profiles": 1,
+      "cap": 10,
+      "pCap": 10
+    },
+    {
+      "k": 1,
+      "tableaux": 1,
+      "profiles": 1,
+      "cap": 10,
+      "pCap": 10
+    },
+    {
+      "k": 2,
+      "tableaux": 2,
+      "profiles": 2,
+      "cap": 20,
+      "pCap": 20
+    },
+    {
+      "k": 3,
+      "tableaux": 4,
+      "profiles": 4,
+      "cap": 38,
+      "pCap": 38
+    },
+    {
+      "k": 4,
+      "tableaux": 10,
+      "profiles": 10,
+      "cap": 86,
+      "pCap": 86
+    },
+    {
+      "k": 5,
+      "tableaux": 26,
+      "profiles": 26,
+      "cap": 166,
+      "pCap": 166
+    },
+    {
+      "k": 6,
+      "tableaux": 76,
+      "profiles": 76,
+      "cap": 196,
+      "pCap": 196
+    },
+    {
+      "k": 7,
+      "tableaux": 232,
+      "profiles": 226,
+      "cap": 80,
+      "pCap": 80
+    },
+    {
+      "k": 8,
+      "tableaux": 764,
+      "profiles": 720,
+      "cap": 76,
+      "pCap": 76
+    },
+    {
+      "k": 9,
+      "tableaux": 2620,
+      "profiles": 2354,
+      "cap": 68,
+      "pCap": 68
+    }
+  ],
+  "LRcache": 15830
+}
