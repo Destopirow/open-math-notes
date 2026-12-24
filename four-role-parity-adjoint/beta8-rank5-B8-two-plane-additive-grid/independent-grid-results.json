@@ -1,0 +1,9 @@
+{
+  "integerZeroSumTables": 5984,
+  "min": 6,
+  "smallSupport": {
+    "6": 64,
+    "8": 120
+  },
+  "bad": 0
+}
