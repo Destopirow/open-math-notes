@@ -154,3 +154,31 @@ The pinned comparison from 0ce03b90c504 to 63907ffa30cd adds 35 README paths, in
 - [`rational-affine-orbit-cofactor-rank-one-calibration`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/rational-affine-orbit-cofactor-rank-one-calibration/README.md)
 - [`subspace-mixed-surface-arithmetic-stabilization-cofactor-lift`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/subspace-mixed-surface-arithmetic-stabilization-cofactor-lift/README.md)
 - [`three-dimensional-three-probe-field-classification`](https://github.com/Destopirow/open-math-notes/blob/c92847fe1a8a1bd916ac173e86da079c810bf8e8/three-dimensional-three-probe-field-classification/README.md)
+
+
+## Further research navigation (2026-12-24 16:35 Beijing)
+
+The compare from `c92847fe1a8a` through `cda546752967` contains these 8 new directory README paths and 11 substantive supplementary documents. This is navigation only, not a count of independent theorems; the prior catalog remains pinned. [Compare snapshots](https://github.com/Destopirow/open-math-notes/compare/c92847fe1a8a1bd916ac173e86da079c810bf8e8...cda546752967beaa99feab0693eb62a60ec61500).
+
+### New directory notes
+- [`anonymous-grassmann-determinant-spectral-inverse`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/anonymous-grassmann-determinant-spectral-inverse/README.md)
+- [`d9-fullfull-minp5-q19-3-all-actual-sources`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/d9-fullfull-minp5-q19-3-all-actual-sources/README.md)
+- [`guess-number-arena-optimal-policy/all-physical-l8-high-entry-stoploss`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/guess-number-arena-optimal-policy/all-physical-l8-high-entry-stoploss/README.md)
+- [`guess-number-arena-optimal-policy/canonical-inversion-cover-near-sort-compiler`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/guess-number-arena-optimal-policy/canonical-inversion-cover-near-sort-compiler/README.md)
+- [`lattice-autocorrelation-energy-spectral-peak`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/lattice-autocorrelation-energy-spectral-peak/README.md)
+- [`physical-modular-projection-defect-cap`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/README.md)
+- [`signed-affine-coset-leaders-core-switching`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/signed-affine-coset-leaders-core-switching/README.md)
+- [`smooth-convex-covariogram-cap-sign-graph`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/smooth-convex-covariogram-cap-sign-graph/README.md)
+
+### New supplementary proof notes
+- [`anonymous-grassmann-determinant-spectral-inverse/MELLIN-RECIPROCITY-EXACT-5D.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/anonymous-grassmann-determinant-spectral-inverse/MELLIN-RECIPROCITY-EXACT-5D.md)
+- [`anonymous-grassmann-determinant-spectral-inverse/MORSE-ANCHOR-JOINT-LAW.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/anonymous-grassmann-determinant-spectral-inverse/MORSE-ANCHOR-JOINT-LAW.md)
+- [`lattice-autocorrelation-energy-spectral-peak/LOW-BIT-PEAK-MULTIPLICITY.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/lattice-autocorrelation-energy-spectral-peak/LOW-BIT-PEAK-MULTIPLICITY.md)
+- [`physical-modular-projection-defect-cap/A27-P6-RANK3-MATCHING-GRAPH.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/A27-P6-RANK3-MATCHING-GRAPH.md)
+- [`physical-modular-projection-defect-cap/NU5-NU6-RECURSIVE-CLASSIFICATION-NU8-3-24.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU5-NU6-RECURSIVE-CLASSIFICATION-NU8-3-24.md)
+- [`physical-modular-projection-defect-cap/NU6-NU8-RECURSIVE-CAPS.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU6-NU8-RECURSIVE-CAPS.md)
+- [`physical-modular-projection-defect-cap/NU7-10-10-ISOTROPIC-EVEN-CODE.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU7-10-10-ISOTROPIC-EVEN-CODE.md)
+- [`physical-modular-projection-defect-cap/NU7-7-13-DISTANCE-HOMOMORPHISM.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU7-7-13-DISTANCE-HOMOMORPHISM.md)
+- [`physical-modular-projection-defect-cap/NU8-27-EXTENSION-OBSTRUCTION-P4-Q16.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU8-27-EXTENSION-OBSTRUCTION-P4-Q16.md)
+- [`smooth-convex-covariogram-cap-sign-graph/TRANSVERSE-CAP-INSTABILITY.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/smooth-convex-covariogram-cap-sign-graph/TRANSVERSE-CAP-INSTABILITY.md)
+- [`smooth-convex-covariogram-cap-sign-graph/WIDTH-FIBRE-UNKNOWN-TEMPLATE.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/smooth-convex-covariogram-cap-sign-graph/WIDTH-FIBRE-UNKNOWN-TEMPLATE.md)
