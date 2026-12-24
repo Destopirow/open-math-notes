@@ -1,0 +1,2 @@
+function check(){let scalars=[];for(let z=-10;z<=10;z+=2){let K=(20+z*(z+3))/6;if(K>=0&&Number.isInteger(K)&&(-z*(3+z)+256)%3===0)scalars.push([z,(12+z)/2,(12-z)/2,K])}let max=[];for(let K=0;K<=3;K++){let b=-1;for(let X=0;X<=2+3*K;X++)for(let Y=0;Y<=2+3*K;Y++)for(let U=0;U<=5;U++)for(let V=0;V<=5;V++)if(X+Y+2*(U+V)===2+3*K)b=Math.max(b,2*U*V+(K%2?X+Y:0));max.push(b)}return{scalars,max}}
+console.log(JSON.stringify(check()))
