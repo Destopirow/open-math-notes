@@ -738,3 +738,5 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 - [Random convex hull positive-margin projection comparison](random-convex-hull-positive-margin/): fixed dimension, arbitrary correlated strictly positive radii independent of Haar directions; finite product-tail sandwich and sharp power/log order outside the Wendel zero atom. Direct unit-radius prior credited; independently AI checked.
 
 - [All-mode absolute-name position-reveal oracle](guess-number-arena-optimal-policy/absolute-name-reveal-oracle/): first-batch-committed positive-history name-budget restriction, independent exact census and required raw positive target mass; canonical Guess Number Arena interval unchanged.
+
+- [Injective-subsequence Möbius projection compiler](guess-number-arena-optimal-policy/injective-subsequence-mobius-projection/): weighted projection-law inversion, sharpness and certificate hardness; separate exact overlap-interleaving census and scoped L/Y adaptive name oracle; no unrestricted score update.
