@@ -41,3 +41,5 @@ Classical blind deconvolution and repeated measurements are extensive. Gassiatâ€
 [Finite-moment resonance companion](FINITE-MOMENT-RESONANCE.md) Â· [Independent audit](AUDIT.md)
 
 [Uniform inverse stability companion](UNIFORM-STABILITY.md): finite nonzero controls cannot ensure uniform signal recovery over unrestricted noise, even with exact population identifiability; local characteristic nonvanishing restores qualitative uniform signal continuity under C=0.
+
+[Quantitative local-characteristic bound](QUANTITATIVE-LOCAL-BOUND.md): with C=0 and fixed local noise characteristic magnitude lower, an explicit deterministic W1 iterated-log modulus applies even to singular controls with invertible reference; no noise moments or empirical TV assumption.
