@@ -170,3 +170,6 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 - [Anchored adjacency bands and paid mixed-projection oracle](anchored-adjacency-band-oracle/README.md): exact subexponential labelled interval packing, single-exponential optimal decision Bellman for the stronger paid reveal model and order upgrade, independently checked. Fixed three-query native replay confirms counting only, canonical [15442046,21318993]/10! unchanged.
 
 - [Clean R matching width forcing](clean-r-matching-width-forcing/README.md): literal exact separable matrix compiler, total-width forcing theorem (not native coins), and true six-world native value33, single 22. No global bound update.
+
+
+- [Separator-inclusive clean R](clean-r-separator-oneshot-sqrt-width/README.md): for the separated matching family, log minimum literal single-query width Θ(√m log m) with known separators (versus Θ(m log m) without). In the true six-target posterior R037247 gives exact net score 36; this is local, not a new global lower bound. Canonical remains [15442046,21318993]/10!.

@@ -767,3 +767,11 @@ All scopes are as of pinned proof tree [872855865902](https://github.com/Destopi
 - **[Physical R matching width](guess-number-arena-optimal-policy/clean-r-matching-width-forcing/README.md):** actual separated-slot count matrix, precise width closure under G/Y, exact known forcing/query depth transformed to literal widths, single-shot width obstacle and the native six-target signed local value 33. The global interval remains [15,442,046,21,318,993]/10!.
 
 All new scopes independently checked by AI, not human peer review.
+
+## Latest checked continuation — 25 December, 05:27 Beijing
+
+- **D9:** [Final B6 h1](four-role-parity-adjoint/beta8-rank5-B6-three-pairs-double-plus/README.md); [positive B8 h2](four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h2/README.md), [positive B8 h1](four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h1/README.md). All actual rank-5 B6 sign templates are independently excluded. For the positive B8 [2,2,2,2] double-fold template, h2 and h1 are now independently excluded by paired singular inversion and exact residual certificates; h0, other rank-5 B8 templates, and ranks 6/7 remain open. The public ν(9) remains {41,44}.
+- **Random generators:** [exact full timed-path depth](ctmc-random-generator-occupation-depth/FULL-PATH-WIDTH.md) for allowed support families, and [arbitrary random semi-Markov kernels](ctmc-random-generator-occupation-depth/SEMI-MARKOV-RANDOM-KERNEL-EXACT-GROUP-DEPTH.md). The latter adds a true cyclic-visit condition for arbitrary state-dependent holding laws; both viable cases have exact active-SCC reachability width (maximum over allowed graphs). Not an occupation-depth equality or human peer review.
+- **Guess Number Arena:** [separator-inclusive literal R](guess-number-arena-optimal-policy/clean-r-separator-oneshot-sqrt-width/README.md) gives log width Θ(√m log m) for the separated matching family; the true six-target native posterior has exact local net score 36. Canonical interval remains [15,442,046,21,318,993]/10!.
+
+All scopes above independently checked by AI; see [version and file index](CATALOG-DELTA.md).

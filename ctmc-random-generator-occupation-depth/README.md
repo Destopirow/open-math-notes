@@ -15,3 +15,9 @@ Conversely all marked joint occupation laws with k=n²−n+1 runs determine the 
 - These are exact population-law results, not finite-sample algorithms, stability guarantees, or assertions about unmarked stationary observations.
 
 Related literature includes [Pemmasani](https://arxiv.org/abs/2611.14587) on deterministic generator occupation-law identification, [Frydman and Surya](https://onlinelibrary.wiley.com/doi/full/10.1002/cjs.11814) on finite mixture estimation from continuously observed paths, and [Al Ahmadieh](https://arxiv.org/abs/2309.00806) on principal-minor fibres. No priority or exhaustive novelty claim is made.
+
+
+## Complete timed-path transfers
+
+- [Full-path exact grouped depth](FULL-PATH-WIDTH.md) and [independent audit](FULL-PATH-WIDTH-AUDIT.md): for arbitrary common-parameter CTMC mixtures with controlled starts/full timed paths, the min depth is the maximum active-SCC reachability-poset width for allowed graphs with at most one actual exit per SCC; otherwise no finite depth. This does not determine occupation-only exact depth.
+- [Arbitrary random semi-Markov kernel](SEMI-MARKOV-RANDOM-KERNEL-EXACT-GROUP-DEPTH.md) and [independent audit](SEMI-MARKOV-INDEPENDENT-AUDIT.md): same width if both each SCC has ≤1 actual exit and every active vertex is on a directed cycle; otherwise no finite depth. Loopless graph, state-dependent arbitrary positive holds independent of next state conditional on parameter, full timed paths with arbitrary finite horizon and controlled starts. Neither fixed sample rates nor stationary-only/edge-dependent holds are covered. This is an independently internally checked cross-model theorem, not external peer review.
