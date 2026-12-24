@@ -1,0 +1,33 @@
+const POPRESULT=(()=>{function F(a){let r=a.slice();for(let h=1;h<8;h*=2)for(let i=0;i<8;i+=2*h)for(let j=i;j<i+h;j++){let x=r[j],y=r[j+h];r[j]=x+y;r[j+h]=x-y}return r}
+function population(m,cap,par){let out=[];function rec(i,a,left){if(i===8){if(!left)out.push({a,H:F(a)});return}for(let x=0;x<=Math.min(cap,left);x++)if(par===null||x%2===(par>>i&1))rec(i+1,[...a,x],left-x)}rec(0,[],m);return out}
+function full(A,a){let points=[];for(let i=0;i<8;i++){if(A[i])points.push(i);if(a[i])points.push(8+i)}let span=new Set([0]);for(let x of points){let diff=x^points[0];for(let y of [...span])span.add(diff^y)}return span.size===16}
+let cb=population(15,6,1),db0=population(14,12,null),db=population(14,12,0),pop=[],queries=0;
+for(let h=0;h<3;h++){let A=h===0?[1,1,1,1,0,0,0,0]:h===1?[2,2,0,0,0,0,0,0]:[4,0,0,0,0,0,0,0],AH=F(A),R=F(A.map(x=>64+3*x)),C=cb.filter(o=>full(A,o.a));for(let v=0;v<8;v++)for(let e=0;e<8;e++){let B=Array(8).fill(0);B[v]+=6;B[e]+=2;let BH=F(B),u=AH.map((a,i)=>a+2*BH[i]),w=AH.map((a,i)=>2*a+BH[i]),map=new Map;for(let d of (h===0?db0:db)){if(!full(B,d.a))continue;let key=d.H.map((x,i)=>x*w[i]).join();let t=map.get(key);if(t)t.push(d.a);else map.set(key,[d.a])}for(let c of C){queries++;let key=c.H.map((x,i)=>R[i]-u[i]*x).join();for(let D of map.get(key)??[])pop.push({h,v,e,C:c.a,D})}}}
+return {queries,pop};})();
+const LOCAL=(()=>{const key=x=>x.join(',');
+function local(){
+let Rs=[{ex:0,r:Array(8).fill(0)},{ex:1,r:[2,0,0,0,0,0,0,0]}],seen=new Set;
+for(let a=1;a<8;a++)for(let b=1;b<8;b++)if(a!==b){let mask=(1<<a)|(1<<b)|(1<<(a^b));if(seen.has(mask))continue;seen.add(mask);Rs.push({ex:2,r:Array.from({length:8},(_,i)=>i===0?-1:mask>>i&1?1:0)})}
+let hist=[new Map,new Map,new Map],counts=[0,0,0];
+for(let {ex,r} of Rs)for(let k=-4;k<=4;k++)for(let a=-4;a<=4;a++)for(let b=-4;b<=4;b++)for(let c=-4;c<=4;c++){let V=[k,a,b,c],base=2*k-3*r[0],diff=[1,2,4].map((i,j)=>2*V[j+1]-3*r[i]-base),z=[];for(let i=0;i<8;i++){let val=base+3*r[i]+diff.reduce((s,d,j)=>s+((i>>j&1)?d:0),0);if(val%2||Math.abs(val)>8)break;z.push(val/2)}if(z.length!==8)continue;let cc=(z.reduce((s,x)=>s+x,0)-(ex?3:0))/4;if(cc%1)continue;z.sort((a,b)=>a-b);hist[ex].set(key([cc,...z]),[cc,z]);counts[ex]++}
+let sites=[];for(let p=0;p<4;p++)for(let q=0;q<4;q++)if(!(p&q)){let P=(p&1)-(p>>1&1),Q=(q&1)-(q>>1&1),C=(p&1)+(p>>1&1),D=(q&1)+(q>>1&1),bad=+(C===2||(C===1&&D===1));sites.push([P+2*Q,C,D,P,Q,bad])}
+let opt=Array.from({length:9},()=>new Map);for(let x of sites)for(let y of sites){let [z,C,D,P,Q,bad]=x,[zz,CC,DD,PP,QQ,bb]=y;let v=[C+CC,D+DD,P+PP,Q+QQ,bad+bb,(P-PP)**2,(Q-QQ)**2];if(v[4]<=1)opt[z+zz+4].set(key(v),v)}
+let out=[new Map,new Map];for(let ex=0;ex<2;ex++){let all=ex?new Map([...hist[1],...hist[2]]):hist[0];for(let [cc,z] of all.values()){let S=new Map([["0,0,0,0,0,0,0",[0,0,0,0,0,0,0]]]);for(let v of z){let T=new Map;for(let x of S.values())for(let y of opt[v+4].values()){let w=x.map((x,i)=>x+y[i]);if(w[0]<=6&&w[1]<=12&&w[4]<=1)T.set(key(w),w)}S=T;if(!S.size)break}for(let [C,D,P,Q,bad,N,M] of S.values())if(C%2===ex){let k=key([C,D]);if(!out[ex].has(k))out[ex].set(k,new Map);let row=[cc,P,Q,bad,N,M];out[ex].get(k).set(key(row),row)}}}return {out,counts,histCounts:hist.map(h=>h.size)}}
+const result=local();return {out:result.out.map(m=>[...m].map(([k,v])=>[k,[...v.values()]])),counts:result.counts,histCounts:result.histCounts,normCounts:result.out.map(m=>[...m.values()].reduce((s,v)=>s+v.size,0))};})();
+const POP=POPRESULT.pop;
+const JOIN=(()=>{const key=x=>x.join(',');
+function join(pop,local){
+let tables=local.out.map(t=>new Map(t)),signed=[],norm=[],hist={},h0=0,terminal=[0,0],final=[];
+function reg(z,i,zeroBad){return (tables[+(i===0)].get(key([z.C[i],z.D[i]]))??[]).filter(x=>!x[3]||(!zeroBad&&i===(z.e^1)))}
+function blocks(T){let unused=new Set([0,1,2,3,4,5,6,7]),groups=[];while(unused.size){let G=new Set([unused.values().next().value]);for(let x of G)for(let j=0;j<8;j++)if(T[j])G.add(x^j);let a=[...G].sort((a,b)=>a-b);groups.push(a);for(let x of a)unused.delete(x)}return groups}
+function blockRows(z,T,G,zeroBad,onlyExists){let options=G.map(i=>reg(z,i,zeroBad)),by=options.map(rows=>{let m=new Map;for(let r of rows){let k=key([r[0],2*r[1]+r[2]]);if(!m.has(k))m.set(k,[]);m.get(k).push(r)}return m}),C=options.map(rows=>[...new Set(rows.map(r=>r[0]))]),done=false,res=new Map;
+function rec(k,c,abs){if(done)return;if(k===G.length){let matches=G.map((i,k)=>by[k].get(key([c[k],-G.reduce((s,j,l)=>s+T[i^j]*c[l],0)]))??[]);if(matches.some(r=>!r.length))return;if(onlyExists){done=true;return}function rb(k,r,bad){if(k===G.length){res.set(key(r.flat()),r);return}for(let [cc,p,q,b,N,M] of matches[k])if(bad+b<=1)rb(k+1,[...r,[b,N,M]],bad+b)}rb(0,[],0);return}for(let x of C[k])if(!zeroBad||abs+Math.abs(x)<=11)rec(k+1,[...c,x],abs+Math.abs(x))}
+rec(0,[],0);return onlyExists?done:[...res.values()]}
+for(let z of pop){if(z.h===0){let possible=false;for(let m=0;m<16;m++){let t=Array.from({length:4},(_,i)=>m>>i&1?-1:1);if(t.reduce((s,x)=>s*x,1)!==-1)continue;let T=Array(8).fill(0);for(let i=0;i<4;i++)T[i^z.v]=t[i];if(blocks(T).every(G=>blockRows(z,T,G,true,true)))possible=true}if(possible)h0++;continue}
+let possible=false,point=false,pair=false;for(let s of z.v===0?[2,-2]:[2]){let T=Array(8).fill(0);T[z.v]=s;let groups=blocks(T),rows=groups.map(G=>blockRows(z,T,G,false,false));if(rows.some(r=>!r.length))continue;
+function rec(k,bad,N,M){if(k===groups.length){possible=true;let pt=true,pr=bad===0;for(let i=2;i<8;i++){let j=i^z.v^1;if(j>=2&&N[i]!==M[j])pt=false}for(let i=2;i<8;i+=2){let j=i^z.v;if(j>=2&&N[i]+N[i^1]!==M[j]+M[j^1])pr=false}point||=pt;pair||=pr;return}for(let r of rows[k]){let b=r.reduce((s,x)=>s+x[0],bad);if(b>1)continue;let NN=N.slice(),MM=M.slice();groups[k].forEach((i,j)=>{NN[i]=r[j][1];MM[i]=r[j][2]});rec(k+1,b,NN,MM)}}
+rec(0,0,[],[])}
+if(possible){signed.push(z);let k=key([point,pair]);hist[k]=(hist[k]??0)+1}if(point||pair){norm.push({...z,point,pair});let pt=point,pr=pair;for(let i=2;i<8;i++){let j=i^z.v^1;if(j>=2&&z.C[i]===2&&z.D[i]===0&&z.D[j]<4&&i!==(z.e^1))pt=false}for(let i=2;i<8;i+=2){let j=i^z.v;if(j<2)continue;let a=key([z.C[i],z.D[i]]),b=key([z.C[i^1],z.D[i^1]]);if((a==="2,0"&&b==="0,4"||a==="0,4"&&b==="2,0")&&z.C[j]===2&&z.C[j^1]===2&&z.D[j]===2&&z.D[j^1]===2)pr=false}if(point&&!pt)terminal[0]++;if(pair&&!pr)terminal[1]++;if(pt||pr)final.push(z)}}
+return {h0,signed,norm,hist,terminal,final}}
+return join(POP,LOCAL);})();
+console.log(JSON.stringify({population:POPRESULT,local:{counts:LOCAL.counts,histCounts:LOCAL.histCounts,normCounts:LOCAL.normCounts},join:JOIN}));
