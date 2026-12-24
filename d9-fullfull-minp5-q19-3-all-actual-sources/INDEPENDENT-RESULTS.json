@@ -1,0 +1,175 @@
+{
+  "sources": [
+    {
+      "id": 813,
+      "counts": {
+        "bases": 133172,
+        "validated": 652650,
+        "weighted": 2332880,
+        "rows": 3019,
+        "emptyTests": 594939
+      },
+      "stats": {
+        "emptySingle": 57841,
+        "rank": 415146,
+        "saturation": 106191,
+        "pack": 73472
+      },
+      "group": 4,
+      "orbitTotal": 10795,
+      "cache": 15760,
+      "ms": 69455
+    },
+    {
+      "id": 792,
+      "counts": {
+        "bases": 58507,
+        "validated": 322748,
+        "weighted": 2332880,
+        "rows": 1493,
+        "emptyTests": 289572
+      },
+      "stats": {
+        "emptySingle": 33251,
+        "rank": 204492,
+        "saturation": 49915,
+        "pack": 35090
+      },
+      "group": 8,
+      "orbitTotal": 10795,
+      "cache": 12840,
+      "ms": 31641
+    },
+    {
+      "id": 816,
+      "counts": {
+        "bases": 46605,
+        "validated": 237865,
+        "weighted": 2332880,
+        "rows": 1100,
+        "emptyTests": 214659
+      },
+      "stats": {
+        "emptySingle": 23286,
+        "rank": 149744,
+        "saturation": 38280,
+        "pack": 26555
+      },
+      "group": 12,
+      "orbitTotal": 10795,
+      "cache": 12049,
+      "ms": 25242
+    },
+    {
+      "id": 817,
+      "counts": {
+        "bases": 39987,
+        "validated": 197870,
+        "weighted": 2332880,
+        "rows": 915,
+        "emptyTests": 181162
+      },
+      "stats": {
+        "emptySingle": 16749,
+        "rank": 124676,
+        "saturation": 32979,
+        "pack": 23466
+      },
+      "group": 16,
+      "orbitTotal": 10795,
+      "cache": 11906,
+      "ms": 21663
+    },
+    {
+      "id": 822,
+      "counts": {
+        "bases": 37384,
+        "validated": 172941,
+        "weighted": 2332880,
+        "rows": 800,
+        "emptyTests": 160047
+      },
+      "stats": {
+        "emptySingle": 12943,
+        "rank": 110039,
+        "saturation": 29248,
+        "pack": 20711
+      },
+      "group": 16,
+      "orbitTotal": 10795,
+      "cache": 11046,
+      "ms": 19616
+    },
+    {
+      "id": 791,
+      "counts": {
+        "bases": 28516,
+        "validated": 170961,
+        "weighted": 2332880,
+        "rows": 790,
+        "emptyTests": 150974
+      },
+      "stats": {
+        "emptySingle": 20206,
+        "rank": 101246,
+        "saturation": 28727,
+        "pack": 20782
+      },
+      "group": 32,
+      "orbitTotal": 10795,
+      "cache": 12157,
+      "ms": 17811
+    },
+    {
+      "id": 812,
+      "counts": {
+        "bases": 22521,
+        "validated": 120553,
+        "weighted": 2332880,
+        "rows": 557,
+        "emptyTests": 107310
+      },
+      "stats": {
+        "emptySingle": 13374,
+        "rank": 71793,
+        "saturation": 20667,
+        "pack": 14719
+      },
+      "group": 48,
+      "orbitTotal": 10795,
+      "cache": 10530,
+      "ms": 13479
+    },
+    {
+      "id": 821,
+      "counts": {
+        "bases": 13941,
+        "validated": 80059,
+        "weighted": 2332880,
+        "rows": 370,
+        "emptyTests": 72560
+      },
+      "stats": {
+        "emptySingle": 7540,
+        "rank": 52122,
+        "saturation": 12282,
+        "pack": 8115
+      },
+      "group": 48,
+      "orbitTotal": 10795,
+      "cache": 8411,
+      "ms": 8286
+    }
+  ],
+  "sum": {
+    "bases": 380633,
+    "validated": 1955647,
+    "weighted": 18663040,
+    "rows": 9044,
+    "emptyTests": 1771223,
+    "emptySingle": 185190,
+    "rank": 1229258,
+    "saturation": 318289,
+    "pack": 222910
+  }
+}
