@@ -1,0 +1,184 @@
+{
+  "worlds": 986410,
+  "total": 11774,
+  "raw": 845798,
+  "byR": [
+    0,
+    0,
+    403200,
+    285600,
+    117600,
+    31920,
+    6160,
+    860,
+    458
+  ],
+  "countByK": [
+    1,
+    9,
+    72,
+    504,
+    2898,
+    9828,
+    17388,
+    16488,
+    8019,
+    1578
+  ],
+  "threshold": [
+    203019,
+    845798,
+    1468335,
+    2070768,
+    2586779,
+    2805598,
+    2822383,
+    2822400,
+    2822400
+  ],
+  "candidates": 134144,
+  "canonical": 56785,
+  "compilerChecks": 56785,
+  "compile": [
+    {
+      "k": 0,
+      "all": 1,
+      "short": 0,
+      "long": 0
+    },
+    {
+      "k": 1,
+      "all": 9,
+      "short": 0,
+      "long": 0
+    },
+    {
+      "k": 2,
+      "all": 72,
+      "short": 12,
+      "long": 17
+    },
+    {
+      "k": 3,
+      "all": 504,
+      "short": 72,
+      "long": 87
+    },
+    {
+      "k": 4,
+      "all": 2898,
+      "short": 151,
+      "long": 201
+    },
+    {
+      "k": 5,
+      "all": 9828,
+      "short": 190,
+      "long": 255
+    },
+    {
+      "k": 6,
+      "all": 17388,
+      "short": 245,
+      "long": 310
+    },
+    {
+      "k": 7,
+      "all": 16488,
+      "short": 192,
+      "long": 310
+    },
+    {
+      "k": 8,
+      "all": 8019,
+      "short": 89,
+      "long": 175
+    },
+    {
+      "k": 9,
+      "all": 1578,
+      "short": 58,
+      "long": 132
+    }
+  ],
+  "globalLabels": [
+    870,
+    1285
+  ],
+  "neutralLabels": [
+    806,
+    1250
+  ],
+  "stop": [
+    197028,
+    181421,
+    257161,
+    246217
+  ],
+  "policy": [
+    {
+      "all": 214600,
+      "win": 498,
+      "wrong": 816,
+      "zero": 10460,
+      "earnedWin": 73960,
+      "paidQueries": 40292
+    },
+    {
+      "all": 199919,
+      "win": 442,
+      "wrong": 738,
+      "zero": 10594,
+      "earnedWin": 69089,
+      "paidQueries": 35432
+    },
+    {
+      "all": 221255,
+      "win": 498,
+      "wrong": 816,
+      "zero": 10460,
+      "earnedWin": 73960,
+      "paidQueries": 40468
+    },
+    {
+      "all": 205830,
+      "win": 442,
+      "wrong": 738,
+      "zero": 10594,
+      "earnedWin": 69089,
+      "paidQueries": 35293
+    },
+    {
+      "all": 283186,
+      "win": 789,
+      "wrong": 758,
+      "zero": 10227,
+      "earnedWin": 109407,
+      "paidQueries": 39558
+    },
+    {
+      "all": 271357,
+      "win": 736,
+      "wrong": 725,
+      "zero": 10313,
+      "earnedWin": 104777,
+      "paidQueries": 37507
+    },
+    {
+      "all": 284680,
+      "win": 789,
+      "wrong": 758,
+      "zero": 10227,
+      "earnedWin": 109407,
+      "paidQueries": 39568
+    },
+    {
+      "all": 272107,
+      "win": 736,
+      "wrong": 725,
+      "zero": 10313,
+      "earnedWin": 104777,
+      "paidQueries": 37519
+    }
+  ]
+}

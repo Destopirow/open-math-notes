@@ -1,0 +1,131 @@
+{
+  "worlds": 986410,
+  "entrance": 11774,
+  "raw": 845798,
+  "rows": [
+    {
+      "k": 0,
+      "directAll": 1,
+      "ct": 0,
+      "labels": 0,
+      "all": 1,
+      "assign": 1,
+      "steps": 9,
+      "terminalStates": 1,
+      "merges": 0,
+      "maxStates": 1
+    },
+    {
+      "k": 1,
+      "directAll": 9,
+      "ct": 0,
+      "labels": 0,
+      "all": 9,
+      "assign": 10,
+      "steps": 125,
+      "terminalStates": 9,
+      "merges": 0,
+      "maxStates": 9
+    },
+    {
+      "k": 2,
+      "directAll": 72,
+      "ct": 56,
+      "labels": 17,
+      "all": 72,
+      "assign": 91,
+      "steps": 1427,
+      "terminalStates": 65,
+      "merges": 7,
+      "maxStates": 32
+    },
+    {
+      "k": 3,
+      "directAll": 504,
+      "ct": 406,
+      "labels": 87,
+      "all": 504,
+      "assign": 244,
+      "steps": 10796,
+      "terminalStates": 472,
+      "merges": 48,
+      "maxStates": 79
+    },
+    {
+      "k": 4,
+      "directAll": 2898,
+      "ct": 1442,
+      "labels": 201,
+      "all": 2898,
+      "assign": 469,
+      "steps": 42943,
+      "terminalStates": 2731,
+      "merges": 335,
+      "maxStates": 116
+    },
+    {
+      "k": 5,
+      "directAll": 9828,
+      "ct": 2982,
+      "labels": 255,
+      "all": 9828,
+      "assign": 766,
+      "steps": 96130,
+      "terminalStates": 8863,
+      "merges": 2772,
+      "maxStates": 86
+    },
+    {
+      "k": 6,
+      "directAll": 17388,
+      "ct": 3500,
+      "labels": 310,
+      "all": 17388,
+      "assign": 1135,
+      "steps": 141550,
+      "terminalStates": 16390,
+      "merges": 2816,
+      "maxStates": 79
+    },
+    {
+      "k": 7,
+      "directAll": 16488,
+      "ct": 2242,
+      "labels": 310,
+      "all": 16488,
+      "assign": 1576,
+      "steps": 129177,
+      "terminalStates": 15777,
+      "merges": 1544,
+      "maxStates": 35
+    },
+    {
+      "k": 8,
+      "directAll": 8019,
+      "ct": 696,
+      "labels": 175,
+      "all": 8019,
+      "assign": 2089,
+      "steps": 71063,
+      "terminalStates": 7807,
+      "merges": 397,
+      "maxStates": 9
+    },
+    {
+      "k": 9,
+      "directAll": 1578,
+      "ct": 450,
+      "labels": 132,
+      "all": 1578,
+      "assign": 2674,
+      "steps": 18801,
+      "terminalStates": 1578,
+      "merges": 0,
+      "maxStates": 1
+    }
+  ],
+  "finalLabels": 1285,
+  "neutralLabels": 1250,
+  "stop": 257161,
+  "neutralStop": 246217
+}
