@@ -6,3 +6,10 @@ With arbitrary mixing over Gaussian means and covariances of rank ≤r, the popu
 - [Independent AI check and prior boundaries](AUDIT.md)
 
 No finite-mixture, moment, common carrier or compactness assumption for the upper result; population identifiability, not finite-sample estimation. Developed in the **德谬蕾 (Demiuleo)** AI-assisted research workflow; not externally peer reviewed.
+
+## Known radial noise and Fourier shadow
+
+For centered rank-≤r covariance mixing observed through independent positive radial scales with known log-noise, the exact grouped threshold is k≥r and dense k-fold sum of the nonzero-frequency set. More generally, arbitrary additive known joint noise is exactly characterized by its projected Fourier shadow when the transverse signal projection has a small exponential moment; the common-mode projection may be arbitrarily heavy-tailed.
+
+- [Complete proof, sharp counterexamples and linear-design extension](RADIAL-NOISE-SPECTRAL-GATE.md)
+- [Independent AI check, prior boundaries and extensions](RADIAL-NOISE-AUDIT.md)
