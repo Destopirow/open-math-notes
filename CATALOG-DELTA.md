@@ -114,3 +114,26 @@ The pinned comparison from 0ce03b90c504 to 63907ffa30cd adds 35 README paths, in
 - [`universal-rational-observable-lattice-local-density`](https://github.com/Destopirow/open-math-notes/blob/63907ffa30cde03571f4f214c68ef7e475c29075/universal-rational-observable-lattice-local-density/README.md)
 - [`volume-polynomial-positive-orbit-lifting-planar-interior`](https://github.com/Destopirow/open-math-notes/blob/63907ffa30cde03571f4f214c68ef7e475c29075/volume-polynomial-positive-orbit-lifting-planar-interior/README.md)
 - [`volume-polynomial-uniform-jet-regularization-degree-lifting`](https://github.com/Destopirow/open-math-notes/blob/63907ffa30cde03571f4f214c68ef7e475c29075/volume-polynomial-uniform-jet-regularization-degree-lifting/README.md)
+
+## Additional note paths through 9b94fc79b59a (24 December 2026)
+
+[Compare fixed snapshots](https://github.com/Destopirow/open-math-notes/compare/63907ffa30cde03571f4f214c68ef7e475c29075...9b94fc79b59a771853cdef323f408ffa9d7664bf). 25 commits and 163 changed files; 18 newly added README note paths (including nested paths, not theorem counts). Each linked document was read back at the newer fixed snapshot. Recent substantive scope: actual 19/22 requires both affine ranks9, all q=-4 and q=-6 specified inlets closed; actual Guess restricted plactic/LR tools, no canonical value change; rational mixed-surface inverse extremal dimensions/probe count and two-probe exact real field classification. All internal independent AI audits, not human peer review.
+
+- [`d9-19-22-proper-affine-p-carrier-complete`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-19-22-proper-affine-p-carrier-complete/README.md)
+- [`d9-19-22-proper-affine-q-carrier-complete`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-19-22-proper-affine-q-carrier-complete/README.md)
+- [`d9-p8-q-minus4-full-rank-complete`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-p8-q-minus4-full-rank-complete/README.md)
+- [`d9-p8-q-minus4-full-rank-u5-32-of-34`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-p8-q-minus4-full-rank-u5-32-of-34/README.md)
+- [`d9-p8-q-minus4-general-weighted-complete`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-p8-q-minus4-general-weighted-complete/README.md)
+- [`d9-p8-q-minus4-low-rank-and-first-full-spectral`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-p8-q-minus4-low-rank-and-first-full-spectral/README.md)
+- [`d9-p8-q-minus6-general-weighted-complete`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-p8-q-minus6-general-weighted-complete/README.md)
+- [`d9-rank7-residual13-c6-cross-and-two-analytic-p13`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-rank7-residual13-c6-cross-and-two-analytic-p13/README.md)
+- [`d9-rank7-signed-u5-deficit-eight`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/d9-rank7-signed-u5-deficit-eight/README.md)
+- [`guess-number-arena-optimal-policy/plactic-interval-policy-barrier`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/guess-number-arena-optimal-policy/plactic-interval-policy-barrier/README.md)
+- [`guess-number-arena-optimal-policy/uniform-paid-policy-coresets`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/guess-number-arena-optimal-policy/uniform-paid-policy-coresets/README.md)
+- [`joint-exact-rational-projection-section-private-cap-interpolation`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/joint-exact-rational-projection-section-private-cap-interpolation/README.md)
+- [`mixed-surface-volume-maximizers-finite-fan-duality`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/mixed-surface-volume-maximizers-finite-fan-duality/README.md)
+- [`rational-mixed-surface-probes-irrational-body`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/rational-mixed-surface-probes-irrational-body/README.md)
+- [`rogers-shephard-saturated-section-mixed-tensor-transfer`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/rogers-shephard-saturated-section-mixed-tensor-transfer/README.md)
+- [`single-direction-rogers-shephard-polar-two-face-carrier`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/single-direction-rogers-shephard-polar-two-face-carrier/README.md)
+- [`two-probe-quartic-irrational-volume-maximizers`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/two-probe-quartic-irrational-volume-maximizers/README.md)
+- [`two-probe-rational-maximum-field-classification`](https://github.com/Destopirow/open-math-notes/blob/9b94fc79b59a771853cdef323f408ffa9d7664bf/two-probe-rational-maximum-field-classification/README.md)
