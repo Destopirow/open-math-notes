@@ -1,0 +1,117 @@
+{
+  "cnt": [
+    986410,
+    403200,
+    40320,
+    6
+  ],
+  "worlds": [
+    "03614725",
+    "03615724",
+    "04613725",
+    "04615723",
+    "05613724",
+    "05614723"
+  ],
+  "details": [
+    {
+      "width": 1,
+      "states": 6,
+      "nonconstant": 0
+    },
+    {
+      "width": 2,
+      "states": 15,
+      "nonconstant": 9
+    },
+    {
+      "width": 3,
+      "states": 60,
+      "nonconstant": 9
+    },
+    {
+      "width": 4,
+      "states": 132,
+      "nonconstant": 27
+    },
+    {
+      "width": 5,
+      "states": 276,
+      "nonconstant": 27
+    },
+    {
+      "width": 6,
+      "states": 522,
+      "nonconstant": 63
+    },
+    {
+      "width": 7,
+      "states": 876,
+      "nonconstant": 63
+    },
+    {
+      "width": 8,
+      "states": 1479,
+      "nonconstant": 90
+    },
+    {
+      "width": 9,
+      "states": 2226,
+      "nonconstant": 90
+    }
+  ],
+  "nPartitions": 378,
+  "nIncludingAllConstantWidths": 387,
+  "single": 22,
+  "fixed": 33,
+  "bellman": 33,
+  "states": 2343,
+  "labels": [
+    {
+      "w": "03614725",
+      "r1": [],
+      "r2": [
+        1
+      ]
+    },
+    {
+      "w": "03615724",
+      "r1": [
+        1,
+        1,
+        1
+      ],
+      "r2": []
+    },
+    {
+      "w": "04613725",
+      "r1": [],
+      "r2": []
+    },
+    {
+      "w": "04615723",
+      "r1": [
+        1
+      ],
+      "r2": [
+        1
+      ]
+    },
+    {
+      "w": "05613724",
+      "r1": [
+        1,
+        1
+      ],
+      "r2": []
+    },
+    {
+      "w": "05614723",
+      "r1": [],
+      "r2": [
+        1,
+        1
+      ]
+    }
+  ]
+}
