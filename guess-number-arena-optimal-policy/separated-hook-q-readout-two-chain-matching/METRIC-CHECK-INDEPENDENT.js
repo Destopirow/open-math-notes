@@ -1,0 +1,16 @@
+// Independent two-chain metric: bipartite augmenting paths vs interval greedy and LCS,
+// forward fixed-support threshold distribution compared to literal shuffle enumeration.
+function L(w,q){let t=[];for(let x of q){let v=w.indexOf(x);if(v<0)continue;let i=0;while(i<t.length&&t[i]<v)i++;t[i]=v}return t.length}
+function match(w,q,l){let C=[...w].filter(x=>q.includes(x)),A=C.filter(x=>x<l).sort((a,b)=>a-b),B=C.filter(x=>x>=l).sort((a,b)=>b-a),E=A.map(x=>B.map((y,j)=>(w.indexOf(x)<w.indexOf(y))!==(q.indexOf(x)<q.indexOf(y))?j:-1).filter(x=>x>=0));let M=Array(B.length).fill(-1),n=0;
+function augment(i,used){for(let j of E[i])if(!used[j]){used[j]=1;if(M[j]<0||augment(M[j],used)){M[j]=i;return true}}return false}
+for(let i=0;i<A.length;i++)n+=augment(i,new Uint8Array(B.length));let ptr=-1,g=0;
+for(let e of E){let j=e.find(x=>x>ptr);if(j!==undefined){ptr=j;g++}}if(g!==n)throw Error("greedy");return C.length-n}
+function partial(p,q){let A=[];for(let mask=0;mask<1<<(p+q);mask++){let a=Array.from({length:p},(_,i)=>i).filter(i=>mask>>i&1),b=Array.from({length:q},(_,i)=>p+q-1-i).filter(i=>mask>>i&1);A.push(...shuffle(a,b))}return A}
+function shuffle(A,B){let n=A.length+B.length,out=[];for(let m=0;m<1<<n;m++){let a=0,b=0,w=[];for(let i=0;i<n;i++)if(m>>i&1)w.push(A[a++]);else w.push(B[b++]);if(a===A.length&&b===B.length)out.push(w)}return out}
+let tiny=[];for(let p=1;p<=3;p++)for(let q=1;q<=3;q++){let W=partial(p,q);for(let w of W)for(let z of W)if(L(w,z)!==match(w,z,p))throw Error("matching");tiny.push({p,q,words:W.length,pairs:W.length**2})}
+const Q=['098123765','908172635','098176235','019287364','012987654'].map(s=>[...s].map(Number));let total=0,labels=0,checks=0,supportCount=0;
+function compiler(A,B){let total=Q.map(q=>[...A,...B].filter(x=>q.includes(x)).length),pre=Q.map(q=>Array.from({length:B.length+1},(_,j)=>B.slice(0,j).filter(x=>q.includes(x)).length));let S=new Map([['0;'+Q.map(()=>'-1,0').join(';'),{h:0,P:Q.map(()=>[-1,0]),n:1}]]);for(let i=0;i<A.length;i++){let T=new Map;for(let s of S.values())for(let j=s.h;j<=B.length;j++){if(i===A.length-1&&j!==B.length)continue;let P=s.P.map(x=>x.slice());for(let t=0;t<Q.length;t++){let q=Q[t],x=A[i];if(!q.includes(x))continue;let u=pre[t][j],v=B.filter(z=>q.includes(z)&&q.indexOf(z)<q.indexOf(x)).length,l=Math.min(u,v),r=Math.max(u,v)-1,k=Math.max(l,P[t][0]+1);if(k<=r){P[t]=[k,P[t][1]+1]}}let key=j+';'+P.map(z=>z.join(',')).join(';'),old=T.get(key);if(old)old.n+=s.n;else T.set(key,{h:j,P,n:s.n})}S=T}
+let out=new Map;for(let s of S.values()){let key=s.P.map((p,t)=>total[t]-p[1]).join(',');out.set(key,(out.get(key)||0)+s.n)}return out}
+for(let k=1;k<=9;k++)for(let m=1;m<1024;m+=2){if(m>>k&1)continue;let S=Array.from({length:10},(_,i)=>i).filter(i=>m>>i&1);if(S.length!==k)continue;let A=S.filter(x=>x<4),B=S.filter(x=>x>=4).reverse(),last=A.at(-1),W=shuffle(A.slice(0,-1),B).map(w=>[...w,last]),literal=new Map;
+for(let w of W){let v=Q.map(q=>{let x=L(w,q);if(x!==match(w,q,4))throw Error("native metric");checks++;return x}).join(',');literal.set(v,(literal.get(v)||0)+1)}let c=compiler(A,B);if(c.size!==literal.size||[...literal].some(([key,v])=>c.get(key)!==v))throw Error("compiler");supportCount++;labels+=c.size;total+=W.length}
+console.log(JSON.stringify({tiny,supportCount,labels,total,checks},null,2))

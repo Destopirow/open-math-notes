@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "branch": "3,2,1",
+      "raw": 17280,
+      "score": 43200,
+      "neutral": 34560,
+      "gain": 8640,
+      "win": 24,
+      "zero": 0
+    },
+    {
+      "branch": "4,3,1",
+      "raw": 5400,
+      "score": 8640,
+      "neutral": 5400,
+      "gain": 3240,
+      "win": 45,
+      "zero": 0
+    },
+    {
+      "branch": "4,2,2",
+      "raw": 10800,
+      "score": 18720,
+      "neutral": 10800,
+      "gain": 7920,
+      "win": 90,
+      "zero": 0
+    },
+    {
+      "branch": "5,4,1",
+      "raw": 480,
+      "score": 1248,
+      "neutral": 240,
+      "gain": 1008,
+      "win": 20,
+      "zero": 0
+    },
+    {
+      "branch": "5,3,2",
+      "raw": 4320,
+      "score": 6048,
+      "neutral": 0,
+      "gain": 6048,
+      "win": 180,
+      "zero": 0
+    },
+    {
+      "branch": "5,2,3",
+      "raw": 2880,
+      "score": 4032,
+      "neutral": 1440,
+      "gain": 2592,
+      "win": 120,
+      "zero": 0
+    },
+    {
+      "branch": "6,4,2",
+      "raw": 600,
+      "score": 1320,
+      "neutral": 0,
+      "gain": 1320,
+      "win": 100,
+      "zero": 0
+    },
+    {
+      "branch": "6,3,3",
+      "raw": 1800,
+      "score": 2160,
+      "neutral": 0,
+      "gain": 2160,
+      "win": 264,
+      "zero": 36
+    },
+    {
+      "branch": "6,2,4",
+      "raw": 450,
+      "score": 720,
+      "neutral": 90,
+      "gain": 630,
+      "win": 75,
+      "zero": 0
+    }
+  ],
+  "total": {
+    "raw": 44010,
+    "score": 86088,
+    "neutral": 52530,
+    "gain": 33558,
+    "win": 918,
+    "zero": 36
+  }
+}
