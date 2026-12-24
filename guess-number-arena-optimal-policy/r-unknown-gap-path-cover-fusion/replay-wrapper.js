@@ -1,0 +1,2 @@
+const fs=require('fs'); const DATA=['p0-trees.json','p1-trees.json'].map(x=>JSON.parse(fs.readFileSync(__dirname+'/'+x,'utf8')));
+const input={trees:[0,1,2].map(i=>({q:{m:'Y',w:'01655'},ch:{3:{q:{m:'Y',w:'234789'},ch:Object.fromEntries(DATA.map(d=>[d.p,{q:{m:['Y','L','R'][i],w:['5555555','0000160','0106160'][i]},ch:d.trees[i]}]))}}}))}; Function('input',fs.readFileSync(__dirname+'/replay.js','utf8'))(input);
