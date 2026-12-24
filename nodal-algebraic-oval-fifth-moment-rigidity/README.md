@@ -62,3 +62,6 @@ Audit especially monic factorization and resultant on each actual arc; normal gr
 
 
 **Quantitative inverse sequel:** [sign-budget Newton interpolation yields linear smooth-test stability, uniform deterministic Wasserstein and (with BV/essential density cap) L1 Hölder stability for tame families](SIGN-BUDGET-NEWTON-MOMENT-STABILITY.md). Sharp one-dimensional examples; no unbounded-density uniform L1 inverse, no multivariate optimal rate, no approximate-gate claim for arbitrary convex rivals. [Independent AI proof audit](SIGN-BUDGET-NEWTON-INDEPENDENT-AUDIT.md).
+
+
+**Arbitrary-convex-rival stability:** [fixed polynomial-boundary target local Hausdorff Hölder from degree 2d moments and global small-error finite-moment Hölder](ARBITRARY-CONVEX-RIVAL-ROOT-ANCHOR-HOLDER.md). Actual rival need not be algebraic/definable: positive radial residual + connected thick semialgebraic root anchors and Lipschitz filling. [Independent AI audit](ROOT-ANCHOR-INDEPENDENT-AUDIT.md). Target-dependent existential rate, not uniform or sharp.
