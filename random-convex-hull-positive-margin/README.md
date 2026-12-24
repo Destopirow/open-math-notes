@@ -6,3 +6,10 @@ For independent Haar directions and an arbitrary dependent vector of positive ra
 - [Independent AI check and prior boundaries](AUDIT.md)
 
 The normalized unit-radius case has direct classical spherical coverage and condition-number prior. The extension is the unnormalized correlated-radii comparison; priority is not asserted. Developed using AI assistance within **德谬蕾 (Demiuleo)**; not human peer reviewed.
+
+## Exact coefficient in the independent strict weak-radius regime
+
+- [Translated-cone scaling and explicit leading coefficient](WEAK-RADIUS-EXACT-CONSTANT.md)
+- [Independent AI check](WEAK-RADIUS-EXACT-CONSTANT-AUDIT.md)
+
+When the radii are additionally mutually independent and their smallest tail exponent is strictly below the angular codimension, the coefficient is a finite weighted sum of beta moments. It is not claimed for correlated radii or the critical/angle-dominated regime.
