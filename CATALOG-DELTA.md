@@ -248,3 +248,28 @@ Compared content snapshots `d3455469c062` to `d469a7d62d1c`: [4 new project READ
 - [`four-role-parity-adjoint/CUT12-PLANE-ZERO-XOR-PERIODICIZATION.md`](https://github.com/Destopirow/open-math-notes/blob/d469a7d62d1c521631049c3ca77289a7fbbb34f3/four-role-parity-adjoint/CUT12-PLANE-ZERO-XOR-PERIODICIZATION.md)
 - [`four-role-parity-adjoint/CUT12-SCALAR-AND-MOD8-GATE.md`](https://github.com/Destopirow/open-math-notes/blob/d469a7d62d1c521631049c3ca77289a7fbbb34f3/four-role-parity-adjoint/CUT12-SCALAR-AND-MOD8-GATE.md)
 - [`four-role-parity-adjoint/cut11-z7-complete/CUBIC-TRADE-METHOD.md`](https://github.com/Destopirow/open-math-notes/blob/d469a7d62d1c521631049c3ca77289a7fbbb34f3/four-role-parity-adjoint/cut11-z7-complete/CUBIC-TRADE-METHOD.md)
+
+
+## December 24 — 20:30 Beijing content snapshot
+
+Compared content snapshots `d469a7d62d1c` to `859549b5ad07`: [2 new project README paths and 14 new supplementary proof notes](https://github.com/Destopirow/open-math-notes/compare/d469a7d62d1c521631049c3ca77289a7fbbb34f3...859549b5ad07ed74d33f670488e6a9a711db84a4). Navigation only, not a count of theorems. Certificates and audits included in corresponding directories.
+
+### New project README paths
+- [`guess-number-arena-optimal-policy/mixed-support-order-information-counterexample/README.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/guess-number-arena-optimal-policy/mixed-support-order-information-counterexample/README.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/README.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/README.md)
+
+### New supplementary proof notes
+- [`four-role-parity-adjoint/CUT12-PLANE-R6-NONTRANSVERSE-KERNEL-TRIANGLE.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-PLANE-R6-NONTRANSVERSE-KERNEL-TRIANGLE.md)
+- [`four-role-parity-adjoint/CUT12-PLANE-RANK45-COMPLETE-BLOCK-QUOTIENT.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-PLANE-RANK45-COMPLETE-BLOCK-QUOTIENT.md)
+- [`four-role-parity-adjoint/CUT12-TETRA-BENT-BETA-NONTRANSVERSE-EXCLUSION.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-TETRA-BENT-BETA-NONTRANSVERSE-EXCLUSION.md)
+- [`four-role-parity-adjoint/CUT12-TETRA-BENT-BETA-TRANSVERSE-ORTHOGONAL-UNIT.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-TETRA-BENT-BETA-TRANSVERSE-ORTHOGONAL-UNIT.md)
+- [`four-role-parity-adjoint/CUT12-TETRA-BETA6-ZERO-XOR-NEGATIVE-CIRCUIT.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-TETRA-BETA6-ZERO-XOR-NEGATIVE-CIRCUIT.md)
+- [`four-role-parity-adjoint/CUT12-TETRA-PROJECTED-PARITY-PLUCKER.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-TETRA-PROJECTED-PARITY-PLUCKER.md)
+- [`four-role-parity-adjoint/CUT12-TETRA-XOR-ANTI-WEIGHING.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/CUT12-TETRA-XOR-ANTI-WEIGHING.md)
+- [`four-role-parity-adjoint/INTEGER-KERNEL-PARITY-DEGREE-R6-TRANSVERSE.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/four-role-parity-adjoint/INTEGER-KERNEL-PARITY-DEGREE-R6-TRANSVERSE.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/ARBITRARY-CONVEX-RIVAL-ROOT-ANCHOR-HOLDER.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/ARBITRARY-CONVEX-RIVAL-ROOT-ANCHOR-HOLDER.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/FINITE-ANCHOR-ROBUST-SEMIALGEBRAIC-SELECTION.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/FINITE-ANCHOR-ROBUST-SEMIALGEBRAIC-SELECTION.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/GLOBAL-FINITE-MOMENT-ALGEBRAIC-BOUNDARY-CRITERION.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/GLOBAL-FINITE-MOMENT-ALGEBRAIC-BOUNDARY-CRITERION.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/SIGN-BUDGET-NEWTON-MOMENT-STABILITY.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/SIGN-BUDGET-NEWTON-MOMENT-STABILITY.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/TAME-FAMILY-UNIFORM-MOMENT-DETERMINATION.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/TAME-FAMILY-UNIFORM-MOMENT-DETERMINATION.md)
+- [`nodal-algebraic-oval-fifth-moment-rigidity/UNIFORM-PLANAR-ALGEBRAIC-CONVEX-MOMENT-BOUND.md`](https://github.com/Destopirow/open-math-notes/blob/859549b5ad07ed74d33f670488e6a9a711db84a4/nodal-algebraic-oval-fifth-moment-rigidity/UNIFORM-PLANAR-ALGEBRAIC-CONVEX-MOMENT-BOUND.md)
