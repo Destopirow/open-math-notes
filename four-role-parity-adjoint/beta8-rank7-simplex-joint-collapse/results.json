@@ -1,0 +1,399 @@
+{
+  "census": [
+    4219,
+    5991054,
+    1574
+  ],
+  "planes": 651,
+  "offsets": 16,
+  "planeOffsetClasses": 10416,
+  "rawHistograms": 736,
+  "linearOrbits": 12,
+  "states": [
+    [
+      -9,
+      14,
+      1
+    ],
+    [
+      -5,
+      8,
+      1
+    ],
+    [
+      -1,
+      2,
+      1
+    ],
+    [
+      3,
+      -4,
+      1
+    ],
+    [
+      7,
+      -10,
+      1
+    ],
+    [
+      -1,
+      2,
+      -1
+    ],
+    [
+      3,
+      -12,
+      -1
+    ]
+  ],
+  "rows": [
+    {
+      "stencil": "0000000200021111",
+      "labeled": 840,
+      "raw": 40,
+      "ord": {
+        "l": 4,
+        "coarse": 431,
+        "splits": 577414,
+        "n": 279
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        267,
+        0,
+        279,
+        0,
+        0,
+        279
+      ]
+    },
+    {
+      "stencil": "0000000200111102",
+      "labeled": 1260,
+      "raw": 60,
+      "ord": {
+        "l": 15,
+        "coarse": 336,
+        "splits": 412132,
+        "n": 186
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        185,
+        0,
+        186,
+        0,
+        0,
+        186
+      ]
+    },
+    {
+      "stencil": "0000001100111111",
+      "labeled": 840,
+      "raw": 40,
+      "ord": {
+        "l": 14,
+        "coarse": 274,
+        "splits": 542336,
+        "n": 295
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        292,
+        295,
+        295,
+        295,
+        295,
+        295,
+        295
+      ]
+    },
+    {
+      "stencil": "0000001101010112",
+      "labeled": 2520,
+      "raw": 225,
+      "ord": {
+        "l": 15,
+        "coarse": 336,
+        "splits": 412132,
+        "n": 0
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "stencil": "0000001101010130",
+      "labeled": 560,
+      "raw": 60,
+      "ord": {
+        "l": 14,
+        "coarse": 363,
+        "splits": 533174,
+        "n": 37
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "stencil": "1000000100010113",
+      "labeled": 280,
+      "raw": 30,
+      "ord": {
+        "l": 7,
+        "coarse": 471,
+        "splits": 668786,
+        "n": 0
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "stencil": "1000000100011022",
+      "labeled": 840,
+      "raw": 40,
+      "ord": {
+        "l": 14,
+        "coarse": 363,
+        "splits": 533174,
+        "n": 285
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        282,
+        0,
+        285,
+        0,
+        0,
+        285
+      ]
+    },
+    {
+      "stencil": "1000000100012111",
+      "labeled": 1680,
+      "raw": 150,
+      "ord": {
+        "l": 13,
+        "coarse": 336,
+        "splits": 412132,
+        "n": 1
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "stencil": "1000000101111110",
+      "labeled": 840,
+      "raw": 40,
+      "ord": {
+        "l": 8,
+        "coarse": 274,
+        "splits": 542336,
+        "n": 298
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        291,
+        297,
+        298,
+        298,
+        291,
+        298,
+        298
+      ]
+    },
+    {
+      "stencil": "2000000000021111",
+      "labeled": 420,
+      "raw": 20,
+      "ord": {
+        "l": 8,
+        "coarse": 336,
+        "splits": 412132,
+        "n": 193
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        187,
+        0,
+        193,
+        0,
+        0,
+        187
+      ]
+    },
+    {
+      "stencil": "2000001101010110",
+      "labeled": 280,
+      "raw": 25,
+      "ord": {
+        "l": 1,
+        "coarse": 336,
+        "splits": 412132,
+        "n": 0
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "stencil": "3000000100010111",
+      "labeled": 56,
+      "raw": 6,
+      "ord": {
+        "l": 1,
+        "coarse": 363,
+        "splits": 533174,
+        "n": 0
+      },
+      "pass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "deep": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

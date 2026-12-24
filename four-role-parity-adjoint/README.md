@@ -83,3 +83,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 
 
 **06:44 Beijing, final rank-five positive template:** [nested spectral quotient [0,2,2,4]](beta8-rank5-B8-positive-0224-nested-quotient/README.md) and [independent audit](beta8-rank5-B8-positive-0224-nested-quotient/AUDIT.md) exclude all h=0,1,2. The four positive B8 rank-five support types of the affine signed classification are consequently closed; combining the prior Bmax4 and Bmax6 exclusions closes the actual rank-five beta-weight-eight inlet of the specified z=−4 tetrahedral branch. Higher ranks and other branches are not resolved; ν(9)={41,44}.
+
+
+**07:12 Beijing:** [joint-collapse rank-seven simplex exclusion](beta8-rank7-simplex-joint-collapse/README.md) with [independent RREF/D-first/Q-first audit](beta8-rank7-simplex-joint-collapse/AUDIT.md). Covers b∈U plus freely displaced ordinary K, and b∉U; 12 origin-preserving shifted quotient stencil types, 1,574 exact ordinary pairs, 84 geometry–augmentation branches and no physical signed match. The specified tetrahedral β8 rank-seven inlet is excluded; prior rank-five, rank-four and rank-three closures are separate. Rank-six remaining classes and other branches are open; ν(9)={41,44}.

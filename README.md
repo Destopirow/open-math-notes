@@ -19,6 +19,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ### Latest scoped additions (25 December Beijing)
 
+- **[Rank-seven tetrahedral β8 simplex inlet excluded](four-role-parity-adjoint/beta8-rank7-simplex-joint-collapse/README.md).** Real joint collapse kills the small plane and a potentially displaced doubled defect in a common quotient. All 651 two-planes × 16 offsets compress under origin-fixing GL4 to 12 types; independently reconstructed 1,574 ordinary pairs and seven sign states, zero completions. This eliminates rank seven in the specified actual branch; rank-six remaining sign/support cases are separate, ν(9)={41,44}.
+
 - **[Guess Number Arena complete stopping-frontier barrier](guess-number-arena-optimal-policy/complete-stopping-frontier-15442276/README.md).** Under the incumbent's fixed pre-frontier decisions, arbitrarily redesigning subsequent legal strategies cannot improve the exact 15,442,276/10! payoff. Independent complete replay of 986,410 targets, 889 edit roots, 958,232 real frontier histories, and 504 binary/66 residual local optima. This eliminates terminal-only search at that cut; not a global upper-bound reduction.
 
 - **[Rank-five tetrahedral beta-weight-eight inlet closed](four-role-parity-adjoint/beta8-rank5-B8-positive-0224-nested-quotient/AUDIT.md).** Final positive [0,2,2,4] support: actual spectral t-differences, s-half parity and one retained-bit quotient exclude all h; 800 source rows, 80 coarse survivors, zero independent eight-site joins. All four rank-five Bmax8 shapes now excluded; with earlier Bmax4/Bmax6 closures, the rank-five inlet is complete in this scoped actual branch. Higher ranks remain open; ν(9)={41,44}.
