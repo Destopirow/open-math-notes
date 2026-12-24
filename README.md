@@ -777,3 +777,8 @@ All new scopes independently checked by AI, not human peer review.
 All scopes above independently checked by AI; see [version and file index](CATALOG-DELTA.md).
 
 **05:30 Beijing:** [h0 antipodal parity closure](four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/README.md) independently completes this one positive B8 support template together with the previous h1/h2 proofs. No global ν(9) change.
+
+## 25 December 05:35 Beijing — two further checked tools
+
+- [Inverse R partition and additive reset circulation](guess-number-arena-optimal-policy/clean-r-inverse-partition-reset-cone/README.md): arbitrary partitions of equal-length injective targets, and polynomial decision for homogeneous equality/inequality partitions on finite rooted additive walks. Physical widths can exceed legal native nine; independent 406 partitions and width≤9 parity obstruction, no global interval change.
+- [Shared edge hold labels](ctmc-random-generator-occupation-depth/SEMI-MARKOV-SHARED-EDGE-HOLD-LABELS-EXACT-PATH-COVER.md): exact grouped depth for a fixed known semi-Markov support as a labelled task path cover under two structural conditions; equivalent Set Cover / NP-complete. Unknown-support exact depth separately open with an explicit gap example. Internal independent AI audit, not human peer review.

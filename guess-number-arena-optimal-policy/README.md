@@ -173,3 +173,5 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 
 - [Separator-inclusive clean R](clean-r-separator-oneshot-sqrt-width/README.md): for the separated matching family, log minimum literal single-query width Θ(√m log m) with known separators (versus Θ(m log m) without). In the true six-target posterior R037247 gives exact net score 36; this is local, not a new global lower bound. Canonical remains [15442046,21318993]/10!.
+
+- [Inverse R partition and reset-cone synthesis](clean-r-inverse-partition-reset-cone/README.md): equal-length injective targets with a common reset admit every partition at unbounded width; finite additive reset automata have an exact homogeneous partition feasibility test via rooted support and rational flow. 406 literal partitions independently checked; parity width24 but not any legal width≤9 for the six-target example. No change to canonical [15442046,21318993]/10!.
