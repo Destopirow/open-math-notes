@@ -1,0 +1,146 @@
+{
+  "N": 341505,
+  "out": [
+    {
+      "i": 158,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 159,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 168,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 170,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 173,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 187,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 232,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 326,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 342,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 349,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 356,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 358,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 518,
+      "type": "NO",
+      "comparisons": 638432,
+      "disjoint": 141088,
+      "keys": 191881
+    },
+    {
+      "i": 540,
+      "type": "NO",
+      "comparisons": 293152,
+      "disjoint": 13536,
+      "keys": 271745
+    },
+    {
+      "i": 605,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 638,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 647,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 656,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 716,
+      "type": "NO",
+      "comparisons": 208352,
+      "disjoint": 1312,
+      "keys": 311569
+    },
+    {
+      "i": 753,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 762,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 771,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 772,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 821,
+      "type": "UNKNOWN"
+    },
+    {
+      "i": 823,
+      "type": "NO",
+      "comparisons": 170752,
+      "disjoint": 0,
+      "keys": 341505
+    },
+    {
+      "i": 833,
+      "type": "UNKNOWN"
+    }
+  ],
+  "NO": 4,
+  "unknown": [
+    158,
+    159,
+    168,
+    170,
+    173,
+    187,
+    232,
+    326,
+    342,
+    349,
+    356,
+    358,
+    605,
+    638,
+    647,
+    656,
+    753,
+    762,
+    771,
+    772,
+    821,
+    833
+  ]
+}
