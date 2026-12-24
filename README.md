@@ -19,6 +19,8 @@ Independently checked proofs, precise scopes, and reproducible certificates in m
 
 ### Latest scoped additions (25 December Beijing)
 
+- **[Three rank-six β8 signed template classes excluded](four-role-parity-adjoint/beta8-rank6-three-classes-marked-pair-lift/README.md).** Independent marked full-span and physical pair-lift audit closes negative [0,8], positive [2,6]/[4,4], plus full-rank/h1 subcase of negative [2,6]. Only two nonzero-XOR negative classes remain in this specified actual β8 inlet; ν(9)={41,44}. Not all D9.
+
 - **[Guess Number Arena first-two-coin lower improvement](guess-number-arena-optimal-policy/complete-last-two-coin-layer-15442888/README.md).** Independent all-world replay of 461 physical destinations and signed outcome payoffs gives +612; current certified offline interval **[15,442,888, 21,318,993]/10!**. The fixed pre-cut strategy class is also independently proven optimal at that value; no timed score or global optimum claim.
 
 - **[Rank-seven tetrahedral β8 simplex inlet excluded](four-role-parity-adjoint/beta8-rank7-simplex-joint-collapse/README.md).** Real joint collapse kills the small plane and a potentially displaced doubled defect in a common quotient. All 651 two-planes × 16 offsets compress under origin-fixing GL4 to 12 types; independently reconstructed 1,574 ordinary pairs and seven sign states, zero completions. This eliminates rank seven in the specified actual branch; rank-six remaining sign/support cases are separate, ν(9)={41,44}.

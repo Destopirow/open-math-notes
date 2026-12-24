@@ -1,0 +1,121 @@
+{
+  "sums": [
+    1574,
+    1861226,
+    64
+  ],
+  "rows": [
+    {
+      "stencil": "0000000200021111",
+      "planeOffsets": 840,
+      "line": 4,
+      "ordinary": 279,
+      "qSplits": 288351,
+      "matched": 0
+    },
+    {
+      "stencil": "0000000200111102",
+      "planeOffsets": 1260,
+      "line": 15,
+      "ordinary": 186,
+      "qSplits": 227884,
+      "matched": 0
+    },
+    {
+      "stencil": "0000001100111111",
+      "planeOffsets": 840,
+      "line": 14,
+      "ordinary": 295,
+      "qSplits": 364256,
+      "matched": 28
+    },
+    {
+      "stencil": "0000001101010112",
+      "planeOffsets": 2520,
+      "line": 15,
+      "ordinary": 0,
+      "qSplits": 0,
+      "matched": 0
+    },
+    {
+      "stencil": "0000001101010130",
+      "planeOffsets": 560,
+      "line": 14,
+      "ordinary": 37,
+      "qSplits": 28784,
+      "matched": 0
+    },
+    {
+      "stencil": "1000000100010113",
+      "planeOffsets": 280,
+      "line": 7,
+      "ordinary": 0,
+      "qSplits": 0,
+      "matched": 0
+    },
+    {
+      "stencil": "1000000100011022",
+      "planeOffsets": 840,
+      "line": 14,
+      "ordinary": 285,
+      "qSplits": 306360,
+      "matched": 0
+    },
+    {
+      "stencil": "1000000100012111",
+      "planeOffsets": 1680,
+      "line": 13,
+      "ordinary": 1,
+      "qSplits": 1418,
+      "matched": 0
+    },
+    {
+      "stencil": "1000000101111110",
+      "planeOffsets": 840,
+      "line": 8,
+      "ordinary": 298,
+      "qSplits": 399485,
+      "matched": 36
+    },
+    {
+      "stencil": "2000000000021111",
+      "planeOffsets": 420,
+      "line": 8,
+      "ordinary": 193,
+      "qSplits": 244688,
+      "matched": 0
+    },
+    {
+      "stencil": "2000001101010110",
+      "planeOffsets": 280,
+      "line": 1,
+      "ordinary": 0,
+      "qSplits": 0,
+      "matched": 0
+    },
+    {
+      "stencil": "3000000100010111",
+      "planeOffsets": 56,
+      "line": 1,
+      "ordinary": 0,
+      "qSplits": 0,
+      "matched": 0
+    }
+  ],
+  "markedRepresentatives": 8,
+  "markedOrbitSize": 3360,
+  "survivingShiftCounts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "insideSectorSplits": [
+    355328,
+    0
+  ]
+}

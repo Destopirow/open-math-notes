@@ -1,0 +1,96 @@
+# Rank-six β8: both remaining positive shapes and the negative full eight-circuit
+
+**25 December 2026 Beijing. Research byline 德谬蕾 (Demiuleo). Independent AI audit passed (not human peer review).** [Independent audit](AUDIT.md). In the actual z=−4 tetrahedral small-P0, β-weight-eight branch, the following three affine-rank-six signed support classes admit no physical completion:
+
+* relation weight 4 or 6, maximum absolute signed Walsh 8 (positive [4,4] and positive [2,6]);
+* relation weight 8, maximum absolute signed Walsh 6 (negative [0,8], the full eight-circuit).
+
+The positive [0,8] class was already excluded by a different [rank-six shell and footprint proof](https://github.com/Destopirow/open-math-notes/tree/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/beta8-rank6-full-circuit-positive). The signed [4,4] and [2,6] negative classes are **not** claimed closed here. After independent verification, they are precisely the two remaining classes of this β8 inlet by the [actual affine signed classification](https://github.com/Destopirow/open-math-notes/blob/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/beta8-ordinary-blocks-and-signed-templates/SIGNED-RELATION-TEMPLATES.md) and prior rank 3,4,5,7 exclusions. No conclusion about all of D9, and ν(9) remains in {41,44}.
+
+## 1. Physical equations and the scope of a reusable quotient
+
+Work first in the physical w-quotient H'=F2^7. V is the affine direction space of β, of dimension six, h=dim(U∩V) is 1 or 2, and U is the two-dimensional direction of the anchored small unsigned A=J_U with signed bent α. Large unsigned C,D have masses 15,14; P,Q are their signed counts, so (C±P)/2 and (D±Q)/2 are nonnegative integer arrays. Put T=C+2D, Z=2C+D, W=P+2Q−3δ, N=2P+Q once the real defect is registered R=δ. B is the unsigned β-site multiset, β_s its *actual* signed version including its physical translation.
+
+For b=XOR of the eight sites nonzero, the [Plücker/real bent alignment](https://github.com/Destopirow/open-math-notes/blob/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/PLUCKER-REAL-BENT-PRODUCT-DIRECTION-ALIGNMENT.md) makes the b-plus R a signed singleton. Normalize it to δ by the common large-role translation/sign convention; k'=α'. In the resulting six-space the ordinary constant is 8J and the two equations are A*T+B*Z=8J+3K, α'*W+β_s*N=0. As in the [joint-collapse lemma](https://github.com/Destopirow/open-math-notes/tree/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/beta8-rank7-simplex-joint-collapse), select a linear two-plane L so that in the 16-site quotient A=K=4δ and α=mδ, m=±2. If b∉U take L=U'; if b∈U take L to contain the U'-line and the actual z with K'=2δ_a+2δ_z (a∈U'). No arbitrary double is set equal to an A site.
+
+For b=0 the [ordinary degree-two identity](https://github.com/Destopirow/open-math-notes/blob/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/CUT12-TETRA-PROJECTED-PARITY-PLUCKER.md) forces k to be a unit signed plane of the same direction as α. Two normalized bent signs of that same direction convolve to a signed singleton; after common registration R=δ, k=α and K=A since |k| accounts for all four units. There is **no b-fold** in this case. The H' ordinary constant is 4J. Any three-dimensional kernel containing U gives a 16-site quotient with the same A=K=4δ, α=mδ.
+
+In either construction the exact projected equations, writing lower-case for the four large projected arrays, are
+```
+4(c+2d)+B*(2c+d) = 32J+12δ,
+2(p+2q)+τ B_s*(2p+q) = 6δ .
+```
+Here B_s=B for positive, B_s=B−2δ_n for negative after initial actual common modulation to one negative vertex, and τ incorporates the common β sign and sign(m). A negative original vertex contributes this subtraction at its true projected site even if another vertex projects there too. For the physical negative full circuit there is one odd relation syndrome and precisely such a one-negative representative. The ordinary mass identity is 4·43+8·44=524=16·32+12.
+
+Universal input observation: any eight labeled images with zero XOR are an affine image of the full six-dimensional eight-circuit S={0,1,2,4,8,16,32,63}. Specify the first seven images on an affine basis; their XOR must be the eighth. This allows repetitions. If their affine rank is four, the linear part is surjective with two-dimensional kernel. Hence **all marked or unmarked stencils of full four-dimensional span** considered here are included among the same 651 planes × 16 offsets of S, or 12 origin-preserving GL(4,2) types as in the cited rank-seven proof. This does *not* physically promote a rank-six configuration to rank seven: only a necessary registered 16-site system is shared. In particular, when the affine span drops to three, that old theorem does not suffice.
+
+## 2. Mark the actual negative vertex: full circuit, b=0
+
+Redo signed feasibility on each of the twelve linear stencil types and every occupied mark n, not with the positive kernel. The unsigned 16-site enumeration is exactly the already audited one: on nonzero characters b_h=B̂(h)∈{0,4,−4} and
+```
+(4+2b_h) ĉ +(8+b_h) d̂ =12.
+```
+Choose one nonzero line for an eight-site first pass, enumerate all weak compositions of C mass 15, infer the coarse D; then split all unsigned C pairs in both ways with multiplicities, infer D on the complementary characters, and check both D halves. This gives 1,574 full ordinary pairs. Offsets have **not** been identified by affine translation.
+
+If P0=sum p,Q0=sum q, the scalar equation is (2+12τ)P0+(4+6τ)Q0=6. Under the true mass/parity bounds there are five possibilities: τ=+ gives (−1,2),(9,−12); τ=− gives (−3,12),(−1,2),(1,−8). For each d enumerate its actual signed allocations Q=d−2v, 0≤v≤d, of the required augmentation. At each character set u_h=τ(b_h−2χ_h(n)). It is even; in particular 2+2u_h≠0. The only candidate P has
+```
+p̂(h)=[6−(4+u_h)q̂(h)]/(2+2u_h).
+```
+Check integrality, parity, magnitude and the exact inverse against c pointwise, including its nonnegative two sign counts. Of 1,861,226 Q allocations tested before varying marks/relative signs, exactly 64 marked signed/ordinary records remain, all (P0,Q0,τ)=(1,−8,−1), and **none has a repeated B site**. Twenty-eight have linear canonical stencil 0000001100111111 and 36 have 1000000101111110; the other ten classes have no matches. These 64 records are coarse relaxations, not configurations on H'.
+
+**h1.** Here U meets V in a line. Choose a β pair difference outside that line (the differences span V), and enlarge U by it to a dimension-three kernel on H'. It intersects V in a plane, leaving a full-span four-dimensional B image with a repeated site. This is impossible by the just-computed marked result, whatever the negative vertex and v. The kernel is chosen, not presumed unique.
+
+**h2, β in the outer coset (v=1).** Here U⊂V; quotient by U first, leaving a rank-four local space and the outside bit. Then kill an outside vector. Varying its local part gives all sixteen *common quotient maps*, which shift the projected β and its mark together through all offsets. A genuine lift must admit a possibly different solution for every one. The 64 records have eight distinct marked representatives in the working linear bases. Their GL(4,2) orbit union has 3,360 marked histograms. For **each** representative, only eight of the sixteen simultaneous translations lie in this union. Thus every orientation has an impossible quotient. This argument does not shift just β inside a fixed physical completion.
+
+**h2, β in the origin coset (v=0).** Keep both labels of H'/U, and use any one outside lift to identify their local coordinates in the final 16-site projection. For every surviving combined unsigned c,d, its label-1 part satisfies the homogeneous-defect ordinary system
+```
+4(c1+2d1)+B*(2c1+d1)=16J
+```
+on 16 sites; B does not switch labels here, and K occurs only on label 0. Enumerate every 0≤c1≤c, without even fixing its population. Then
+```
+d̂1(h)=[256·1_(h=0)−(4+2b_h)ĉ1(h)]/(8+b_h).
+```
+Denominators never vanish (b_0=8, others 0,±4). Across the 64 exact coarse records every one of 355,328 choices fails the integer interval 0≤d1≤d. This closes the last case, hence the negative full eight-circuit. No reliance on its positive sibling's shell obstruction.
+
+## 3. Both remaining positive templates: distinguish the true image rank
+
+In positive [2,6] the six points in the unique affine relation form a full six-circuit in a rank-four space E; the other two are independent modulo E. Their difference is b, so the b-fold is the six-circuit plus a **double** outside E. In positive [4,4], the four relation points form a plane of direction E and the four remaining directions are independent modulo E. Folding their XOR b turns those four points into a second affine plane with direction F transverse to E, in a separate coset of E+F. The b-fold ordinary kernel in both cases has affine direction V' of rank five inside an ambient six-space, and signed kernel ±B at the same offset.
+
+Select L as in §1. If L is not contained in V', the true B image spans the entire four-dimensional quotient and has zero XOR. Positive full-span is impossible by the 12-type positive result in the public rank-seven paper, via the universal-input observation (both actual physical role equations coincide). **If L⊂V'**, B has local affine rank three, not four. Since U'⊂L this entails h=2. The original two V-labels are retained with β in label v∈{0,1}. Split the 16 sites into two labeled eight-site spaces. The local multiplicities of B sum to 8, have XOR 0, and affinely span F2^3. Thus the three-dimensional nontrivial Fourier values are 0 or ±4. Enumerating all eight-site nonnegative compositions of 8 with this property and identifying only GL(3,2) gives exactly 13 templates (see positive-results.json), all tested in each label v. Allowing all such templates only enlarges the physical search.
+
+For each v the true unsigned and signed **outer** populations C_i,D_i,p_i,q_i satisfy
+```
+4(C_i+2D_i)+8(2C_(i⊕v)+D_(i⊕v)) = 256+12·1_(i=0),
+2(p_i+2q_i)+8τ(2p_(i⊕v)+q_(i⊕v)) = 6·1_(i=0).
+```
+Use masses 15,14, 0<C_i,0<D_i and their signed parity/capacities. Positivity is the previously imposed full projected rank of each physical role (all small points of each role are in just one V label; if the large points also have a single label, the projected cut/outer two-bit support has at most two points and is not full affine rank). Equivalently use **only** the already audited [rank-six positive signed register](https://github.com/Destopirow/open-math-notes/tree/2238dae808778e886860996207a1d542124fd101/four-role-parity-adjoint/beta8-signed-quotient-bank): its 140 h2 rows normalize to exactly these 70 tuples (C,D,p,q,v,τ). The optional bank checker verifies equality on the full pinned source, so no result requires inferring absent rows from an informal population pattern.
+
+**16 sites, with the possible outer singularity retained.** Sum over the two labels first. For each coarse unsigned c=c0+c1 of mass 15 on eight positions, infer d=d0+d1 by the ordinary Fourier formula on the nontrivial local characters; d̂(0)=14. Enumerate all unsigned differences m=c0−c1 compatible with c. For the eight missing characters flip the local B̂ by (−1)^v. At *nontrivial local* frequencies infer the D difference by the same formula; at the **outer-only** frequency use the registered D_0−D_1 and check the scalar equation separately, never divide by 8−8. Equivalently, inverse with the missing DC term still zero and add that registered term before forming the two D halves. Test all unsigned integrality and nonnegativity. With the prescribed two-label signed Q totals enumerate all compatible negative counts separately in each cell. Compute p̂=(6−(4+τb_h)q̂)/(2+2τb_h), valid even for b_h=±8, verify the two registered signed P totals and the full inverse against c.
+
+Across the 26 (stencil,v) scopes: 31,860 coarse unsigned pairs, 7,472,799 split C assignments at an admissible C population, 40,602 exact ordinary pairs; these counts include reusing a coarse stencil at different v. Exactly four normalized geometry–population–sign scopes survive: v=1, C=(7,8), D=(2,12), p=(−1,0), q=(2,0), τ either sign; B in the local coset is twice an affine-independent four-point tetrahedron T. Its two *linear* codes 00020222 and 20000222 reflect an unimportant local offset in the outside label. Because the outside lift is free here, choose coordinates T={0,1,2,4}. Under this single normalization, keep **all** full c,d,P,Q assignments, not just distinct signatures. There are 72, 36 per τ.
+
+## 4. A physical one-bit refinement shared by the two shapes
+
+We claim that in either positive physical support there is a line L1⊂L such that on recovering one bit from the coarse L-cosets, **exactly two tetra pairs remain unsplit and the other two split**.
+
+* In [2,6] the original doubled site accounts for one entire tetra bin. The six distinct circuit points occupy the other three bins in pairs. Their three differences are nonzero elements of L, sum to zero by the actual six-circuit relation and are distinct (equivalently no four-term subrelation). They are the three nonzero elements of L. Take any line L1. The original doubled site and one pair remain doubles; the other pairs split.
+* In [4,4] neither plane may project to a point (weight four) nor to a plane (four coplanar sites cannot be the four affine-independent tetra vertices). Both project to lines, each filling two different bins with multiplicity two. The two pair directions generating their kernels in L are different because the original E,F are transverse. Taking one of these lines as L1 leaves the two bins from its plane doubled and splits the two from the other plane.
+
+Normalize the two unsplit vertices to 0 and 1 within T. For clarity, any permutation of the four vertices is an affine map on the local F2^3; it is realized with the anchor fixed by the linear map (x,j_outer)↦(Mx+j_outer z,j_outer) because v=1. Also choose the section of the extra bit so both unsplit doubles lie on its zero side. This uses a linear functional of x and the outer bit: arbitrary prescribed bit values on an affine basis of the outside coset extend linearly. The anchored small-role/defect positions, all at coarse local zero in label 0, do not move. The **difference** of the true ordinary 32-site B kernel along this bit is therefore G=2(δ_0+δ_1); the signed kernel has the same difference times τ. This registration is not an independent shift of the large roles.
+
+Let primes denote differences between new-bit zero and one sites in each cell. The ordinary A difference is aδ_0 with a=4 (fully collapsed) or 0 (two doubles across the bit). Normalize the signed α difference as 2sδ_0 with s=±1 after dividing out sign(m) as before. The K difference is kδ_0 with k∈{−4,0,4}. Indeed in the b-out case it is the true image of A; in b-in it is two doubles originally at the signed-impulse site and the possible residual position, both in L. If a=4, α sits at the anchored zero side (s=1) and at least two K units are there, so allow k=0,4. When a=0 generously allow either s and all three k. The constant 16J at the intermediate quotient has *zero* bit difference. With T'=c'+2d', Z'=2c'+d', W'=p'+2q'−3δ_(origin), N'=2p'+q', the difference equations on the two outer labels are exactly
+```
+a T'_i + G*Z'_(i⊕1) = 3k δ_(i=0,x=0),
+2s W'_i + τ G*N'_(i⊕1) = 0.
+```
+At every coarse site split each of its four actual sign counts (c±p)/2,(d±q)/2 into two nonnegative parts in every possible way. Subtraction gives all compatible (T',Z',W',N'). The equations separate into the four pairs (x,x⊕1). For each label on a pair, 3kδ−aT' must be constant on the two sites, as must −2sW'. The quantities supplied to the opposite label are 2 times the pair sum of Z' and 2τ times the pair sum of N'. Match the two demanded and two supplied integers in both directions. An actual lift has a match on *each* pair for one common (a,s,k). None of the 72 configurations does for any permitted registration. This proves the positive [2,6] and [4,4] claims without ever treating an intermediate configuration as a lift.
+
+## Narrow information on the two still-open negative shapes
+
+Their actual Bmax6 modulation has one marked negative vertex in the unique relation; after the b-plus fold it is again a genuine subtraction of 2δ_n at the projected site. Thus the **marked full-span** check in §2 still applies whenever L is not contained in V'. For [2,6] the original two coloops have already merged to a double; any later projection retains some multiplicity ≥2, whereas no marked full-span survivor has one. This excludes the entire full-span subcase of negative [2,6], in particular h1 (the U image contains an outside direction there). For negative [4,4], any such full-span survivor must instead belong to the two specific marked types and to (1,−8,−1); these are restrictions, not existence. We do not transfer the h2 outside-kernel freedom from the unbent full eight-circuit or the positive 32-site signed kernel to these cases. The kernel/image-rank-three negative cases, in particular, have not been globally checked in this freeze.
+
+## Reproduce, audit, and stop boundary
+
+Run `node verify.cjs negative > minus.json` and `node verify.cjs positive > plus.json`; compare to negative-results.json and positive-results.json respectively. These main certificates have no external dependencies. Optional `node check-bank.cjs /path/to/open-math-notes` verifies the signed population link at source commit `3a484a61231f5d9ebd1675c03a40da13fa5c9736`: ordinary blob `79c69dcf01a9e3ec212fe015fe2a6020adeeaa1f`, signed 6-8 shard blob `1d2838b0ba4852e3f5199fc632d650f41d4d85dd`. The inherited 16-site ordinary enumerator is shared with the prior rank-seven proof, not claimed as a new independent implementation. All arithmetic is on small exact integers/dyadic ordinary inverses or exact divisibility tests of explicitly bounded small numerators; no solver tolerances or search cutoff.
+
+Independent checks of highest value: (1) rederive the 16-site marked negative candidates and vary the *kernel*, not the β phase, in the outside case; separately split the true untouched origin-coset case before any charge inference. (2) Confirm local image rank three forces h2; check both real pair-splitting configurations, both signed impulse positions and free ordinary K double, anchor-preserving coordinate changes, complete enumeration of the 72 exact records and the 32-site difference equations. The published shell methods, Plücker registration, actual signed classification and previously audited full-span ordinary search are direct ancestors. The new steps are the marked full-span terminal with its two different outer restorations, and the common two-unsplit/two-split direction that eliminates both positive nonzero-XOR shapes. No priority claim for standard Fourier inversion or quotienting. Next: remaining negative cases; future work on the two **negative** nonzero-XOR classes must recompute their actual marked kernels and cannot take the positive two-pair difference as a signed equation. No scope or global-bound promotion without audit.

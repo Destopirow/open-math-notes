@@ -1,0 +1,307 @@
+{
+  "registers": 70,
+  "localStencils": 13,
+  "totals": [
+    31860,
+    7472799,
+    40602
+  ],
+  "rows": [
+    {
+      "key": "00020222",
+      "e": 0,
+      "coarse": 1022,
+      "splits": 278104,
+      "ordinary": 768,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00020222",
+      "e": 1,
+      "coarse": 1022,
+      "splits": 193624,
+      "ordinary": 3650,
+      "matchedScopes": 2
+    },
+    {
+      "key": "00021113",
+      "e": 0,
+      "coarse": 431,
+      "splits": 123904,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00021113",
+      "e": 1,
+      "coarse": 431,
+      "splits": 86630,
+      "ordinary": 279,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00041111",
+      "e": 0,
+      "coarse": 2711,
+      "splits": 763401,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00041111",
+      "e": 1,
+      "coarse": 2711,
+      "splits": 531717,
+      "ordinary": 9525,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00111122",
+      "e": 0,
+      "coarse": 498,
+      "splits": 109902,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "00111122",
+      "e": 1,
+      "coarse": 498,
+      "splits": 75562,
+      "ordinary": 548,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10010114",
+      "e": 0,
+      "coarse": 4868,
+      "splits": 1261667,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10010114",
+      "e": 1,
+      "coarse": 4868,
+      "splits": 870783,
+      "ordinary": 9525,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10010132",
+      "e": 0,
+      "coarse": 514,
+      "splits": 142262,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10010132",
+      "e": 1,
+      "coarse": 514,
+      "splits": 98976,
+      "ordinary": 279,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10011221",
+      "e": 0,
+      "coarse": 470,
+      "splits": 108654,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "10011221",
+      "e": 1,
+      "coarse": 470,
+      "splits": 74744,
+      "ordinary": 548,
+      "matchedScopes": 0
+    },
+    {
+      "key": "11111111",
+      "e": 0,
+      "coarse": 274,
+      "splits": 117197,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "11111111",
+      "e": 1,
+      "coarse": 274,
+      "splits": 82539,
+      "ordinary": 399,
+      "matchedScopes": 0
+    },
+    {
+      "key": "20000222",
+      "e": 0,
+      "coarse": 1071,
+      "splits": 292671,
+      "ordinary": 800,
+      "matchedScopes": 0
+    },
+    {
+      "key": "20000222",
+      "e": 1,
+      "coarse": 1071,
+      "splits": 203931,
+      "ordinary": 3650,
+      "matchedScopes": 2
+    },
+    {
+      "key": "20001113",
+      "e": 0,
+      "coarse": 471,
+      "splits": 143555,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "20001113",
+      "e": 1,
+      "coarse": 471,
+      "splits": 100299,
+      "ordinary": 279,
+      "matchedScopes": 0
+    },
+    {
+      "key": "20021111",
+      "e": 0,
+      "coarse": 336,
+      "splits": 88410,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "20021111",
+      "e": 1,
+      "coarse": 336,
+      "splits": 61904,
+      "ordinary": 548,
+      "matchedScopes": 0
+    },
+    {
+      "key": "30010112",
+      "e": 0,
+      "coarse": 363,
+      "splits": 115112,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "30010112",
+      "e": 1,
+      "coarse": 363,
+      "splits": 81318,
+      "ordinary": 279,
+      "matchedScopes": 0
+    },
+    {
+      "key": "40001111",
+      "e": 0,
+      "coarse": 2901,
+      "splits": 861290,
+      "ordinary": 0,
+      "matchedScopes": 0
+    },
+    {
+      "key": "40001111",
+      "e": 1,
+      "coarse": 2901,
+      "splits": 604643,
+      "ordinary": 9525,
+      "matchedScopes": 0
+    }
+  ],
+  "surv": [
+    {
+      "key": "00020222",
+      "e": 1,
+      "C": [
+        7,
+        8
+      ],
+      "D": [
+        2,
+        12
+      ],
+      "p": [
+        -1,
+        0
+      ],
+      "q": [
+        2,
+        0
+      ],
+      "tau": -1
+    },
+    {
+      "key": "00020222",
+      "e": 1,
+      "C": [
+        7,
+        8
+      ],
+      "D": [
+        2,
+        12
+      ],
+      "p": [
+        -1,
+        0
+      ],
+      "q": [
+        2,
+        0
+      ],
+      "tau": 1
+    },
+    {
+      "key": "20000222",
+      "e": 1,
+      "C": [
+        7,
+        8
+      ],
+      "D": [
+        2,
+        12
+      ],
+      "p": [
+        -1,
+        0
+      ],
+      "q": [
+        2,
+        0
+      ],
+      "tau": -1
+    },
+    {
+      "key": "20000222",
+      "e": 1,
+      "C": [
+        7,
+        8
+      ],
+      "D": [
+        2,
+        12
+      ],
+      "p": [
+        -1,
+        0
+      ],
+      "q": [
+        2,
+        0
+      ],
+      "tau": 1
+    }
+  ],
+  "symmetryNormalizedFullConfigurations": 72,
+  "compatible32SiteRegistrations": 0
+}

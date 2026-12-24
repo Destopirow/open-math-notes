@@ -86,3 +86,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 
 
 **07:12 Beijing:** [joint-collapse rank-seven simplex exclusion](beta8-rank7-simplex-joint-collapse/README.md) with [independent RREF/D-first/Q-first audit](beta8-rank7-simplex-joint-collapse/AUDIT.md). Covers b∈U plus freely displaced ordinary K, and b∉U; 12 origin-preserving shifted quotient stencil types, 1,574 exact ordinary pairs, 84 geometry–augmentation branches and no physical signed match. The specified tetrahedral β8 rank-seven inlet is excluded; prior rank-five, rank-four and rank-three closures are separate. Rank-six remaining classes and other branches are open; ν(9)={41,44}.
+
+
+- [Rank-six three classes: marked full circuit and shared pair-lift](beta8-rank6-three-classes-marked-pair-lift/README.md): independent audit excludes the negative full eight-circuit and both remaining positive nonzero-XOR shapes; also negative [2,6] full four-dimensional projection/h1. Two negative nonzero-XOR classes remain open, ν(9)={41,44}.
