@@ -182,3 +182,26 @@ The compare from `c92847fe1a8a` through `cda546752967` contains these 8 new dire
 - [`physical-modular-projection-defect-cap/NU8-27-EXTENSION-OBSTRUCTION-P4-Q16.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/physical-modular-projection-defect-cap/NU8-27-EXTENSION-OBSTRUCTION-P4-Q16.md)
 - [`smooth-convex-covariogram-cap-sign-graph/TRANSVERSE-CAP-INSTABILITY.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/smooth-convex-covariogram-cap-sign-graph/TRANSVERSE-CAP-INSTABILITY.md)
 - [`smooth-convex-covariogram-cap-sign-graph/WIDTH-FIBRE-UNKNOWN-TEMPLATE.md`](https://github.com/Destopirow/open-math-notes/blob/cda546752967beaa99feab0693eb62a60ec61500/smooth-convex-covariogram-cap-sign-graph/WIDTH-FIBRE-UNKNOWN-TEMPLATE.md)
+
+## December 24 — 17:32 Beijing content snapshot
+
+Compared content snapshots `cda546752967` to `801e9aa9b90f`: [5 new project README paths and 10 new supplementary mathematical proof notes](https://github.com/Destopirow/open-math-notes/compare/cda546752967beaa99feab0693eb62a60ec61500...801e9aa9b90fbeed8fca31ed9f70e57701b9f910). This is a navigation delta, not a count of theorems; certificates and audits stay with their corresponding mathematical notes.
+
+### New project README paths
+- [`davenport-fourier-dimension-eight-exact-thirty`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/README.md)
+- [`guess-number-arena-optimal-policy/banded-two-descending-chain-transfer`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/guess-number-arena-optimal-policy/banded-two-descending-chain-transfer/README.md)
+- [`guess-number-arena-optimal-policy/low-L-two-sentinel-adaptivity`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/guess-number-arena-optimal-policy/low-L-two-sentinel-adaptivity/README.md)
+- [`overlapping-subspace-convolution-rigidity`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/overlapping-subspace-convolution-rigidity/README.md)
+- [`rational-stieltjes-fantappie-direction-and-curvature`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/rational-stieltjes-fantappie-direction-and-curvature/README.md)
+
+### New supplementary proof notes
+- [`davenport-fourier-dimension-eight-exact-thirty/A27-P6-FULL-CIRCUIT-QUOTIENT-AND-DIRECTION-COVER.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/A27-P6-FULL-CIRCUIT-QUOTIENT-AND-DIRECTION-COVER.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/A27-P6-RANK4-FOUR-RELATION-DIRECTION-BUDGET.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/A27-P6-RANK4-FOUR-RELATION-DIRECTION-BUDGET.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/A27-P6-RANK5-SIMPLEX-LOCAL-FOOTPRINT-QUOTIENT.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/A27-P6-RANK5-SIMPLEX-LOCAL-FOOTPRINT-QUOTIENT.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/A27-PURE-SIGN-QUADRATIC-RADICAL-AND-CIRCUIT-PACKING.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/A27-PURE-SIGN-QUADRATIC-RADICAL-AND-CIRCUIT-PACKING.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/D9-NO-SUCCESSIVE-DEFECT3.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/D9-NO-SUCCESSIVE-DEFECT3.md)
+- [`davenport-fourier-dimension-eight-exact-thirty/DEFECT3-FLAGGED-CLASSIFICATION.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/davenport-fourier-dimension-eight-exact-thirty/DEFECT3-FLAGGED-CLASSIFICATION.md)
+- [`overlapping-subspace-convolution-rigidity/CANONICAL-NESTED-CARRIER-PEELING.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/overlapping-subspace-convolution-rigidity/CANONICAL-NESTED-CARRIER-PEELING.md)
+- [`overlapping-subspace-convolution-rigidity/EXPOSED-CAP-EXTRACTION.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/overlapping-subspace-convolution-rigidity/EXPOSED-CAP-EXTRACTION.md)
+- [`rational-stieltjes-fantappie-direction-and-curvature/ELLIPSOIDAL-SUPPORT-SHARP-RATIONAL-STIELTJES-ORDER-NULL-BOUNDARY-WEIGHT.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/rational-stieltjes-fantappie-direction-and-curvature/ELLIPSOIDAL-SUPPORT-SHARP-RATIONAL-STIELTJES-ORDER-NULL-BOUNDARY-WEIGHT.md)
+- [`rational-stieltjes-fantappie-direction-and-curvature/POSITIVE-RATIONAL-STIELTJES-HYPERBOLIC-SUPPORT-AND-CURVATURE-ORDER-OBSTRUCTION.md`](https://github.com/Destopirow/open-math-notes/blob/801e9aa9b90fbeed8fca31ed9f70e57701b9f910/rational-stieltjes-fantappie-direction-and-curvature/POSITIVE-RATIONAL-STIELTJES-HYPERBOLIC-SUPPORT-AND-CURVATURE-ORDER-OBSTRUCTION.md)
