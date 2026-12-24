@@ -1,0 +1,69 @@
+{
+  "stats": [
+    {
+      "rank": 1,
+      "raw": 15,
+      "valid": 6,
+      "mod": 6,
+      "classes": 6,
+      "bins": 6,
+      "checks": 0
+    },
+    {
+      "rank": 2,
+      "raw": 290,
+      "valid": 105,
+      "mod": 61,
+      "classes": 27,
+      "bins": 27,
+      "checks": 34
+    },
+    {
+      "rank": 3,
+      "raw": 6239,
+      "valid": 2232,
+      "mod": 648,
+      "classes": 113,
+      "bins": 113,
+      "checks": 535
+    },
+    {
+      "rank": 4,
+      "raw": 114181,
+      "valid": 40456,
+      "mod": 5562,
+      "classes": 383,
+      "bins": 383,
+      "checks": 5179
+    },
+    {
+      "rank": 5,
+      "raw": 1228507,
+      "valid": 410248,
+      "mod": 27089,
+      "classes": 823,
+      "bins": 823,
+      "checks": 26266
+    }
+  ],
+  "min": [
+    0,
+    241,
+    571,
+    11
+  ],
+  "bijections": [
+    6,
+    27,
+    113,
+    383,
+    823
+  ],
+  "physical": 823,
+  "physicalMin": [
+    0,
+    241,
+    571,
+    11
+  ]
+}
