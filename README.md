@@ -731,3 +731,6 @@ The topic entries below retain the original proofs and artifact links. The [pinn
 
 
 - **[Random row spectral lower-tail power, log degree and exact constants](random-row-spectral-tail-volume-pivot/README.md).** Classical volume-pivot selection used for actual random angular rank loss under independent Gaussian/spherical directions and positive independent or monomial-coupled scales. Exact fixed-dimensional powers/log degrees via finite pivot complements, and strict scale-dominated leading coefficient for the sum of r smallest eigenvalues. No high-dimensional uniform or angular-critical coefficient claim.
+
+
+- **[Mixed R schema, L parity and physical G frontier](guess-number-arena-optimal-policy/mixed-r-block-parity-g-frontier/README.md).** True joint observation compiler with repeated physical adjacency slots; all 986410 targets independently checked. Actual same-width R refinement and state-saving when schema rigid, but contraction can lose prefix sharing earlier. Exact posterior counting, no new whole-game score or bound.

@@ -157,3 +157,6 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 
 **Physical R unknown-gap path cover:** [Exact path-cover profile and sharp native robust boundary](r-unknown-gap-path-cover-fusion/README.md): with at least one external name, native width ≤9 forces nonzero across all orders only for a full bidirected triple and one external name. Independent full 986410-target replay verifies Y/L/R scores 453240/462120/466320 on the selected root, no wrong guesses; local, not a canonical bound change.
+
+
+- **[Mixed R schema, L parity and physical G frontier](mixed-r-block-parity-g-frontier/README.md).** True joint observation compiler with repeated physical adjacency slots; all 986410 targets independently checked. Actual same-width R refinement and state-saving when schema rigid, but contraction can lose prefix sharing earlier. Exact posterior counting, no new whole-game score or bound.
