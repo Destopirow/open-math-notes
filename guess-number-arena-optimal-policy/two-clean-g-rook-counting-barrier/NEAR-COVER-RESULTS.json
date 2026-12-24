@@ -1,0 +1,253 @@
+{
+  "N": 986410,
+  "M": "3628800",
+  "rows": [
+    {
+      "k": 0,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 0,
+      "labels": 1,
+      "raw": "362880"
+    },
+    {
+      "k": 1,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 1,
+      "labels": 1,
+      "raw": "40320"
+    },
+    {
+      "k": 1,
+      "d": 1,
+      "tries": 8,
+      "live": 8,
+      "maxOptions": 0,
+      "labels": 2,
+      "raw": "322560"
+    },
+    {
+      "k": 2,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 2,
+      "raw": "10080"
+    },
+    {
+      "k": 2,
+      "d": 1,
+      "tries": 14,
+      "live": 14,
+      "maxOptions": 2,
+      "labels": 4,
+      "raw": "141120"
+    },
+    {
+      "k": 2,
+      "d": 2,
+      "tries": 42,
+      "live": 42,
+      "maxOptions": 0,
+      "labels": 2,
+      "raw": "211680"
+    },
+    {
+      "k": 3,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 2,
+      "raw": "1440"
+    },
+    {
+      "k": 3,
+      "d": 1,
+      "tries": 22,
+      "live": 18,
+      "maxOptions": 2,
+      "labels": 5,
+      "raw": "25920"
+    },
+    {
+      "k": 3,
+      "d": 2,
+      "tries": 142,
+      "live": 130,
+      "maxOptions": 2,
+      "labels": 6,
+      "raw": "145440"
+    },
+    {
+      "k": 4,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 3,
+      "raw": "480"
+    },
+    {
+      "k": 4,
+      "d": 1,
+      "tries": 28,
+      "live": 20,
+      "maxOptions": 2,
+      "labels": 8,
+      "raw": "9600"
+    },
+    {
+      "k": 4,
+      "d": 2,
+      "tries": 260,
+      "live": 216,
+      "maxOptions": 2,
+      "labels": 9,
+      "raw": "69120"
+    },
+    {
+      "k": 5,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 3,
+      "raw": "96"
+    },
+    {
+      "k": 5,
+      "d": 1,
+      "tries": 36,
+      "live": 20,
+      "maxOptions": 2,
+      "labels": 10,
+      "raw": "1920"
+    },
+    {
+      "k": 5,
+      "d": 2,
+      "tries": 460,
+      "live": 256,
+      "maxOptions": 2,
+      "labels": 22,
+      "raw": "17280"
+    },
+    {
+      "k": 6,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 6,
+      "raw": "48"
+    },
+    {
+      "k": 6,
+      "d": 1,
+      "tries": 42,
+      "live": 18,
+      "maxOptions": 2,
+      "labels": 21,
+      "raw": "864"
+    },
+    {
+      "k": 6,
+      "d": 2,
+      "tries": 654,
+      "live": 282,
+      "maxOptions": 2,
+      "labels": 48,
+      "raw": "7920"
+    },
+    {
+      "k": 7,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 6,
+      "raw": "16"
+    },
+    {
+      "k": 7,
+      "d": 1,
+      "tries": 50,
+      "live": 14,
+      "maxOptions": 2,
+      "labels": 24,
+      "raw": "224"
+    },
+    {
+      "k": 7,
+      "d": 2,
+      "tries": 954,
+      "live": 234,
+      "maxOptions": 2,
+      "labels": 60,
+      "raw": "2064"
+    },
+    {
+      "k": 8,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 12,
+      "raw": "16"
+    },
+    {
+      "k": 8,
+      "d": 1,
+      "tries": 56,
+      "live": 8,
+      "maxOptions": 2,
+      "labels": 45,
+      "raw": "128"
+    },
+    {
+      "k": 8,
+      "d": 2,
+      "tries": 1224,
+      "live": 192,
+      "maxOptions": 2,
+      "labels": 112,
+      "raw": "1152"
+    },
+    {
+      "k": 9,
+      "d": 0,
+      "tries": 1,
+      "live": 1,
+      "maxOptions": 2,
+      "labels": 12,
+      "raw": "16"
+    },
+    {
+      "k": 9,
+      "d": 1,
+      "tries": 64,
+      "live": 0,
+      "maxOptions": 0,
+      "labels": 0,
+      "raw": "0"
+    },
+    {
+      "k": 9,
+      "d": 2,
+      "tries": 1624,
+      "live": 112,
+      "maxOptions": 2,
+      "labels": 113,
+      "raw": "512"
+    }
+  ],
+  "totalLabels": 539,
+  "totalTries": 5690,
+  "totalLive": 1594,
+  "raw": "1372896"
+}

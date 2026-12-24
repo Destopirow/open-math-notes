@@ -1,0 +1,13 @@
+const F=[1,1,2,6,24,120,720,5040,40320,362880],Q=[{q:"012345678",c:4},{q:"103254769",c:5},{q:"234567890",c:4}];function G(q,c,t){let a=0,b=0;for(let i=0;i<q.length;i++)if(q[i]===t[i]){if(i<c)a++;else b++}return 10*a+b}
+function solve(){let tree=new Map,N=0,M=0;function visit(t,k,mask){if(t.length===k){N++;M+=F[9-k];let w=F[9-k],p=tree;for(let a of Q){let z=G(a.q,a.c,t);if(!p.has(z))p.set(z,{M:0,W:0,T:null,C:new Map});let x=p.get(z);x.M+=w;if(w>x.W||w===x.W&&t<x.T){x.W=w;x.T=t}p=x.C}return}for(let d=0;d<=9;d++)if(d!==k&&!(mask>>d&1))visit(t+d,k,mask|1<<d)}
+ for(let k=0;k<=9;k++)visit("",k,0);
+ let scores=[],decisions=[];function val(x,depth,limit){let b=[9,7,5][depth],s=Math.max(0,(b+1)*x.W-x.M),next=depth<limit?[...x.C.values()].reduce((a,y)=>a+val(y,depth+1,limit),0):0;let cont=depth<limit&&next>s;x["a"+limit]=cont?"query":s>0?"guess":"zero";return cont?next:s}
+ for(let l=0;l<3;l++){scores.push([...tree.values()].reduce((a,x)=>a+val(x,0,l),0));let D=[{guess:0,query:0,zero:0},{guess:0,query:0,zero:0},{guess:0,query:0,zero:0}];function walk(x,d){let a=x["a"+l];D[d][a]++;if(a==="query")for(let y of x.C.values())walk(y,d+1)}for(let x of tree.values())walk(x,0);decisions.push(D)}
+ let check=[0,0,0];function replay(t,k,mask){if(t.length===k){let w=F[9-k];for(let l=0;l<3;l++){let p=tree;for(let d=0;d<=l;d++){let x=p.get(G(Q[d].q,Q[d].c,t)),a=x["a"+l];if(a==="guess"){check[l]+=w*(t===x.T?[9,7,5][d]:-1);break}if(a==="zero")break;p=x.C}}return}for(let d=0;d<=9;d++)if(d!==k&&!(mask>>d&1))replay(t+d,k,mask|1<<d)}for(let k=0;k<=9;k++)replay("",k,0);if(JSON.stringify(check)!==JSON.stringify(scores))throw Error("score");
+ // actual clean triple on full observed support length6
+ let D="012789",C=[D,D.slice(1)+D[0],D.slice(2)+D.slice(0,2)],hist={},p=0;function perm(t,A){if(!A.length){let H=C.map(q=>G(q,3,t)),z=H.map(a=>Math.floor(a/10)+a%10).reduce((a,b)=>a+b,0),cover=[...t].every((d,i)=>C.some(q=>q[i]===d));if(cover!== (z===6))throw Error("cover equivalence");if(cover){p++;let k=H.join(",");hist[k]=(hist[k]||0)+1}return}for(let i=0;i<A.length;i++)perm(t+A[i],A.slice(0,i)+A.slice(i+1))}perm("",D);
+ // independent permanent subset DP on union cubic graph
+ let E=Array(64).fill(0);E[0]=1;for(let m=0;m<64;m++){let i=0;for(let x=m;x;x&=x-1)i++;if(i===6)continue;for(let d of D)if(C.some(q=>q[i]===d)&&!(m>>D.indexOf(d)&1))E[m|1<<D.indexOf(d)]+=E[m]}if(E[63]!==p)throw Error("perm");
+ return {N,M,scores,decisions,cubic:{support:D,words:C,cover:p,raw:p*F[3],hist}}
+}
+console.log(JSON.stringify(solve(),null,2));
