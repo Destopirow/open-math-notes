@@ -30,3 +30,5 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **Complete rank-six plane case:** [nontransverse intersection-line and contained-plane cases](CUT12-PLANE-R6-NONTRANSVERSE-KERNEL-TRIANGLE.md) independently excluded by parity derivative and true dual triangle mass divisibility; together with the transverse exclusion this rules out all rank6 Q0 in actual z−4 plane. Ranks4/5, tetra and other scalar profiles remain open.
 
 **Complete z−4 plane exclusion:** [rank4/5 entire block-quotient closure](CUT12-PLANE-RANK45-COMPLETE-BLOCK-QUOTIENT.md) with independent analytic and [finite population census](CUT12-PLANE-RANK45-INDEPENDENT-RESULTS.json). Rank3 and rank6 already excluded, so every actual z−4 plane case is excluded. Tetrahedral P0 and other scalar profiles remain open; ν(9) unchanged.
+
+**Tetrahedral z−4 branch:** [exact mass-four anti-weighing forms and three β exclusions](CUT12-TETRA-XOR-ANTI-WEIGHING.md). True physical K has one of three shapes; β empty, pair, and positive-sign four-point plane excluded by partial integer odd-flat Walsh inversion. Negative-sign plane/tetra β4 and β6/8 remain open.
