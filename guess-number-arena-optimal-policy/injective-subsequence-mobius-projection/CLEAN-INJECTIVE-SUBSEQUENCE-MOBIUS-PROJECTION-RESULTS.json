@@ -1,0 +1,231 @@
+{
+  "count": 986410,
+  "root": [
+    {
+      "n": 1970,
+      "raw": 1008000
+    },
+    {
+      "n": 277580,
+      "raw": 1421280
+    },
+    {
+      "n": 590735,
+      "raw": 1048320
+    },
+    {
+      "n": 116125,
+      "raw": 151200
+    }
+  ],
+  "rows": [
+    {
+      "m": 1,
+      "masks": 10,
+      "best": [
+        {
+          "gift": 3024000,
+          "post": 2620800,
+          "Q": "3",
+          "positive": 2,
+          "Qpost": "3"
+        },
+        {
+          "gift": 0,
+          "post": 0,
+          "Q": "0",
+          "positive": 0,
+          "Qpost": "0"
+        },
+        {
+          "gift": 0,
+          "post": 0,
+          "Q": "0",
+          "positive": 0,
+          "Qpost": "0"
+        },
+        {
+          "gift": 0,
+          "post": 0,
+          "Q": "0",
+          "positive": 0,
+          "Qpost": "0"
+        }
+      ],
+      "total": 3024000
+    },
+    {
+      "m": 2,
+      "masks": 45,
+      "best": [
+        {
+          "gift": 3528000,
+          "post": 3074400,
+          "Q": "34",
+          "positive": 5,
+          "Qpost": "34"
+        },
+        {
+          "gift": 161280,
+          "post": 120960,
+          "Q": "01",
+          "positive": 1,
+          "Qpost": "01"
+        },
+        {
+          "gift": 0,
+          "post": 0,
+          "Q": "01",
+          "positive": 0,
+          "Qpost": "01"
+        },
+        {
+          "gift": 0,
+          "post": 0,
+          "Q": "01",
+          "positive": 0,
+          "Qpost": "01"
+        }
+      ],
+      "total": 3689280
+    },
+    {
+      "m": 3,
+      "masks": 120,
+      "best": [
+        {
+          "gift": 4176000,
+          "post": 3657600,
+          "Q": "456",
+          "positive": 16,
+          "Qpost": "456"
+        },
+        {
+          "gift": 428400,
+          "post": 347760,
+          "Q": "019",
+          "positive": 2,
+          "Qpost": "019"
+        },
+        {
+          "gift": 20160,
+          "post": 15120,
+          "Q": "289",
+          "positive": 1,
+          "Qpost": "289"
+        },
+        {
+          "gift": 2880,
+          "post": 2160,
+          "Q": "389",
+          "positive": 1,
+          "Qpost": "389"
+        }
+      ],
+      "total": 4627440
+    },
+    {
+      "m": 4,
+      "masks": 210,
+      "best": [
+        {
+          "gift": 5040000,
+          "post": 4435200,
+          "Q": "5678",
+          "positive": 65,
+          "Qpost": "5678"
+        },
+        {
+          "gift": 615600,
+          "post": 513720,
+          "Q": "0139",
+          "positive": 9,
+          "Qpost": "0789"
+        },
+        {
+          "gift": 33120,
+          "post": 28080,
+          "Q": "2789",
+          "positive": 1,
+          "Qpost": "2789"
+        },
+        {
+          "gift": 5040,
+          "post": 4320,
+          "Q": "3789",
+          "positive": 1,
+          "Qpost": "3789"
+        }
+      ],
+      "total": 5693760
+    }
+  ],
+  "sat": [
+    {
+      "r": 0,
+      "keys": 1003,
+      "positive": 529,
+      "best": {
+        "z": 4,
+        "v": 214560,
+        "mass": 148320,
+        "top": 40320,
+        "n": 1573,
+        "q": "3"
+      }
+    },
+    {
+      "r": 1,
+      "keys": 4893,
+      "positive": 12,
+      "best": {
+        "z": 2275,
+        "v": 48,
+        "mass": 1032,
+        "top": 120,
+        "n": 522,
+        "q": "0678"
+      }
+    },
+    {
+      "r": 2,
+      "keys": 5778,
+      "positive": 0,
+      "best": {
+        "z": 5070,
+        "v": -162,
+        "mass": 378,
+        "top": 24,
+        "n": 57,
+        "q": "2789"
+      }
+    },
+    {
+      "r": 3,
+      "keys": 4797,
+      "positive": 96,
+      "best": {
+        "z": 5070,
+        "v": 48,
+        "mass": 6,
+        "top": 6,
+        "n": 1,
+        "q": "2789"
+      }
+    }
+  ],
+  "checked": [
+    "0123",
+    "0456",
+    "6789",
+    "0239",
+    "1237",
+    "045",
+    "89",
+    "0"
+  ],
+  "chunks": [
+    "CLEAN-INJECTIVE-SUBSEQUENCE-MOBIUS-PROJECTION-ALL-0.txt",
+    "CLEAN-INJECTIVE-SUBSEQUENCE-MOBIUS-PROJECTION-ALL-1.txt"
+  ]
+}
