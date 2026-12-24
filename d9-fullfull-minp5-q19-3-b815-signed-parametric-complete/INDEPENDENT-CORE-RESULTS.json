@@ -1,0 +1,21 @@
+{
+  "stabilizer": 64,
+  "directions": 10795,
+  "reps": 339,
+  "tot": 73373,
+  "literal": 2332880,
+  "first": [
+    13131,
+    6884,
+    51828
+  ],
+  "firstOpen": 1530,
+  "count2": {
+    "saturation": 1003,
+    "triangle": 299
+  },
+  "secondOpen": 228,
+  "count3": 122,
+  "packMasks": 10320,
+  "fourthOpen": 106
+}

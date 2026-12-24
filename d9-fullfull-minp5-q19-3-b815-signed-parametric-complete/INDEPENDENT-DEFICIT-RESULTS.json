@@ -1,0 +1,2652 @@
+[
+  {
+    "i": 26,
+    "x": 63,
+    "signed": false,
+    "complement": [
+      128,
+      16,
+      8
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 28,
+    "x": 63,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1132,
+    "posTests": 358,
+    "totalChecks": 2489
+  },
+  {
+    "i": 28,
+    "x": 204,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      8
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1328,
+    "posTests": 358,
+    "totalChecks": 2911
+  },
+  {
+    "i": 43,
+    "x": 170,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 3,
+    "posTests": 1,
+    "totalChecks": 6
+  },
+  {
+    "i": 43,
+    "x": 199,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 124,
+    "x": 94,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 124,
+    "x": 203,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      1
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 130,
+    "x": 199,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "nodes": 70,
+    "posTests": 35,
+    "totalChecks": 70
+  },
+  {
+    "i": 135,
+    "x": 193,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 3,
+    "posTests": 1,
+    "totalChecks": 6
+  },
+  {
+    "i": 135,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "canonical": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "nodes": 1842,
+    "posTests": 358,
+    "totalChecks": 7498
+  },
+  {
+    "i": 137,
+    "x": 119,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      2
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 138,
+    "x": 94,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      8
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1077,
+    "posTests": 358,
+    "totalChecks": 2214
+  },
+  {
+    "i": 138,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1078,
+    "posTests": 358,
+    "totalChecks": 2219
+  },
+  {
+    "i": 138,
+    "x": 159,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 138,
+    "x": 218,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      1
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 138,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1124,
+    "posTests": 358,
+    "totalChecks": 2201
+  },
+  {
+    "i": 141,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 3,
+    "posTests": 1,
+    "totalChecks": 6
+  },
+  {
+    "i": 144,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 721,
+    "posTests": 358,
+    "totalChecks": 763
+  },
+  {
+    "i": 146,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 2047,
+    "posTests": 526,
+    "totalChecks": 5435
+  },
+  {
+    "i": 147,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 148,
+    "x": 14,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1081,
+    "posTests": 358,
+    "totalChecks": 2234
+  },
+  {
+    "i": 148,
+    "x": 55,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 148,
+    "x": 81,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 3,
+    "posTests": 1,
+    "totalChecks": 6
+  },
+  {
+    "i": 148,
+    "x": 84,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1086,
+    "posTests": 358,
+    "totalChecks": 2259
+  },
+  {
+    "i": 148,
+    "x": 102,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      16
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 148,
+    "x": 118,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 148,
+    "x": 150,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      1
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 148,
+    "x": 165,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "nodes": 2,
+    "posTests": 1,
+    "totalChecks": 2
+  },
+  {
+    "i": 148,
+    "x": 179,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 719,
+    "posTests": 358,
+    "totalChecks": 755
+  },
+  {
+    "i": 148,
+    "x": 188,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      16
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1766,
+    "posTests": 526,
+    "totalChecks": 4832
+  },
+  {
+    "i": 148,
+    "x": 234,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 148,
+    "x": 249,
+    "signed": false,
+    "complement": [
+      128,
+      16,
+      2
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 8,
+    "posTests": 1,
+    "totalChecks": 32
+  },
+  {
+    "i": 148,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      16
+    ],
+    "domains": [
+      13,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      13,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1172,
+    "posTests": 358,
+    "totalChecks": 3609
+  },
+  {
+    "i": 150,
+    "x": 94,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 20
+  },
+  {
+    "i": 150,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      16,
+      4
+    ],
+    "domains": [
+      7,
+      7,
+      0,
+      1
+    ],
+    "canonical": [
+      7,
+      7,
+      0,
+      1
+    ],
+    "nodes": 3300,
+    "posTests": 526,
+    "totalChecks": 22050
+  },
+  {
+    "i": 151,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      1
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 721,
+    "posTests": 358,
+    "totalChecks": 763
+  },
+  {
+    "i": 157,
+    "x": 81,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 157,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 20
+  },
+  {
+    "i": 157,
+    "x": 204,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      1
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 159,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      4
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 163,
+    "x": 170,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      16
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1766,
+    "posTests": 526,
+    "totalChecks": 4832
+  },
+  {
+    "i": 174,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1091,
+    "posTests": 358,
+    "totalChecks": 2284
+  },
+  {
+    "i": 174,
+    "x": 127,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1223,
+    "posTests": 358,
+    "totalChecks": 2400
+  },
+  {
+    "i": 174,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 10
+  },
+  {
+    "i": 178,
+    "x": 32,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1912,
+    "posTests": 526,
+    "totalChecks": 5150
+  },
+  {
+    "i": 187,
+    "x": 81,
+    "signed": false,
+    "complement": [
+      128,
+      8,
+      2
+    ],
+    "domains": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "canonical": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "nodes": 126,
+    "posTests": 63,
+    "totalChecks": 126
+  },
+  {
+    "i": 205,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      2
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 721,
+    "posTests": 358,
+    "totalChecks": 763
+  },
+  {
+    "i": 247,
+    "x": 204,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      16
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 262,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 267,
+    "x": 84,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 8,
+    "posTests": 1,
+    "totalChecks": 32
+  },
+  {
+    "i": 284,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1122,
+    "posTests": 358,
+    "totalChecks": 2376
+  },
+  {
+    "i": 284,
+    "x": 210,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "canonical": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "nodes": 1806,
+    "posTests": 358,
+    "totalChecks": 7322
+  },
+  {
+    "i": 286,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 20
+  },
+  {
+    "i": 289,
+    "x": 63,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "canonical": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "nodes": 1792,
+    "posTests": 358,
+    "totalChecks": 7238
+  },
+  {
+    "i": 289,
+    "x": 76,
+    "signed": false,
+    "complement": [
+      128,
+      8,
+      4
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 289,
+    "x": 95,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1735,
+    "posTests": 358,
+    "totalChecks": 3187
+  },
+  {
+    "i": 289,
+    "x": 119,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      13,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      13,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1116,
+    "posTests": 358,
+    "totalChecks": 2881
+  },
+  {
+    "i": 289,
+    "x": 147,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1862,
+    "posTests": 526,
+    "totalChecks": 5060
+  },
+  {
+    "i": 289,
+    "x": 150,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1077,
+    "posTests": 358,
+    "totalChecks": 2214
+  },
+  {
+    "i": 289,
+    "x": 171,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "nodes": 2,
+    "posTests": 1,
+    "totalChecks": 2
+  },
+  {
+    "i": 289,
+    "x": 201,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 289,
+    "x": 204,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      4
+    ],
+    "domains": [
+      17,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      17,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1115,
+    "posTests": 358,
+    "totalChecks": 3100
+  },
+  {
+    "i": 289,
+    "x": 232,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 290,
+    "x": 32,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      16
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 292,
+    "x": 119,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      16
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1077,
+    "posTests": 358,
+    "totalChecks": 2214
+  },
+  {
+    "i": 292,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      32,
+      16,
+      8
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 2025,
+    "posTests": 526,
+    "totalChecks": 5339
+  },
+  {
+    "i": 294,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1916,
+    "posTests": 526,
+    "totalChecks": 5222
+  },
+  {
+    "i": 294,
+    "x": 201,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "canonical": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "nodes": 126,
+    "posTests": 63,
+    "totalChecks": 126
+  },
+  {
+    "i": 295,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      2
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 719,
+    "posTests": 358,
+    "totalChecks": 755
+  },
+  {
+    "i": 301,
+    "x": 69,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      16
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 719,
+    "posTests": 358,
+    "totalChecks": 755
+  },
+  {
+    "i": 303,
+    "x": 182,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 303,
+    "x": 244,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 307,
+    "x": 119,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      13,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      13,
+      1,
+      0,
+      0
+    ],
+    "nodes": 760,
+    "posTests": 358,
+    "totalChecks": 1396
+  },
+  {
+    "i": 307,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1077,
+    "posTests": 358,
+    "totalChecks": 2214
+  },
+  {
+    "i": 310,
+    "x": 126,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      1,
+      0,
+      0
+    ],
+    "nodes": 720,
+    "posTests": 358,
+    "totalChecks": 759
+  },
+  {
+    "i": 312,
+    "x": 26,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      2
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1110,
+    "posTests": 358,
+    "totalChecks": 2188
+  },
+  {
+    "i": 312,
+    "x": 28,
+    "signed": false,
+    "complement": [
+      128,
+      8,
+      1
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1089,
+    "posTests": 358,
+    "totalChecks": 2274
+  },
+  {
+    "i": 312,
+    "x": 204,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 317,
+    "x": 6,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 317,
+    "x": 45,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1079,
+    "posTests": 358,
+    "totalChecks": 2224
+  },
+  {
+    "i": 317,
+    "x": 51,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 20
+  },
+  {
+    "i": 317,
+    "x": 68,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1078,
+    "posTests": 358,
+    "totalChecks": 2219
+  },
+  {
+    "i": 317,
+    "x": 124,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 317,
+    "x": 125,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      17,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      17,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1113,
+    "posTests": 358,
+    "totalChecks": 3066
+  },
+  {
+    "i": 317,
+    "x": 132,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 317,
+    "x": 159,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1081,
+    "posTests": 358,
+    "totalChecks": 2234
+  },
+  {
+    "i": 317,
+    "x": 161,
+    "signed": false,
+    "complement": [
+      128,
+      16,
+      2
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 317,
+    "x": 183,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 317,
+    "x": 195,
+    "signed": false,
+    "complement": [
+      64,
+      32,
+      2
+    ],
+    "domains": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "canonical": [
+      1,
+      3,
+      0,
+      1
+    ],
+    "nodes": 1988,
+    "posTests": 526,
+    "totalChecks": 5370
+  },
+  {
+    "i": 317,
+    "x": 199,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "nodes": 71,
+    "posTests": 35,
+    "totalChecks": 71
+  },
+  {
+    "i": 317,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      16
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1097,
+    "posTests": 358,
+    "totalChecks": 2314
+  },
+  {
+    "i": 327,
+    "x": 21,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 333,
+    "x": 69,
+    "signed": false,
+    "complement": [
+      128,
+      4,
+      2
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 333,
+    "x": 149,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "nodes": 716,
+    "posTests": 358,
+    "totalChecks": 716
+  },
+  {
+    "i": 333,
+    "x": 255,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "canonical": [
+      6,
+      4,
+      0,
+      0
+    ],
+    "nodes": 1792,
+    "posTests": 358,
+    "totalChecks": 7238
+  },
+  {
+    "i": 335,
+    "x": 16,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1073,
+    "posTests": 358,
+    "totalChecks": 2130
+  },
+  {
+    "i": 335,
+    "x": 25,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nodes": 5,
+    "posTests": 1,
+    "totalChecks": 10
+  },
+  {
+    "i": 335,
+    "x": 51,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      1
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 335,
+    "x": 67,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "nodes": 2,
+    "posTests": 1,
+    "totalChecks": 2
+  },
+  {
+    "i": 335,
+    "x": 69,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 335,
+    "x": 76,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 335,
+    "x": 81,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      1
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 335,
+    "x": 143,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      32
+    ],
+    "domains": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "nodes": 4,
+    "posTests": 1,
+    "totalChecks": 12
+  },
+  {
+    "i": 335,
+    "x": 182,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      8
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  },
+  {
+    "i": 335,
+    "x": 201,
+    "signed": false,
+    "complement": [
+      128,
+      64,
+      4
+    ],
+    "domains": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "canonical": [
+      5,
+      2,
+      0,
+      0
+    ],
+    "nodes": 1077,
+    "posTests": 358,
+    "totalChecks": 2214
+  },
+  {
+    "i": 335,
+    "x": 231,
+    "signed": false,
+    "complement": [
+      128,
+      32,
+      8
+    ],
+    "domains": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "canonical": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "nodes": 0,
+    "posTests": 0,
+    "totalChecks": 0
+  }
+]
