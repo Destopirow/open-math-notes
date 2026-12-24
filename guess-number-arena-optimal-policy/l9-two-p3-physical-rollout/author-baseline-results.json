@@ -1,0 +1,1 @@
+{"mode":"baseline","stats":{"baselineStates":67,"mixedStates":0,"rollouts":0},"orderStats":[{"k":3,"bank":77,"states":6,"canon":1},{"k":4,"bank":1678,"states":79,"canon":58},{"k":5,"bank":28790,"states":337,"canon":230}],"changes":[],"score":813840,"replay":{"v":813840,"win":3329,"wrong":0,"zero":101,"fees":1384368}}
