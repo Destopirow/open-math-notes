@@ -1,0 +1,30 @@
+{
+  "r": 4,
+  "p": 1,
+  "rows": [
+    {
+      "type": 1,
+      "n": 576,
+      "raw": 69120,
+      "supports": 24,
+      "base": 181440,
+      "mixed": 181440
+    },
+    {
+      "type": 3,
+      "n": 480,
+      "raw": 11520,
+      "supports": 4,
+      "base": 30816,
+      "mixed": 39912
+    }
+  ],
+  "stats": {
+    "nodes": 4988,
+    "questions": 173891
+  },
+  "chunks": [
+    "R4-P1-0.txt",
+    "R4-P1-1.txt"
+  ]
+}

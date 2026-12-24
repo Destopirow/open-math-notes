@@ -1,0 +1,36 @@
+{
+  "r": 4,
+  "p": 3,
+  "rows": [
+    {
+      "type": 1,
+      "n": 17280,
+      "raw": 103680,
+      "supports": 24,
+      "base": 26556,
+      "mixed": 26556
+    },
+    {
+      "type": 3,
+      "n": 25200,
+      "raw": 50400,
+      "supports": 5,
+      "base": 2312,
+      "mixed": 4262
+    }
+  ],
+  "stats": {
+    "nodes": 9743,
+    "questions": 1512003
+  },
+  "chunks": [
+    "R4-P3-0.txt",
+    "R4-P3-1.txt",
+    "R4-P3-2.txt",
+    "R4-P3-3.txt",
+    "R4-P3-4.txt",
+    "R4-P3-5.txt",
+    "R4-P3-6.txt",
+    "R4-P3-7.txt"
+  ]
+}

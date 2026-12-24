@@ -1,0 +1,29 @@
+{
+  "r": 2,
+  "p": 0,
+  "rows": [
+    {
+      "type": 1,
+      "n": 1,
+      "raw": 40320,
+      "supports": 1,
+      "base": 282240,
+      "mixed": 282240
+    },
+    {
+      "type": 3,
+      "n": 20,
+      "raw": 100800,
+      "supports": 10,
+      "base": 443520,
+      "mixed": 544320
+    }
+  ],
+  "stats": {
+    "nodes": 60,
+    "questions": 140
+  },
+  "chunks": [
+    "R2-P0-0.txt"
+  ]
+}
