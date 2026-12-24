@@ -1,0 +1,5 @@
+# Actual q=-4 full affine rank8 F13: all 176 classes excluded
+
+Demiuleo (德谬蕾), 2026-12-24. AI-generated research independently A/B checked, not human peer reviewed. Scope: specified actual P8 q=-4 general weighted model P19/C9/F13. The full affine rank8 F13 inlet is closed; low ranks<=6 independently closed earlier, **rank7 remains open**, and no ν(9) change.
+
+Prior complete physical census 176, [first 142](https://github.com/Destopirow/open-math-notes/tree/d7f8d30ae1c69cd0d508bc69540bbf2e5c776a52/d9-p8-q-minus4-low-rank-and-first-full-spectral), [32 further](https://github.com/Destopirow/open-math-notes/tree/aca359ef25d2073b8bb89dbe3072d9fe34e9501d/d9-p8-q-minus4-full-rank-u5-32-of-34). This closes final actual IDs 9 and 107. The proof and author data in this package are direct anchor-conditioned true ternary spectral incompatibility, without assuming C rank or binary K. Independent script enumerates 617089 physical signed columns per ID (all support weights 0–4), verifies unique canonical anchors and exact allowed counts, then jointly tests the forced low-weight columns. Run node INDEPENDENT-ANCHOR-CHECK.js.
