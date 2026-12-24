@@ -31,3 +31,5 @@ Two disjoint triangles joined by a bridge path of length d≥1 connecting chosen
 An obvious transferable method: stratified observation measures can have exact information depth governed by a graph's real dependency bridges, not parameter dimension. Recover local invariants, use algebraic balance for finite fibre, then true singular support stratification yields exact coupling threshold and lower observational equivalences by local path involutions. Other marked jump or renewal-process observations may have different word weights and need separate proof.
 
 [Finite face-statistics protocol](FINITE-FACE-STATISTICS.md): two weighted edge integrals via strict monotone Bessel inverse plus ordinary face probability per chosen spanning-forest path suffices to attain the sharp depth.
+
+[Fixed-horizon factorial sample barrier](FACTORIAL-SAMPLE-BARRIER.md): explicit bounded-rate sparse pair distance1 modulo reversal, log TV=−n log n+O_T(n); two-point exact occupation testing log N=n log n+O_T(n), not uniform minimax upper.
