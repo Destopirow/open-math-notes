@@ -1,0 +1,389 @@
+{
+  "independentTotal": {
+    "proj": 556,
+    "profiles": 4448,
+    "unique": 3876,
+    "nodes": 2538639,
+    "ext": 1360,
+    "central": 168,
+    "p0": 408,
+    "slack0": 344,
+    "slack1": 64,
+    "distribution": 2328,
+    "dirs": 70752,
+    "tiles": 0,
+    "yes": 0,
+    "tileMiss": 416,
+    "xorNo": 66944,
+    "tileChecks": 70752
+  },
+  "firstCompletedSourceBatch": {
+    "proj": 361,
+    "profiles": 2888,
+    "unique": 2408,
+    "nodes": 1569120,
+    "ext": 1152,
+    "central": 104,
+    "p0": 248,
+    "slack0": 248,
+    "slack1": 0,
+    "distribution": 248,
+    "dirs": 22176,
+    "tiles": 0,
+    "yes": 0,
+    "tileChecks": 22176,
+    "tileMiss": 232,
+    "xorNo": 20032,
+    "sources": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+    ]
+  },
+  "secondCompletedSourceBatch": {
+    "stats": {
+      "proj": 195,
+      "profiles": 1560,
+      "unique": 1468,
+      "nodes": 969519,
+      "ext": 208,
+      "central": 64,
+      "p0": 160,
+      "slack0": 96,
+      "slack1": 64,
+      "distribution": 2080,
+      "dirs": 48576,
+      "tiles": 0,
+      "yes": 0
+    },
+    "perFi": [
+      {
+        "fi": 13,
+        "delta": {
+          "proj": 55,
+          "profiles": 440,
+          "unique": 428,
+          "nodes": 280015,
+          "ext": 160,
+          "central": 48,
+          "p0": 96,
+          "slack0": 32,
+          "slack1": 64,
+          "distribution": 2016,
+          "dirs": 47040,
+          "tiles": 0,
+          "yes": 0
+        }
+      },
+      {
+        "fi": 17,
+        "delta": {
+          "proj": 39,
+          "profiles": 312,
+          "unique": 300,
+          "nodes": 200325,
+          "ext": 0,
+          "central": 0,
+          "p0": 0,
+          "slack0": 0,
+          "slack1": 0,
+          "distribution": 0,
+          "dirs": 0,
+          "tiles": 0,
+          "yes": 0
+        }
+      },
+      {
+        "fi": 19,
+        "delta": {
+          "proj": 38,
+          "profiles": 304,
+          "unique": 296,
+          "nodes": 192698,
+          "ext": 48,
+          "central": 16,
+          "p0": 64,
+          "slack0": 64,
+          "slack1": 0,
+          "distribution": 64,
+          "dirs": 1536,
+          "tiles": 0,
+          "yes": 0
+        }
+      },
+      {
+        "fi": 29,
+        "delta": {
+          "proj": 36,
+          "profiles": 288,
+          "unique": 228,
+          "nodes": 152247,
+          "ext": 0,
+          "central": 0,
+          "p0": 0,
+          "slack0": 0,
+          "slack1": 0,
+          "distribution": 0,
+          "dirs": 0,
+          "tiles": 0,
+          "yes": 0
+        }
+      },
+      {
+        "fi": 33,
+        "delta": {
+          "proj": 27,
+          "profiles": 216,
+          "unique": 216,
+          "nodes": 144234,
+          "ext": 0,
+          "central": 0,
+          "p0": 0,
+          "slack0": 0,
+          "slack1": 0,
+          "distribution": 0,
+          "dirs": 0,
+          "tiles": 0,
+          "yes": 0
+        }
+      }
+    ],
+    "tileChecks": 48576,
+    "tileMiss": 184,
+    "xorNo": 46912
+  },
+  "authorShards": [
+    {
+      "fi": 0,
+      "stats": {
+        "proj": 87,
+        "profiles": 696,
+        "unique": 420,
+        "nodes": 71321,
+        "outerLeaves": 6800,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 1,
+      "stats": {
+        "proj": 59,
+        "profiles": 472,
+        "unique": 344,
+        "nodes": 41014,
+        "outerLeaves": 2368,
+        "centralOrientation": 192,
+        "P0": 384,
+        "slack": {
+          "0": 384
+        },
+        "triangleLeaves": 2048,
+        "dirLeaves": 31488,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 2,
+      "stats": {
+        "proj": 69,
+        "profiles": 552,
+        "unique": 392,
+        "nodes": 67978,
+        "outerLeaves": 3552,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 3,
+      "stats": {
+        "proj": 40,
+        "profiles": 320,
+        "unique": 280,
+        "nodes": 28062,
+        "outerLeaves": 0,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 4,
+      "stats": {
+        "proj": 51,
+        "profiles": 408,
+        "unique": 344,
+        "nodes": 50740,
+        "outerLeaves": 1560,
+        "centralOrientation": 320,
+        "P0": 800,
+        "slack": {
+          "0": 800
+        },
+        "triangleLeaves": 3360,
+        "dirLeaves": 72960,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 7,
+      "stats": {
+        "proj": 55,
+        "profiles": 440,
+        "unique": 440,
+        "nodes": 39126,
+        "outerLeaves": 0,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 13,
+      "stats": {
+        "proj": 55,
+        "profiles": 440,
+        "unique": 400,
+        "nodes": 50680,
+        "outerLeaves": 3624,
+        "centralOrientation": 1088,
+        "P0": 2176,
+        "slack": {
+          "0": 1664,
+          "1": 512
+        },
+        "triangleLeaves": 52480,
+        "dirLeaves": 376320,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 17,
+      "stats": {
+        "proj": 39,
+        "profiles": 312,
+        "unique": 304,
+        "nodes": 33004,
+        "outerLeaves": 0,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 19,
+      "stats": {
+        "proj": 38,
+        "profiles": 304,
+        "unique": 296,
+        "nodes": 30250,
+        "outerLeaves": 1088,
+        "centralOrientation": 832,
+        "P0": 3328,
+        "slack": {
+          "0": 3328
+        },
+        "triangleLeaves": 6656,
+        "dirLeaves": 79872,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 29,
+      "stats": {
+        "proj": 36,
+        "profiles": 288,
+        "unique": 168,
+        "nodes": 16128,
+        "outerLeaves": 0,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    },
+    {
+      "fi": 33,
+      "stats": {
+        "proj": 27,
+        "profiles": 216,
+        "unique": 200,
+        "nodes": 19508,
+        "outerLeaves": 0,
+        "centralOrientation": 0,
+        "P0": 0,
+        "slack": {},
+        "triangleLeaves": 0,
+        "dirLeaves": 0,
+        "tilePass": 0,
+        "acceptedOrient": 0,
+        "yes": 0,
+        "byC": {}
+      },
+      "shards": []
+    }
+  ]
+}
