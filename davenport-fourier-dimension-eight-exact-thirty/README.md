@@ -33,3 +33,5 @@ For actual D9 support41, ordinary defect K≥0 and hyperplane pair fold support 
 
 ## Follow-up: exact support30 with defect-three flag
 [Flagged affine classification](DEFECT3-FLAGGED-CLASSIFICATION.md) gives one true marked affine type (3/27 signs), independently replayed. [No successive defect-three fold](D9-NO-SUCCESSIVE-DEFECT3.md) proves that every actual D9 K3 fold lands in the support30 class with all second-stage defects ≤2, and tightens shared plane correction bounds. ν(9) remains {41,44}; D9 K≤3 is not a binary assertion.
+
+**Further scoped pure source structure:** [even-defect pure support30 has exactly two homometric affine types](PURE30-EVEN-DEFECT-HOMOMETRIC-TYPES.md), both excluded from actual D9 K3 folding by unique-pair repair. Any pure K3 target must therefore contain an L1 direction; general support30 and D9 support41 remain open.

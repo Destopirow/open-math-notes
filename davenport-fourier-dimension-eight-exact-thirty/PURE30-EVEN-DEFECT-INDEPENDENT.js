@@ -1,0 +1,9 @@
+function check(){
+ let U=Array.from({length:16},(_,i)=>i),V=Array.from({length:16},(_,i)=>16*i),a=1,b=16,D=U.slice(1).concat(V.slice(1));
+ let Q1=D.slice(),Q2=Array.from(new Set([...U.filter(x=>x!==a),...V.filter(x=>x!==b),a^b]));
+ let results=[];for(let Q of [Q1,Q2]){let set=new Set(Q),counts=new Uint16Array(256),deg=new Map(Q.map(x=>[x,0])),dep=Array.from({length:256},()=>[]);for(let i=0;i<Q.length;i++)for(let j=0;j<i;j++){let t=Q[i]^Q[j];counts[t]+=2;dep[t].push([Q[i],Q[j]])}counts[0]=Q.length;for(let t=0;t<256;t++){let exp=t===0?30:D.includes(t)?14:2;if(counts[t]!==exp)throw 'wrong autocorrelation'}for(let p of dep)if(p.length===1){let [x,y]=p[0];deg.set(x,deg.get(x)+1);deg.set(y,deg.get(y)+1)}
+ let degHist={};for(let x of deg.values())degHist[x]=(degHist[x]||0)+1;let wh={},zeros=[];for(let t=0;t<256;t++){let s=0;for(let x of Q){let z=x&t,p=0;while(z){z&=z-1;p^=1}s+=p?-1:1}wh[Math.abs(s)]=(wh[Math.abs(s)]||0)+1;if(s%3===0)zeros.push(t)}let occU=Array(16).fill(0),occV=Array(16).fill(0);Q.forEach(x=>{occU[x>>4]++;occV[x&15]++});results.push({Q,degHist,wh,zeros,occU,occV})}
+ let moments=[];for(let a=0;a<=255;a++)for(let b=0;b<=255-a;b++)if(a+2*b===60&&(30**4+16*(255-a-b)+10**4*a+14**4*b)===256*7680)moments.push([a,b]);
+ let repair=[];for(let i=19,r=0;i<=29;i+=2,r++){let budget=r*i+r*(r-1)/2;let m1=Infinity,m2=Infinity;for(let a=0;a<=15;a++)for(let b=0;b<=15;b++)if(a+b===i)m1=Math.min(m1,a*b);for(let a=0;a<=14;a++)for(let b=0;b<=14;b++)if(a+b>=i-2&&a+b<=i)m2=Math.min(m2,a*b);repair.push({i,r,budget,m1,m2})}return {results,moments,repair}
+}
+console.log(JSON.stringify(check()))
