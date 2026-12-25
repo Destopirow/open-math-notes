@@ -1,0 +1,59 @@
+{
+  "native": {
+    "actualParents": 35443,
+    "roles": 20464,
+    "covered": 120957,
+    "open": 4889,
+    "inc": 164597,
+    "closed": 783,
+    "local": [
+      1195213,
+      1377917,
+      1195693,
+      1341105
+    ],
+    "edited": 106,
+    "targets": 2035,
+    "old": 9222,
+    "wins": [
+      9702,
+      1364,
+      17,
+      654
+    ],
+    "actualGain": 480,
+    "recovery": 30009
+  },
+  "hall": {
+    "cases": 2584,
+    "pairTypes": 26552,
+    "partialPairs": 205698063,
+    "mismatches": 0
+  },
+  "price": {
+    "rankCache": 203,
+    "drop1": 20094,
+    "drop2": 16718,
+    "hallStrict": 2417,
+    "curveStrict": 1719,
+    "close": 783
+  },
+  "curve": {
+    "cases": 2584,
+    "mismatches": 0,
+    "evaluated": 99945849,
+    "profiles": 167630,
+    "Y": 55337,
+    "L": 53572042,
+    "R": 38734746,
+    "G": 6495121
+  },
+  "witness": {
+    "affine": 5331,
+    "gates": 3323,
+    "minimax": 2584,
+    "card": 2584,
+    "eligible": 1250,
+    "perfect": 21
+  }
+}

@@ -1,0 +1,1 @@
+const fs=require('fs'),A=require('../r10/author-index.json'),D=require('./results.json'),parts=g=>D.parts[g].flatMap(([f])=>fs.readFileSync(f,'utf8').trim().split('\n').map(JSON.parse));for(let [j,x] of parts('curve')){let [C,m]=A.J[j];C=C.split(',');let g=x.gate||[];console.log([j,m,C.length,...C,g.length,...g.flatMap(([op,k,q])=>[op,k,...q])].join(' '))}

@@ -1,0 +1,601 @@
+{
+  "stage": "actual-four-coin-response-risk-frontier",
+  "byline": "德谬蕾 (Demiuleo); private author freeze for independent A/B audit",
+  "reference": "f96c00ce7d2221761b03085e07aa9436ac55403b",
+  "oldPacket": "022a109d9a1f2cb8f62cfacbe9a014a0b5845ee8",
+  "official": "Yuritnos/guess-number-arena@c017a0d7f6a4fbc340f41c781b0493842b762b58",
+  "priorInputs": [
+    [
+      "known-support-sorter-portfolio/PLAN.json",
+      "a8523c30177d1df89300fee2571e0efcbf968247"
+    ],
+    [
+      "r-endgame-patches.json",
+      "0b40c2a658cd3a90ba9c08071242364ca50abfbf"
+    ],
+    [
+      "complete-last-two-coin-layer-15442888/results.json",
+      "60d9616d4a32a7ad8695365fbde4e47272c1f858"
+    ],
+    [
+      "three-coin-normal-form-width9-15443143/results.json",
+      "7ca073ad463b70badead3a50e106a08e5247b6bd"
+    ],
+    [
+      "width-nine-endpoint-join-small-posteriors-15444478/results.json",
+      "b77f905e14f331e5db9cf787c6afffa25af69537"
+    ],
+    [
+      "two-factor-forbidden-window-envelope-15454603/results.json",
+      "0967b14f05126489b60db08cc73b631ef2bafc15"
+    ],
+    [
+      "shared-suffix-maximum-orbit-15454993/results.json",
+      "46cbd06112c698ed09e72e6ba15739df60bbdb33"
+    ],
+    [
+      "all-non-r-three-coin-closure-15455007/results.json",
+      "ffb413f4232b18b02e9392fb7415e95f16b03833"
+    ],
+    [
+      "r9-first-defect-obstruction-packing-15455771/results.json",
+      "4395e6380a43e5247a5d758963ac0ff24d9e67e0"
+    ],
+    [
+      "r9-nonunit-prior-ray-support-spectrum-15456156/results.json",
+      "6fbea6b0c44e10c750c9892332e0f53265f63f5f"
+    ],
+    [
+      "r9-equivariant-contextual-isolation-frontier-15456371/results.json",
+      "3aed062dd036c1d548a79caae483bb288090890a"
+    ],
+    [
+      "r9-asymmetric-prior-pivotality-three-coin-closure-15456520/results.json",
+      "a5842b71a33b7f85906d7f3026f7ae3ef85912b9"
+    ]
+  ],
+  "scope": "All 4,889 previously open histories of the fixed b4 immediate section; unrestricted upper remains 21,318,993",
+  "sum": {
+    "classes": 2584,
+    "oldLocal": [
+      1195213,
+      1377917
+    ],
+    "hist": 4889,
+    "openRoles": 2971,
+    "incidences": 164597,
+    "gain": 480,
+    "hallDrop": 20094,
+    "afterHallDrop": 16718,
+    "closed": 783,
+    "closedRoles": 409,
+    "newEdits": 58,
+    "newEditHist": 106,
+    "newEditInc": 2035,
+    "signed": [
+      9702,
+      1364,
+      17,
+      654
+    ],
+    "oldEdited": 9222,
+    "actualSingleGain": 70,
+    "singleEdits": 21,
+    "hallTightHist": 2417,
+    "curveTightHist": 1719,
+    "byHole": {
+      "3": [
+        1617,
+        2434,
+        118670,
+        5,
+        3047,
+        0,
+        0,
+        3
+      ],
+      "4": [
+        418,
+        589,
+        13206,
+        48,
+        3423,
+        1318,
+        52,
+        27
+      ],
+      "5": [
+        723,
+        1297,
+        19030,
+        12,
+        8827,
+        10005,
+        561,
+        6
+      ],
+      "6": [
+        136,
+        348,
+        9669,
+        79,
+        2116,
+        1157,
+        114,
+        23
+      ],
+      "7": [
+        77,
+        221,
+        4022,
+        336,
+        2681,
+        4238,
+        56,
+        47
+      ]
+    },
+    "bySector": {
+      "raw": [
+        2405,
+        2405,
+        82295,
+        99,
+        6536,
+        5105,
+        289,
+        45
+      ],
+      "atlas": [
+        303,
+        303,
+        5888,
+        17,
+        1350,
+        1859,
+        76,
+        9
+      ],
+      "sorter": [
+        263,
+        2181,
+        76414,
+        364,
+        12208,
+        9754,
+        418,
+        52
+      ]
+    },
+    "first": {
+      "paid R": [
+        26,
+        49
+      ],
+      "fresh L": [
+        4,
+        4
+      ],
+      "fresh R": [
+        76,
+        427
+      ]
+    },
+    "mandatory": [
+      471,
+      849
+    ],
+    "positiveRegret": [
+      471,
+      849
+    ],
+    "bend": [
+      1606,
+      3260
+    ],
+    "crossings": {
+      "1/3": [
+        225,
+        456
+      ],
+      "1/7": [
+        18,
+        39
+      ],
+      "3/5": [
+        77,
+        142
+      ],
+      "1/1": [
+        64,
+        68
+      ],
+      "1/2": [
+        8,
+        8
+      ],
+      "1/11": [
+        5,
+        6
+      ],
+      "5/7": [
+        28,
+        64
+      ],
+      "7/9": [
+        6,
+        13
+      ],
+      "5/3": [
+        30,
+        36
+      ],
+      "3/13": [
+        2,
+        2
+      ],
+      "7/25": [
+        1,
+        1
+      ],
+      "1/6": [
+        2,
+        2
+      ],
+      "7/5": [
+        11,
+        24
+      ],
+      "9/7": [
+        3,
+        3
+      ],
+      "3/2": [
+        1,
+        2
+      ],
+      "7/13": [
+        2,
+        2
+      ],
+      "1/5": [
+        3,
+        3
+      ],
+      "7/17": [
+        2,
+        2
+      ],
+      "13/7": [
+        2,
+        2
+      ],
+      "11/17": [
+        1,
+        1
+      ],
+      "2/3": [
+        1,
+        1
+      ],
+      "9/11": [
+        5,
+        10
+      ],
+      "3/4": [
+        1,
+        1
+      ],
+      "11/13": [
+        4,
+        6
+      ],
+      "5/11": [
+        1,
+        1
+      ],
+      "3/17": [
+        1,
+        1
+      ],
+      "1/4": [
+        2,
+        2
+      ],
+      "11/9": [
+        2,
+        3
+      ],
+      "3/7": [
+        1,
+        1
+      ],
+      "17/11": [
+        1,
+        1
+      ]
+    },
+    "strictCases": [],
+    "numBreaks": {
+      "0": [
+        978,
+        1629
+      ],
+      "1": [
+        1335,
+        2695
+      ],
+      "2": [
+        236,
+        523
+      ],
+      "3": [
+        30,
+        36
+      ],
+      "4": [
+        4,
+        4
+      ],
+      "5": [
+        1,
+        2
+      ]
+    },
+    "infoEligible": [
+      518,
+      1250,
+      8,
+      21
+    ],
+    "perfect": [
+      8,
+      21
+    ],
+    "otherBoundsBelowFlatRescue": 2979,
+    "modeGate": [
+      1193,
+      473,
+      813,
+      844
+    ],
+    "canonicalMaxRegret": [
+      36,
+      1
+    ],
+    "maxExamples": [
+      6780
+    ],
+    "queryStats": [
+      55337,
+      774438,
+      633087,
+      4529297,
+      38734746,
+      53572042
+    ],
+    "local": [
+      1195693,
+      1341105
+    ],
+    "candidate": 15459223,
+    "remaining": 4106,
+    "wholeCutClosed": 31337
+  },
+  "rawChecks": [
+    [
+      8855,
+      {
+        "cnt": 700440,
+        "rawPatterns": 112,
+        "hull": [
+          [
+            0,
+            192,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            42,
+            162,
+            [
+              5,
+              7
+            ]
+          ]
+        ],
+        "regret": [
+          24,
+          1
+        ],
+        "switches": [
+          [
+            5,
+            7
+          ]
+        ]
+      }
+    ],
+    [
+      4029,
+      {
+        "cnt": 700440,
+        "rawPatterns": 39,
+        "hull": [
+          [
+            4,
+            13,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            7,
+            12,
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "regret": [
+          1,
+          1
+        ],
+        "switches": [
+          [
+            1,
+            3
+          ]
+        ]
+      }
+    ],
+    [
+      7407,
+      {
+        "cnt": 700440,
+        "rawPatterns": 110,
+        "hull": [
+          [
+            0,
+            192,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            30,
+            174,
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            48,
+            144,
+            [
+              5,
+              3
+            ]
+          ]
+        ],
+        "regret": [
+          12,
+          1
+        ],
+        "switches": [
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    ]
+  ],
+  "parts": {
+    "hall": [
+      [
+        "hall-00.jsonl",
+        "043a7361e0d220477b0fdde51ca3d0a932568fbd",
+        700
+      ],
+      [
+        "hall-01.jsonl",
+        "2507c95aad1d48df6d48066f2a1fd5e705cd2eec",
+        698
+      ],
+      [
+        "hall-02.jsonl",
+        "549f8452c7c15bb295c89cb3878649f15d7c6656",
+        686
+      ],
+      [
+        "hall-03.jsonl",
+        "38e43b27b7fba4e686d1abba16079da5516b4ab7",
+        500
+      ]
+    ],
+    "curve": [
+      [
+        "curve-00.jsonl",
+        "0d5f679d5a7198270b37e443f0be3b77a9539056",
+        341
+      ],
+      [
+        "curve-01.jsonl",
+        "4d83d54cd00fbcb69494d15a87283b22cc337995",
+        339
+      ],
+      [
+        "curve-02.jsonl",
+        "cad7e175a048f1f6d3d4b4714a015a55a4951c30",
+        343
+      ],
+      [
+        "curve-03.jsonl",
+        "4d0fa1094ef4ea018c49fccc1f6f55653b991b60",
+        335
+      ],
+      [
+        "curve-04.jsonl",
+        "d9d52b267dd3cdb09a04e584fc08bfd9cd89e6ed",
+        335
+      ],
+      [
+        "curve-05.jsonl",
+        "e1af6068dd8c670942e1e4cd34c7744ffb908c6a",
+        332
+      ],
+      [
+        "curve-06.jsonl",
+        "c113253180521af792759e0b99fe4efea2532850",
+        336
+      ],
+      [
+        "curve-07.jsonl",
+        "ccd11426573a9a5ea018d66061614c54fe74cb29",
+        223
+      ]
+    ],
+    "policy": [
+      [
+        "policy-00.jsonl",
+        "339844cb2b6b8caf29f52dd7823acfc5232257b3",
+        1147
+      ],
+      [
+        "policy-01.jsonl",
+        "9892686adde819a32bfc3d4a6ded1fc9cbbade87",
+        1167
+      ],
+      [
+        "policy-02.jsonl",
+        "e8f0e0cade1ce53725d6c9985fdc4c66a68c76f5",
+        270
+      ]
+    ],
+    "native": [
+      [
+        "native-00.jsonl",
+        "07f79687b7ff4ed1da5cbeeedd34e59590b86df9",
+        2971
+      ]
+    ],
+    "edits": [
+      [
+        "edits-00.jsonl",
+        "a234aebd3cc58b9ddbac971bbb69694152c48f7d",
+        58
+      ]
+    ]
+  }
+}

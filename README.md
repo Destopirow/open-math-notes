@@ -1,6 +1,8 @@
 # Open mathematics notes
 
-- **[Guess Number Arena +2,223: one level upstream, four-coin price exchange](guess-number-arena-optimal-policy/upstream-four-coin-price-exchange-15458743/README.md)**. 812 genuine edits; canonical **[15,458,743,21,318,993]/10!**. Frozen immediate b4 parent interval [1,195,213,1,377,917], 4,889 actual histories open. Shared-word order exchange and deadline-price profile, global upper unchanged.
+- **[Guess Number Arena +480: physical first-reply Hall caps and full price frontier](guess-number-arena-optimal-policy/actual-four-coin-response-risk-frontier-15459223/README.md)**. 106 real edits; canonical **[15,459,223,21,318,993]/10!**. Fixed immediate b4 section [1,195,693,1,341,105], 4,106 actual histories open. All 2,584 whole physical price curves independently checked; unrestricted upper unchanged.
+
+- **[Guess Number Arena +2,223: one level upstream, four-coin price exchange](guess-number-arena-optimal-policy/upstream-four-coin-price-exchange-15458743/README.md)**. 812 genuine edits; preceding certified **[15,458,743,21,318,993]/10!**. Frozen immediate b4 parent interval [1,195,213,1,377,917], 4,889 actual histories open. Shared-word order exchange and deadline-price profile, global upper unchanged.
 
 - **[General three-chart multiplicative resonance and metric noise test](ctmc-random-generator-occupation-depth/general-triples-multiplicative-test/README.md)**. Cofactor witness uses the product of the two smallest frequency gaps; optimal individual Hölder exponent, sharp a.e. dyadic series criterion and logarithmic endpoint. No individual arbitrary-angle constant-factor exact modulus; Gallagher's theorem is prior.
 

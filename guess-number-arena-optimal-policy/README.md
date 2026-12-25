@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,458,743 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26001516, 5.87494296]**.
+**15,459,223 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26014743, 5.87494296]**.
+
+- [Actual four-coin first replies and full rescue-price curve +480](actual-four-coin-response-risk-frontier-15459223/README.md), [independent audit](actual-four-coin-response-risk-frontier-15459223/AUDIT.md): 106 actual edits, Hall and exact physical tariff upper narrow fixed section to [1,195,693,1,341,105], 4,106 open; global upper unchanged.
 
 - [Four-coin upstream price exchange and +2,223](upstream-four-coin-price-exchange-15458743/README.md), [independent audit](upstream-four-coin-price-exchange-15458743/AUDIT.md): 812 native edits, actual immediate-parent section [1,195,213,1,377,917], 4,889 open; unrestricted upper unchanged.
 

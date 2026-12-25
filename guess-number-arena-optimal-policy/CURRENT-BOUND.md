@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,458,743, 21,318,993] / 10!**, approximately [4.26001516, 5.87494296].
+**[15,459,223, 21,318,993] / 10!**, approximately [4.26014743, 5.87494296].
 
-The lower numerator increases by **2,223** from 15,456,520: 579 roles / 812 actual disjoint upstream edits, 9,531 target incidences; 25,232→27,455 (8,680 positive correct, 74 wrong charged, 777 safe zero). The fixed immediate b4 parent section has interval [1,195,213,1,377,917], with 4,889 real histories unresolved; this is conditional on the frozen earlier policy. Unrestricted upper unchanged. [Latest construction](upstream-four-coin-price-exchange-15458743/README.md), [independent audit](upstream-four-coin-price-exchange-15458743/AUDIT.md).
+The lower numerator increases by **480** from 15,458,743: 58 roles / 106 genuine edits, 2,035 target incidences, 9,222→9,702 (1,364 correct positive, 17 wrong charged, 654 safe zero). Fixed immediate b4 section [1,195,693,1,341,105], 783 newly exact and 4,106 remaining; conditional upper drops 36,812. Whole physical fresh price frontiers and Hall matching independently verified; global upper unchanged. [Latest construction](actual-four-coin-response-risk-frontier-15459223/README.md), [independent audit](actual-four-coin-response-risk-frontier-15459223/AUDIT.md).
+
+Previously the lower numerator increased by **2,223** from 15,456,520: 579 roles / 812 actual disjoint upstream edits, 9,531 target incidences; 25,232→27,455 (8,680 positive correct, 74 wrong charged, 777 safe zero). The fixed immediate b4 parent section has interval [1,195,213,1,377,917], with 4,889 real histories unresolved; this is conditional on the frozen earlier policy. Unrestricted upper unchanged. [Prior construction](upstream-four-coin-price-exchange-15458743/README.md), [independent audit](upstream-four-coin-price-exchange-15458743/AUDIT.md).
 
 Previously the lower numerator increased by **149** from 15,456,371: 112 disjoint roles / 142 actual histories, 3,400 target incidences, 1,365→1,514 (1,514 correct positive, 0 wrong, 1,886 safe zero). The final 1,353 local histories are exact, and **the entire fixed b=3, mask=1016 first-hit section is exact at 1,192,990** (120,957 histories). The unrestricted upper remains unchanged. [Prior construction](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md), [independent audit](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/AUDIT.md).
 

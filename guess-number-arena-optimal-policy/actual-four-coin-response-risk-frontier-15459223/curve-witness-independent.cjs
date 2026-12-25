@@ -1,0 +1,13 @@
+const fs=require("fs"),A=require("../r10/author-index.json"),D=require("./results.json"),parts=g=>D.parts[g].flatMap(([p])=>fs.readFileSync(p,"utf8").trim().split("\n").map(JSON.parse));
+const assert=(x,m)=>{if(!x)throw Error(m)},sum=a=>a.reduce((x,y)=>x+y,0),wt=t=>[362880,40320,5040,720,120,24,6,2,1,1][t.length];
+function reply(op,q,c,t){if(op==="Y")return [...q].filter(x=>t.includes(x)).length;if(op==="R"){let a=[];for(let n=2;n<=q.length;n++){let v=0;for(let i=0;i+n<=q.length;i++)v+=t.includes(q.slice(i,i+n));a.push(v)}return a.join(",")}if(op==="G"){let a=0,b=0;for(let j=0;j<q.length;j++)if(q[j]===t[j]){if(j<c)a++;else b++}return a+","+b}let old=Array(t.length+1).fill(0);for(let x of q){let row=[0];for(let j=1;j<=t.length;j++)row.push(Math.max(row[j-1],old[j],old[j-1]+(x===t[j-1])));old=row}return old.at(-1)}
+function shape(q,C,m){assert([1,2,m].includes(q[1].length)&&/^[0-9]+$/.test(q[1]),"fresh physical q");let M=new Map;for(let t of C){let k=reply(...q,t),z=M.get(k)||[];z.push(wt(t));M.set(k,z)}return [...M.values()].map(x=>[Math.max(0,4*Math.max(...x)-sum(x)),sum(x)])}
+const fn=(p,[n,d])=>sum(p.map(([h,w])=>Math.max(h*d,w*n))), hv=(e,[n,d])=>Math.max(...e.map(([s,i])=>s*n+i*d)),diff=(a,b)=>a[0]*b[1]-b[0]*a[1];
+let H=new Map(parts("hall")),check=0,gates=0,reg=0,card=0,exact=0,eligible=0,mult=(j)=>A.J[j][2].reduce((s,r)=>s+r[3],0);
+for(let [j,x] of parts("curve")){let [C,m,roles]=A.J[j];C=C.split(",");let hall=H.get(j)[0],W=sum(C.map(wt));assert(x.W===W,"W");for(let [i,[s,I,start,qs]]of x.hull.entries()){let next=x.hull[i+1]?.[2]||[2,1],mid=[start[0]*next[1]+next[0]*start[1],2*start[1]*next[1]];for(let q of qs){let p=shape(q,C,m);for(let t of [start,mid,next])assert(fn(p,t)===s*t[0]+I*t[1],"physical affine own "+j);check++}}
+let p=shape(x.minimax[1],C,m),[p0,q,worst]=x.minimax;for(let t of [[0,1],[2,1],...p.filter(([h,w])=>h>0&&h<2*w)])assert(diff([hv(x.hull,t)-fn(p,t),t[1]],p0)<=0,"minimax witness "+j);assert(diff([hv(x.hull,worst)-fn(p,worst),worst[1]],p0)===0,"attains loss");reg++;
+let pp=shape(x.maxClasses[1],C,m);assert(pp.length===x.maxClasses[0],"cardinality witness");card++;
+for(let [op,K,q]of x.gate||[]){assert(hall.K["YLRG".indexOf(op)]===K,"gate uses own cap");let p=shape(q,C,m);assert(pp.length>=K,"max physical cap");gates++}
+let max=Math.max(4,m+1,...Array.from({length:m-1},(_,i)=>(i+2)*(m-i)),new Set(Array.from({length:1<<(m-1)},(_,x)=>(x.toString(2).match(/1+/g)||[]).map(s=>s.length).sort().join(","))).size);if(C.length<=max){eligible+=mult(j);if(x.maxClasses[0]===C.length)exact+=mult(j)}
+}
+assert(eligible===1250&&exact===21,"info eligibility");console.log(JSON.stringify({check,gates,reg,card,eligible,exact}));
