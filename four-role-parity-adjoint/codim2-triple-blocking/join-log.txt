@@ -1,0 +1,2 @@
+retained 2925 scalar triple 407 254
+concrete triples {'pure': 140, 'mixed': 744} pairs 384 pure 140 mixed 244

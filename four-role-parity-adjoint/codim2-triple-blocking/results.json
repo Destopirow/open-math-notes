@@ -1,0 +1,532 @@
+{
+  "source": {
+    "sourceShapes": 176,
+    "projections": 32870,
+    "rawLabels": 7367,
+    "rank7Geometry": 241
+  },
+  "robust": 172,
+  "marksByMinority": [
+    172,
+    957,
+    3594,
+    9664,
+    19729,
+    31299,
+    39303
+  ],
+  "directionsExamined": 13299186,
+  "statesByMinority": [
+    307,
+    522,
+    680,
+    776,
+    812,
+    829,
+    834
+  ],
+  "retainedByMinority": [
+    22,
+    62,
+    58,
+    410,
+    788,
+    234,
+    1351
+  ],
+  "role": [
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        0,
+        6,
+        11
+      ],
+      "scalarTriples": 4,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        0,
+        9,
+        8
+      ],
+      "scalarTriples": 6,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        0,
+        12,
+        5
+      ],
+      "scalarTriples": 4,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        3,
+        3,
+        11
+      ],
+      "scalarTriples": 30,
+      "histBuckets": 3,
+      "triple": 21
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        3,
+        6,
+        8
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        3,
+        9,
+        5
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        3,
+        12,
+        2
+      ],
+      "scalarTriples": 15,
+      "histBuckets": 2,
+      "triple": 6
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        6,
+        6,
+        5
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        19,
+        6,
+        9,
+        2
+      ],
+      "scalarTriples": 30,
+      "histBuckets": 3,
+      "triple": 42
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        0,
+        9,
+        11
+      ],
+      "scalarTriples": 4,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        0,
+        12,
+        8
+      ],
+      "scalarTriples": 4,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        3,
+        6,
+        11
+      ],
+      "scalarTriples": 30,
+      "histBuckets": 3,
+      "triple": 36
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        3,
+        9,
+        8
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        3,
+        12,
+        5
+      ],
+      "scalarTriples": 19,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        6,
+        6,
+        8
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        6,
+        9,
+        5
+      ],
+      "scalarTriples": 36,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        6,
+        12,
+        2
+      ],
+      "scalarTriples": 15,
+      "histBuckets": 2,
+      "triple": 9
+    },
+    {
+      "kind": "pure",
+      "row": [
+        22,
+        9,
+        9,
+        2
+      ],
+      "scalarTriples": 30,
+      "histBuckets": 3,
+      "triple": 26
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        19,
+        1,
+        4,
+        13
+      ],
+      "scalarTriples": 0,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        19,
+        1,
+        7,
+        10
+      ],
+      "scalarTriples": 21,
+      "histBuckets": 4,
+      "triple": 36
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        19,
+        4,
+        4,
+        10
+      ],
+      "scalarTriples": 41,
+      "histBuckets": 15,
+      "triple": 52
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        19,
+        4,
+        7,
+        7
+      ],
+      "scalarTriples": 65,
+      "histBuckets": 17,
+      "triple": 173
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        22,
+        1,
+        7,
+        13
+      ],
+      "scalarTriples": 0,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        22,
+        1,
+        10,
+        10
+      ],
+      "scalarTriples": 17,
+      "histBuckets": 2,
+      "triple": 9
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        22,
+        4,
+        4,
+        13
+      ],
+      "scalarTriples": 0,
+      "histBuckets": 0,
+      "triple": 0
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        22,
+        4,
+        7,
+        10
+      ],
+      "scalarTriples": 43,
+      "histBuckets": 15,
+      "triple": 95
+    },
+    {
+      "kind": "mixed",
+      "row": [
+        22,
+        7,
+        7,
+        7
+      ],
+      "scalarTriples": 67,
+      "histBuckets": 17,
+      "triple": 379
+    }
+  ],
+  "pure": {
+    "raw": 140,
+    "pairs": 140,
+    "withCommon": 36,
+    "linear": 13020,
+    "common": 13020,
+    "placements": 833280,
+    "hist": [
+      0,
+      0,
+      0,
+      0,
+      454800,
+      0,
+      0,
+      0,
+      53040,
+      0,
+      204960,
+      0,
+      24360,
+      0,
+      0,
+      29280,
+      55440,
+      0,
+      0,
+      0,
+      3480,
+      0,
+      7920,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pairMin": {
+      "4": 36,
+      "65": 104
+    }
+  },
+  "mixed": {
+    "raw": 744,
+    "pairs": 244,
+    "withCommon": 225,
+    "linear": 158840,
+    "common": 158840,
+    "placements": 158840,
+    "hist": [
+      0,
+      0,
+      0,
+      14448,
+      0,
+      34128,
+      6528,
+      7504,
+      0,
+      4072,
+      22752,
+      1728,
+      0,
+      32016,
+      14984,
+      12360,
+      1600,
+      0,
+      576,
+      1008,
+      2064,
+      3072,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pairMin": {
+      "3": 26,
+      "5": 39,
+      "6": 4,
+      "7": 22,
+      "9": 8,
+      "10": 44,
+      "11": 17,
+      "13": 28,
+      "15": 29,
+      "16": 1,
+      "20": 1,
+      "21": 6,
+      "65": 19
+    }
+  }
+}
