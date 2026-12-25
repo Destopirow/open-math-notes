@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Rank-eight singleton complementary charts exclude p=1,11](four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
+
 - **[Stopped-pair calibration: sharp all-irrational noise envelope](ctmc-random-generator-occupation-depth/orbit-average-stopped-modulus/README.md)**. Signed orbit averaging preserves joint holding dependence; full modulus max{1/(H+1),1/log(1/δ),inf_q(1/q+δq)} on convergent denominators. Fixed holding tuple has only the arithmetic term; all-noise matching physical witnesses. No finite-sample claim.
 
 - **[Guess Number Arena +385, exact nonunit prior and complete heavy-mass rays](guess-number-arena-optimal-policy/r9-nonunit-prior-ray-support-spectrum-15456156/README.md)**. All 516 nonunit histories closed; full 148 mixed prior rays, 30 fractional true switches; 524 newly exact, 1,887 remain all unit. Canonical **[15,456,156,21,318,993]/10!**, unrestricted upper unchanged.

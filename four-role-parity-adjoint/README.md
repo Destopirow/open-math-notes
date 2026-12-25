@@ -1,5 +1,7 @@
 # Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)
 
+- **[Rank-eight singleton complementary charts exclude p=1,11](cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
+
 - **[Singleton–triangle residue cover excludes last rank-seven cut-12 population](cut12-singleton-triangle-residue-cover-rank7-p11/README.md)**. Independent local parity/zero-fibre charging and nonzero ternary convolution prove the last p11 impossible (32≤hs≤25). In the specified D9 full/full 19/22 setting any actual 12-point half must span dimension eight; rank8, mincut ≥12 and ν(9)={41,44} unchanged.
 
 - **[Rank-seven p8 excluded by the missing-vertex readout](cut12-three-point-missing-vertex-rank7-p8/README.md)**. Independent cost-four census and quotient character obstruction exclude the actual p8 first cell; only necessary p11 rank-seven population remains, rank eight open, ν(9)={41,44} unchanged.
