@@ -38,3 +38,6 @@ Related literature includes [Pemmasani](https://arxiv.org/abs/2611.14587) on det
 
 
 **25 December finite shared anchors:** [Sharp fixed-amplification Sobolev TV resolution](finite-anchor-sobolev-tv-resolution/README.md), [independent audit](finite-anchor-sobolev-tv-resolution/AUDIT.md). For a fixed finite known hold catalogue and calibrated W^{s,1} phase densities, the worst deterministic inverse defect at fixed sufficient amplification is Θ(L^{-s/2}), including all pure group sizes. With unrestricted holding tuples even constant phase densities give defect 1 for every finite L. This is not finite-sample risk.
+
+
+**25 December unrestricted hold-law transport:** [Sharp weak-metric shared-anchor inverse](transport-anchor-unrestricted-holds/README.md), [independent audit](transport-anchor-unrestricted-holds/AUDIT.md). All joint priors on chart, calibrated phase and arbitrary two hold laws; transformed-time W1 and per-stratum mean packet W1 yield fixed-sufficient-amplification defect Θ(L^{-1/2}), despite all pure sizes. Raw-time mean bounds alone insufficient; pooling a single mixed size dilutes costly channel. Not sample risk.

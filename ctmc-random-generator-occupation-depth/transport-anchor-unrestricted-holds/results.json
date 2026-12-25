@@ -1,0 +1,6 @@
+{
+  "exactPacketEdits": 325000,
+  "maxSlots": 24,
+  "exactScoreCurvatures": 40,
+  "maxScoreSlots": 120
+}

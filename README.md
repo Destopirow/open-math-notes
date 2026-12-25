@@ -835,3 +835,6 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 
 **25 December complementary doublets:** [Registered sibling-cell p10 rank-seven exclusion](four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10/README.md), [independent audit](four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10/AUDIT.md). Same ten B singleton a-pairs transfer from e6 to e12. Parallel doublets force defect ≥16>12; transverse grid parity and sign-seven divisor plus independent binary dependency kernels exclude every integral partner. Only two necessary rank-seven populations (p8, p11) remain; p10 rank eight and ν(9) unchanged.
+
+
+**25 December unrestricted hold-law transport:** [Sharp weak-metric shared-anchor inverse](ctmc-random-generator-occupation-depth/transport-anchor-unrestricted-holds/README.md), [independent audit](ctmc-random-generator-occupation-depth/transport-anchor-unrestricted-holds/AUDIT.md). All joint priors on chart, calibrated phase and arbitrary two hold laws; transformed-time W1 and per-stratum mean packet W1 yield fixed-sufficient-amplification defect Θ(L^{-1/2}), despite all pure sizes. Raw-time mean bounds alone insufficient; pooling a single mixed size dilutes costly channel. Not sample risk.
