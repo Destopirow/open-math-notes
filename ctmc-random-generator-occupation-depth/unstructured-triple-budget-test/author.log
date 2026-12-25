@@ -1,0 +1,18 @@
+{
+  "dilationTriples": 260120,
+  "positiveIncrementsTried": 311249,
+  "nonunitIncrements": 27480,
+  "partialGapRows": 91328,
+  "fullGapRows": 11682,
+  "mixedRationalTriples": 2640,
+  "packedArrays": 6900,
+  "sortedGapOrders": 84180,
+  "unitCircleTriples": 70,
+  "physicalPowerIdentities": 1750,
+  "nonzeroHighRows": 1610,
+  "metricTorusPoints": 90268,
+  "edgeTailTests": 244,
+  "productTailTests": 22566,
+  "coarseDyadicChecks": 1536,
+  "largestFirstSuccessfulIncrement": 8
+}
