@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,456,520, 21,318,993] / 10!**, approximately [4.25940256, 5.87494296].
+**[15,458,743, 21,318,993] / 10!**, approximately [4.26001516, 5.87494296].
 
-The lower numerator increases by **149** from 15,456,371: 112 disjoint roles / 142 actual histories, 3,400 target incidences, 1,365→1,514 (1,514 correct positive, 0 wrong, 1,886 safe zero). The final 1,353 local histories are exact, and **the entire fixed b=3, mask=1016 first-hit section is exact at 1,192,990** (120,957 histories). The unrestricted upper remains unchanged. [Latest construction](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md), [independent audit](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/AUDIT.md).
+The lower numerator increases by **2,223** from 15,456,520: 579 roles / 812 actual disjoint upstream edits, 9,531 target incidences; 25,232→27,455 (8,680 positive correct, 74 wrong charged, 777 safe zero). The fixed immediate b4 parent section has interval [1,195,213,1,377,917], with 4,889 real histories unresolved; this is conditional on the frozen earlier policy. Unrestricted upper unchanged. [Latest construction](upstream-four-coin-price-exchange-15458743/README.md), [independent audit](upstream-four-coin-price-exchange-15458743/AUDIT.md).
+
+Previously the lower numerator increased by **149** from 15,456,371: 112 disjoint roles / 142 actual histories, 3,400 target incidences, 1,365→1,514 (1,514 correct positive, 0 wrong, 1,886 safe zero). The final 1,353 local histories are exact, and **the entire fixed b=3, mask=1016 first-hit section is exact at 1,192,990** (120,957 histories). The unrestricted upper remains unchanged. [Prior construction](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md), [independent audit](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/AUDIT.md).
 
 Previously the lower numerator increased by **215** from 15,456,156: 109 role edits / 164 real disjoint histories, 4,691 target incidences, 1,539→1,754 (1,754 positive correct, 0 wrong, 2,937 safe zero); 534 new exact, 1,353 asymmetric unit histories remain. Fixed section [1,192,841,1,205,387], gap 12,546; unrestricted upper unchanged. [Prior construction](r9-equivariant-contextual-isolation-frontier-15456371/README.md), [independent audit](r9-equivariant-contextual-isolation-frontier-15456371/AUDIT.md).
 

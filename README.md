@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Guess Number Arena +2,223: one level upstream, four-coin price exchange](guess-number-arena-optimal-policy/upstream-four-coin-price-exchange-15458743/README.md)**. 812 genuine edits; canonical **[15,458,743,21,318,993]/10!**. Frozen immediate b4 parent interval [1,195,213,1,377,917], 4,889 actual histories open. Shared-word order exchange and deadline-price profile, global upper unchanged.
+
 - **[General three-chart multiplicative resonance and metric noise test](ctmc-random-generator-occupation-depth/general-triples-multiplicative-test/README.md)**. Cofactor witness uses the product of the two smallest frequency gaps; optimal individual Hölder exponent, sharp a.e. dyadic series criterion and logarithmic endpoint. No individual arbitrary-angle constant-factor exact modulus; Gallagher's theorem is prior.
 
 - **[Complete rank-eight cut13 exclusion](four-role-parity-adjoint/cut13-final-insertion-slice/README.md)**. Complete 176 geometries/40,283 marked orbits, 41,190 genuine charts, 1,986,046 signs and exceptional two-slice autocorrelation obstruction. In specified full/full 19/22 D9, every nonconstant affine cut has both sides ≥14; ν(9)={41,44} unchanged.
@@ -8,7 +10,7 @@
 
 - **[Every actual cut13 small half has full rank eight](four-role-parity-adjoint/cut13-low-rank-star-and-pair-closure/README.md)**. True low-rank 14-cloud star forces impossible positive tiles; full rank evaluation-code closure lifts the 14-cloud modular support to ≥43, giving 139>130 and excluding rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
 
-- **[Guess Number Arena +149: entire fixed three-coin cut exact](guess-number-arena-optimal-policy/r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md)**. The last 1,353 genuine histories close the anchored cut at 1,192,990; all 28,047 named R9 mass curves exact. Canonical **[15,456,520,21,318,993]/10!**, unrestricted upper unchanged.
+- **[Guess Number Arena +149: entire fixed three-coin cut exact](guess-number-arena-optimal-policy/r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md)**. The last 1,353 genuine histories close the anchored cut at 1,192,990; all 28,047 named R9 mass curves exact. Previous certified interval **[15,456,520,21,318,993]/10!**, unrestricted upper unchanged.
 
 - **[Three charts: genuine doubled calibration and four-moment inverse](ctmc-random-generator-occupation-depth/three-chart-doubled-registration/README.md)**. Difference-one pairs can collide even at positive weights; true separate doubled response gives sharp anonymous fourth-root resolution, yet named-prior consistency can fail near mergers. Separated chart bands give mass-weighted repair and identifiability at full stops; deterministic scope.
 

@@ -1,0 +1,1 @@
+const a=require('./author-index.json'),fs=require('fs'),w=fs.readFileSync('window-00.jsonl','utf8').trim().split('\n').map(JSON.parse);let out=[];for(let [k,z]of w){let [j,s]=a.K[k],C=a.J[j][0].split(',');out.push([k,C.length,s,z.v,z.p,z.f,z.joint,z.stat[4],...C].join(' '))}fs.writeFileSync('window.in',out.join('\n')+'\n')
