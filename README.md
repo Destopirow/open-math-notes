@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Rank-seven p8 excluded by the missing-vertex readout](four-role-parity-adjoint/cut12-three-point-missing-vertex-rank7-p8/README.md)**. Independent cost-four census and quotient character obstruction exclude the actual p8 first cell; only necessary p11 rank-seven population remains, rank eight open, ν(9)={41,44} unchanged.
+
 - **[Guess Number Arena +764, physical R9 first-defect and fractional obstructions](guess-number-arena-optimal-policy/r9-first-defect-obstruction-packing-15455771/README.md)**. Independently exact all 1,207 endpoint histories and two more, leaving 2,411; canonical **[15,455,771,21,318,993]/10!**, unrestricted upper unchanged. Fixed-section upper decreases 4,076.
 
 - **[Guess Number Arena +14, entire remaining non-R closure](guess-number-arena-optimal-policy/all-non-r-three-coin-closure-15455007/README.md)**. All 3,622 true remaining histories checked in Y/L/G, only R9 can improve the new floor; 3,620 still open. New canonical **[15,455,007,21,318,993]/10!**, global upper unchanged.

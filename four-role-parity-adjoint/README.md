@@ -1,4 +1,6 @@
 # Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)
+
+- **[Rank-seven p8 excluded by the missing-vertex readout](cut12-three-point-missing-vertex-rank7-p8/README.md)**. Independent cost-four census and quotient character obstruction exclude the actual p8 first cell; only necessary p11 rank-seven population remains, rank eight open, ν(9)={41,44} unchanged.
 ## General theorem on registered physical roles
 Let A,B,C,D be ordinary subsets of an elementary abelian 2-group, with real registered cross loads X=A*C, Y=B*D, U=A*D, V=B*C. Suppose X+Y ≡ R modulo2, where R is the actual parity mask of same-role load (ordinary set). If |B| is odd, its mod2 indicator square is δ, so
   D = B*A*C + B*R (mod2).
