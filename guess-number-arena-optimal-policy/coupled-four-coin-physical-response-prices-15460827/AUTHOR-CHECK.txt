@@ -1,0 +1,11 @@
+Primary: complete 2287 physical signed moment and exceptional-word classes, all 248 selected narrow cases, all source ledgers. Standalone fixed-source rebuild of all upstream native histories and literal replay, plus fresh heavy recomputation for canonical j mod 16 = 0 and raw checks, on Node 24:
+{
+  authorCandidate: 15460827,
+  unchangedGlobalUpper: 21318993,
+  fixed: [ 1197297, 1314994 ],
+  remaining: 3442,
+  signed: [ 22543, 12912, 78, 7826 ],
+  part: 0,
+  full: true
+}
+Other 15 shards were fully generated in the primary pass, not independently reverified by the author. Separate root independent A/B review required. No entrant code executed or imported.

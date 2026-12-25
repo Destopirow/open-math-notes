@@ -1,0 +1,386 @@
+{
+  "stage": "Four-coin physical moment prices, factor-covered R9 and exact last-fresh-width obstruction",
+  "byline": "德谬蕾 (Demiuleo); private author freeze, not independent verification",
+  "reference": "e55188e13f60a0c65bbc5f6575ba441da7e5b271",
+  "oldPacket": "b768074f7017fcff323b4412b38630b27faf8d96",
+  "olderPacket": "022a109d9a1f2cb8f62cfacbe9a014a0b5845ee8",
+  "official": "Yuritnos/guess-number-arena@c017a0d7f6a4fbc340f41c781b0493842b762b58",
+  "priorInputs": [
+    [
+      "known-support-sorter-portfolio/PLAN.json",
+      "a8523c30177d1df89300fee2571e0efcbf968247"
+    ],
+    [
+      "r-endgame-patches.json",
+      "0b40c2a658cd3a90ba9c08071242364ca50abfbf"
+    ],
+    [
+      "complete-last-two-coin-layer-15442888/results.json",
+      "60d9616d4a32a7ad8695365fbde4e47272c1f858"
+    ],
+    [
+      "three-coin-normal-form-width9-15443143/results.json",
+      "7ca073ad463b70badead3a50e106a08e5247b6bd"
+    ],
+    [
+      "width-nine-endpoint-join-small-posteriors-15444478/results.json",
+      "b77f905e14f331e5db9cf787c6afffa25af69537"
+    ],
+    [
+      "two-factor-forbidden-window-envelope-15454603/results.json",
+      "0967b14f05126489b60db08cc73b631ef2bafc15"
+    ],
+    [
+      "shared-suffix-maximum-orbit-15454993/results.json",
+      "46cbd06112c698ed09e72e6ba15739df60bbdb33"
+    ],
+    [
+      "all-non-r-three-coin-closure-15455007/results.json",
+      "ffb413f4232b18b02e9392fb7415e95f16b03833"
+    ],
+    [
+      "r9-first-defect-obstruction-packing-15455771/results.json",
+      "4395e6380a43e5247a5d758963ac0ff24d9e67e0"
+    ],
+    [
+      "r9-nonunit-prior-ray-support-spectrum-15456156/results.json",
+      "6fbea6b0c44e10c750c9892332e0f53265f63f5f"
+    ],
+    [
+      "r9-equivariant-contextual-isolation-frontier-15456371/results.json",
+      "3aed062dd036c1d548a79caae483bb288090890a"
+    ],
+    [
+      "r9-asymmetric-prior-pivotality-three-coin-closure-15456520/results.json",
+      "a5842b71a33b7f85906d7f3026f7ae3ef85912b9"
+    ]
+  ],
+  "scope": "All 4106 still-open true histories of the fixed four-coin immediate upstream cut, stage 12. No new unrestricted upper bound.",
+  "sum": {
+    "roles": 2562,
+    "classes": 2287,
+    "incidence": 158007,
+    "histories": 4106,
+    "old": [
+      1195693,
+      1341105
+    ],
+    "from": 15459223,
+    "globalUpper": 21318993,
+    "gain": 1604,
+    "drop": [
+      17047,
+      2783,
+      6281
+    ],
+    "improved": 621,
+    "tighter": 2508,
+    "closed": 664,
+    "edits": 437,
+    "signed": [
+      22543,
+      12912,
+      78,
+      7826
+    ],
+    "byHole": {
+      "3": [
+        2434,
+        118670,
+        1406,
+        18886,
+        10,
+        525
+      ],
+      "4": [
+        537,
+        12516,
+        163,
+        948,
+        70,
+        79
+      ],
+      "5": [
+        736,
+        14544,
+        35,
+        4059,
+        415,
+        17
+      ],
+      "6": [
+        234,
+        8792,
+        0,
+        319,
+        69,
+        0
+      ],
+      "7": [
+        165,
+        3485,
+        0,
+        1899,
+        100,
+        0
+      ]
+    },
+    "bySector": {
+      "raw": [
+        2116,
+        79976,
+        984,
+        9406,
+        226,
+        366
+      ],
+      "sorter": [
+        1763,
+        72792,
+        530,
+        15728,
+        387,
+        222
+      ],
+      "atlas": [
+        227,
+        5239,
+        90,
+        977,
+        51,
+        33
+      ]
+    },
+    "cover": {
+      "words": 10288181,
+      "pareto": 4483,
+      "evaluated": 4437,
+      "branchCalls": 54625,
+      "queryMax": 121671,
+      "adaptiveStrict": [
+        1364,
+        2383,
+        468
+      ],
+      "adaptiveAdvantage": 18266,
+      "actualGains": [
+        1582,
+        445,
+        1137
+      ],
+      "coverUpperBetter": [
+        931,
+        1147
+      ],
+      "maxExposure": 10
+    },
+    "narrow": {
+      "classes": 248,
+      "histories": 653,
+      "gain": 22,
+      "closed": 653,
+      "eligibleAll": true,
+      "emissions": 20180268,
+      "priced": 696363,
+      "nonperfectNodes": 31806
+    },
+    "local": [
+      1197297,
+      1314994
+    ],
+    "globalLower": 15460827,
+    "remaining": 3442
+  },
+  "rawChecks": [
+    90000,
+    23,
+    184,
+    750
+  ],
+  "seven": {
+    "S": [
+      "012345",
+      "012543",
+      "013542",
+      "015342",
+      "315042",
+      "512043",
+      "513042"
+    ],
+    "max": [
+      0,
+      4,
+      7,
+      5
+    ],
+    "qv": [
+      null,
+      [
+        "L",
+        "000124543",
+        0
+      ],
+      [
+        "R",
+        "012001354",
+        0
+      ],
+      [
+        "G",
+        "003002000",
+        1
+      ]
+    ],
+    "count": [
+      10,
+      1278963,
+      3238703,
+      714
+    ],
+    "h": [
+      10,
+      672,
+      353,
+      714,
+      3238703,
+      1278963
+    ]
+  },
+  "parts": {
+    "moments": [
+      [
+        "moments-00.jsonl",
+        "8780c24cbe3fb0eb9fdc8a86da5f7ea0f8653961",
+        349
+      ],
+      [
+        "moments-01.jsonl",
+        "d175e9bc726bb472c0560842eb4427939f74012c",
+        357
+      ],
+      [
+        "moments-02.jsonl",
+        "1c6bf107a46c52c78b211878cf9e7f352686b7f8",
+        386
+      ],
+      [
+        "moments-03.jsonl",
+        "2d3904ddc0f142d6d29a14d69c398f4029ae7328",
+        367
+      ],
+      [
+        "moments-04.jsonl",
+        "431e342c1be063112047531b37e5537b4f893edf",
+        355
+      ],
+      [
+        "moments-05.jsonl",
+        "96180d21d031997d67dc9356295b3bb12b6cd211",
+        386
+      ],
+      [
+        "moments-06.jsonl",
+        "7532177dd604d2e5031a844dab520495a5d26d66",
+        87
+      ]
+    ],
+    "cover": [
+      [
+        "cover-00.jsonl",
+        "d1cc9ec30583e2dffbc0dd984f94e571f1f7ef4b",
+        149
+      ],
+      [
+        "cover-01.jsonl",
+        "9f4c6b8904f45870e8b85524256a3c3a0d088e50",
+        173
+      ],
+      [
+        "cover-02.jsonl",
+        "3ed2fbace95101f02da49453c41b2969fd609c00",
+        171
+      ],
+      [
+        "cover-03.jsonl",
+        "b778fb9bc224e27f8cebdedb88e8730b50aede06",
+        152
+      ],
+      [
+        "cover-04.jsonl",
+        "44e2bba400eb4ae2ef27c73b9c45dbeebd80d282",
+        172
+      ],
+      [
+        "cover-05.jsonl",
+        "cae979938bb7890960af74e7263795aa679f8720",
+        187
+      ],
+      [
+        "cover-06.jsonl",
+        "0bbbb9621e643059c8cbac042ae47bb5a6453457",
+        192
+      ],
+      [
+        "cover-07.jsonl",
+        "08c1fe57146ca2712ab925eb2c617736da21c122",
+        154
+      ],
+      [
+        "cover-08.jsonl",
+        "3bb20bd6fef48d0cd7f48e7613dd5967e590af10",
+        197
+      ],
+      [
+        "cover-09.jsonl",
+        "73cccf953b23a93053a234ba397c4cd5eec96d21",
+        156
+      ],
+      [
+        "cover-10.jsonl",
+        "895beb4c7bffb99afe29e8bc75aefc012aa88c88",
+        201
+      ],
+      [
+        "cover-11.jsonl",
+        "4b7d0679c4a0b78a6c9d2ca3bc596b38513b4ce0",
+        170
+      ],
+      [
+        "cover-12.jsonl",
+        "74dabab4fb1a364328b2e44d89f81c2854573281",
+        180
+      ],
+      [
+        "cover-13.jsonl",
+        "449dda7179773078cb9a93b568f9236d1eeb31d4",
+        33
+      ]
+    ],
+    "narrow": [
+      [
+        "narrow-00.jsonl",
+        "5a77534323dca98bf44512dabc07403e52d9f996",
+        248
+      ]
+    ],
+    "native": [
+      [
+        "native-00.jsonl",
+        "84542f9e8209b44424e5a510d1e7562afd7f1bc5",
+        1757
+      ],
+      [
+        "native-01.jsonl",
+        "ed6545bb0540fc3b719896446661bb54d1e11588",
+        805
+      ]
+    ],
+    "edits": [
+      [
+        "edits-00.jsonl",
+        "4162207e8d34a80201e794f54fab9e556c9bfa4f",
+        437
+      ]
+    ]
+  }
+}
