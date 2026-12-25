@@ -1,0 +1,10 @@
+{
+  "fractions": 4672,
+  "convergents": 20070,
+  "grid": 201862,
+  "brackets": 57520,
+  "lower": 57520,
+  "cyclicTests": 1544,
+  "discretePhysical": 2736,
+  "maxPhysicalError": 1.1958749962515114e-16
+}

@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Stopped-pair calibration: sharp all-irrational noise envelope](ctmc-random-generator-occupation-depth/orbit-average-stopped-modulus/README.md)**. Signed orbit averaging preserves joint holding dependence; full modulus max{1/(H+1),1/log(1/δ),inf_q(1/q+δq)} on convergent denominators. Fixed holding tuple has only the arithmetic term; all-noise matching physical witnesses. No finite-sample claim.
+
 - **[Guess Number Arena +385, exact nonunit prior and complete heavy-mass rays](guess-number-arena-optimal-policy/r9-nonunit-prior-ray-support-spectrum-15456156/README.md)**. All 516 nonunit histories closed; full 148 mixed prior rays, 30 fractional true switches; 524 newly exact, 1,887 remain all unit. Canonical **[15,456,156,21,318,993]/10!**, unrestricted upper unchanged.
 
 - **[One shared stopped pair: sharp cap/noise crossover](ctmc-random-generator-occupation-depth/stopped-pair-cap-noise/README.md)**. All pure groups and one true shared mixed pair on fixed time grids give joint raw-W1 uncertainty Θ(max{1/(H+1),1/log(1/δ)}) under an exponential lower bound on phase gaps; the full-record log law holds iff that phase condition. Zero-noise finite-cap obstruction, arbitrary irrational full exact identification; no finite-sample risk claim.

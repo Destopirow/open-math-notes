@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Sharp all-irrational stopped-pair noise envelope](orbit-average-stopped-modulus/README.md)**. Exact per-noise two-adjacent-denominator calibration term and independent cap/holding noise terms; signed orbit averages preserve holding correlation. Fixed-h subclass sharp calibration-only envelope.
+
 - **[One shared stopped pair: sharp cap/noise crossover](stopped-pair-cap-noise/README.md)**. All pure groups and one true shared mixed pair on fixed time grids give joint raw-W1 uncertainty Θ(max{1/(H+1),1/log(1/δ)}) under an exponential lower bound on phase gaps; the full-record log law holds iff that phase condition. Zero-noise finite-cap obstruction, arbitrary irrational full exact identification; no finite-sample risk claim.
 
 - **[Raw-time transport, tail secant and sharp noise modulus](raw-time-tail-transfer-secant/README.md)**. In the registered bounded packet metric, uniform consistency iff uniform integrability; fixed asymptotic Lipschitz iff linear ground comparison. For averaged p-moment p>1, all-anchor noise exponent (p−1)/(p+1) sharp; separated finite-anchor upper error, not claimed optimal.

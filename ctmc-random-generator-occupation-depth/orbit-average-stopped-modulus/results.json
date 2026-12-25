@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integers; linear readout parts scaled by 120",
+  "rationalFixtures": 8,
+  "convergentBounds": 55,
+  "orbitMatches": 17400,
+  "bracketNoises": 387,
+  "allHarmonicChecks": 173376,
+  "correlatedFiberCells": 8232,
+  "physicalPairModes": 3942,
+  "aggregateReadoutCoefficients": 14
+}
