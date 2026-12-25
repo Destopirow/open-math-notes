@@ -1,0 +1,1 @@
+2318 roles; 70550915 full normalized states; 235036155 endpoint occurrences; 1519023014 common partition joins; 0 mismatches

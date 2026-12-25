@@ -1,6 +1,8 @@
 # Open mathematics notes
 
-- **[Guess Number Arena +390, exact shared-suffix maximum orbit](guess-number-arena-optimal-policy/shared-suffix-maximum-orbit-15454993/README.md)**. Full-mask independent exact R/G census closes 416 real histories, 130 disjoint edits; canonical **[15,454,993,21,318,993]/10!**, 3,622 local histories remain, global upper unchanged.
+- **[Guess Number Arena +14, entire remaining non-R closure](guess-number-arena-optimal-policy/all-non-r-three-coin-closure-15455007/README.md)**. All 3,622 true remaining histories checked in Y/L/G, only R9 can improve the new floor; 3,620 still open. New canonical **[15,455,007,21,318,993]/10!**, global upper unchanged.
+
+- **[Guess Number Arena +390, exact shared-suffix maximum orbit](guess-number-arena-optimal-policy/shared-suffix-maximum-orbit-15454993/README.md)**. Full-mask independent exact R/G census closes 416 real histories, 130 disjoint edits; prior canonical **[15,454,993,21,318,993]/10!**, 3,622 local histories remain, global upper unchanged.
 
 - **[Guess Number Arena +10,125, two-factor query and forbidden-window envelope](guess-number-arena-optimal-policy/two-factor-forbidden-window-envelope-15454603/README.md).** Independent whole-section replay and exact bank/complement checks gave prior canonical **[15,454,603,21,318,993]/10!**. Fixed three-coin local upper drops 27,080; 705 more local optima resolved, 4,038 remain. Global upper unchanged.
 

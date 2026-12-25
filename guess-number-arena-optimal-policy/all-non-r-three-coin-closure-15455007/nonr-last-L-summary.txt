@@ -1,0 +1,1 @@
+profiles 3697 25547; heavy classes 296 930; collisions 91314803; remaining 3132456; light tests 11245366; full 0; capped upper 19

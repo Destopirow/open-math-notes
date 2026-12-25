@@ -2,7 +2,7 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,454,993 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25898176, 5.87494296]**.
+**15,455,007 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25898562, 5.87494296]**.
 
 [Current canonical bound and proof chain](CURRENT-BOUND.md). Historical entries below retain their original numerators; the latest committed upper update is [21,318,993](synchronized-gate-21318993/README.md).
 
@@ -184,4 +184,6 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 - [Two-factor R and forbidden-window envelope](two-factor-forbidden-window-envelope-15454603/README.md), [independent audit](two-factor-forbidden-window-envelope-15454603/AUDIT.md): 3,476 genuine history edits, +10,125, conditional cut upper 1,225,867 and 4,038 remaining local optima. Then global canonical [15,454,603,21,318,993]/10!.
 
-- [Exact shared-suffix maximum orbit and +390](shared-suffix-maximum-orbit-15454993/README.md), [audit](shared-suffix-maximum-orbit-15454993/AUDIT.md): all 416 highest-multiplicity real histories exactly closed, 130 feasible edits; 3,622 remaining. Current canonical [15,454,993,21,318,993]/10!, global upper unchanged.
+- [Exact shared-suffix maximum orbit and +390](shared-suffix-maximum-orbit-15454993/README.md), [audit](shared-suffix-maximum-orbit-15454993/AUDIT.md): all 416 highest-multiplicity real histories exactly closed, 130 feasible edits; 3,622 remaining. Then canonical [15,454,993,21,318,993]/10!, global upper unchanged.
+
+- [Complete non-R closure and +14](all-non-r-three-coin-closure-15455007/README.md), [audit](all-non-r-three-coin-closure-15455007/AUDIT.md): independently Y/L/G exact capped result across all 3,622 previous open histories; nine genuine G edits, two newly exact; 3,620 only-R9 local unknowns. Canonical [15,455,007,21,318,993]/10!, upper unchanged.
