@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "aliasTableCells": 27,
+  "quarticMomentCells": 143,
+  "quarticPhysicalCells": 198,
+  "maskNodeChecks": 5120,
+  "maskMeasureChecks": 1024,
+  "coincidentOwnCases": 256,
+  "halfAngleBasisCells": 55
+}

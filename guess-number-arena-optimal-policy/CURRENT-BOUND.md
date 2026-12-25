@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,456,371, 21,318,993] / 10!**, approximately [4.25936150, 5.87494296].
+**[15,456,520, 21,318,993] / 10!**, approximately [4.25940256, 5.87494296].
 
-The lower numerator increases by **215** from 15,456,156: 109 role edits / 164 real disjoint histories, 4,691 target incidences, 1,539→1,754 (1,754 positive correct, 0 wrong, 2,937 safe zero); 534 new exact, 1,353 asymmetric unit histories remain. Fixed section [1,192,841,1,205,387], gap 12,546; unrestricted upper unchanged. [Latest construction](r9-equivariant-contextual-isolation-frontier-15456371/README.md), [independent audit](r9-equivariant-contextual-isolation-frontier-15456371/AUDIT.md).
+The lower numerator increases by **149** from 15,456,371: 112 disjoint roles / 142 actual histories, 3,400 target incidences, 1,365→1,514 (1,514 correct positive, 0 wrong, 1,886 safe zero). The final 1,353 local histories are exact, and **the entire fixed b=3, mask=1016 first-hit section is exact at 1,192,990** (120,957 histories). The unrestricted upper remains unchanged. [Latest construction](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md), [independent audit](r9-asymmetric-prior-pivotality-three-coin-closure-15456520/AUDIT.md).
+
+Previously the lower numerator increased by **215** from 15,456,156: 109 role edits / 164 real disjoint histories, 4,691 target incidences, 1,539→1,754 (1,754 positive correct, 0 wrong, 2,937 safe zero); 534 new exact, 1,353 asymmetric unit histories remain. Fixed section [1,192,841,1,205,387], gap 12,546; unrestricted upper unchanged. [Prior construction](r9-equivariant-contextual-isolation-frontier-15456371/README.md), [independent audit](r9-equivariant-contextual-isolation-frontier-15456371/AUDIT.md).
 
 Previously the lower numerator increased by **385** from 15,455,771: 132 role edits / 235 disjoint actual histories, 5,013 targets, weighted 3,022→3,407 (2,346 correct positive, 25 wrong charged, 2,642 safe zero). All 516 nonunit histories closed, eight further unit histories closed; 1,887 remain, all unit. Fixed section [1,192,626,1,209,917], gap 17,291. Global upper unchanged.
 

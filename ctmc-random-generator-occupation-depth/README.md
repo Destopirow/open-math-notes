@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Three charts: genuine doubled calibration and four-moment inverse](three-chart-doubled-registration/README.md)**. A second difference-one baseline does not calibrate three charts; physically doubling shift creates independent second moment. Sharp anonymous δ^(1/4), named nonuniform collision near merger, separated-band known-vs-blind transfer and full-stop criterion.
+
 - **[Blind registration and shared chord calibration](blind-registration-shared-chords/README.md)**. Unknown scalar hardware positions fixed per world: a primary noncollision pair calibrates active chart mass and mass-weighted angle. Unpaired origin tolerance ε acts like η+ε noise; separate second pair restores known-angle rate even at its own collision. Scope deterministic population transport, not sample risk.
 
 - **[Third pure origin, sharp joint-resonance modulus](two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
