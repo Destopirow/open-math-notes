@@ -1,0 +1,99 @@
+===replay.log
+{"actualParents":35443,"roles":20464,"covered":120957,"open":3202,"closed":533,"stage":[184959,185426,282475,281148,281137,276292],"edited":187,"targets":3176,"oldEdited":8272,"wins":[8739,2744,5,427],"gain":467,"recovery":32290,"canon":242,"rem":{"both":2669},"gap":{"both":90866}}
+===dense-all/log0
+37 359894682 182379854 25
+===dense-all/log1
+38 362693391 183197775 63
+===dense-all/log2
+37 400543409 202362729 62
+===dense-all/log3
+37 328847803 163092537 16
+===panel-all/log0
+44 805933236 452601283 57
+===panel-all/log1
+45 943870097 535110814 1100
+===panel-all/log2
+45 1088344748 628925479 706
+===panel-all/log3
+44 923901558 530860751 29
+===other-all/log0
+59 4555717 172901417 6
+===other-all/log1
+60 5886372 209912628 1236
+===other-all/log2
+59 5517994 15393528 53
+===cube-independent.log
+1189 359954
+===cube-wide.log
+255 121184
+===original.log
+2 48993
+===original.err
+6149 5 25 45 <= 45 20841
+8181 3 12 138 <= 138 223
+===L-context.log
+3144 20915 3144 20914
+3800 20668 3800 20667
+3566 19262 3566 19261
+2958 21192 2958 21191
+2831 21237 2831 21236
+1651 8140 1651 8135
+1837 9346 1837 9346
+1904 9029 1904 9029
+701 2788 701 2788
+1452 8721 1452 8721
+10 0 0 0
+===author-replay.log
+{
+  candidateLower: 15462353,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1198823, 1289689 ],
+  remaining: 2669,
+  closed: 533,
+  part: -1,
+  full: false,
+  raw: true
+}
+===heavy2/0.log
+{
+  candidateLower: 15462353,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1198823, 1289689 ],
+  remaining: 2669,
+  closed: 533,
+  part: 0,
+  full: true,
+  raw: true
+}
+full residues
+heavy2/0.exit 0
+heavy2/1.exit 0
+heavy2/10.exit 0
+heavy2/11.exit 0
+heavy2/12.exit 0
+heavy2/13.exit 0
+heavy2/14.exit 0
+heavy2/15.exit 0
+heavy2/16.exit 0
+heavy2/17.exit 0
+heavy2/18.exit 0
+heavy2/19.exit 0
+heavy2/2.exit 0
+heavy2/20.exit 0
+heavy2/21.exit 0
+heavy2/22.exit 0
+heavy2/23.exit 0
+heavy2/24.exit 0
+heavy2/25.exit 0
+heavy2/26.exit 0
+heavy2/27.exit 0
+heavy2/28.exit 0
+heavy2/29.exit 0
+heavy2/3.exit 0
+heavy2/30.exit 0
+heavy2/4.exit 0
+heavy2/5.exit 0
+heavy2/6.exit 0
+heavy2/7.exit 0
+heavy2/8.exit 0
+heavy2/9.exit 0

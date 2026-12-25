@@ -1,0 +1,17 @@
+Author-side check (not independent root A/B)
+
+All primary registered computations complete: every one of 1,444 active three-fresh-width classes (739 single-limb / 705 larger, up to 1,214 worlds); six original R-only absolute optima and both original fresh-only obstacles; complete relevant paid alternatives for every newly isolated class including the six n=32..45 cases. Independent-within-author direct signed diagnostics used 23,520 paired action-order checks / 35,520 true cells / 21,840 direct R edges-to-native-shape comparisons. Common-prefix raw G/L search and capped R/v panels carry physical witnesses. No contestant implementation, simulator, binary or Python module executed/imported. No outside library, optimizer, external API or floating-point optimization required.
+
+From the separately supplied official inert tree and all hash-pinned prior manifests, the standalone verifier rebuilt the whole native universe and replayed all newly selected actual policies, not just representative labels. Full author-side j=28 mod 32 recomputation: 47 full fresh cubes, eight dense-R, five panel-R and five paid-other cases, including two-limb data. --samples separately compares dense vs panel on four real R cases, two bitset arithmetic implementations on four cube cases, both widths' R/G with all counters on j=202, and 17 complete price ablations; --raw also enabled. Output, Node v24.24.0:
+{
+  candidateLower: 15462353,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1198823, 1289689 ],
+  remaining: 2669,
+  closed: 533,
+  part: 28,
+  full: true,
+  raw: true
+}
+
+Edited: 137 native roles, 187 physical histories. Weighted signed contributions 8272 -> 8739, with 2744 positive, 5 wrong, 427 safe-zero target incidences under the new policies. Expansion includes literal target recovery, fee checks, response maps and original addresses. All three lower/upper columns refer only to the fixed b4 slice except the explicitly propagated achievable global lower. Private author candidate pending independent A/B.
