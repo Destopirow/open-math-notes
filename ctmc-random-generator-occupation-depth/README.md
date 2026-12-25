@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Blind bounded-pair pilot and finite sparse saturation](blind-pilot-sparse-saturation/README.md)**. One shared bounded-pair report selects a feasible reference and gain ceiling O(R/δ), logarithmic label count for fixed h, sublinear fan-out Oε(r^-ε) for joint correlated holding mixtures with no logarithmic angular loss. All-edge finite-protocol lower remains valid even for IRR competitors. Population result only.
+
 - **[Three charts: genuine doubled calibration and four-moment inverse](three-chart-doubled-registration/README.md)**. A second difference-one baseline does not calibrate three charts; physically doubling shift creates independent second moment. Sharp anonymous δ^(1/4), named nonuniform collision near merger, separated-band known-vs-blind transfer and full-stop criterion.
 
 - **[Blind registration and shared chord calibration](blind-registration-shared-chords/README.md)**. Unknown scalar hardware positions fixed per world: a primary noncollision pair calibrates active chart mass and mass-weighted angle. Unpaired origin tolerance ε acts like η+ε noise; separate second pair restores known-angle rate even at its own collision. Scope deterministic population transport, not sample risk.

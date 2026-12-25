@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "rationalRegistrations": 100,
+  "coverageLevels": 154,
+  "allEdgeTargetChecks": 28944,
+  "selectedSubsetSums": 65568,
+  "commonPilotReports": 48,
+  "pilotCompatibleCandidates": 264,
+  "unoccupiedNodeAmbiguities": 36,
+  "positiveMassToleratedAlternatives": 36,
+  "cyclicConvolutionCells": 4508,
+  "strongMixingCertificates": 5
+}
