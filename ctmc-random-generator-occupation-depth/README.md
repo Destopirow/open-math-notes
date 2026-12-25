@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Blind joint finite-gain gap closed by positive-prior residual transfer](positive-residual-transfer/README.md)**. At the fixed noncommensurate sawtooth subsequences, full correlated phase/chart/holding W1 has sharp max(L_H,T√loglog/B²) order for all finite gains; quarter-power saturation. A joint Fourier energy upper for any true triple, and sharp arbitrary fixed common-step count against blind rivals. Distinguishes observed-row convolution from positive-source pointwise estimates; not an everywhere individual sharp formula or a sampled-risk result.
+
 - **[Blind bounded-pair pilot and finite sparse saturation](blind-pilot-sparse-saturation/README.md)**. One shared bounded-pair report selects a feasible reference and gain ceiling O(R/δ), logarithmic label count for fixed h, sublinear fan-out Oε(r^-ε) for joint correlated holding mixtures with no logarithmic angular loss. All-edge finite-protocol lower remains valid even for IRR competitors. Population result only.
 
 - **[Three charts: genuine doubled calibration and four-moment inverse](three-chart-doubled-registration/README.md)**. A second difference-one baseline does not calibrate three charts; physically doubling shift creates independent second moment. Sharp anonymous δ^(1/4), named nonuniform collision near merger, separated-band known-vs-blind transfer and full-stop criterion.

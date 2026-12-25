@@ -1,0 +1,14 @@
+{
+  "fiberTestModels": 220,
+  "fiberTestCells": 23375,
+  "nonslicedPositiveMeasures": 142,
+  "hardwareFixtures": 180,
+  "branchOffsetBounds": 21696,
+  "omittedTargets": 20,
+  "switchedRoots": 40,
+  "completeAveragedResponses": 3120,
+  "rivalAveragedResponses": 1560,
+  "cappedGainWindows": 4076,
+  "packingOrderChecks": 41779,
+  "commonStepCutoffs": 28000
+}

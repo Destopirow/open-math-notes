@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "test_values": 80850,
+    "prior_integrals": 350,
+    "row_kernels": 350,
+    "ternary_modes": 4000,
+    "common_modes": 540,
+    "coefficient_checks": 974711,
+    "residual_checks": 103986,
+    "response_identities": 74175,
+    "switches": 353,
+    "omissions": 192,
+    "packing_checks": 16356,
+    "cap_checks": 18
+  },
+  "max_ratios": {
+    "prior": 0.6945721905073984,
+    "row": 0.9375202852240749,
+    "ternary_gain": 2.247972159169829,
+    "ternary_residual": 4.864094214181317,
+    "common_gain": 27.006262944799555,
+    "common_residual": 18.071569086697043,
+    "packing": 3.4765021376997454
+  }
+}
