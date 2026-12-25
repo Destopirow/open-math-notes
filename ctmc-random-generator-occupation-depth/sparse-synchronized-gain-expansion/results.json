@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cyclicSpectralCells": 13,
+  "nonemptySmallCuts": 4095,
+  "selectedPhysicalRows": 166,
+  "synchronizedDifferenceCells": 3666,
+  "checkedSubsetSums": 1134,
+  "primitiveDualCells": 3120,
+  "pigeonholeFixtures": 48
+}
