@@ -1,0 +1,144 @@
+{
+  "rows": [
+    {
+      "K": 2,
+      "firstTotal": 3,
+      "checkedDesigns": 3
+    },
+    {
+      "K": 3,
+      "firstTotal": 4,
+      "checkedDesigns": 6
+    },
+    {
+      "K": 4,
+      "firstTotal": 5,
+      "checkedDesigns": 10
+    },
+    {
+      "K": 5,
+      "firstTotal": 6,
+      "checkedDesigns": 15
+    },
+    {
+      "K": 6,
+      "firstTotal": 7,
+      "checkedDesigns": 21
+    },
+    {
+      "K": 7,
+      "firstTotal": 8,
+      "checkedDesigns": 28
+    },
+    {
+      "K": 8,
+      "firstTotal": 9,
+      "checkedDesigns": 36
+    },
+    {
+      "K": 9,
+      "firstTotal": 10,
+      "checkedDesigns": 45
+    },
+    {
+      "K": 10,
+      "firstTotal": 11,
+      "checkedDesigns": 55
+    },
+    {
+      "K": 11,
+      "firstTotal": 12,
+      "checkedDesigns": 66
+    },
+    {
+      "K": 12,
+      "firstTotal": 13,
+      "checkedDesigns": 78
+    },
+    {
+      "K": 13,
+      "firstTotal": 14,
+      "checkedDesigns": 91
+    },
+    {
+      "K": 14,
+      "firstTotal": 15,
+      "checkedDesigns": 105
+    },
+    {
+      "K": 15,
+      "firstTotal": 16,
+      "checkedDesigns": 120
+    },
+    {
+      "K": 16,
+      "firstTotal": 17,
+      "checkedDesigns": 136
+    }
+  ],
+  "designCount": 815,
+  "left": [
+    [
+      8,
+      1,
+      0
+    ],
+    [
+      8,
+      0,
+      1
+    ],
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      8,
+      -1,
+      -1
+    ]
+  ],
+  "right": [
+    [
+      8,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      8,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      8,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  ]
+}

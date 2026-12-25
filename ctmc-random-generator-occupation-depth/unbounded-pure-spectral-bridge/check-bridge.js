@@ -1,0 +1,8 @@
+// Node.js; symbolic integer Laurent coefficients. Scale each readout probability by 80.
+const key=(m,k,x,y)=>{let a=m.get(k)||[0,0];let b=[a[0]+x,a[1]+y];if(b[0]||b[1])m.set(k,b);else m.delete(k)};
+function plus(A,B,x=1,y=0){let M=new Map(A);for(let [k,[r,s]] of B)key(M,k,x*r-y*s,x*s+y*r);return M}
+const term=(k,x,y=0)=>new Map([[k,[x,y]]]);function eq(A,B){return A.size===B.size&&[...A].every(([k,[x,y]])=>B.get(k)?.[0]===x&&B.get(k)?.[1]===y)}
+function weights(freq){let base=term(0,16),f=[];for(let h of freq){f.push(plus(term(h,1),term(-h,1)));f.push(plus(term(h,0,-1),term(-h,0,1)))}while(f.length<4)f.push(new Map());let p=f.map(v=>plus(base,v));let last=base;for(let z of f)last=plus(last,z,-1);p.push(last);let sum=p.reduce((a,b)=>plus(a,b),new Map());if(!eq(sum,term(0,80)))throw 'not stochastic';for(let i=0;i<freq.length;i++){let h=freq[i];for(let sign of [1,-1]){let c=plus(plus(p[2*i],p[2*i+1],0,sign),term(0,16,16*sign),-1);if(!eq(c,term(sign*h,2)))throw 'failed phase reconstruction'}}return new Set(p.flatMap(v=>[...v.keys()]))}
+function balls(G,n){let a=[new Set([0])];for(let j=0;j<n;j++){let s=new Set();for(let x of a[j])for(let y of G)s.add(x+y);a.push(s)}return a}
+function check(K){let L=balls(weights([1]),K+1),R=balls(weights([K,K*K+1]),K+1),first=null,pairs=0;for(let d=2;d<=K+1;d++)for(let l=1;l<d;l++){let r=d-l;pairs++;let hit=[...L[l]].find(k=>k!==0&&R[r].has(-k));if(hit!==undefined&&!first)first=[d,l,r,hit];if(hit!==undefined&&d<K+1)throw 'early bridge'}if(first[0]!==K+1||!R[1].has(K)||!L[K].has(-K))throw 'late';return {K,firstTotal:first[0],checkedDesigns:pairs}}
+let rows=Array.from({length:15},(_,j)=>check(j+2));console.log(JSON.stringify({rows,designCount:rows.reduce((s,r)=>s+r.checkedDesigns,0)}));

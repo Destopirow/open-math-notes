@@ -1,0 +1,40 @@
+# Two-point period and odd anti-inverse: the (2,10;9,5;4) cell is impossible
+
+25 Dec 2026, Demiuleo (德谬蕾); [independent internal audit passed](AUDIT.md), not human peer reviewed or a new ν(9). Uses the [previous physical anchored-rectangle result](https://github.com/Destopirow/open-math-notes/commit/06e407f1326da02d9d8e955583e32a67b60a67f0) and its six surviving necessary rank-seven populations. No novelty claim for Walsh inversion or pair-switch counting themselves.
+
+## Scope
+
+Consider a genuine full/full 19/22 combined cut-12 configuration in binary dimension nine. The twelve small points have affine rank seven. After actual small translation their union A∪B spans L=F2^7 affinely; after common identification in one of the two large L-cosets write C,D for its positive and negative subsets. Assume |A|=2, |B|=10, |C|=9, |D|=5, and localized ordinary cross defect e=4. A,B and C,D respectively disjoint. In this cell the actual equation is X+Y+2(U+V)=2+3K, with X=A*C, Y=B*D,U=A*D,V=B*C, all ordinary XOR convolutions; K nonnegative integral, ΣK=4. The proof below excludes the entire cell. The roles can be simultaneously interchanged (A,B,C,D)→(B,A,D,C), preserving the same physical equation and the affine rank of the small union. It is not permitted to swap only one half.
+
+## 1. Exact registered period and mass histogram
+
+Translate the small pair to A={0,a}. The previously verified local held-root credit/switch filter (copied as 'gate' in verify.cjs) retains only the following **positive** sites, in (k;x,y,u,v) order:
+(1;0,5,0,0), (1;0,3,0,1), (1;0,3,1,0), (1;0,1,1,1), (1;1,2,0,1), (1;1,0,0,2), (1;1,2,1,0), (1;1,0,1,1), (1;2,1,0,1).
+In particular K consists of four distinct single points, U≤1, V≤2. Each of four positive sites must be one of the nine types. At a zero-defect site, the five possibilities in (x,y,u,v) order are (2,0,0,0),(0,2,0,0),(1,1,0,0),(0,0,1,0),(0,0,0,1). These zero-site possibilities still include the mixed same-color-count site (1,1,0,0): the whole cell does not have e=0.
+
+Sum X,Y,U,V exactly to 18,50,10,90. Since ΣXY=ΣUV by counting the quadruples a+b+c+d=0, the zero-site count for (1,1,0,0) is fixed by Σ_{K>0}(uv−xy). The other four zero-site counts are now determined, nonnegative integers. Enforce the previously audited two parity-adjoint demand sums and these elementary exact congruences:
+- For each array Z=X,Y,U,V, Σ choose(Z(t),2) is even. An unordered pair of distinct representations at t switches to another pair at s≠t, with switching back an involution. 
+- Σ XU, Σ XV, Σ YU, Σ YV are even. Each length-four equation shares one input set twice and the other two input sets are disjoint: e.g. mod2, ΣXU=<C,A*A*D>=|A|<C,D>=0.
+- For every (x,u) its number of occurrences is even, since the actual two arrays X,U are constant on each a-pair. This is a restriction on their *joint* site profiles.
+
+Verify all 495 unordered 4-site multisets (9 types with repetition). Four histograms remain; the full exceptional-site lists are in results.json. Their ordinary-site counts in the order above are respectively (8,18,2,8,88), (8,20,0,10,86), (8,20,2,8,86), (8,20,2,6,88). In every surviving histogram exactly eight positions have X=2; no position has X,U both nonzero. Consequently C consists of four full a-pairs and one singleton; D consists of five singletons (U≤1), and C,D have disjoint supports after ordinary projection along a. No full a-pair is possible in B: even one such pair paired with C's four distinct full pairs gives four different quotient output labels with V≥2 at each of the two lifts, so at least eight positive K sites, not four. Thus B has ten singleton quotient sites.
+
+## 2. Odd inverse along the true anti-coordinate
+
+Fix a linear section of L/⟨a⟩=H (dim 6), writing the minus or anti component as the difference of two lifts. This operation respects ordinary convolution when applied to both inputs. A^- =0; set β=B^- (ten ±1 sites), N=D^-+2C^- (five ±1 sites and one ±2 at distinct labels), k=K^-. Exact anti equation:
+  β*N=3k.
+K consists of four distinct true unit points, hence k has at most four nonzeros and all are ±1; colliding a-pairs cancel. Translate large sets together to bring the unique singleton of C to 0, and, by sign change of both N,k if needed, its coefficient in N to +2. Let W be the linear span in H of the other five distinct nonzero N-sites. Its rank r is 3,4,5. Every real Walsh value of N on W is odd and between −7 and 7, hence nonzero. On each W-coset the convolution equation is therefore invertible: k=0 forces β=0 there, otherwise β is uniquely determined by k.
+
+For completeness the enumeration is independent of any choice of an artificial full K or upper role: choose r of the five independent-as-a-basis sites and map them to the coordinate basis; enumerate the remaining 5−r sites from distinct nonzero nonbasis labels. Common character modulation of N,β,k normalizes all chosen basis signs to +1 without changing supports, and the remaining signs are free. In a given active coset translate one occupied k site to 0 and set its sign +1 (other W-cosets need not share this normalization; we use necessary local types only). Enumerate all subsets containing 0 of sizes 1..4 and all other signs. For each, inverse using the exact integer array I=Walsh(315 / Walsh(N)) (unnormalized Walsh). β=(I*k)/(105·2^r). Every divisor of 315 used here is ±1,±3,±5,±7 and exact; retain only β all 0 or ±1 and mass 1..10.
+
+Full candidate enumeration with this redundant but exhaustive basis normalization: r=3,4,5 have respectively 24,22,1 templates N, yielding 9,096 / 90,002 / 37,883 signed k trials, and 132 / 338 / 0 acceptable local tiles (redundant counts, not orbits). Possible triples (k support size,β support size,β affine rank) are
+  r3: (2,2,1), (2,6,3), (4,4,2), (4,4,3);
+  r4: (2,6,3), (2,10,4), (4,4,2), (4,8,4);
+  r5: none.
+Even taking the union over different N templates at each fixed r as a relaxation, at most four k sites in all cosets cannot produce 10 β sites when r=3 (two cost-two tiles give 4,8,12; a single cost-four gives 4). When r=4, only one cost-two tile with all ten β sites in a single affine W-coset is possible: the only other two-tile mass sum with individually permissible cost-two values is at least 12. Since B consists solely of singleton a-pairs, its full ordinary projection support equals these ten β labels. Along with A's projected origin these labels span dimension at most 5 in H, but A∪B has true affine rank 7 and its projection must have dimension 6. Contradiction. Rank 5 yields no active coset at all. This proves the scoped exclusion.
+
+## 3. Consequences for the incoming six (not a dimension-nine solution)
+
+The lone p=2 rank-seven profile had [(8,7,6),(9,5,4)], and therefore is impossible. At p=10 the profile [(4,11,14),(5,9,4)] is also impossible: its second large cell becomes (9,5,4) after the simultaneous color swap and its small roles become 2,10. In particular every actual cut12 with small p=2 must have small affine rank eight (smaller ranks previously excluded). There remain four necessary rank-seven profiles: both old p8 rows, the p10 [(2,12,12),(7,8,6)] row and the p11 [(3,11,12),(5,10,13)] row. No claim that any survivor lifts. Rank-eight counts and the global interval ν(9)∈{41,44} are unchanged.
+
+Run 'node verify.cjs'; compare results.json for exact census. Independent audit suggested: build positive site options by other means/direct residual budgets, enumerate ordered exceptional profiles with a parity-and-moment terminal, and check the finite inverse using exact rational group algebra or direct Walsh condition for β from independent numerator reconstruction. Reusable mechanism: a true two-point physical role disappears in the anti coordinate; if the surviving large anti kernel has odd augmentation and a short actual carrier, integral synthesis reduces to separate low-rank signed sparse-output inverses. The proof does not claim arbitrary quotient role data suffice for a true lift, nor priority for standard harmonic analysis.

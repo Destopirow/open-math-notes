@@ -1,0 +1,6 @@
+// Independent real-feature rank plus integer coefficient lattice enumeration.
+function rank(A,n){let a=A.map(r=>r.map(BigInt)),q=0;for(let j=0;j<n;j++){let i=q;while(i<a.length&&a[i][j]===0n)i++;if(i===a.length)continue;[a[i],a[q]]=[a[q],a[i]];for(let k=q+1;k<a.length;k++){const x=a[k][j],v=a[q][j];for(let h=j;h<n;h++)a[k][h]=a[k][h]*v-x*a[q][h]}q++}return q}
+function readout(features){let A=[];for(let i=0;i<4;i++){let a=Array(features+1).fill(0);a[0]=8;if(i<features)a[i+1]=1;A.push(a)}let last=Array(features+1).fill(-1);last[0]=8;A.push(last);let sums=A[0].map((_,j)=>A.reduce((s,a)=>s+a[j],0));if(sums[0]!==40||sums.slice(1).some(x=>x)||rank(A,features+1)!==features+1)throw Error('readout');return A}
+let left=readout(2),right=readout(4),rows=[];
+for(let K=2;K<=16;K++){let firstTotal=Infinity,checkedDesigns=0;for(let d=2;d<=K+1;d++)for(let l=1;l<d;l++){let r=d-l,hit=false;for(let a=-r;a<=r;a++)for(let b=-(r-Math.abs(a));b<=r-Math.abs(a);b++){let k=a*K+b*(K*K+1);if(k!==0&&Math.abs(k)<=l)hit=true}checkedDesigns++;if(hit)firstTotal=Math.min(firstTotal,d)}if(firstTotal!==K+1)throw Error(K);rows.push({K,firstTotal,checkedDesigns})}
+console.log(JSON.stringify({rows,designCount:rows.reduce((s,r)=>s+r.checkedDesigns,0),left,right},null,2));
