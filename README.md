@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Guess Number Arena +764, physical R9 first-defect and fractional obstructions](guess-number-arena-optimal-policy/r9-first-defect-obstruction-packing-15455771/README.md)**. Independently exact all 1,207 endpoint histories and two more, leaving 2,411; canonical **[15,455,771,21,318,993]/10!**, unrestricted upper unchanged. Fixed-section upper decreases 4,076.
+
 - **[Guess Number Arena +14, entire remaining non-R closure](guess-number-arena-optimal-policy/all-non-r-three-coin-closure-15455007/README.md)**. All 3,622 true remaining histories checked in Y/L/G, only R9 can improve the new floor; 3,620 still open. New canonical **[15,455,007,21,318,993]/10!**, global upper unchanged.
 
 - **[Guess Number Arena +390, exact shared-suffix maximum orbit](guess-number-arena-optimal-policy/shared-suffix-maximum-orbit-15454993/README.md)**. Full-mask independent exact R/G census closes 416 real histories, 130 disjoint edits; prior canonical **[15,454,993,21,318,993]/10!**, 3,622 local histories remain, global upper unchanged.
