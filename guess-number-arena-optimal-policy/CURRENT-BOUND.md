@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,456,156, 21,318,993] / 10!**, approximately [4.25930225, 5.87494296].
+**[15,456,371, 21,318,993] / 10!**, approximately [4.25936150, 5.87494296].
 
-The lower numerator increases by **385** from 15,455,771: 132 role edits / 235 disjoint actual histories, 5,013 targets, weighted 3,022→3,407 (2,346 correct positive, 25 wrong charged, 2,642 safe zero). All 516 nonunit histories closed, eight further unit histories closed; 1,887 remain, all unit. Fixed section [1,192,626,1,209,917], gap 17,291. Global upper unchanged.
+The lower numerator increases by **215** from 15,456,156: 109 role edits / 164 real disjoint histories, 4,691 target incidences, 1,539→1,754 (1,754 positive correct, 0 wrong, 2,937 safe zero); 534 new exact, 1,353 asymmetric unit histories remain. Fixed section [1,192,841,1,205,387], gap 12,546; unrestricted upper unchanged. [Latest construction](r9-equivariant-contextual-isolation-frontier-15456371/README.md), [independent audit](r9-equivariant-contextual-isolation-frontier-15456371/AUDIT.md).
+
+Previously the lower numerator increased by **385** from 15,455,771: 132 role edits / 235 disjoint actual histories, 5,013 targets, weighted 3,022→3,407 (2,346 correct positive, 25 wrong charged, 2,642 safe zero). All 516 nonunit histories closed, eight further unit histories closed; 1,887 remain, all unit. Fixed section [1,192,626,1,209,917], gap 17,291. Global upper unchanged.
 
 Previously the lower numerator increased by **764** from 15,455,007: 239 native roles / 390 disjoint actual edits, 4,333 targets, weighted 4,114→4,878 (3,894 correct positive, 2 wrong charged, 437 exact zero). 1,209 genuine histories newly exact, 2,411 remain; fixed three-coin section [1,192,241,1,217,527], gap 25,286. Global upper unchanged.
 

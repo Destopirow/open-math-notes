@@ -1,5 +1,7 @@
 # Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)
 
+- **[Final cut12 marked quotient / two-credit registered closure](cut12-final-registered-two-credit/README.md)**. Every remaining actual p=2,8,10 case excluded, so in the specified full/full 19/22 D9 support every nonconstant affine cut has both sides ≥13. ν(9)={41,44} unchanged. Historical entries below retain their scopes.
+
 - **[Rank-eight singleton complementary charts exclude p=1,11](cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
 
 - **[Singleton–triangle residue cover excludes last rank-seven cut-12 population](cut12-singleton-triangle-residue-cover-rank7-p11/README.md)**. Independent local parity/zero-fibre charging and nonzero ternary convolution prove the last p11 impossible (32≤hs≤25). In the specified D9 full/full 19/22 setting any actual 12-point half must span dimension eight; rank8, mincut ≥12 and ν(9)={41,44} unchanged.

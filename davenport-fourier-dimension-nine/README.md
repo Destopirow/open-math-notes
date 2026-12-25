@@ -1,5 +1,7 @@
 # Nine-dimensional binary Fourier sparsity and six exact Davenport constants
 
+- **[Final cut12 marked quotient / two-credit registered closure](../four-role-parity-adjoint/cut12-final-registered-two-credit/README.md)**. Every remaining actual p=2,8,10 case excluded, so in the specified full/full 19/22 D9 support every nonconstant affine cut has both sides ≥13. ν(9)={41,44} unchanged. Historical entries below retain their scopes.
+
 - **[Rank-eight singleton complementary charts exclude p=1,11](../four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
 
 **Latest 25 December 2026:** [Final two negative rank-six β8 templates, complete specified tetrahedral β8 inlet](../four-role-parity-adjoint/beta8-final-two-negative-rank6/README.md) independently excluded in full-span and rooted physical outer-label lifts. Earlier β8 rank 3–7 results now combine to close this specific z=−4 tetrahedral β-weight-eight branch. Other scalar/tetrahedral classes and all-D9 remain unresolved; ν(9)={41,44}. Older pending-status summaries below are historical.

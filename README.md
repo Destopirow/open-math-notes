@@ -1,12 +1,16 @@
 # Open mathematics notes
 
+- **[Guess Number Arena +215, exact two-color isolation frontiers](guess-number-arena-optimal-policy/r9-equivariant-contextual-isolation-frontier-15456371/README.md)**. 321 complete symmetric frontiers; 534 new exact, 1,353 asymmetric histories remain. Canonical **[15,456,371,21,318,993]/10!**, unrestricted upper unchanged.
+
+- **[Final rank-eight marked quotient and registered two-credit closure](four-role-parity-adjoint/cut12-final-registered-two-credit/README.md)**. All actual cut12 p=2,8,10 excluded by 1,587 physical quotient charts/699,046 sign assignments and all five terminal registered inequalities; combined mincut≥13 in specified full/full 19/22 D9. ν(9)={41,44} unchanged.
+
 - **[Third pure origin, sharp joint-resonance modulus](ctmc-random-generator-occupation-depth/two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
 
-- **[Rank-eight singleton complementary charts exclude p=1,11](four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
+- **[Rank-eight singleton complementary charts exclude p=1,11](four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. At that stage, any actual 12-point cut required rank8 and p∈{2,8,10}; superseded by the complete cut12 closure above; ν(9)={41,44} unchanged.
 
 - **[Stopped-pair calibration: sharp all-irrational noise envelope](ctmc-random-generator-occupation-depth/orbit-average-stopped-modulus/README.md)**. Signed orbit averaging preserves joint holding dependence; full modulus max{1/(H+1),1/log(1/δ),inf_q(1/q+δq)} on convergent denominators. Fixed holding tuple has only the arithmetic term; all-noise matching physical witnesses. No finite-sample claim.
 
-- **[Guess Number Arena +385, exact nonunit prior and complete heavy-mass rays](guess-number-arena-optimal-policy/r9-nonunit-prior-ray-support-spectrum-15456156/README.md)**. All 516 nonunit histories closed; full 148 mixed prior rays, 30 fractional true switches; 524 newly exact, 1,887 remain all unit. Canonical **[15,456,156,21,318,993]/10!**, unrestricted upper unchanged.
+- **[Guess Number Arena +385, exact nonunit prior and complete heavy-mass rays](guess-number-arena-optimal-policy/r9-nonunit-prior-ray-support-spectrum-15456156/README.md)**. All 516 nonunit histories closed; full 148 mixed prior rays, 30 fractional true switches; 524 newly exact, 1,887 remain all unit. Previous certified interval **[15,456,156,21,318,993]/10!**, unrestricted upper unchanged.
 
 - **[One shared stopped pair: sharp cap/noise crossover](ctmc-random-generator-occupation-depth/stopped-pair-cap-noise/README.md)**. All pure groups and one true shared mixed pair on fixed time grids give joint raw-W1 uncertainty Θ(max{1/(H+1),1/log(1/δ)}) under an exponential lower bound on phase gaps; the full-record log law holds iff that phase condition. Zero-noise finite-cap obstruction, arbitrary irrational full exact identification; no finite-sample risk claim.
 
