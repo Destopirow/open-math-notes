@@ -699,3 +699,8 @@ Compared [previous tree](https://github.com/Destopirow/open-math-notes/tree/fbf4
 ## 25 December Beijing — complementary doublets eliminate rank-seven p10
 
 [Fixed proof and certificates](https://github.com/Destopirow/open-math-notes/tree/eaa580a6e56d76daf4c6adb780dc528c89f85c92/four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10); [audit](four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10/AUDIT.md). Shared physical B singleton labels across both cells; parallel case violates defect budget, transverse projected parity and sign-seven Fourier divisor. Independent RREF dependency-kernel census 97,155/2,667/63/1 kernels and 1,470/0/3,876/1 h multisets, zero integral partners. Two necessary rank-seven population pairs remain (p8,p11), not full D9; rank-eight p10 and ν(9)={41,44} unchanged. Independent AI verification, not human peer review.
+
+
+## 25 December Beijing — catalogue-free weak transport anchor theorem
+
+[Fixed proof and independent audit](https://github.com/Destopirow/open-math-notes/tree/9a53dd59ab11a3e6e7b34dee0cf13838bdbb9d2d/ctmc-random-generator-occupation-depth/transport-anchor-unrestricted-holds): whole latent holding-law mixture with transformed-time W1 and separate stratum-average packet W1 has sharp fixed-amplification defect Θ(L^{-1/2}) with r≥ceil((m−1)/2), arbitrary joint priors and all pure data. Independent global clipped empirical dual estimator, bounded-influence mixed curvature, every-L recurrence, raw-time tail and pooled single-size counterexamples; 23,256 three-atom substitutions and 50 exact curvature recurrences. No finite-sample risk or human review claim.
