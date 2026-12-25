@@ -878,3 +878,6 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 
 **25 December unrestricted hold-law transport:** [Sharp weak-metric shared-anchor inverse](ctmc-random-generator-occupation-depth/transport-anchor-unrestricted-holds/README.md), [independent audit](ctmc-random-generator-occupation-depth/transport-anchor-unrestricted-holds/AUDIT.md). All joint priors on chart, calibrated phase and arbitrary two hold laws; transformed-time W1 and per-stratum mean packet W1 yield fixed-sufficient-amplification defect Θ(L^{-1/2}), despite all pure sizes. Raw-time mean bounds alone insufficient; pooling a single mixed size dilutes costly channel. Not sample risk.
+
+
+**25 December 17:24 Beijing — D9 global scoped double blocking.** [Common spectra and shifted autocorrelations exclude singleton codimension-two cells](four-role-parity-adjoint/codim2-double-blocking/README.md), [independent audit](four-role-parity-adjoint/codim2-double-blocking/AUDIT.md). In hypothetical full/full 19/22 every affine 7-flat contains at least two support points, so every hyperplane keeps full affine span after deleting any one site. Exact physical phase registration and true marked relation geometry verified. Does not exclude cut 14 or change ν(9)={41,44}. AI-assisted research and independent AI verification by 德谬蕾 (Demiuleo), not human peer-reviewed.

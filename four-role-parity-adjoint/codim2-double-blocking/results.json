@@ -1,0 +1,191 @@
+{
+  "census": {
+    "sourceShapes": 176,
+    "projections": 32870,
+    "rawLabels": 7367,
+    "rank7Geometry": 241
+  },
+  "roles": {
+    "1": [
+      [
+        4,
+        13
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "4": [
+      [
+        4,
+        10
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        7,
+        10
+      ]
+    ],
+    "7": [
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "10": [
+      [
+        4,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  },
+  "out": {
+    "1": {
+      "marks": 1285,
+      "oriented": 6425,
+      "correlationPass": 136,
+      "charts": 136,
+      "phases": 41640,
+      "bothSupportPass": 5,
+      "bothColorPass": 0,
+      "mass": 0,
+      "registered": 0,
+      "final": []
+    },
+    "4": {
+      "marks": 25401,
+      "oriented": 101604,
+      "correlationPass": 28,
+      "charts": 28,
+      "phases": 19136,
+      "bothSupportPass": 0,
+      "bothColorPass": 0,
+      "mass": 0,
+      "registered": 0,
+      "final": []
+    },
+    "7": {
+      "marks": 50485,
+      "oriented": 100970,
+      "correlationPass": 0,
+      "charts": 0,
+      "phases": 0,
+      "bothSupportPass": 0,
+      "bothColorPass": 0,
+      "mass": 0,
+      "registered": 0,
+      "final": []
+    },
+    "10": {
+      "marks": 12500,
+      "oriented": 62500,
+      "correlationPass": 103,
+      "charts": 103,
+      "phases": 55584,
+      "bothSupportPass": 35,
+      "bothColorPass": 2,
+      "mass": 2,
+      "registered": 0,
+      "final": [
+        {
+          "v": [
+            0,
+            0,
+            31,
+            1,
+            2,
+            4,
+            8,
+            9,
+            16,
+            9,
+            31,
+            10,
+            5
+          ],
+          "mask": 8057,
+          "c": 4,
+          "d": 7,
+          "gray": 2016,
+          "sx": 41,
+          "capX": 53,
+          "sy": 20,
+          "capY": 14,
+          "g": 1,
+          "h": 5,
+          "z": 3,
+          "w": 0
+        },
+        {
+          "v": [
+            0,
+            15,
+            10,
+            5,
+            1,
+            2,
+            4,
+            8,
+            16,
+            31,
+            1,
+            22,
+            16
+          ],
+          "mask": 7631,
+          "c": 4,
+          "d": 7,
+          "gray": 35,
+          "sx": 21,
+          "capX": 30,
+          "sy": 7,
+          "capY": 3,
+          "g": 0,
+          "h": 3,
+          "z": 0,
+          "w": 0
+        }
+      ]
+    }
+  }
+}
