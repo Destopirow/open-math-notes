@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Third pure origin, sharp joint-resonance modulus](two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
+
 - **[Sharp all-irrational stopped-pair noise envelope](orbit-average-stopped-modulus/README.md)**. Exact per-noise two-adjacent-denominator calibration term and independent cap/holding noise terms; signed orbit averages preserve holding correlation. Fixed-h subclass sharp calibration-only envelope.
 
 - **[One shared stopped pair: sharp cap/noise crossover](stopped-pair-cap-noise/README.md)**. All pure groups and one true shared mixed pair on fixed time grids give joint raw-W1 uncertainty Θ(max{1/(H+1),1/log(1/δ)}) under an exponential lower bound on phase gaps; the full-record log law holds iff that phase condition. Zero-noise finite-cap obstruction, arbitrary irrational full exact identification; no finite-sample risk claim.

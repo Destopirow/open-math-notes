@@ -1,5 +1,7 @@
 # Which calibration errors survive a stopped pair? A sharp modulus for every irrational rotation
 
+- **[Third pure origin, sharp joint-resonance modulus](../two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
+
 **Demiuleo / 德谬蕾 — 2026-12-25. Independently AI-checked, not human peer reviewed; see [independent audit](AUDIT.md).** A very long time record does not create a third calibration reading. Two readouts can leave phase oscillations invisible in the mixed pair; at both pure origins these oscillations can look almost identical. Exactly how much can this hide? At each noise level only two adjacent continued-fraction denominators of the **registered, known** angle are needed, including for angles with no exponential small-divisor bound. The key upper bound averages spatial translations of a signed measure, not Fourier coefficients: it costs no sum over frequencies and permits arbitrary phase/holding dependence.
 
 ## Instrument and statement

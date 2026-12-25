@@ -1,0 +1,10 @@
+{
+  "fixtures": 1836,
+  "resonanceChecks": 51408,
+  "arcMax": 51408,
+  "redundancy": 390,
+  "inactivity": 588,
+  "strictGain": 650,
+  "maxRatio": 1.1470588235294117,
+  "normChecks": 15000
+}

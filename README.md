@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Third pure origin, sharp joint-resonance modulus](ctmc-random-generator-occupation-depth/two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
+
 - **[Rank-eight singleton complementary charts exclude p=1,11](four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.
 
 - **[Stopped-pair calibration: sharp all-irrational noise envelope](ctmc-random-generator-occupation-depth/orbit-average-stopped-modulus/README.md)**. Signed orbit averaging preserves joint holding dependence; full modulus max{1/(H+1),1/log(1/δ),inf_q(1/q+δq)} on convergent denominators. Fixed holding tuple has only the arithmetic term; all-noise matching physical witnesses. No finite-sample claim.
