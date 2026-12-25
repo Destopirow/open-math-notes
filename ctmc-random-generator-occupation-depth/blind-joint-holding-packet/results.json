@@ -1,0 +1,15 @@
+{
+  "rationalHardware": 12034,
+  "nonpacketModes": 452936,
+  "nonpacketGapChecks": 1358808,
+  "packetModes": 72990,
+  "refocusedTrueNodes": 437940,
+  "compressionModels": 459,
+  "compressionCells": 68850,
+  "nonproductCompression": 439,
+  "affineFiberCells": 29160,
+  "quadraticFiberCells": 29160,
+  "negativeAndWrappingTranslations": 1556,
+  "simultaneousTranslationCells": 68040,
+  "liouvilleBudgetFixtures": 6
+}
