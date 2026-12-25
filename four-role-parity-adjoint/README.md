@@ -1,5 +1,7 @@
 # Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)
 
+- **[Every actual cut13 small half has full rank eight](cut13-low-rank-star-and-pair-closure/README.md)**. Physical low-rank star and evaluation-code weight-two closure exclude all rank-seven 13-point sides; rank eight remains, scoped mincut≥13 and ν(9)={41,44} unchanged.
+
 - **[Actual cut13 flat balance and compatible signed relation enumerators](cut13-three-cell-enumerator/README.md)**. Small affine rank≥7, rank7 three occupied cells must be 13/14/14, not 13/13/15 (three modular spectra budget 130 vs 133). Five further scalar rows excluded only if both 14-cells rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
 
 - **[Final cut12 marked quotient / two-credit registered closure](cut12-final-registered-two-credit/README.md)**. Every remaining actual p=2,8,10 case excluded, so in the specified full/full 19/22 D9 support every nonconstant affine cut has both sides ≥13. ν(9)={41,44} unchanged. Historical entries below retain their scopes.

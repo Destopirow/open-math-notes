@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Every actual cut13 small half has full rank eight](four-role-parity-adjoint/cut13-low-rank-star-and-pair-closure/README.md)**. True low-rank 14-cloud star forces impossible positive tiles; full rank evaluation-code closure lifts the 14-cloud modular support to ≥43, giving 139>130 and excluding rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
+
 - **[Guess Number Arena +149: entire fixed three-coin cut exact](guess-number-arena-optimal-policy/r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md)**. The last 1,353 genuine histories close the anchored cut at 1,192,990; all 28,047 named R9 mass curves exact. Canonical **[15,456,520,21,318,993]/10!**, unrestricted upper unchanged.
 
 - **[Three charts: genuine doubled calibration and four-moment inverse](ctmc-random-generator-occupation-depth/three-chart-doubled-registration/README.md)**. Difference-one pairs can collide even at positive weights; true separate doubled response gives sharp anonymous fourth-root resolution, yet named-prior consistency can fail near mergers. Separated chart bands give mass-weighted repair and identifiability at full stops; deterministic scope.
