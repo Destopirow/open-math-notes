@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,455,771 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25919615, 5.87494296]**.
+**15,456,156 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25930225, 5.87494296]**.
+
+- [R9 exact nonunit prior ray and +385](r9-nonunit-prior-ray-support-spectrum-15456156/README.md), [independent audit](r9-nonunit-prior-ray-support-spectrum-15456156/AUDIT.md): 235 actual edits; all 516 nonunit histories and eight more closed, leaving 1,887 native unit histories; upper unchanged.
 
 [Current canonical bound and proof chain](CURRENT-BOUND.md). Historical entries below retain their original numerators; the latest committed upper update is [21,318,993](synchronized-gate-21318993/README.md).
 
