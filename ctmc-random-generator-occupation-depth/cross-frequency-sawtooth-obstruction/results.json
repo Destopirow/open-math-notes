@@ -1,0 +1,17 @@
+{
+  "cyclicSawtoothOrbits": 17,
+  "cyclicCoboundaryCells": 28649,
+  "fibonacciLastLp1Numerator": "833078178946",
+  "fibonacciLastLp1Denominator": "2622988141072",
+  "rotationInverseStages": 108,
+  "allPureGainCells": 44550,
+  "zeroPureGainCells": 5940,
+  "translatedPrimitiveBounds": 1404,
+  "positiveBranchBaselines": 324,
+  "rationalShadowStages": 30,
+  "gapFrequencyChecks": 38610,
+  "packetChecks": 4950,
+  "offPacketChecks": 33660,
+  "sharpBaseGapChecks": 30,
+  "fejerCells": 210
+}
