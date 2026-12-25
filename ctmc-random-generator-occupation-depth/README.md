@@ -53,3 +53,6 @@ Related literature includes [Pemmasani](https://arxiv.org/abs/2611.14587) on det
 
 
 **25 December unrestricted hold-law transport:** [Sharp weak-metric shared-anchor inverse](transport-anchor-unrestricted-holds/README.md), [independent audit](transport-anchor-unrestricted-holds/AUDIT.md). All joint priors on chart, calibrated phase and arbitrary two hold laws; transformed-time W1 and per-stratum mean packet W1 yield fixed-sufficient-amplification defect Θ(L^{-1/2}), despite all pure sizes. Raw-time mean bounds alone insufficient; pooling a single mixed size dilutes costly channel. Not sample risk.
+
+
+**25 December 17:34 Beijing — blind full-gain registration.** [Sharp ordinary-gap resonance modulus and rational alias transfer](blind-unbounded-gain-rational-alias/README.md) · [independent audit](blind-unbounded-gain-rational-alias/AUDIT.md). All integer pure gains and separate bounded mixed pairs at uniform population noise: exact fixed-h per-noise envelope is max(δ, sup eligible pair k min(1/k,δ/||k Δs||)); if rival shifts are pairwise irrational only free-free edges enter. Mass-ordered demodulation preserves common invariants at every gain, while actual harmonics can change charts invisibly to every pure observation. Unrestricted holdings add cap/log floors. Not a finite menu or sample bound. AI-assisted and AI-verified, not human peer-reviewed.

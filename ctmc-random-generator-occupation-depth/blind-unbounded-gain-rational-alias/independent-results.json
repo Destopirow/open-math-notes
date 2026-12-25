@@ -1,0 +1,10 @@
+{
+  "orbitChecks": 2310,
+  "projectionChecks": 2310,
+  "invariantChecks": 59050,
+  "weightedChecks": 2518740,
+  "realPureWordChecks": 4308,
+  "harmonicChecks": 129240,
+  "pairedChecks": 153,
+  "holdChecks": 493
+}

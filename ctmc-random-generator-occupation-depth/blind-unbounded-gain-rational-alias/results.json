@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cesaroProjectionCells": 5556,
+  "idempotentCells": 5556,
+  "allGainInvariantCells": 155860,
+  "massOrderedAliasBounds": 1476,
+  "nonflatPureWords": 280,
+  "baselinePairCells": 216,
+  "mixedBlindModes": 144
+}
