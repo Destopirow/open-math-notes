@@ -1,0 +1,55 @@
+{
+  "matrixChecks": [
+    {
+      "z": "1/4",
+      "allPrefixRank": 4,
+      "scaledDeterminant": "256",
+      "tv": "2/4",
+      "normalizedRows": 7,
+      "visited": 241
+    },
+    {
+      "z": "49/100",
+      "allPrefixRank": 4,
+      "scaledDeterminant": "4000000",
+      "tv": "2/100",
+      "normalizedRows": 7,
+      "visited": 241
+    },
+    {
+      "z": "1/2",
+      "allPrefixRank": 3,
+      "scaledDeterminant": "0",
+      "tv": "0/2",
+      "normalizedRows": 5,
+      "visited": 193
+    },
+    {
+      "z": "51/100",
+      "allPrefixRank": 4,
+      "scaledDeterminant": "-4000000",
+      "tv": "2/100",
+      "normalizedRows": 7,
+      "visited": 241
+    },
+    {
+      "z": "3/4",
+      "allPrefixRank": 4,
+      "scaledDeterminant": "-256",
+      "tv": "2/4",
+      "normalizedRows": 7,
+      "visited": 241
+    }
+  ],
+  "nullMomentsOnScaledNodes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40320
+  ]
+}
