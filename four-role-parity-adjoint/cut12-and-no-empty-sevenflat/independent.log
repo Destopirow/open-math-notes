@@ -1,0 +1,6 @@
+independent full GL census 2374 rank8 45 contractions 11475 8777 rank7 80
+all physical signed marks 13114
+float independent {'roots': 22988, 'floating': 4401, 'floatph': 671095, 'left7': 2836, 'left8': 23} {7: 1417, 8: 23}
+rooted reverse phase all charts {'supp': Counter({'ph': 127668, 'n': 2750, 'supp': 0, 'col': 0}), 'col': Counter({'ph': 231904, 'supp': 1864, 'n': 451, 'col': 0}), 'os': Counter({'ph': 326048, 'supp': 2897, 'col': 1734, 'n': 513}), 'pair': Counter({'ph': 80, 'supp': 5, 'col': 5, 'os': 5, 'reg': 5, 'width': 5, 'n': 5}), 'reg': Counter({'ph': 32560, 'supp': 186, 'col': 126, 'os': 87, 'n': 25})} old span 576 fine physical [(4, 118, 13, 10, 3, [[1, 2, 493, 484]]), (10, 17, 13, 10, 3, [[1, 2, 490, 484]]), (35, 70, 13, 10, 3, [[1, 2, 487, 484]]), (50, 144, 13, 10, 3, [[1, 2, 487, 484]]), (69, 62, 13, 10, 3, [[1, 2, 487, 484]])]
+reverse affine signs 13 241 7712 53 [(171, 14)]
+reverse affine signs 14 839 53696 43 [(170, 0)]
