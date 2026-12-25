@@ -1,0 +1,307 @@
+{
+  "1": {
+    "totals": {
+      "total": 2288,
+      "orbitMarks": 821,
+      "binMarks": 1522
+    },
+    "stats": {
+      "0": {
+        "charts": 816,
+        "signs": 66088,
+        "minima": {
+          "29": 46,
+          "30": 53,
+          "31": 21,
+          "32": 194,
+          "33": 74,
+          "34": 117,
+          "35": 28,
+          "36": 82,
+          "37": 20,
+          "38": 19,
+          "40": 140,
+          "41": 2,
+          "42": 20
+        },
+        "supportPass": 0,
+        "colorPass": 0,
+        "massReject": 0,
+        "registeredReject": 0
+      },
+      "1": {
+        "charts": 5,
+        "signs": 1360,
+        "minima": {
+          "24": 2,
+          "25": 2,
+          "28": 1
+        },
+        "supportPass": 11,
+        "colorPass": 11,
+        "massReject": 7,
+        "registeredReject": 4
+      },
+      "12": {
+        "charts": 5,
+        "signs": 5200,
+        "minima": {
+          "24": 1,
+          "25": 2,
+          "28": 2
+        },
+        "supportPass": 20,
+        "colorPass": 12,
+        "massReject": 4,
+        "registeredReject": 8
+      }
+    },
+    "exceptions": []
+  },
+  "3": {
+    "totals": {
+      "total": 50336,
+      "orbitMarks": 6344,
+      "binMarks": 18320
+    },
+    "stats": {
+      "0": {
+        "charts": 6196,
+        "signs": 568863,
+        "minima": {
+          "29": 192,
+          "30": 488,
+          "31": 672,
+          "32": 1112,
+          "33": 612,
+          "34": 613,
+          "35": 418,
+          "36": 539,
+          "37": 192,
+          "38": 333,
+          "39": 70,
+          "40": 747,
+          "42": 95,
+          "44": 49,
+          "48": 54,
+          "64": 10
+        },
+        "supportPass": 0,
+        "colorPass": 0,
+        "massReject": 0,
+        "registeredReject": 0
+      },
+      "3": {
+        "charts": 148,
+        "signs": 65504,
+        "minima": {
+          "22": 14,
+          "23": 12,
+          "24": 19,
+          "25": 4,
+          "26": 40,
+          "27": 6,
+          "28": 53
+        },
+        "supportPass": 377,
+        "colorPass": 304,
+        "massReject": 290,
+        "registeredReject": 14
+      },
+      "10": {
+        "charts": 148,
+        "signs": 63248,
+        "minima": {
+          "22": 6,
+          "23": 21,
+          "24": 13,
+          "25": 4,
+          "26": 36,
+          "27": 6,
+          "28": 62
+        },
+        "supportPass": 375,
+        "colorPass": 222,
+        "massReject": 181,
+        "registeredReject": 41
+      }
+    },
+    "exceptions": []
+  },
+  "4": {
+    "totals": {
+      "total": 125840,
+      "orbitMarks": 11806,
+      "binMarks": 37402
+    },
+    "stats": {
+      "0": {
+        "charts": 11589,
+        "signs": 317465,
+        "minima": {
+          "29": 276,
+          "30": 359,
+          "31": 196,
+          "32": 1946,
+          "33": 2203,
+          "34": 1083,
+          "35": 359,
+          "36": 1283,
+          "37": 909,
+          "38": 877,
+          "39": 60,
+          "40": 1347,
+          "41": 30,
+          "42": 392,
+          "43": 70,
+          "44": 96,
+          "48": 78,
+          "64": 25
+        },
+        "supportPass": 0,
+        "colorPass": 0,
+        "massReject": 0,
+        "registeredReject": 0
+      },
+      "4": {
+        "charts": 217,
+        "signs": 21852,
+        "minima": {
+          "20": 2,
+          "22": 3,
+          "23": 5,
+          "24": 54,
+          "25": 28,
+          "26": 6,
+          "27": 18,
+          "28": 101
+        },
+        "supportPass": 346,
+        "colorPass": 135,
+        "massReject": 132,
+        "registeredReject": 3
+      },
+      "9": {
+        "charts": 217,
+        "signs": 21852,
+        "minima": {
+          "20": 2,
+          "22": 3,
+          "23": 5,
+          "24": 54,
+          "25": 27,
+          "26": 6,
+          "27": 18,
+          "28": 102
+        },
+        "supportPass": 346,
+        "colorPass": 177,
+        "massReject": 158,
+        "registeredReject": 19
+      }
+    },
+    "exceptions": []
+  },
+  "6": {
+    "totals": {
+      "total": 302016,
+      "orbitMarks": 21312,
+      "binMarks": 73192
+    },
+    "stats": {
+      "0": {
+        "charts": 20773,
+        "signs": 708378,
+        "minima": {
+          "29": 270,
+          "30": 1004,
+          "31": 375,
+          "32": 3280,
+          "33": 3362,
+          "34": 2252,
+          "35": 946,
+          "36": 2313,
+          "37": 1844,
+          "38": 1634,
+          "39": 877,
+          "40": 1934,
+          "41": 21,
+          "42": 268,
+          "43": 86,
+          "44": 142,
+          "48": 117,
+          "64": 48
+        },
+        "supportPass": 0,
+        "colorPass": 0,
+        "massReject": 0,
+        "registeredReject": 0
+      },
+      "6": {
+        "charts": 538,
+        "signs": 72350,
+        "minima": {
+          "16": 1,
+          "18": 1,
+          "19": 1,
+          "20": 4,
+          "21": 1,
+          "22": 8,
+          "23": 19,
+          "24": 105,
+          "25": 54,
+          "26": 30,
+          "27": 11,
+          "28": 303
+        },
+        "supportPass": 747,
+        "colorPass": 282,
+        "massReject": 275,
+        "registeredReject": 7
+      },
+      "7": {
+        "charts": 538,
+        "signs": 73886,
+        "minima": {
+          "16": 1,
+          "18": 1,
+          "19": 1,
+          "20": 4,
+          "21": 1,
+          "22": 7,
+          "23": 19,
+          "24": 105,
+          "25": 54,
+          "26": 30,
+          "27": 12,
+          "28": 303
+        },
+        "supportPass": 749,
+        "colorPass": 521,
+        "massReject": 495,
+        "registeredReject": 26
+      }
+    },
+    "exceptions": [
+      {
+        "i": 95,
+        "mask": 63,
+        "whole": 28,
+        "nonzeroDirectionsPerSlice": 127,
+        "minimumEach": 17
+      }
+    ]
+  },
+  "baseline": {
+    "parents": {
+      "geometries": 45,
+      "labeled": 2374
+    },
+    "extension": {
+      "rank8ParentGeometries": 45,
+      "pointInsertions": 10980,
+      "rawRelationLabels": 3443,
+      "foundFull": 176
+    }
+  }
+}

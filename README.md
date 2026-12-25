@@ -1,5 +1,9 @@
 # Open mathematics notes
 
+- **[Complete rank-eight cut13 exclusion](four-role-parity-adjoint/cut13-final-insertion-slice/README.md)**. Complete 176 geometries/40,283 marked orbits, 41,190 genuine charts, 1,986,046 signs and exceptional two-slice autocorrelation obstruction. In specified full/full 19/22 D9, every nonconstant affine cut has both sides ≥14; ν(9)={41,44} unchanged.
+
+- **[Common-step multi-chart sharp inverse modulus](ctmc-random-generator-occupation-depth/common-step-order-modulus/README.md)**. Fixed integer slopes of an irrational step: p=m−1 product differences, sharp E_p=inf_q(1/q+δq^p), with cap/log holding floors. Bounded-type three-chart fixed-h rate δ^(1/3); genuinely unbounded known pure gains recover linear rate. No arbitrary incommensurate-triple result.
+
 - **[Every actual cut13 small half has full rank eight](four-role-parity-adjoint/cut13-low-rank-star-and-pair-closure/README.md)**. True low-rank 14-cloud star forces impossible positive tiles; full rank evaluation-code closure lifts the 14-cloud modular support to ≥43, giving 139>130 and excluding rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
 
 - **[Guess Number Arena +149: entire fixed three-coin cut exact](guess-number-arena-optimal-policy/r9-asymmetric-prior-pivotality-three-coin-closure-15456520/README.md)**. The last 1,353 genuine histories close the anchored cut at 1,192,990; all 28,047 named R9 mass curves exact. Canonical **[15,456,520,21,318,993]/10!**, unrestricted upper unchanged.
