@@ -1,0 +1,11 @@
+const fs=require('fs'),G=require('./groups.json'),small=require('./width-nine-endpoint-join-small-posteriors-15444478/results.json');function ok(x,m){if(!x)throw Error(m)}
+const q="012345678",wt=s=>[362880,40320,5040,720,120,24,6,2,1,1][s.length];
+function label(t,q){let a=[];for(let l=q.length;l>=2;l--){let n=0;for(let i=0;i+l<=q.length;i++)if(t.includes(q.slice(i,i+l)))n++;a.push(n)}return a.join(',')}
+function payout(C,q){let H=new Map;for(let t of C){let k=label(t,q),a=H.get(k)??[0,0];a[0]+=wt(t);a[1]=Math.max(a[1],wt(t));H.set(k,a)}return [...H.values()].reduce((a,[w,h])=>a+Math.max(0,2*h-w),0)}
+function target(mask){let ranges=[],s=q[0];for(let j=0;j<8;j++)if(mask>>j&1)s+=q[j+1];else{ranges.push(s);s=q[j+1]}ranges.push(s);return ranges.reverse().join('')}
+let K=Array(8).fill(0),example=[],T=Array.from({length:256},(_,i)=>target(i));for(let cuts=0;cuts<128;cuts++){let groups=[],start=0;for(let i=1;i<8;i++)if(cuts>>(i-1)&1){groups.push([start,i]);start=i}groups.push([start,8]);let d=groups.length;let allowed=new Map;for(let m=0;m<256;m++)if(groups.every(([a,b])=>{for(let j=a;j<b;j++)if(!(m>>j&1))return true;return false;})){let t=T[m];allowed.set(label(t,q),t)}if(allowed.size>K[d-1]){K[d-1]=allowed.size;example[d-1]={ranges:groups,targets:[...allowed.values()]}}}
+for(let {ranges,targets} of example)for(let [a,b]of ranges)ok(targets.every(t=>!t.includes(q.slice(a,b+1))),'forbidden window');
+ok(K.join(',')==='29,25,17,11,7,4,2,1','sharp law');
+let e=G.find(r=>r.sec==='raw'&&r.id===119702);let prefixBest=0,prefixWord='';for(let i=0;i<10000;i++){let q='21739'+String(i).padStart(4,'0'),v=payout(e.C,q);if(v>prefixBest){prefixBest=v;prefixWord=q}}ok(prefixBest===8,'actual prefix optimum');
+let c=small.rows.find(r=>r.idx===918);const D=Array.from({length:10},()=>new Set());for(let i=0;i<10;i++)D[1].add(String(i));for(let t of c.C)for(let l=2;l<=t.length;l++)for(let j=0;j+l<=t.length;j++)D[l].add(t.slice(j,j+l));let words=new Set;for(let c=1;c<9;c++)for(let a of D[c])for(let b of D[9-c])words.add(a+b);let best=6;for(let w of words)best=Math.max(best,payout(c.C,w));ok(best===6&&!words.has('208302014')&&payout(c.C,'208302014')===8,'small nonbank');
+console.log(JSON.stringify({K,example,prefixBest,prefixWord,small:{bankWords:words.size,bankBest:best,nonBank:8}},null,2))

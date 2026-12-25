@@ -1,8 +1,10 @@
 # Open mathematics notes
 
+- **[Guess Number Arena +10,125, two-factor query and forbidden-window envelope](guess-number-arena-optimal-policy/two-factor-forbidden-window-envelope-15454603/README.md).** Independent whole-section replay and exact bank/complement checks give canonical **[15,454,603,21,318,993]/10!**. Fixed three-coin local upper drops 27,080; 705 more local optima resolved, 4,038 remain. Global upper unchanged.
+
 - **[Complete specified tetrahedral β8 inlet exclusion](four-role-parity-adjoint/beta8-final-two-negative-rank6/README.md).** The last two negative rank-six sign templates are independently excluded by restoring actual outer labels and actual signed differences. Together with prior rank 3–7 proofs all β-weight-eight cases in the specified z=−4 tetrahedral branch are closed; neither all D9 nor ν(9) is changed (still {41,44}).
 
-- **[Guess Number Arena +1,335 and all small unknown posteriors closed](guess-number-arena-optimal-policy/width-nine-endpoint-join-small-posteriors-15444478/README.md).** True independent full tree replay and exact local ceilings: 475 histories solved, 470 actual replacements, new canonical **[15,444,478,21,318,993]/10!**, 4,743 local width-nine optima remain; no global upper change.
+- **[Prior Guess Number Arena +1,335 and all small unknown posteriors closed](guess-number-arena-optimal-policy/width-nine-endpoint-join-small-posteriors-15444478/README.md).** True independent full tree replay and exact local ceilings: 475 histories solved, 470 actual replacements, then canonical **[15,444,478,21,318,993]/10!**, 4,743 local width-nine optima remain; no global upper change.
 
 Independently checked proofs, precise scopes, and reproducible certificates in mathematics and theoretical physics. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
 
