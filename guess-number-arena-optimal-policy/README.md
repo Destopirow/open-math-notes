@@ -2,8 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,460,827 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26058945, 5.87494296]**.
+**15,461,886 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26088128, 5.87494296]**.
 
+- [Same-word moment support and +1,059](same-word-moment-hull-and-fresh-order-closure-15461886/README.md), [independent audit](same-word-moment-hull-and-fresh-order-closure-15461886/AUDIT.md): 408 genuine edits; fixed immediate b4 section [1,198,356,1,295,872], 240 newly exact, 3,202 open. All 94 only-fresh classes and ten paid obstructions independently checked; global upper unchanged.
 - [Coupled physical response pricing and +1,604](coupled-four-coin-physical-response-prices-15460827/README.md), [independent audit](coupled-four-coin-physical-response-prices-15460827/AUDIT.md): 621 genuine edits; fixed immediate b4 section [1,197,297,1,314,994], 664 newly exact, 3,442 open. All same-target exceptional words, physical moment prices and 248 last-fresh-width parents independently checked; global upper unchanged.
 
 - [Actual four-coin first replies and full rescue-price curve +480](actual-four-coin-response-risk-frontier-15459223/README.md), [independent audit](actual-four-coin-response-risk-frontier-15459223/AUDIT.md): 106 actual edits, Hall and exact physical tariff upper narrow fixed section to [1,195,693,1,341,105], 4,106 open; global upper unchanged.

@@ -1,0 +1,11 @@
+Primary complete author calculations on all 2028 classes: exact conditioned two-moment hull, actual-rank reprice, full exposed panel, all relevant exceptional words, eligible fresh-order region with the ten exact paid followups. Full literal vertex and signed native replay completed on every affected state. A separately launched standalone verifier reconstructed the entire native input from the inert tree and prior pinned manifests; independently reran within the author implementation the full heavy shard j mod 16 = 1 plus direct small/raw tests. Output:
+{
+  authorCandidate: 15461886,
+  unchangedGlobalUpper: 21318993,
+  local: [ 1198356, 1295872 ],
+  remaining: 3202,
+  signed: [ 20090, 9805, 36, 5935 ],
+  part: 1,
+  full: true
+}
+Remaining fifteen heavy shards generated in the primary pass; no claim the author constitutes independent root A/B. No entrant program was executed or imported.

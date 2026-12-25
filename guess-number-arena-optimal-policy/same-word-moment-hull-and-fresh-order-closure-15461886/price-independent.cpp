@@ -1,0 +1,33 @@
+#include <bits/stdc++.h>
+using namespace std; using A=array<int,3>; const int INF=1e8;
+int wt(string s){int w[]={362880,40320,5040,720,120,24,6,2,1,1};return w[s.size()];}
+vector<vector<int>> shapes; vector<int> shapeid(256);
+void init(){map<vector<int>,int> idx;for(int mask=0;mask<256;mask++){vector<int> r;for(int i=0;i<8;){if(!(mask>>i&1)){i++;continue;}int j=i;while(j<8&&(mask>>j&1))j++;r.push_back(j-i);i=j;}sort(r.begin(),r.end());if(!idx.count(r)){idx[r]=shapes.size();shapes.push_back(r);}shapeid[mask]=idx[r];}}
+int cost(int z,int b,int t){return t==0?max(0,z-b):t==1?max(0,b-z):abs(z-b);}
+struct Line {int a,b,d,c;}; map<vector<int>,vector<Line>> cache;
+int price(vector<int> cs,int K,int n,int rho,int B){sort(cs.begin(),cs.end());cs.resize(min({rho,n,(int)cs.size()}));K=min(K,n);vector<int> key=cs;key.insert(key.begin(),K);auto it=cache.find(key);if(it==cache.end()){vector<Line> lines;set<array<int,3>> seen;int D=max(1,K-1);vector<int> ys={2*D,K==1?2:K-2},u=cs;u.erase(unique(u.begin(),u.end()),u.end());auto add=[&](int a,int b,int d){if(a<0||b<0||d<=0)return;int g=gcd(gcd(a,b),d);a/=g;b/=g;d/=g;if(!seen.insert({a,b,d}).second)return;int c=0;for(int t:cs){int x=a+b*t;c+=max({0,2*d-x,K*(d-x)});}lines.push_back({a,b,d,c});};
+add(0,0,1);for(int y:ys){add(y,0,D);for(int x:u)if(x)add(0,y,D*x);}for(int x:u)for(int z:u)if(x<z)for(int y:ys)for(int v:ys)add(y*z-v*x,v-y,D*(z-x));it=cache.emplace(key,move(lines)).first;}int best=INF;for(auto l:it->second)best=min(best,(l.a*n+l.b*B+l.c)/l.d);return best;}
+vector<A> window(const vector<string>&T,int k){unordered_map<string,int> f;set<string>S={""};for(auto&t:T)for(int i=0;i<(int)t.size();i++)for(int l=1;l<=k&&i+l<=(int)t.size();l++){string p=t.substr(i,l);if(l<k)S.insert(p);else f[p]++;}
+vector<string> ss(S.begin(),S.end());unordered_map<string,int> id;for(int i=0;i<(int)ss.size();i++)id[ss[i]]=i;
+struct E{int to,b,x,y;};vector<vector<E>> E0(ss.size());int n=T.size();
+for(int i=0;i<(int)ss.size();i++){set<array<int,4>> seen;for(char d='0';d<='9';d++){string v=ss[i]+d;int c=f.count(v)?f[v]:0,b=2*c>n,x=b?0:c,y=b?n-c:0;while(!id.count(v))v.erase(0,1);int to=id[v];if(seen.insert({to,b,x,y}).second)E0[i].push_back({to,b,x,y});}}
+int q=11-k,sz=ss.size();vector<A> dp(sz*q,{-1,-1,-1}),ndp=dp;dp[0]={0,0,0};for(int i=0;i<9;i++){fill(ndp.begin(),ndp.end(),A{-1,-1,-1});for(int v=0;v<sz;v++)for(int h=0;h<q;h++){A z=dp[v*q+h];if(z[0]<0)continue;for(auto e:E0[v])if(h+e.b<q){A &w=ndp[e.to*q+h+e.b];w[0]=max(w[0],z[0]+e.x);w[1]=max(w[1],z[1]+e.y);w[2]=max(w[2],z[2]+e.x+e.y);}}dp.swap(ndp);}vector<A> r(q,{-1,-1,-1});for(int v=0;v<sz;v++)for(int h=0;h<q;h++)for(int a=0;a<3;a++)r[h][a]=max(r[h][a],dp[v*q+h][a]);return r;}
+vector<A> pos(const vector<string>&T,int lo,int hi){int n=T.size();vector<A> r(1,{0,0,0});for(int j=lo;j<hi;j++){int ct[10]={};for(auto&t:T)if(j<(int)t.size())ct[t[j]-'0']++;vector<A> s(r.size()+1,{-1,-1,-1});for(int h=0;h<(int)r.size();h++)if(r[h][0]>=0)for(int c:ct){int b=2*c>n,x=b?0:c,y=b?n-c:0;A&w=s[h+b];w[0]=max(w[0],r[h][0]+x);w[1]=max(w[1],r[h][1]+y);w[2]=max(w[2],r[h][2]+x+y);}r.swap(s);}return r;}
+vector<int> rb(const vector<string>&T,int K,int rho){int n=T.size();vector<vector<A>> M(10);for(int k=2;k<=9;k++)M[k]=window(T,k);vector<int> result;for(int ell=1;ell<=10;ell++){int L=ell==10?7:ell;int best=2*n;for(int k=2;k<=9;k++){int worst=-1;for(int b=0;b<(int)M[k].size();b++){if(M[k][b][0]<0||(k>L&&b))continue;int v=INF;for(int t=0;t<3;t++){vector<int> cs;for(auto&s:shapes){if(!s.empty()&&s.back()>=L)continue;if(ell==10&&s.size()==2&&s[0]+s[1]==7)continue;int z=0;for(int x:s)z+=max(0,x-k+2);cs.push_back(cost(z,b,t));}v=min(v,price(cs,K,n,rho,M[k][b][t]));}worst=max(worst,v);}if(worst>=0)best=min(best,worst);}result.push_back(best);}return result;}
+vector<int> gb(const vector<string>&T,int K,vector<int>cuts){int n=T.size();vector<int> r;for(int c=1;c<=8;c++){auto P=pos(T,0,c),Q=pos(T,c,9);int v=-1;for(int i=0;i<(int)P.size();i++)if(P[i][0]>=0)for(int j=0;j<(int)Q.size();j++)if(Q[j][0]>=0){int best=2*n;for(int side=1;side<=3;side++)for(int t=0;t<3;t++){vector<int> cs;for(int x=0;x<=c;x++)for(int y=0;y<=9-c;y++)cs.push_back((side&1?cost(x,i,t):0)+(side&2?cost(y,j,t):0));int B=(side&1?P[i][t]:0)+(side&2?Q[j][t]:0);best=min(best,price(cs,K,n,cuts[c-1],B));}v=max(v,best);}r.push_back(v);}return r;}
+
+using V=array<int,3>;
+int hull(vector<V>v,int b,int ty,int K,int n,int rho){vector<pair<int,int>> rows;
+for(auto&s:shapes){if(!s.empty()&&s.back()>=7)continue;if(s.size()==2&&s[0]+s[1]==7)continue;int x=0,y=0;for(int l:s){x+=l;y+=max(0,l-1);}rows.emplace_back(cost(x,b,ty),y);}
+set<pair<int,int>> dirs;auto add=[&](int A,int B){int d=gcd(abs(A),abs(B));if(!d)return;A/=d;B/=d;if(A<0)A=-A,B=-B;dirs.emplace(A,B);};
+add(0,1);add(0,-1);add(1,0);for(int i=1;i<(int)v.size();i++)add(v[i][1]-v[i-1][1],v[i-1][0]-v[i][0]);
+for(auto [p,q]:rows)for(auto [x,y]:rows)if(q!=y)add(q-y,x-p);
+int best=INF;for(auto [A,B]:dirs){int quota=-INF,lo=INF;for(auto x:v)quota=max(quota,A*x[0]+B*x[1]);vector<int> cs;for(auto [p,q]:rows){cs.push_back(A*p+B*q);lo=min(lo,cs.back());}for(int &x:cs)x-=lo;best=min(best,price(cs,K,n,rho,quota-n*lo));}
+return best;}
+int main(){init();int j,m,n,K,rho,nt,H,F,C,J;long long count=0,tiers=0,dirs=0;while(cin>>j>>m>>n>>K>>rho){vector<int>cuts(8),G(8),gg(8);for(int&x:cuts)cin>>x;cin>>nt>>H>>F>>C>>J;for(int&x:G)cin>>x;vector<string>T(n);for(auto&s:T)cin>>s;
+int htotal=0,ftotal=0,ctotal=0,jtotal=0,KN=(int[]){0,2,4,6,9,12,16,20}[m];
+for(int i=0;i<nt;i++){int W,delta,N,h,f,c,jv;vector<int>g(8),bn(9);cin>>W>>delta>>N>>h>>f>>c;for(int&x:g)cin>>x;cin>>jv;for(int&x:bn)cin>>x;vector<string>U;for(auto&s:T)if(wt(s)>=W)U.push_back(s);assert(U.size()==(unsigned)N);
+auto r=rb(U,K,rho);auto a=gb(U,K,cuts);if(r[8]!=f||r[9]!=c||a!=g){cerr<<"marginal "<<j<<" "<<r[8]<<" "<<f<<" "<<r[9]<<" "<<c<<endl;return 1;}vector<int>nom(9,INF),act(9,INF);for(int ty=0;ty<3;ty++)for(int b=0;b<9;b++){int k;cin>>k;vector<V>v(k);for(auto &p:v)cin>>p[0]>>p[1]>>p[2];if(k){nom[b]=min(nom[b],hull(v,b,ty,KN,N,rho));act[b]=min(act[b],hull(v,b,ty,K,N,rho));dirs+=2;}}
+int h0=0,j0=0;for(int b=0;b<9;b++){if(nom[b]==INF){assert(bn[b]==-1);continue;}if(nom[b]!=bn[b]){cerr<<"tier price "<<j<<" "<<b<<" "<<nom[b]<<" "<<bn[b]<<endl;return 1;}h0=max(h0,nom[b]);j0=max(j0,act[b]);}if(h0!=h||j0!=jv){cerr<<"hull value "<<j<<" "<<h0<<" "<<h<<" "<<j0<<" "<<jv<<endl;return 1;}htotal+=h0*delta;ftotal+=f*delta;ctotal+=c*delta;jtotal+=min(c,j0)*delta;for(int k=0;k<8;k++)gg[k]+=g[k]*delta;tiers++;}
+if(htotal!=H||ftotal!=F||ctotal!=C||jtotal!=J||gg!=G){cerr<<"sum "<<j<<endl;return 1;}count++;if(count%100==0)cerr<<count<<" "<<tiers<<" "<<dirs<<" "<<cache.size()<<endl;}
+cout<<count<<" "<<tiers<<" "<<dirs<<" "<<cache.size()<<endl;}

@@ -1,0 +1,3 @@
+const fs=require('fs'),zlib=require('zlib'),A=require('../r10/author-index.json'),D=require('./results.json'),P=require('../r12/results.json');
+const read=(d,g,base='')=>d.parts[g].flatMap(([n])=>{let t=fs.readFileSync(base+n,'utf8');if(n.endsWith('.gz64'))t=t.trimEnd().split('\n').map(x=>zlib.gunzipSync(Buffer.from(x,'base64')).toString()).join('');return t.trimEnd().split('\n').map(JSON.parse)});
+let ex=new Map(read(D,'exception')),pr=new Map(read(D,'prices')),floor=new Map;for(let r of read(P,'native','../r12/'))if(r[3]<r[7])floor.set(r[1],Math.min(floor.get(r[1])??Infinity,r[3]));for(let [j,e]of ex){let [s,m]=A.J[j],C=s.split(',');console.log(j,m,C.length,pr.get(j).K,e.num,e.hi,e.v,floor.get(j),...C)}
