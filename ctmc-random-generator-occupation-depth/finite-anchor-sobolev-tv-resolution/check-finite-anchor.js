@@ -1,0 +1,10 @@
+// Node, exact integer Fourier coefficients of all physical ordered-readout cells (compressed by multinomial).
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],z=[0n,0n],u=[1n,0n],sc=(a,n)=>[a[0]*n,a[1]*n];
+function cv(a,b){let c=Array.from({length:a.length+b.length-1},()=>z);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)c[i+j]=add(c[i+j],mul(a[i],b[j]));return c}
+const p=[[[3n,0n],[40n,0n],[3n,0n]],[[0n,3n],[40n,0n],[0n,-3n]],[[-3n,-3n],[40n,0n],[-3n,3n]]]; // coefficients -1,0,1; denominator 120
+const diff=p.map(row=>[mul(row[0],[2n,4n]),z,mul(row[2],[2n,-4n])]); // 600*(unshifted-shifted), shift 3/5+4i/5
+const F=Array.from({length:26},(_,i)=>{let t=1n;for(let j=2;j<=i;j++)t*=BigInt(j);return t});
+let cells=0,checks=0;
+for(let L of [1,2,4,8,12,16]){let pow=p.map(r=>{let a=[[u]];for(let i=0;i<L;i++)a.push(cv(a.at(-1),r));return a}),result=Array(L+4).fill(0n),probNumer=0n,den=120n**BigInt(L)*600n;for(let i=0;i<=L;i++)for(let j=0;j<=L-i;j++){let k=L-i-j,w=F[L]/(F[i]*F[j]*F[k]),cart=cv(cv(pow[0][i],pow[1][j]),pow[2][k]);probNumer+=w*cart[L][0];for(let d of diff){let a=cv(cart,d);cells++;for(let n=1;n<result.length;n++){let v=a[L+1+n]?.[0]||0n;result[n]+=w*(v<0n?-v:v)}}}if(probNumer!==120n**BigInt(L))throw 'bad mass';for(let n=1;n<result.length;n++){if(n>L+1 && result[n])throw 'beyond band';if(result[n]*result[n]*BigInt(n*n)>4n*BigInt(L+1)*den*den)throw 'score bound';checks++}if(!result[1])throw 'all invisible'}
+let dq=0;for(let [a,b,c] of [[3,4,5],[5,12,13],[8,15,17],[7,24,25]])for(let i of [1,-1])for(let j of [1,-1]){let x=i*a,y=j*b;let n=[20*c+3*x,20*c+3*y,20*c-3*x-3*y],Z=[[40,-20],[-20,40],[-20,-20]];if(n.some(t=>t<=0)||Z.some(([x,y])=>x*x+y*y>=60*60))throw 'nonpositive kernel';for(let d=0;d<2;d++){let s=n.reduce((s,v,k)=>s+v*Z[k][d],0);if(s!==180*[x,y][d])throw 'bad mean'}dq++}
+console.log(JSON.stringify({L:[1,2,4,8,12,16],mixedCountCells:cells,exactHarmonicChecks:checks,positiveKernelPhases:dq}));

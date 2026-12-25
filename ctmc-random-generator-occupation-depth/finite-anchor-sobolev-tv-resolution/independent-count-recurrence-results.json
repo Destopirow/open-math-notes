@@ -1,0 +1,109 @@
+{
+  "rows": [
+    {
+      "L": 0,
+      "cells": 3,
+      "harmonics": 1,
+      "maxRatioNumerator": "24"
+    },
+    {
+      "L": 1,
+      "cells": 9,
+      "harmonics": 2,
+      "maxRatioNumerator": "2880"
+    },
+    {
+      "L": 2,
+      "cells": 18,
+      "harmonics": 3,
+      "maxRatioNumerator": "345600"
+    },
+    {
+      "L": 3,
+      "cells": 30,
+      "harmonics": 4,
+      "maxRatioNumerator": "41472000"
+    },
+    {
+      "L": 4,
+      "cells": 45,
+      "harmonics": 5,
+      "maxRatioNumerator": "4976640000"
+    },
+    {
+      "L": 5,
+      "cells": 63,
+      "harmonics": 6,
+      "maxRatioNumerator": "597196800000"
+    },
+    {
+      "L": 6,
+      "cells": 84,
+      "harmonics": 7,
+      "maxRatioNumerator": "71663616000000"
+    },
+    {
+      "L": 7,
+      "cells": 108,
+      "harmonics": 8,
+      "maxRatioNumerator": "8599633920000000"
+    },
+    {
+      "L": 8,
+      "cells": 135,
+      "harmonics": 9,
+      "maxRatioNumerator": "1031956070400000000"
+    },
+    {
+      "L": 9,
+      "cells": 165,
+      "harmonics": 10,
+      "maxRatioNumerator": "123834728448000000000"
+    },
+    {
+      "L": 10,
+      "cells": 198,
+      "harmonics": 11,
+      "maxRatioNumerator": "14860167413760000000000"
+    },
+    {
+      "L": 11,
+      "cells": 234,
+      "harmonics": 12,
+      "maxRatioNumerator": "1783220089651200000000000"
+    },
+    {
+      "L": 12,
+      "cells": 273,
+      "harmonics": 13,
+      "maxRatioNumerator": "213986441372386963671499776"
+    },
+    {
+      "L": 13,
+      "cells": 315,
+      "harmonics": 14,
+      "maxRatioNumerator": "25678382037692392417495203840"
+    },
+    {
+      "L": 14,
+      "cells": 360,
+      "harmonics": 15,
+      "maxRatioNumerator": "3081407192634624061425643074816"
+    },
+    {
+      "L": 15,
+      "cells": 408,
+      "harmonics": 16,
+      "maxRatioNumerator": "369769484191000931558194486732800"
+    },
+    {
+      "L": 16,
+      "cells": 459,
+      "harmonics": 17,
+      "maxRatioNumerator": "44372437847630937585493682780190720"
+    }
+  ],
+  "totalCells": 2907,
+  "checkedHarmonics": 153,
+  "phases": 61
+}

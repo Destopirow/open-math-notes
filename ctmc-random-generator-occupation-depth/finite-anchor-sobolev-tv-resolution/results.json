@@ -1,0 +1,13 @@
+{
+  "L": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "mixedCountCells": 939,
+  "exactHarmonicChecks": 61,
+  "positiveKernelPhases": 16
+}
