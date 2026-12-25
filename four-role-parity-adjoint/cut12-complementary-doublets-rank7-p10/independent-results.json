@@ -1,0 +1,44 @@
+[
+  {
+    "m": 2,
+    "subspaces": 97155,
+    "distinct": 40805,
+    "forcedCompatible": 1470,
+    "byCarrier": {
+      "32": 1470
+    },
+    "hTests": 1470,
+    "integral": 0
+  },
+  {
+    "m": 3,
+    "subspaces": 2667,
+    "distinct": 1519,
+    "forcedCompatible": 0,
+    "byCarrier": {},
+    "hTests": 0,
+    "integral": 0
+  },
+  {
+    "m": 4,
+    "subspaces": 63,
+    "distinct": 48,
+    "forcedCompatible": 1,
+    "byCarrier": {
+      "16": 1
+    },
+    "hTests": 3876,
+    "integral": 0
+  },
+  {
+    "m": 5,
+    "subspaces": 1,
+    "distinct": 1,
+    "forcedCompatible": 1,
+    "byCarrier": {
+      "1": 1
+    },
+    "hTests": 1,
+    "integral": 0
+  }
+]

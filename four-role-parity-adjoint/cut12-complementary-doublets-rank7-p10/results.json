@@ -1,0 +1,40 @@
+{
+  "summary": [
+    {
+      "m": 2,
+      "normalized": 20475,
+      "afterForcedSupport": 784,
+      "tests": 784,
+      "integralEverywhere": 0
+    },
+    {
+      "m": 3,
+      "normalized": 1404,
+      "afterForcedSupport": 0,
+      "tests": 0,
+      "integralEverywhere": 0
+    },
+    {
+      "m": 4,
+      "normalized": 54,
+      "afterForcedSupport": 2,
+      "tests": 7752,
+      "integralEverywhere": 0
+    },
+    {
+      "m": 5,
+      "normalized": 1,
+      "afterForcedSupport": 1,
+      "tests": 1,
+      "integralEverywhere": 0
+    }
+  ],
+  "forcedSupportSize": {
+    "2,0": 19691,
+    "2,32": 784,
+    "3,0": 1404,
+    "4,0": 52,
+    "4,16": 2,
+    "5,1": 1
+  }
+}

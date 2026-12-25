@@ -832,3 +832,6 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 
 **25 December compressed minority lift:** [Colour rectangle switching and one-shell lift](four-role-parity-adjoint/cut12-minority-lift-coloured-switch/README.md), [independent audit](four-role-parity-adjoint/cut12-minority-lift-coloured-switch/AUDIT.md). In the true p10 (8,7,6) swapped cell, 112→24 physical necessary histograms and all reverse support n≤7 excluded via odd sign-cube lift; nine necessary n=8/9 histograms remain. Not a whole p10 or D9 closure; ν(9) unchanged.
+
+
+**25 December complementary doublets:** [Registered sibling-cell p10 rank-seven exclusion](four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10/README.md), [independent audit](four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10/AUDIT.md). Same ten B singleton a-pairs transfer from e6 to e12. Parallel doublets force defect ≥16>12; transverse grid parity and sign-seven divisor plus independent binary dependency kernels exclude every integral partner. Only two necessary rank-seven populations (p8, p11) remain; p10 rank eight and ν(9) unchanged.
