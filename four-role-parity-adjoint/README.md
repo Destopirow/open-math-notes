@@ -100,3 +100,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 **25 December two-point period follow-up:** [Odd anti-inverse excludes two necessary rank-seven populations](cut12-two-point-period-odd-anti-inverse/README.md), [independent audit](cut12-two-point-period-odd-anti-inverse/AUDIT.md). Nine exceptional types, four exact histograms, signed rank3/4/5 inverse census exclude the actual (2,10;9,5;4) cell and its simultaneous color swap. Four necessary rank-seven populations remain; p=2 requires rank eight. ν(9) unchanged.
 
 **25 December zero-defect saturation:** [Four-point carrier and full-mass Fourier saturation](cut12-zero-defect-four-point-saturation/README.md), [independent audit](cut12-zero-defect-four-point-saturation/AUDIT.md). Complete p8 (6,8,0) cell exclusion by global saturation and coset mass; three rank-seven necessary populations remain, all positive defects; ν(9) unchanged.
+
+
+**25 December compressed minority lift:** [Colour rectangle switching and one-shell lift](cut12-minority-lift-coloured-switch/README.md), [independent audit](cut12-minority-lift-coloured-switch/AUDIT.md). In the true p10 (8,7,6) swapped cell, 112→24 physical necessary histograms and all reverse support n≤7 excluded via odd sign-cube lift; nine necessary n=8/9 histograms remain. Not a whole p10 or D9 closure; ν(9) unchanged.

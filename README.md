@@ -827,3 +827,6 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 
 **25 December finite shared anchors:** [Sharp fixed-amplification Sobolev TV resolution](ctmc-random-generator-occupation-depth/finite-anchor-sobolev-tv-resolution/README.md), [independent audit](ctmc-random-generator-occupation-depth/finite-anchor-sobolev-tv-resolution/AUDIT.md). For a fixed finite known hold catalogue and calibrated W^{s,1} phase densities, the worst deterministic inverse defect at fixed sufficient amplification is Θ(L^{-s/2}), including all pure group sizes. With unrestricted holding tuples even constant phase densities give defect 1 for every finite L. This is not finite-sample risk.
+
+
+**25 December compressed minority lift:** [Colour rectangle switching and one-shell lift](four-role-parity-adjoint/cut12-minority-lift-coloured-switch/README.md), [independent audit](four-role-parity-adjoint/cut12-minority-lift-coloured-switch/AUDIT.md). In the true p10 (8,7,6) swapped cell, 112→24 physical necessary histograms and all reverse support n≤7 excluded via odd sign-cube lift; nine necessary n=8/9 histograms remain. Not a whole p10 or D9 closure; ν(9) unchanged.
