@@ -1,0 +1,4 @@
+const fs=require('fs'),z=require('zlib'),A=require('../r10/author-index.json'),D=require('./results.json'),P=require('../r13/results.json'),B=require('../r11/results.json');const read=(d,g,b='')=>new Map(d.parts[g].flatMap(([n])=>{let s=fs.readFileSync(b+n,'utf8').trimEnd();if(n.endsWith('.gz64'))s=s.split('\n').map(x=>z.gunzipSync(Buffer.from(x,'base64')).toString()).join('').trimEnd();return s.split('\n').map(JSON.parse)}));let H=read(P,'hulls','../r13/'),K=read(P,'prices','../r13/'),BH=read(B,'hall','../r11/');
+for(let [j,c]of read(D,'dual')){let T=A.J[j][0].split(','),h=H.get(j),k=K.get(j),rho=BH.get(j)[1].K[2];console.log(j,T.length,k.K,rho,c.tiers.length,c.u,c.old,c.alone,c.strict,...T);
+for(let [i,r]of c.tiers.entries()){console.log(...r.slice(0,6),...r[6],k.tier[i][4]);for(let s of r[7])console.log(...s.slice(0,4));for(let ty=0;ty<3;ty++)for(let b=0;b<9;b++){let vs=h.h[h.t[i][5][ty][0][b]];console.log(vs.length,...vs.flat())}}
+}

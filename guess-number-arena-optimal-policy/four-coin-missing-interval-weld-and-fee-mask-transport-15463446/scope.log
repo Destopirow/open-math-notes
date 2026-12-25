@@ -1,0 +1,14 @@
+{
+  states: 10566,
+  classes: 1599,
+  paid: 251,
+  fresh: 228,
+  exact: 195,
+  comparisons: 5674085,
+  crosswidth: 2005660,
+  proper: 5674056,
+  equal: 29,
+  source: 4,
+  upstats: [ 6, 7, 13, 3, 132, 3 ],
+  different: [ 2, 1, 1, 0, 19, 0 ]
+}

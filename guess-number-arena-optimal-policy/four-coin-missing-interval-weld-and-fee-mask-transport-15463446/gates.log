@@ -1,0 +1,16 @@
+{
+  gates: 2266,
+  capped: 768,
+  joint: 768,
+  newPaid: 768,
+  lowerSlack: 42297,
+  finalSlack: 34615,
+  priced: 90,
+  witness: 76,
+  seenReuse: 331,
+  padding: 27192,
+  roots: 109,
+  cells: 444,
+  keys: 114,
+  pk: 76
+}

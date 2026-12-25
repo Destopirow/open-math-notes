@@ -1,0 +1,10 @@
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: -1,
+  full: false,
+  raw: true
+}

@@ -1,0 +1,768 @@
+Independent execution of the frozen verifier, all 64 disjoint residues, --full --raw: PASS
+residue 00: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 0,
+  full: true,
+  raw: true
+}
+
+residue 01: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 1,
+  full: true,
+  raw: true
+}
+
+residue 02: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 2,
+  full: true,
+  raw: true
+}
+
+residue 03: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 3,
+  full: true,
+  raw: true
+}
+
+residue 04: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 4,
+  full: true,
+  raw: true
+}
+
+residue 05: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 5,
+  full: true,
+  raw: true
+}
+
+residue 06: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 6,
+  full: true,
+  raw: true
+}
+
+residue 07: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 7,
+  full: true,
+  raw: true
+}
+
+residue 08: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 8,
+  full: true,
+  raw: true
+}
+
+residue 09: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 9,
+  full: true,
+  raw: true
+}
+
+residue 10: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 10,
+  full: true,
+  raw: true
+}
+
+residue 11: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 11,
+  full: true,
+  raw: true
+}
+
+residue 12: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 12,
+  full: true,
+  raw: true
+}
+
+residue 13: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 13,
+  full: true,
+  raw: true
+}
+
+residue 14: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 14,
+  full: true,
+  raw: true
+}
+
+residue 15: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 15,
+  full: true,
+  raw: true
+}
+
+residue 16: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 16,
+  full: true,
+  raw: true
+}
+
+residue 17: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 17,
+  full: true,
+  raw: true
+}
+
+residue 18: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 18,
+  full: true,
+  raw: true
+}
+
+residue 19: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 19,
+  full: true,
+  raw: true
+}
+
+residue 20: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 20,
+  full: true,
+  raw: true
+}
+
+residue 21: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 21,
+  full: true,
+  raw: true
+}
+
+residue 22: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 22,
+  full: true,
+  raw: true
+}
+
+residue 23: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 23,
+  full: true,
+  raw: true
+}
+
+residue 24: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 24,
+  full: true,
+  raw: true
+}
+
+residue 25: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 25,
+  full: true,
+  raw: true
+}
+
+residue 26: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 26,
+  full: true,
+  raw: true
+}
+
+residue 27: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 27,
+  full: true,
+  raw: true
+}
+
+residue 28: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 28,
+  full: true,
+  raw: true
+}
+
+residue 29: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 29,
+  full: true,
+  raw: true
+}
+
+residue 30: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 30,
+  full: true,
+  raw: true
+}
+
+residue 31: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 31,
+  full: true,
+  raw: true
+}
+
+residue 32: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 32,
+  full: true,
+  raw: true
+}
+
+residue 33: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 33,
+  full: true,
+  raw: true
+}
+
+residue 34: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 34,
+  full: true,
+  raw: true
+}
+
+residue 35: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 35,
+  full: true,
+  raw: true
+}
+
+residue 36: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 36,
+  full: true,
+  raw: true
+}
+
+residue 37: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 37,
+  full: true,
+  raw: true
+}
+
+residue 38: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 38,
+  full: true,
+  raw: true
+}
+
+residue 39: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 39,
+  full: true,
+  raw: true
+}
+
+residue 40: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 40,
+  full: true,
+  raw: true
+}
+
+residue 41: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 41,
+  full: true,
+  raw: true
+}
+
+residue 42: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 42,
+  full: true,
+  raw: true
+}
+
+residue 43: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 43,
+  full: true,
+  raw: true
+}
+
+residue 44: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 44,
+  full: true,
+  raw: true
+}
+
+residue 45: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 45,
+  full: true,
+  raw: true
+}
+
+residue 46: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 46,
+  full: true,
+  raw: true
+}
+
+residue 47: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 47,
+  full: true,
+  raw: true
+}
+
+residue 48: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 48,
+  full: true,
+  raw: true
+}
+
+residue 49: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 49,
+  full: true,
+  raw: true
+}
+
+residue 50: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 50,
+  full: true,
+  raw: true
+}
+
+residue 51: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 51,
+  full: true,
+  raw: true
+}
+
+residue 52: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 52,
+  full: true,
+  raw: true
+}
+
+residue 53: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 53,
+  full: true,
+  raw: true
+}
+
+residue 54: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 54,
+  full: true,
+  raw: true
+}
+
+residue 55: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 55,
+  full: true,
+  raw: true
+}
+
+residue 56: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 56,
+  full: true,
+  raw: true
+}
+
+residue 57: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 57,
+  full: true,
+  raw: true
+}
+
+residue 58: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 58,
+  full: true,
+  raw: true
+}
+
+residue 59: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 59,
+  full: true,
+  raw: true
+}
+
+residue 60: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 60,
+  full: true,
+  raw: true
+}
+
+residue 61: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 61,
+  full: true,
+  raw: true
+}
+
+residue 62: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 62,
+  full: true,
+  raw: true
+}
+
+residue 63: exit=0; stderr empty
+{
+  candidateLower: 15463446,
+  unchangedGlobalUpper: 21318993,
+  fixedB4: [ 1199916, 1280267 ],
+  remaining: 2338,
+  closed: 331,
+  part: 63,
+  full: true,
+  raw: true
+}
