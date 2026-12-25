@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Blind registration and shared chord calibration](ctmc-random-generator-occupation-depth/blind-registration-shared-chords/README.md)**. Unknown scalar hardware positions fixed per world: a primary noncollision pair calibrates active chart mass and mass-weighted angle. Unpaired origin tolerance ε acts like η+ε noise; separate second pair restores known-angle rate even at its own collision. Scope deterministic population transport, not sample risk.
+
 - **[Guess Number Arena +215, exact two-color isolation frontiers](guess-number-arena-optimal-policy/r9-equivariant-contextual-isolation-frontier-15456371/README.md)**. 321 complete symmetric frontiers; 534 new exact, 1,353 asymmetric histories remain. Canonical **[15,456,371,21,318,993]/10!**, unrestricted upper unchanged.
 
 - **[Final rank-eight marked quotient and registered two-credit closure](four-role-parity-adjoint/cut12-final-registered-two-credit/README.md)**. All actual cut12 p=2,8,10 excluded by 1,587 physical quotient charts/699,046 sign assignments and all five terminal registered inequalities; combined mincut≥13 in specified full/full 19/22 D9. ν(9)={41,44} unchanged.

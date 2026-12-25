@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "actualCategoricalPairMeans": 512,
+  "chordLineIdentities": 225,
+  "weightedChordsAndMassBounds": 8100,
+  "secondaryOffsetTransfers": 24300,
+  "positiveNuisancePairs": 97,
+  "wholePureReadoutWords": 11640,
+  "physicalMixedHarmonics": 873
+}

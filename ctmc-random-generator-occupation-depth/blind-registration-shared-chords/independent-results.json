@@ -1,0 +1,13 @@
+{
+  "unitChecks": 16,
+  "actualPairMeans": 512,
+  "chordProjection": 225,
+  "primaryAndSecondaryBounds": 24300,
+  "zeroMassAndCollision": 6,
+  "nuisanceCases": 179,
+  "exactSignaturePoints": 2864,
+  "exactPureWordIntegrals": 1074,
+  "mixedPairIntegrals": 1611,
+  "holdingAliases": 300,
+  "tailChecks": 24
+}

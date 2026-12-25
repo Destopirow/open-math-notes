@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Blind registration and shared chord calibration](blind-registration-shared-chords/README.md)**. Unknown scalar hardware positions fixed per world: a primary noncollision pair calibrates active chart mass and mass-weighted angle. Unpaired origin tolerance ε acts like η+ε noise; separate second pair restores known-angle rate even at its own collision. Scope deterministic population transport, not sample risk.
+
 - **[Third pure origin, sharp joint-resonance modulus](two-offset-joint-resonance/README.md)**. No extra mixed path; fixed holding tuple modulus is sup_k min(1/k, δ/||kα||, η/||kβ||); equal-precision algebraic design gives optimal δ^(2/3), unknown holding retains log floor. Existing quantitative Kronecker theorem supplies the sharp cover.
 
 - **[Sharp all-irrational stopped-pair noise envelope](orbit-average-stopped-modulus/README.md)**. Exact per-noise two-adjacent-denominator calibration term and independent cap/holding noise terms; signed orbit averages preserve holding correlation. Fixed-h subclass sharp calibration-only envelope.
