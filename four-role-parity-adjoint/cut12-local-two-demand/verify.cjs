@@ -1,0 +1,8 @@
+// Exact necessary tests; ordinary integer arithmetic. Run: node verify.cjs
+function rows(p,r){let c=19-p,d=10+p,z=2*p-12,k=(20+z*(z+3))/6,n=2**(8-r),l=[];for(let a=0;a<=c;a++)for(let b=0;b<=d;b++){let e=((24-p)*a+(12+p)*b-2**(r+1))/3;if(Number.isInteger(e)&&e>=0&&e<=k)l.push([a,b,e]);}let R=[];function w(i,ar,A,B,E){if(ar.length===n){if(A===c&&B===d&&E===k)R.push(ar);return}for(let j=i;j<l.length;j++){let [a,b,e]=l[j];if(A+a<=c&&B+b<=d&&E+e<=k)w(j,[...ar,l[j]],A+a,B+b,E+e)}}w(0,[],0,0,0);return R}
+function certify(p,q,c,d,e){const reqX=Math.max(p%2?c:0,c%2?p:0), reqY=Math.max(q%2?d:0,d%2?q:0);
+const dp=Array.from({length:e+1},()=>new Set());dp[0].add(0); const opts=Array.from({length:e+1},()=>new Set());
+for(let x=0;x<=Math.min(c,p);x++)for(let u=0;u<=Math.min(d,p-x);u++)for(let v=0;v<=Math.min(q,c-x);v++)for(let y=0;y<=Math.min(q-v,d-u);y++){let k=(x+y+2*(u+v)-2)/3;if(!Number.isInteger(k)||k<1||k>e)continue;let a=Math.min(reqX,u*v+(k%2)*x),b=Math.min(reqY,u*v+(k%2)*y);opts[k].add(a*64+b)}
+for(let n=1;n<=e;n++)for(let k=1;k<=n;k++)for(let xy of dp[n-k])for(let ab of opts[k])dp[n].add(Math.min(reqX,(xy>>6)+(ab>>6))*64+Math.min(reqY,(xy%64)+(ab%64)));return dp[e].has(reqX*64+reqY)}
+function solve(){const result={};for(const p of [1,2,8,10,11])for(const r of [6,7,8]){const all=rows(p,r);const ranked=all.filter(t=>t.filter(x=>x[0]>0).length>=9-r&&t.filter(x=>x[1]>0).length>=9-r);const accepted=ranked.filter(t=>t.every(([c,d,e])=>certify(p,12-p,c,d,e)));const rejectedCells=[...new Set(all.flat().filter(([c,d,e])=>!certify(p,12-p,c,d,e)).map(x=>x.join(',')))];result[p+','+r]={population:all.length,afterProjectedRank:ranked.length,afterJointGate:accepted.length,accepted,rejectedCells}}return result}
+console.log(JSON.stringify(solve(),null,2));

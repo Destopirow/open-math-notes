@@ -1,0 +1,170 @@
+[
+  {
+    "m": 1,
+    "q": 2,
+    "z": "1/4",
+    "physicalStates": 7,
+    "reachableWordCells": 49,
+    "groupRanks": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "m": 1,
+    "q": 2,
+    "z": "1/2",
+    "physicalStates": 7,
+    "reachableWordCells": 49,
+    "groupRanks": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "m": 1,
+    "q": 2,
+    "z": "3/4",
+    "physicalStates": 7,
+    "reachableWordCells": 49,
+    "groupRanks": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "m": 2,
+    "q": 1,
+    "z": "1/4",
+    "physicalStates": 5,
+    "reachableWordCells": 22,
+    "groupRanks": [
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "m": 2,
+    "q": 1,
+    "z": "1/2",
+    "physicalStates": 5,
+    "reachableWordCells": 22,
+    "groupRanks": [
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "m": 2,
+    "q": 1,
+    "z": "3/4",
+    "physicalStates": 5,
+    "reachableWordCells": 22,
+    "groupRanks": [
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "m": 4,
+    "q": 2,
+    "z": "1/4",
+    "physicalStates": 7,
+    "reachableWordCells": 51,
+    "groupRanks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ]
+  },
+  {
+    "m": 4,
+    "q": 2,
+    "z": "1/2",
+    "physicalStates": 7,
+    "reachableWordCells": 51,
+    "groupRanks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ]
+  },
+  {
+    "m": 4,
+    "q": 2,
+    "z": "3/4",
+    "physicalStates": 7,
+    "reachableWordCells": 51,
+    "groupRanks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ]
+  },
+  {
+    "m": 5,
+    "q": 3,
+    "z": "1/4",
+    "physicalStates": 9,
+    "reachableWordCells": 92,
+    "groupRanks": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5
+    ]
+  },
+  {
+    "m": 5,
+    "q": 3,
+    "z": "1/2",
+    "physicalStates": 9,
+    "reachableWordCells": 92,
+    "groupRanks": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5
+    ]
+  },
+  {
+    "m": 5,
+    "q": 3,
+    "z": "3/4",
+    "physicalStates": 9,
+    "reachableWordCells": 92,
+    "groupRanks": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5
+    ]
+  }
+]

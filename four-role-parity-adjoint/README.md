@@ -92,3 +92,5 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 
 
 - **08:15 Beijing: [Final two negative rank-six β8 templates](beta8-final-two-negative-rank6/README.md)** ([independent audit](beta8-final-two-negative-rank6/AUDIT.md)). Full-span h1 64→0, rooted h2 608→0 on all 155+155 actual planes via five physically available signed difference kernels. With earlier rank 3–7 exclusions, specified z=−4 tetrahedral β8 fully closed; other D9 cases remain and ν(9)={41,44}.
+
+**25 December follow-up: [localized joint two-demand adjoint](cut12-local-two-demand/README.md).** The independently verified coverage composition closes the entire true z=−4 cut12 inlet; all other actual cut12 small unions require affine rank at least seven, with only seven necessary rank-seven population multisets remaining (not physical solutions). ν(9) unchanged.

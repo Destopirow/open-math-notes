@@ -804,3 +804,5 @@ All scopes above independently checked by AI; see [version and file index](CATAL
 
 - [Positive B8 intersecting [1,1,3,3] template](four-role-parity-adjoint/beta8-rank5-B8-positive-intersecting-1133-axial/README.md): actual rank-five h=0,1,2 excluded by mixed Walsh zeros, ordinary four-point capacity and exact small marginal terminals. Other positive templates and ranks 6/7 remain open; ν(9) unchanged.
 - [Finite-catalogue shared-hold rank](ctmc-random-generator-occupation-depth/finite-catalogue-shared-hold-rank/README.md): exact depth-one joint-law identification iff sufficiently label-rich prefix likelihoods span the candidate-index space; four absorbing graphs give a 1→2 depth separation. Not arbitrary continuous unknown kernels. Internal independent AI checks, not human peer review.
+
+**25 December later independently audited results:** [D9 cut12 localized joint parity](four-role-parity-adjoint/cut12-local-two-demand/README.md) (full z=−4 composition, all rank6 excluded; ν9 unchanged); [exact grouped holding-law depth](ctmc-random-generator-occupation-depth/grouped-shared-hold-exact-depth/README.md) (sharp q+m−1 under stated assumptions).
