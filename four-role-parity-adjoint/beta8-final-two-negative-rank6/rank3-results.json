@@ -1,0 +1,191 @@
+{
+  "registers": 21,
+  "rows": [
+    {
+      "e": 0,
+      "k": "00020222",
+      "ordinary": 768,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "00021113",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "00041111",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "00111122",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "10010114",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "10010132",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "10011221",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "11111111",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "20000222",
+      "ordinary": 800,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "20001113",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "20021111",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "30010112",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 0,
+      "k": "40001111",
+      "ordinary": 0,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "10010114",
+      "ordinary": 9525,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "10010132",
+      "ordinary": 279,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "10011221",
+      "ordinary": 548,
+      "matched": 128
+    },
+    {
+      "e": 1,
+      "k": "11111111",
+      "ordinary": 399,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "20000222",
+      "ordinary": 3650,
+      "matched": 240
+    },
+    {
+      "e": 1,
+      "k": "20001113",
+      "ordinary": 279,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "20021111",
+      "ordinary": 548,
+      "matched": 240
+    },
+    {
+      "e": 1,
+      "k": "30010112",
+      "ordinary": 279,
+      "matched": 0
+    },
+    {
+      "e": 1,
+      "k": "40001111",
+      "ordinary": 9525,
+      "matched": 0
+    }
+  ],
+  "geometries": {
+    "six": {
+      "total": 155,
+      "reaching32": 60,
+      "uses": {
+        "20000222/0,0,0,0,0,-2,-2,0": 15,
+        "20021111/0,0,0,-2,-1,-1,-1,1": 15,
+        "10011221/1,0,0,-1,-1,-2,-2,1": 30
+      }
+    },
+    "four": {
+      "total": 155,
+      "reaching32": 99,
+      "uses": {
+        "20000222/0,0,0,0,0,-2,-2,0": 9,
+        "20021111/2,0,0,-2,-1,-1,-1,-1": 9,
+        "10011221/1,0,0,-1,-1,-2,-2,1": 9,
+        "20021111/0,0,0,-2,-1,-1,-1,1": 36,
+        "10011221/1,0,0,-1,-1,-2,0,-1": 36
+      }
+    }
+  },
+  "tests": {
+    "20000222/0,0,0,0,0,-2,-2,0": {
+      "coarse": 240,
+      "smallSignedChoices": 54648,
+      "integralSignedOrientations": 936,
+      "feasible": 0
+    },
+    "20021111/0,0,0,-2,-1,-1,-1,1": {
+      "coarse": 240,
+      "smallSignedChoices": 76800,
+      "integralSignedOrientations": 1664,
+      "feasible": 0
+    },
+    "10011221/1,0,0,-1,-1,-2,-2,1": {
+      "coarse": 128,
+      "smallSignedChoices": 40704,
+      "integralSignedOrientations": 896,
+      "feasible": 0
+    },
+    "20021111/2,0,0,-2,-1,-1,-1,-1": {
+      "coarse": 240,
+      "smallSignedChoices": 76800,
+      "integralSignedOrientations": 3136,
+      "feasible": 0
+    },
+    "10011221/1,0,0,-1,-1,-2,0,-1": {
+      "coarse": 128,
+      "smallSignedChoices": 40704,
+      "integralSignedOrientations": 1664,
+      "feasible": 0
+    }
+  }
+}

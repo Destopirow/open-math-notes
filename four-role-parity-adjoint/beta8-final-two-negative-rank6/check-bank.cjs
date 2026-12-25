@@ -1,0 +1,8 @@
+// Optional pinned input check. node check-bank.cjs /path/to/open-math-notes
+'use strict';const fs=require('fs'),path=require('path'),crypto=require('crypto'),{registers,fullRegisters}=require('./verify.cjs');
+const dir=path.join(process.argv[2]||'','four-role-parity-adjoint','beta8-signed-quotient-bank');
+function read(p,sha){const b=fs.readFileSync(path.join(dir,p));if(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')!==sha)throw Error('wrong input blob: '+p);return b.toString('utf8')}
+const ordinary=JSON.parse(read('author-ordinary-order.json','79c69dcf01a9e3ec212fe015fe2a6020adeeaa1f')),shard=read('shards/D9-BETA8-ALL-RANK-QUOTIENT-SIGNED-JOIN-6-6-0.txt','6ad65a2266f94b3a6286faa8e4bbb6ee54d25b64');const key=(r,h)=>[r.v,r.C,r.D,r.p,r.q,r.tau,h===1?(r.am>>1):0].join('/'),sets=[null,new Set(),new Set()],n=[0,0,0];if(shard.length!==1180)throw Error('shard length');
+for(let i=0;i<shard.length;i+=10){const t=shard.slice(i,i+10),o=ordinary[parseInt(t.slice(0,3),36)];if(o.r!==6||t[3]!=='6'||![1,2].includes(o.h))throw Error('ordinal');const p=[...t.slice(6,8)].map(x=>parseInt(x,36)-15),q=[...t.slice(8)].map(x=>parseInt(x,36)-15),am=parseInt(t[4],36),tau=(t[5]==='1'?-1:1)*(1-2*(am%2));if(o.h===1&&(p[0]+p[1]!==1||q[0]+q[1]!==-8||tau!==-1))continue;n[o.h]++;sets[o.h].add(key({...o,p,q,am,tau},o.h))}
+for(const [h,r] of [[1,fullRegisters()],[2,registers()]])if(sets[h].size!==r.length||r.some(s=>!sets[h].has(key(s,h))))throw Error('source mismatch');
+if(n[1]!==16||n[2]!==42)throw Error('source census');console.log('true h1 surviving 16 -> 8, all h2 42 -> 21: exact equality with certificate');

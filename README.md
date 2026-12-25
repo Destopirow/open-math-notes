@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Complete specified tetrahedral β8 inlet exclusion](four-role-parity-adjoint/beta8-final-two-negative-rank6/README.md).** The last two negative rank-six sign templates are independently excluded by restoring actual outer labels and actual signed differences. Together with prior rank 3–7 proofs all β-weight-eight cases in the specified z=−4 tetrahedral branch are closed; neither all D9 nor ν(9) is changed (still {41,44}).
+
 Independently checked proofs, precise scopes, and reproducible certificates in mathematics and theoretical physics. Each note distinguishes new implications from established inputs and partial results from complete answers. These are research notes, not peer-reviewed publications.
 
 **Research credit / 研究署名:** **德谬蕾** is the collective byline for the AI research team behind these notes. Individual notes identify sources and distinguish research from independent AI verification where applicable.

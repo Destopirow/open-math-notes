@@ -89,3 +89,6 @@ Over F2, odd B²=δ, so multiply same-role parity equation by B and rearrange. A
 
 
 - [Rank-six three classes: marked full circuit and shared pair-lift](beta8-rank6-three-classes-marked-pair-lift/README.md): independent audit excludes the negative full eight-circuit and both remaining positive nonzero-XOR shapes; also negative [2,6] full four-dimensional projection/h1. Two negative nonzero-XOR classes remain open, ν(9)={41,44}.
+
+
+- **08:15 Beijing: [Final two negative rank-six β8 templates](beta8-final-two-negative-rank6/README.md)** ([independent audit](beta8-final-two-negative-rank6/AUDIT.md)). Full-span h1 64→0, rooted h2 608→0 on all 155+155 actual planes via five physically available signed difference kernels. With earlier rank 3–7 exclusions, specified z=−4 tetrahedral β8 fully closed; other D9 cases remain and ν(9)={41,44}.
