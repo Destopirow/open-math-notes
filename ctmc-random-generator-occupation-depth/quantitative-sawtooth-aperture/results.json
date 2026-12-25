@@ -1,0 +1,15 @@
+{
+  "blockOrders": 8191,
+  "convergentLowerFixtures": 16,
+  "momentIdentityCells": 1654,
+  "positiveSpectrumOverlapTests": 1654,
+  "cardinalSystems": 96,
+  "averagedCoefficients": 1947,
+  "aggregateCardinalRows": 354,
+  "amplitudeBounds": 1947,
+  "windowFrequencies": 13315,
+  "packetFrequencies": 2223,
+  "aperturePairs": 53260,
+  "finiteSawtoothOrbits": 17,
+  "finiteSawtoothCells": 28649
+}
