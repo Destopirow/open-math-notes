@@ -1,0 +1,10 @@
+{
+  "monomials": 1175,
+  "prefixWords": 8177,
+  "quantile": 47,
+  "tails": 47,
+  "cheb": 80,
+  "scores": 48,
+  "highFourier": 1062,
+  "phase": 120
+}

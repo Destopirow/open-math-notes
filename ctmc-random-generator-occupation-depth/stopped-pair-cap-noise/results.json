@@ -1,0 +1,7 @@
+{
+  "mixedReadoutProjections": 32,
+  "binomialPrefixMomentChecks": 5983,
+  "exactParityW1": 31,
+  "exactNegativeBinomialTails": 31,
+  "phaseNumeratorChecks": 80
+}
