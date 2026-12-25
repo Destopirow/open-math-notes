@@ -1,0 +1,13 @@
+physical small 5 3 4 1 3 3
+physical small 5 4 1 1 2 2
+physical small 6 3 6 1 3 3
+physical small 6 4 11 2 7 69
+physical small 6 5 1 1 2 486
+physical small 7 3 4 1 4 4
+physical small 7 4 55 2 14 110
+physical small 7 5 26 2 12 13242
+physical small 7 6 1 1 3 321849
+physical high roster 7 280840 24 578
+physical high roster 8 30381 12 172
+direct reverse gauge 782 Counter({'support': 24828, 'cross': 18032, 'colour': 11392}) actual over 110
+roles PASS [{'P': 13, 'p': 8, 'c': 5, 'd': 25, 'e': 11}, {'P': 13, 'p': 9, 'c': 4, 'd': 26, 'e': 20}, {'P': 13, 'p': 11, 'c': 2, 'd': 28, 'e': 42}, {'P': 16, 'p': 8, 'c': 8, 'd': 22, 'e': 6}, {'P': 16, 'p': 9, 'c': 7, 'd': 23, 'e': 13}, {'P': 16, 'p': 11, 'c': 5, 'd': 25, 'e': 31}]
