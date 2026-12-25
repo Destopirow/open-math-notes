@@ -1,0 +1,27 @@
+completed 25
+completed 50
+completed 75
+completed 100
+completed 125
+completed 150
+completed 175
+completed 200
+completed 225
+completed 250
+completed 275
+completed 300
+completed 325
+completed 350
+completed 375
+completed 400
+completed 425
+completed 450
+completed 475
+completed 500
+completed 525
+completed 550
+completed 575
+completed 600
+completed 625
+kind 0 pair 237 with 64 common 16300 placements 1043200 min 4 hist 0 0 0 0 575808 0 0 0 65280 0 247296 0 34664 0 0 35328 69888 0 0 0 4952 0 9984 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+kind 1 pair 395 with 362 common 250792 placements 250792 min 3 hist 0 0 0 24720 0 41136 18528 13072 0 6952 29952 1728 0 41904 30536 22516 3456 0 1152 2400 4848 7892 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

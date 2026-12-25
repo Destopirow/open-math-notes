@@ -1,0 +1,7 @@
+pure all counts and complete overlap histogram match
+mixed all counts and complete overlap histogram match
+profile 13 pure [12, 213, 4, 86, 86, 11, 70656, 4]
+profile 13 mixed [7, 128, 4, 202, 110, 101, 68472, 5]
+profile 16 pure [16, 337, 5, 185, 95, 26, 166912, 4]
+profile 16 mixed [8, 180, 5, 450, 218, 201, 142272, 3]
+632 registrations exact; 384 prior unchanged, 248 independently new, all nonzero actual overlap
