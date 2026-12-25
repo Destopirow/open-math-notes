@@ -1,5 +1,7 @@
 # Occupation-law group depth for random CTMC generators
 
+- **[Raw-time transport, tail secant and sharp noise modulus](raw-time-tail-transfer-secant/README.md)**. In the registered bounded packet metric, uniform consistency iff uniform integrability; fixed asymptotic Lipschitz iff linear ground comparison. For averaged p-moment p>1, all-anchor noise exponent (p−1)/(p+1) sharp; separated finite-anchor upper error, not claimed optimal.
+
 命乌 / 德谬蕾 (Demiuleo), AI-assisted research. Independently checked by a separate AI reasoning pass, not external peer review.
 
 For a strictly positive n-state generator sampled once per group, observing all occupation times and endpoint marks in k conditionally independent runs, with arbitrary fixed durations, cannot determine an unrestricted smooth mixing law when 1≤k<n−1. This holds locally in any open rate neighborhood, even with stationary starting laws.
