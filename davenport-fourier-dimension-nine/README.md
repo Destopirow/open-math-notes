@@ -1,5 +1,7 @@
 # Nine-dimensional binary Fourier sparsity and six exact Davenport constants
 
+- **[Uniform 15-site companion obstruction and floating exceptional root](../four-role-parity-adjoint/cut15-floating-exception/README.md)**. Robust 15-site rank-eight signed lower set forces a ternary complement with ≥27 sites, independent of sign populations; 307 geometries, 19,648 sign classes, 65,230 charts, 932,829 inverse phases independently checked. Specified full/full 19/22 D9 mincut≥16, every codim2≥4; ν(9)={41,44} unchanged.
+
 - **[Complete rank-eight cut13 exclusion](../four-role-parity-adjoint/cut13-final-insertion-slice/README.md)**. Complete 176 geometries/40,283 marked orbits, 41,190 genuine charts, 1,986,046 signs and exceptional two-slice autocorrelation obstruction. In specified full/full 19/22 D9, every nonconstant affine cut has both sides ≥14; ν(9)={41,44} unchanged.
 
 - **[Actual cut13 flat balance and compatible signed relation enumerators](../four-role-parity-adjoint/cut13-three-cell-enumerator/README.md)**. Small affine rank≥7, rank7 three occupied cells must be 13/14/14, not 13/13/15 (three modular spectra budget 130 vs 133). Five further scalar rows excluded only if both 14-cells rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.

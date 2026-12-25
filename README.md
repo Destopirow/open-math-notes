@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Uniform 15-site companion obstruction and floating exceptional root](four-role-parity-adjoint/cut15-floating-exception/README.md)**. Robust 15-site rank-eight signed lower set forces a ternary complement with ≥27 sites, independent of sign populations; 307 geometries, 19,648 sign classes, 65,230 charts, 932,829 inverse phases independently checked. Specified full/full 19/22 D9 mincut≥16, every codim2≥4; ν(9)={41,44} unchanged.
+
 - **[Blind bounded-pair pilot and finite sparse full-gain saturation](ctmc-random-generator-occupation-depth/blind-pilot-sparse-saturation/README.md)**. A single report selects a compatible reference and sufficient physical gain ceiling O(R/δ); fixed h needs O(log(1/δ)) pure labels, correlated h admits Oε(r^-ε) and no angular-log loss. Finite IRR still has the all-edge lower. Not a general smaller-budget sharp modulus or a low-computation selector.
 
 - **[Guess Number Arena +1,604: coupled physical reply pricing](guess-number-arena-optimal-policy/coupled-four-coin-physical-response-prices-15460827/README.md)**. Certified **[15,460,827,21,318,993]/10!**; 437 roles / 621 real edits, fixed four-coin section [1,197,297,1,314,994], 664 newly exact, 3,442 open. Moment pricing, same-target exceptional R cover and last-fresh-width obstruction independently checked; unrestricted upper unchanged.
