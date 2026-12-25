@@ -1,0 +1,21 @@
+{
+  "mixtures": {
+    "mixtures": 13774,
+    "localizedQuadratic": 9202,
+    "affineDiscard": 4572,
+    "zeroMotion": 1715,
+    "partialClusters": 6463,
+    "nonzeroMeasured": 11918
+  },
+  "exactlyMatchedRelocations": 1470,
+  "maxScaledRatio1000": 2028,
+  "gainRotations": 70640,
+  "incrementTrials": 98302,
+  "partialCollisionRotations": 13904,
+  "packingFixtures": 17386,
+  "orderedDistances": 462870,
+  "windowCases": 2035,
+  "windowPassed": 1547,
+  "windowFailed": 488,
+  "coarseResidues": 2795905
+}

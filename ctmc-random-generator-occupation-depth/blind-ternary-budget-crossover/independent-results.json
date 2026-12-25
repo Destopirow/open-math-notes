@@ -1,0 +1,14 @@
+{
+  "mixtures": 30000,
+  "light": 15624,
+  "heavy": 10090,
+  "stationary": 4286,
+  "matched": 15000,
+  "maxRatio": 2.802724097191924,
+  "dilations": 36000,
+  "minDilation": 0.11241005430929363,
+  "packing": 320,
+  "maxPacking": 2.7786512780155728,
+  "migration": 3850,
+  "maxMigration": 1.1215100123019015e-11
+}
