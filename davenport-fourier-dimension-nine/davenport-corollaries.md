@@ -1,5 +1,7 @@
 # Davenport consequences of the nine-dimensional bracket
 
+**Historical note:** The [subsequent exact dimension-nine result](../four-role-parity-adjoint/fourteen-width-terminal/README.md) now gives ν(9)=44 and ranks 31,32,33 values 40,41,42. The earlier proof below retains its original scope.
+
 Use the already frozen 44-term construction and the exclusion of 38, together giving $41\le\nu(9)\le44$, with $\nu(9)\equiv2\bmod3$. We obtain
 
 $$

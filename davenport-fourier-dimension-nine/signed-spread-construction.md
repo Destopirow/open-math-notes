@@ -1,5 +1,7 @@
 # An 11-to-44 signed spread construction for binary Fourier sparsity
 
+**Historical note:** The [subsequent exact dimension-nine result](../four-role-parity-adjoint/fourteen-width-terminal/README.md) now gives ν(9)=44 and ranks 31,32,33 values 40,41,42. The earlier proof below retains its original scope.
+
 Let $\nu(d)$ be the least full Fourier support of a function $\mathbb F_2^d\to\mathbb F_3$ whose only zero is the origin, as in [Chao Liu, arXiv:2610.38447v1, §4](https://arxiv.org/pdf/2610.38447v1#page=10). The Fourier support includes the constant character.
 
 **Result.** We construct a 44-term witness in dimension nine. Combining the construction with Liu's prior inequalities, before the separate [38-term exclusion](lower-bound.md), gives

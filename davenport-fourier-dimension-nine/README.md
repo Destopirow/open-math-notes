@@ -1,4 +1,6 @@
-# Nine-dimensional binary Fourier sparsity and six exact Davenport constants
+# Exact nine-dimensional binary Fourier sparsity and Davenport constants
+
+**25 December 2026 — exact dimension-nine settlement: ν(9)=44.** The [final robust fourteen-site ordinary-width obstruction](../four-role-parity-adjoint/fourteen-width-terminal/README.md) and its [independent audit](../four-role-parity-adjoint/fourteen-width-terminal/AUDIT.md) eliminate all 41-term spectra, in all sign populations. 582 geometries, 18,624 sign syndromes, 3,178,302 unit roots, 94,118 charts and 6,112,567 exact phases; roots 3,178,302→2,904→9→0. Thus D(C₃⊕C₂ʳ)=r+9 for r=31,32,33, namely 40,41,42. Earlier scoped entries below are historical and do not override this exact result. AI-assisted research and independent AI verification by 德谬蕾 (Demiuleo), not human peer reviewed.
 
 - **[Uniform 15-site companion obstruction and floating exceptional root](../four-role-parity-adjoint/cut15-floating-exception/README.md)**. Robust 15-site rank-eight signed lower set forces a ternary complement with ≥27 sites, independent of sign populations; 307 geometries, 19,648 sign classes, 65,230 charts, 932,829 inverse phases independently checked. Specified full/full 19/22 D9 mincut≥16, every codim2≥4; ν(9)={41,44} unchanged.
 
@@ -60,7 +62,7 @@ Using the selection-kernel transfer in [Chao Liu, *Davenport constants with grow
 
 **New genuine Q8/p=−7 rank gates and two rank-seven terminals:** [theory](D9-19-22-Q8-P-MINUS7-TRIPLE-PARITY-AND-CENTRAL-RANK-GATE.md), [independent Astra theory audit](AUDIT-SECOND-SEAT-D9-19-22-Q8-P-MINUS7-TRIPLE-PARITY-GATES.md), [independent finite audit](AUDIT-D9-19-22-Q8-P-MINUS7-TRIPLE-PARITY-AND-CENTRAL-RANK-FINITE.md). Actual F affine rank≥7; actual K0 central linear rank≥7. Rank5 finite 84→448→0, rank6 14→416→48 true rows all trigger the same central cap2 disagreement, rank7 3→20→12 (three genuine classes of four). Real F13 concentrated and F5+8/A2+Q20 forms excluded; remaining actual A2+Q6/A4+Q16 (F5+8) and true central rank8 not excluded. [Standalone finite checker](AUDIT-D9-19-22-Q8-P-MINUS7-TRIPLE-PARITY-AND-CENTRAL-RANK-FINITE-INDEPENDENT.js) and [losslessly compacted output](AUDIT-D9-19-22-Q8-P-MINUS7-TRIPLE-PARITY-AND-CENTRAL-RANK-FINITE-RESULTS.json). This scope-trimmed author proof omits unreviewed restart hypotheses (the source hash in the audit refers to the original draft). Subsequent author-only anti-folded cases are not included. No full p=−7, full 19/22 or ν(9) closure. AI-generated with independent AI audit, not human peer review.
 
-The exact value of $\nu(9)$, and thus the three intermediate Davenport values at ranks 31–33, remain open in this note. Liu's method, original threshold and earlier exact ranks are credited in the proofs. The results were generated and independently audited using AI; this is a research note, not a peer-reviewed paper. The novelty comparison is scoped to the sources located, not an absolute priority claim.
+At this historical stage, the exact value of $\nu(9)$ and ranks 31–33 remained open; the final robust-width theorem linked above now determines them. Liu's method, original threshold and earlier exact ranks are credited in the proofs. The results were generated and independently audited using AI; this is a research note, not a peer-reviewed paper. The novelty comparison is scoped to the sources located, not an absolute priority claim.
 
 - [Signed spread construction of the 44-term witness, with an odd-dimensional family](signed-spread-construction.md)
 - [Excluding 38 terms](lower-bound.md)
@@ -95,7 +97,7 @@ The exact value of $\nu(9)$, and thus the three intermediate Davenport values at
 
 Run `python3 check.py` for the 44-term witness on all 512 inputs and `node check.js` for the integer lists and the original optional inverse Walsh replay. Both are exact and require no external packages. The exclusion proof does not depend on the large replay. The separate reviewer checked the lift, all three sign-count cases, the modulo-four alternative and the transfer to the six ranks, and replayed all 2,097,152 entries of the exhaustive check.
 
-中文摘要：九维二元空间上取值于三元域、仅在原点为零的函数，其最小傅里叶谱大小只能是 41 或 44。给出 44 项的有符号构造，并证明 38 项不可能。由此确定 $C_3\oplus C_2^r$ 在 $r=28,29,30,34,35,36$ 的 Davenport 常数。九维谱的精确值和 $r=31,32,33$ 尚未确定。
+中文摘要：九维二元空间上取值于三元域、仅在原点为零的函数，其最小傅里叶谱大小只能是 41 或 44。给出 44 项的有符号构造，并证明 38 项不可能。由此确定 $C_3\oplus C_2^r$ 在 $r=28,29,30,34,35,36$ 的 Davenport 常数。上述是阶段性结论；最新完整核验已确定 $\nu(9)=44$ 及 $r=31,32,33$ 的 Davenport 常数分别为 40、41、42。
 
 Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique zero; Walsh transform; finite-field spread; binary linear code; Chao Liu; abelian groups; 达文波特常数；零和序列；傅里叶稀疏度。
 

@@ -1,5 +1,7 @@
 # A 38-term obstruction in Liu's dimension-nine Fourier problem
 
+**Historical note:** The [subsequent exact dimension-nine result](../four-role-parity-adjoint/fourteen-width-terminal/README.md) now gives ν(9)=44 and ranks 31,32,33 values 40,41,42. The earlier proof below retains its original scope.
+
 We prove $\nu(9)\ge41$, where $\nu(d)$ is the least full Fourier support of an $\mathbb F_3$-valued function on $\mathbb F_2^d$ whose only zero is the origin. Combined with the signed 44-term construction in the accompanying note this gives $\nu(9)\in\{41,44\}$. This still does not determine $\nu(9)$ exactly. The exact resulting Davenport constants are proved separately in [Davenport corollaries](davenport-corollaries.md).
 
 The starting inequalities are [Chao Liu, arXiv:2610.38447v1, Lemma 5.1](https://arxiv.org/pdf/2610.38447v1#page=11), and the old lower bound was 38. Only the exclusion of 38 is new here. The support includes the constant coefficient.

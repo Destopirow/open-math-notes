@@ -1,0 +1,491 @@
+{
+  "geometry": {
+    "rank8TwelveParents": 45,
+    "insertTwelve": 10980,
+    "rank8Thirteen": 176,
+    "insertThirteen": 42768,
+    "noColoopInsertions": 31158,
+    "rank8RobustFourteen": 582
+  },
+  "rootFree": {
+    "syndromes": 18624,
+    "rootIds": 3178302,
+    "charts": 93944,
+    "phases": 5588143,
+    "minima": {
+      "28": 5944,
+      "29": 4862,
+      "30": 6343,
+      "31": 9443,
+      "32": 17670,
+      "33": 6012,
+      "34": 12535,
+      "35": 2521,
+      "36": 12518,
+      "37": 2217,
+      "38": 5847,
+      "39": 2049,
+      "40": 2075,
+      "41": 2759,
+      "42": 900,
+      "44": 240,
+      "48": 9
+    },
+    "size": {
+      "2": 99,
+      "3": 9,
+      "4": 321,
+      "5": 313,
+      "6": 738,
+      "7": 2247,
+      "8": 7365,
+      "9": 8888,
+      "10": 12897,
+      "11": 16928,
+      "12": 14182,
+      "13": 15018,
+      "14": 8727,
+      "15": 4014,
+      "16": 1731,
+      "17": 467
+    },
+    "chartCounts": {
+      "0": 17,
+      "1": 8,
+      "2": 85,
+      "3": 1414,
+      "4": 4112,
+      "5": 6529,
+      "6": 4914,
+      "7": 1413,
+      "8": 132
+    },
+    "liveSyn": 69,
+    "liveRoots": 2904
+  },
+  "rootFreeWidth": {
+    "charts": 165,
+    "phases": 376968,
+    "supportOnly": 48,
+    "widthNeeded": 117,
+    "widthReject": 270,
+    "minima": {
+      "16": 1,
+      "17": 3,
+      "18": 1,
+      "20": 14,
+      "21": 1,
+      "22": 3,
+      "24": 10,
+      "25": 8,
+      "26": 53,
+      "27": 23,
+      "28": 3,
+      "29": 2,
+      "30": 40,
+      "31": 1,
+      "32": 2
+    },
+    "mergedResidual": 9,
+    "samples": [
+      {
+        "i": 18,
+        "j": 2,
+        "id": 183087,
+        "z": 18,
+        "ph": 2048,
+        "min": 27,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 41,
+          "n": 27,
+          "coordinate": 41,
+          "lowerUnsigned": 2,
+          "foldedUnsigned": -15,
+          "limit": 13
+        }
+      },
+      {
+        "i": 18,
+        "j": 7,
+        "id": 39504,
+        "z": 18,
+        "ph": 2048,
+        "min": 27,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 826,
+          "n": 27,
+          "coordinate": 22,
+          "lowerUnsigned": 2,
+          "foldedUnsigned": -15,
+          "limit": 13
+        }
+      },
+      {
+        "i": 18,
+        "j": 16,
+        "id": 160781,
+        "z": 18,
+        "ph": 2048,
+        "min": 27,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 2047,
+          "n": 27,
+          "coordinate": 7,
+          "lowerUnsigned": -2,
+          "foldedUnsigned": -15,
+          "limit": 13
+        }
+      },
+      {
+        "i": 49,
+        "j": 19,
+        "id": 8193,
+        "z": 14,
+        "ph": 128,
+        "min": 26,
+        "fit": 1,
+        "width": 0,
+        "example": {
+          "phase": 23,
+          "n": 26,
+          "coordinate": 31,
+          "lowerUnsigned": -2,
+          "foldedUnsigned": 14,
+          "limit": 14
+        }
+      },
+      {
+        "i": 49,
+        "j": 21,
+        "id": 10264,
+        "z": 14,
+        "ph": 128,
+        "min": 26,
+        "fit": 1,
+        "width": 0,
+        "example": {
+          "phase": 15,
+          "n": 26,
+          "coordinate": 16,
+          "lowerUnsigned": 6,
+          "foldedUnsigned": -10,
+          "limit": 14
+        }
+      },
+      {
+        "i": 49,
+        "j": 25,
+        "id": 32769,
+        "z": 17,
+        "ph": 1024,
+        "min": 26,
+        "fit": 1,
+        "width": 0,
+        "example": {
+          "phase": 158,
+          "n": 26,
+          "coordinate": 3,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": 6,
+          "limit": 14
+        }
+      },
+      {
+        "i": 49,
+        "j": 25,
+        "id": 40449,
+        "z": 17,
+        "ph": 1024,
+        "min": 26,
+        "fit": 1,
+        "width": 0,
+        "example": {
+          "phase": 828,
+          "n": 26,
+          "coordinate": 1,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": 6,
+          "limit": 14
+        }
+      },
+      {
+        "i": 49,
+        "j": 25,
+        "id": 188934,
+        "z": 17,
+        "ph": 1024,
+        "min": 26,
+        "fit": 1,
+        "width": 0,
+        "example": {
+          "phase": 804,
+          "n": 26,
+          "coordinate": 6,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": -6,
+          "limit": 14
+        }
+      },
+      {
+        "i": 479,
+        "j": 22,
+        "id": 97793,
+        "z": 16,
+        "ph": 512,
+        "min": 16,
+        "fit": 4,
+        "width": 0,
+        "example": {
+          "phase": 0,
+          "n": 25,
+          "coordinate": 63,
+          "lowerUnsigned": -10,
+          "foldedUnsigned": 25,
+          "limit": 15
+        }
+      },
+      {
+        "i": 500,
+        "j": 22,
+        "id": 230192,
+        "z": 14,
+        "ph": 128,
+        "min": 17,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 0,
+          "n": 17,
+          "coordinate": 8,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": 17,
+          "limit": 23
+        }
+      },
+      {
+        "i": 500,
+        "j": 26,
+        "id": 164656,
+        "z": 14,
+        "ph": 128,
+        "min": 17,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 0,
+          "n": 17,
+          "coordinate": 16,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": 17,
+          "limit": 23
+        }
+      },
+      {
+        "i": 500,
+        "j": 28,
+        "id": 205587,
+        "z": 14,
+        "ph": 128,
+        "min": 17,
+        "fit": 2,
+        "width": 0,
+        "example": {
+          "phase": 0,
+          "n": 17,
+          "coordinate": 32,
+          "lowerUnsigned": 10,
+          "foldedUnsigned": 17,
+          "limit": 23
+        }
+      },
+      {
+        "i": 553,
+        "j": 13,
+        "id": 82695,
+        "z": 18,
+        "ph": 2048,
+        "min": 18,
+        "fit": 8,
+        "width": 0,
+        "example": {
+          "phase": 0,
+          "n": 18,
+          "coordinate": 32,
+          "lowerUnsigned": 6,
+          "foldedUnsigned": 18,
+          "limit": 22
+        }
+      }
+    ]
+  },
+  "rootedTerminals": [
+    {
+      "i": 565,
+      "j": 19,
+      "mask": 9344,
+      "h": 240,
+      "kernel": [
+        96,
+        160,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 0,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 32,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 64,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 96,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 128,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 160,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 192,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    },
+    {
+      "i": 574,
+      "j": 3,
+      "mask": 1536,
+      "h": 224,
+      "kernel": [
+        1,
+        2,
+        0
+      ],
+      "containsRoot": true,
+      "z": 21,
+      "ph": 16384,
+      "min": 30,
+      "fit": 0,
+      "width": 0
+    }
+  ],
+  "upperBoundCheck": {
+    "support": 44,
+    "root": 0,
+    "cutSizes": {
+      "8": 15,
+      "16": 7,
+      "20": 489
+    }
+  }
+}
