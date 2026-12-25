@@ -1,5 +1,7 @@
 # Nine-dimensional binary Fourier sparsity and six exact Davenport constants
 
+- **[Actual cut13 flat balance and compatible signed relation enumerators](../four-role-parity-adjoint/cut13-three-cell-enumerator/README.md)**. Small affine rank≥7, rank7 three occupied cells must be 13/14/14, not 13/13/15 (three modular spectra budget 130 vs 133). Five further scalar rows excluded only if both 14-cells rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
+
 - **[Final cut12 marked quotient / two-credit registered closure](../four-role-parity-adjoint/cut12-final-registered-two-credit/README.md)**. Every remaining actual p=2,8,10 case excluded, so in the specified full/full 19/22 D9 support every nonconstant affine cut has both sides ≥13. ν(9)={41,44} unchanged. Historical entries below retain their scopes.
 
 - **[Rank-eight singleton complementary charts exclude p=1,11](../four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts/README.md)**. 151 marked geometries, 156 genuine quotient charts, independently exact complementary nonzero Fourier conditions and normalized dual color budgets; one surviving spectrum fails all 12 ordinary loads. Actual 12-point cut must have rank8 and p∈{2,8,10}; mincut≥12 and ν(9)={41,44} unchanged.

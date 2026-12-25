@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Actual cut13 flat balance and compatible signed relation enumerators](four-role-parity-adjoint/cut13-three-cell-enumerator/README.md)**. Small affine rank≥7, rank7 three occupied cells must be 13/14/14, not 13/13/15 (three modular spectra budget 130 vs 133). Five further scalar rows excluded only if both 14-cells rank7. Scoped mincut≥13 and ν(9)={41,44} unchanged.
+
 - **[Blind registration and shared chord calibration](ctmc-random-generator-occupation-depth/blind-registration-shared-chords/README.md)**. Unknown scalar hardware positions fixed per world: a primary noncollision pair calibrates active chart mass and mass-weighted angle. Unpaired origin tolerance ε acts like η+ε noise; separate second pair restores known-angle rate even at its own collision. Scope deterministic population transport, not sample risk.
 
 - **[Guess Number Arena +215, exact two-color isolation frontiers](guess-number-arena-optimal-policy/r9-equivariant-contextual-isolation-frontier-15456371/README.md)**. 321 complete symmetric frontiers; 534 new exact, 1,353 asymmetric histories remain. Canonical **[15,456,371,21,318,993]/10!**, unrestricted upper unchanged.
