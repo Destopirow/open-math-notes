@@ -1,5 +1,7 @@
 # Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)
 
+- **[Singleton–triangle residue cover excludes last rank-seven cut-12 population](cut12-singleton-triangle-residue-cover-rank7-p11/README.md)**. Independent local parity/zero-fibre charging and nonzero ternary convolution prove the last p11 impossible (32≤hs≤25). In the specified D9 full/full 19/22 setting any actual 12-point half must span dimension eight; rank8, mincut ≥12 and ν(9)={41,44} unchanged.
+
 - **[Rank-seven p8 excluded by the missing-vertex readout](cut12-three-point-missing-vertex-rank7-p8/README.md)**. Independent cost-four census and quotient character obstruction exclude the actual p8 first cell; only necessary p11 rank-seven population remains, rank eight open, ν(9)={41,44} unchanged.
 ## General theorem on registered physical roles
 Let A,B,C,D be ordinary subsets of an elementary abelian 2-group, with real registered cross loads X=A*C, Y=B*D, U=A*D, V=B*C. Suppose X+Y ≡ R modulo2, where R is the actual parity mask of same-role load (ordinary set). If |B| is odd, its mod2 indicator square is δ, so

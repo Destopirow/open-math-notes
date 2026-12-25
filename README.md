@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[Singleton–triangle residue cover excludes last rank-seven cut-12 population](four-role-parity-adjoint/cut12-singleton-triangle-residue-cover-rank7-p11/README.md)**. Independent local parity/zero-fibre charging and nonzero ternary convolution prove the last p11 impossible (32≤hs≤25). In the specified D9 full/full 19/22 setting any actual 12-point half must span dimension eight; rank8, mincut ≥12 and ν(9)={41,44} unchanged.
+
 - **[Raw-time transport, tail secant and sharp noise modulus](ctmc-random-generator-occupation-depth/raw-time-tail-transfer-secant/README.md)**. In the registered bounded packet metric, uniform consistency iff uniform integrability; fixed asymptotic Lipschitz iff linear ground comparison. For averaged p-moment p>1, all-anchor noise exponent (p−1)/(p+1) sharp; separated finite-anchor upper error, not claimed optimal.
 
 - **[Rank-seven p8 excluded by the missing-vertex readout](four-role-parity-adjoint/cut12-three-point-missing-vertex-rank7-p8/README.md)**. Independent cost-four census and quotient character obstruction exclude the actual p8 first cell; only necessary p11 rank-seven population remains, rank eight open, ν(9)={41,44} unchanged.
