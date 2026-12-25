@@ -1,0 +1,22 @@
+{
+  "treeMenus": 23555,
+  "anchoredOutside": 5901,
+  "freeOutside": 17654,
+  "cardinalProducts": 94220,
+  "crossDilationSearches": 23555,
+  "positiveDilationTrials": 231654,
+  "nonunitSelected": 1431,
+  "zeroHighAliasesRejected": 1416,
+  "anchorTests": 384,
+  "unbalancedNearTests": 264,
+  "nearSegmentSamples": 11520,
+  "unitCircleSubtractions": 1080,
+  "resolvedBoundChecks": 1080,
+  "dyadicScaleChecks": 28800,
+  "resolvedScales": 6120,
+  "unresolvedScales": 22680,
+  "fractionalCapChecks": 57600,
+  "torusPoints": 98223,
+  "noncollisionTorusPoints": 82296,
+  "foldedTailBounds": 108
+}
