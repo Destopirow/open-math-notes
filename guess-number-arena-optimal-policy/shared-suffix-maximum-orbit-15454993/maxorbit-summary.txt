@@ -1,0 +1,1 @@
+32 groups; 683553440 full-mask joins; 4993952 G cuts; 0 mismatches

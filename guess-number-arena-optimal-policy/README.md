@@ -2,7 +2,7 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,454,603 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25887428, 5.87494296]**.
+**15,454,993 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.25898176, 5.87494296]**.
 
 [Current canonical bound and proof chain](CURRENT-BOUND.md). Historical entries below retain their original numerators; the latest committed upper update is [21,318,993](synchronized-gate-21318993/README.md).
 
@@ -182,4 +182,6 @@ At archived node 417735, the [all-first-action upper certificate](all-first-4177
 
 - [Width-nine endpoint-join exact small posteriors and +1,335](width-nine-endpoint-join-small-posteriors-15444478/README.md): all 475 size≤8 histories exactly closed; 470 actual edits pass independent physical replay, 4,743 width-nine histories remain. Canonical [15,444,478,21,318,993]/10!, no global upper change.
 
-- [Two-factor R and forbidden-window envelope](two-factor-forbidden-window-envelope-15454603/README.md), [independent audit](two-factor-forbidden-window-envelope-15454603/AUDIT.md): 3,476 genuine history edits, +10,125, conditional cut upper 1,225,867 and 4,038 remaining local optima. Current global canonical [15,454,603,21,318,993]/10!.
+- [Two-factor R and forbidden-window envelope](two-factor-forbidden-window-envelope-15454603/README.md), [independent audit](two-factor-forbidden-window-envelope-15454603/AUDIT.md): 3,476 genuine history edits, +10,125, conditional cut upper 1,225,867 and 4,038 remaining local optima. Then global canonical [15,454,603,21,318,993]/10!.
+
+- [Exact shared-suffix maximum orbit and +390](shared-suffix-maximum-orbit-15454993/README.md), [audit](shared-suffix-maximum-orbit-15454993/AUDIT.md): all 416 highest-multiplicity real histories exactly closed, 130 feasible edits; 3,622 remaining. Current canonical [15,454,993,21,318,993]/10!, global upper unchanged.
