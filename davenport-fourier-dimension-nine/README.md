@@ -241,3 +241,5 @@ Keywords: Davenport constant; zero-sum sequence; binary Fourier sparsity; unique
 **05:30 Beijing:** [h0 antipodal parity closure](../four-role-parity-adjoint/beta8-rank5-B8-three-pairs-double-plus-h0/README.md) independently completes this one positive B8 support template together with the previous h1/h2 proofs. No global ν(9) change.
 
 **25 December follow-up:** [Cut12 localized two-demand parity adjoint](../four-role-parity-adjoint/cut12-local-two-demand/README.md), independently verified rank≥7 and seven necessary rank-seven populations; combined prior evidence closes z=−4 cut12. No new global ν(9) value.
+
+**25 December anchored rectangle follow-up:** [One more cut12 rank-seven population excluded and rank-eight cross-load caps](../four-role-parity-adjoint/cut12-anchored-rectangle-switch/README.md), [independent audit](../four-role-parity-adjoint/cut12-anchored-rectangle-switch/AUDIT.md). A true same-anchor switch argument removes the mixed-singleton case; six necessary rank-seven populations remain, and five rank-eight scalar rows gain necessary pointwise caps. ν(9) unchanged.

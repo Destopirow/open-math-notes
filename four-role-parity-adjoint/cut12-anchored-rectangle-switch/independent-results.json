@@ -1,0 +1,335 @@
+{
+  "ranked7": [
+    {
+      "p": 2,
+      "cells": [
+        [
+          8,
+          7,
+          6
+        ],
+        [
+          9,
+          5,
+          4
+        ]
+      ],
+      "first": {
+        "raw": 100,
+        "stages": [
+          27,
+          27
+        ],
+        "feasible": true,
+        "maxU": 2,
+        "maxV": 3
+      },
+      "second": {
+        "raw": 61,
+        "stages": [
+          9,
+          9
+        ],
+        "feasible": true,
+        "maxU": 1,
+        "maxV": 2
+      }
+    },
+    {
+      "p": 8,
+      "cells": [
+        [
+          3,
+          11,
+          4
+        ],
+        [
+          8,
+          7,
+          4
+        ]
+      ],
+      "first": {
+        "raw": 76,
+        "stages": [
+          12,
+          12
+        ],
+        "feasible": true,
+        "maxU": 2,
+        "maxV": 2
+      },
+      "second": {
+        "raw": 159,
+        "stages": [
+          30,
+          30
+        ],
+        "feasible": true,
+        "maxU": 2,
+        "maxV": 2
+      }
+    },
+    {
+      "p": 8,
+      "cells": [
+        [
+          5,
+          10,
+          8
+        ],
+        [
+          6,
+          8,
+          0
+        ]
+      ],
+      "first": {
+        "raw": 158,
+        "stages": [
+          59,
+          59
+        ],
+        "feasible": true,
+        "maxU": 3,
+        "maxV": 3
+      },
+      "second": {
+        "raw": 0,
+        "stages": [
+          0
+        ],
+        "feasible": true,
+        "maxU": 1,
+        "maxV": 1
+      }
+    },
+    {
+      "p": 10,
+      "cells": [
+        [
+          2,
+          12,
+          12
+        ],
+        [
+          7,
+          8,
+          6
+        ]
+      ],
+      "first": {
+        "raw": 42,
+        "stages": [
+          18,
+          18
+        ],
+        "feasible": true,
+        "maxU": 4,
+        "maxV": 2
+      },
+      "second": {
+        "raw": 100,
+        "stages": [
+          27,
+          27
+        ],
+        "feasible": true,
+        "maxU": 3,
+        "maxV": 2
+      }
+    },
+    {
+      "p": 10,
+      "cells": [
+        [
+          4,
+          11,
+          14
+        ],
+        [
+          5,
+          9,
+          4
+        ]
+      ],
+      "first": {
+        "raw": 76,
+        "stages": [
+          42,
+          42
+        ],
+        "feasible": true,
+        "maxU": 5,
+        "maxV": 2
+      },
+      "second": {
+        "raw": 61,
+        "stages": [
+          9,
+          9
+        ],
+        "feasible": true,
+        "maxU": 2,
+        "maxV": 1
+      }
+    },
+    {
+      "p": 11,
+      "cells": [
+        [
+          1,
+          12,
+          11
+        ],
+        [
+          7,
+          9,
+          14
+        ]
+      ],
+      "first": {
+        "raw": 16,
+        "stages": [
+          4,
+          4
+        ],
+        "feasible": true,
+        "maxU": 3,
+        "maxV": 1
+      },
+      "second": {
+        "raw": 58,
+        "stages": [
+          34,
+          34
+        ],
+        "feasible": true,
+        "maxU": 5,
+        "maxV": 1
+      }
+    },
+    {
+      "p": 11,
+      "cells": [
+        [
+          3,
+          11,
+          12
+        ],
+        [
+          5,
+          10,
+          13
+        ]
+      ],
+      "first": {
+        "raw": 34,
+        "stages": [
+          14,
+          14
+        ],
+        "feasible": true,
+        "maxU": 4,
+        "maxV": 1
+      },
+      "second": {
+        "raw": 50,
+        "stages": [
+          24,
+          24
+        ],
+        "feasible": true,
+        "maxU": 4,
+        "maxV": 1
+      }
+    }
+  ],
+  "full8": [
+    {
+      "p": 1,
+      "raw": 74,
+      "stages": [
+        38,
+        38
+      ],
+      "feasible": true,
+      "maxU": 1,
+      "maxV": 4
+    },
+    {
+      "p": 2,
+      "raw": 127,
+      "stages": [
+        63,
+        63
+      ],
+      "feasible": true,
+      "maxU": 2,
+      "maxV": 4
+    },
+    {
+      "p": 8,
+      "raw": 220,
+      "stages": [
+        76,
+        76
+      ],
+      "feasible": true,
+      "maxU": 3,
+      "maxV": 3
+    },
+    {
+      "p": 10,
+      "raw": 122,
+      "stages": [
+        87,
+        87
+      ],
+      "feasible": true,
+      "maxU": 5,
+      "maxV": 2
+    },
+    {
+      "p": 11,
+      "raw": 67,
+      "stages": [
+        52,
+        52
+      ],
+      "feasible": true,
+      "maxU": 6,
+      "maxV": 1
+    }
+  ],
+  "mixed": [
+    {
+      "m": 0,
+      "k": 0,
+      "minTotal": 23,
+      "clique": 0,
+      "passes": false
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "minTotal": 19,
+      "clique": 3,
+      "passes": false
+    },
+    {
+      "m": 6,
+      "k": 4,
+      "minTotal": 15,
+      "clique": 15,
+      "passes": false
+    },
+    {
+      "m": 9,
+      "k": 6,
+      "minTotal": 11,
+      "clique": 36,
+      "passes": false
+    }
+  ]
+}
