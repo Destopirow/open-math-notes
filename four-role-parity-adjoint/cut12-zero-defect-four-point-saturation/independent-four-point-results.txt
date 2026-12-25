@@ -1,0 +1,7 @@
+plane small B T 3 tests 376740 pass 0
+plane small B T 4 tests 376740 pass 0
+block 0 0 1
+block 0 4 6
+block 1 0 8
+block 2 0 4
+tetra tests 19383 pass 0

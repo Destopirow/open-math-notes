@@ -1,0 +1,8 @@
+{
+  "prime": 65537,
+  "i_image": 256,
+  "phase_image": 52635,
+  "ranks": 168,
+  "ordered_categorical_tests": 16,
+  "binomial_checks": 1107
+}
