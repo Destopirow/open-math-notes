@@ -659,3 +659,7 @@ Compared [previous tree](https://github.com/Destopirow/open-math-notes/tree/fbf4
 ## 25 December Beijing — blocked-origin shared holding-law identifiability
 
 [Proof and navigation update](https://github.com/Destopirow/open-math-notes/tree/18d9a1076de2e4c5bcbb47c21299e855ec93ae21): six proof/audit files, two navigation updates. [Terminal visible class span, cycle and blind-path deficit](ctmc-random-generator-occupation-depth/blocked-origins-cycle-blind-paths/README.md), [independent audit](ctmc-random-generator-occupation-depth/blocked-origins-cycle-blind-paths/AUDIT.md). Exact population-level incidence correction and forest repair, within specified grouped/calibrated acquisition. Separate independent AI check, not human peer review. No change to Guess Number Arena or D9 canonical values.
+
+## 25 December Beijing — anchored rectangle switching
+
+[Proof and navigation update](https://github.com/Destopirow/open-math-notes/tree/06e407f1326da02d9d8e955583e32a67b60a67f0): six proof/audit files, three navigation updates. [Anchored rectangle switch](four-role-parity-adjoint/cut12-anchored-rectangle-switch/README.md), [independent audit](four-role-parity-adjoint/cut12-anchored-rectangle-switch/AUDIT.md): one rank-seven necessary population excluded, six remain; new cross-load caps for all five rank-eight scalar cases via shared anchor and exact integer tail frontiers. No change to ν(9) or global Guess bounds. Independent AI verification, not human peer review.
