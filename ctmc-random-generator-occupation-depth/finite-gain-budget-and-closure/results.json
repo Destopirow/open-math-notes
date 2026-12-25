@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "physicalRectangularCells": 359982,
+  "blockExpansionCells": 10584,
+  "permittedSubsetSums": 221952,
+  "crossoverFixtures": 400,
+  "edgeWindowNecessityChecks": 192,
+  "finiteClosureCategories": 195
+}
