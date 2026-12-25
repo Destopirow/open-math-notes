@@ -1,0 +1,19 @@
+{
+  "circleGeometries": 54,
+  "annihilatedRows": 216,
+  "certifiedHigherPowers": 1386,
+  "nonzeroHigherPowers": 1386,
+  "positiveEnvelopes": 54,
+  "degreeFourRows": 1488,
+  "degreeThreeRows": 1464,
+  "nearMotionSegments": 25056,
+  "substitutionRoots": 2952,
+  "missingSmallMassTerms": 2952,
+  "retainedLightRows": 1488,
+  "ignoredLightLeverage": 1464,
+  "scaleSwitches": 1752,
+  "apertureNoiseDominates": 1320,
+  "farMotionDominates": 432,
+  "balancedRivalRadius": 264,
+  "asymptoticWitnessScales": 12
+}

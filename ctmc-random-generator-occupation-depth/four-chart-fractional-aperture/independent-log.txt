@@ -1,0 +1,3 @@
+exact rational nodes, direct inverse products 216 756 5940 108
+actual complex local root substitutions {'replaced': 15239, 'near': 202088, 'ignored': 4151, 'optional': 7849} [77.48918250606145, 18.193572615435993, 0.5702869758338931]
+24 exact dyadic fractional crossovers
