@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "operatorEliminationCells": 5888,
+  "productCesaroCells": 23552,
+  "completeGainAverageCells": 4066,
+  "noncoprimeOrbitCells": 448740,
+  "exactJetCancellations": 24,
+  "integerGainPolynomialFactors": 432,
+  "bracketFixtures": 625,
+  "matchedReturnBounds": 625
+}
