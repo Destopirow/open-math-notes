@@ -1,0 +1,5 @@
+anchor 7 7140 31
+anchor 8 247 11
+cross full physical table Counter({(10, 18, 0, 3, 40, 27, 20, 7): 6})
+direct signed phases Counter({'colour': 124112, 'cross': 32768, 'support': 5576}) charts 49
+scalar and low carriers PASS [{'P': 13, 'm': 10, 'p': 9, 'c': 4, 'd': 27, 'e': 15}, {'P': 13, 'm': 10, 'p': 10, 'c': 3, 'd': 28, 'e': 26}, {'P': 16, 'm': 10, 'p': 9, 'c': 7, 'd': 24, 'e': 7}, {'P': 16, 'm': 10, 'p': 10, 'c': 6, 'd': 25, 'e': 16}]

@@ -1,0 +1,1917 @@
+{
+  "scalar": [
+    {
+      "P": 13,
+      "m": 10,
+      "p": 9,
+      "c": 4,
+      "d": 27,
+      "e": 15
+    },
+    {
+      "P": 13,
+      "m": 10,
+      "p": 10,
+      "c": 3,
+      "d": 28,
+      "e": 26
+    },
+    {
+      "P": 16,
+      "m": 10,
+      "p": 9,
+      "c": 7,
+      "d": 24,
+      "e": 7
+    },
+    {
+      "P": 16,
+      "m": 10,
+      "p": 10,
+      "c": 6,
+      "d": 25,
+      "e": 16
+    }
+  ],
+  "low": [
+    {
+      "p": 9,
+      "rank6seven": []
+    },
+    {
+      "p": 10,
+      "rank6seven": [
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  ],
+  "rankMark": {
+    "7,0": 9,
+    "7,1": 22,
+    "8,0": 4,
+    "8,1": 7
+  },
+  "directBasis": {
+    "7": {
+      "anchoredInsertions": 7140,
+      "markedPhysicalOrbits": 31
+    },
+    "8": {
+      "anchoredInsertions": 247,
+      "markedPhysicalOrbits": 11
+    }
+  },
+  "totals": {
+    "support": {
+      "charts": 35,
+      "phases": 5576,
+      "supportPass": 0
+    },
+    "colour": {
+      "charts": 13,
+      "phases": 124112,
+      "supportPass": 421
+    },
+    "cross": {
+      "charts": 1,
+      "phases": 32768,
+      "supportPass": 241
+    }
+  },
+  "high": [
+    {
+      "r": 7,
+      "relation": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        124
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 13,
+          "b": 22,
+          "c": 0,
+          "z": 7,
+          "phases": 8,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        124
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 5,
+          "b": 9,
+          "c": 0,
+          "z": 19,
+          "phases": 4096,
+          "minSupport": 28,
+          "supportPass": 24,
+          "minBudgetOver": 6,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 5,
+          "b": 9,
+          "c": 0,
+          "z": 19,
+          "phases": 4096,
+          "minSupport": 28,
+          "supportPass": 24,
+          "minBudgetOver": 6,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        124
+      ],
+      "negativeMask": 16,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 1,
+          "b": 2,
+          "c": 0,
+          "z": 13,
+          "phases": 64,
+          "minSupport": 28,
+          "supportPass": 1,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 24,
+          "b": 40,
+          "c": 0,
+          "z": 19,
+          "phases": 4096,
+          "minSupport": 28,
+          "supportPass": 24,
+          "minBudgetOver": 6,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        125
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 1,
+          "b": 14,
+          "c": 0,
+          "z": 15,
+          "phases": 512,
+          "minSupport": 30,
+          "supportPass": 16,
+          "minBudgetOver": 6,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 1,
+          "b": 14,
+          "c": 0,
+          "z": 15,
+          "phases": 512,
+          "minSupport": 30,
+          "supportPass": 16,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        125
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 6,
+          "b": 25,
+          "c": 0,
+          "z": 17,
+          "phases": 1024,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8,
+        16,
+        32,
+        64,
+        125
+      ],
+      "negativeMask": 16,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 2,
+          "b": 8,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        32,
+        64,
+        113
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 1,
+          "b": 22,
+          "c": 0,
+          "z": 11,
+          "phases": 32,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        32,
+        64,
+        113
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 6,
+          "b": 19,
+          "c": 0,
+          "z": 17,
+          "phases": 1024,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        32,
+        64,
+        113
+      ],
+      "negativeMask": 4,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 4,
+          "b": 9,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        32,
+        64,
+        121
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 1,
+          "b": 26,
+          "c": 0,
+          "z": 11,
+          "phases": 32,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        32,
+        64,
+        121
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 10,
+          "b": 19,
+          "c": 0,
+          "z": 17,
+          "phases": 1024,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        32,
+        64,
+        121
+      ],
+      "negativeMask": 2,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 11,
+          "b": 19,
+          "c": 0,
+          "z": 17,
+          "phases": 1024,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        32,
+        64,
+        121
+      ],
+      "negativeMask": 4,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 5,
+          "b": 8,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        16,
+        32,
+        64,
+        121
+      ],
+      "negativeMask": 32,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 2,
+          "b": 4,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        32,
+        64,
+        103
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 41,
+          "c": 0,
+          "z": 7,
+          "phases": 4,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        32,
+        64,
+        103
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 128,
+          "c": 1,
+          "z": 9,
+          "phases": 4,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        31,
+        32,
+        64,
+        103
+      ],
+      "negativeMask": 2,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 11,
+          "b": 19,
+          "c": 0,
+          "z": 11,
+          "phases": 16,
+          "minSupport": 38,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        112
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 1,
+          "b": 22,
+          "c": 0,
+          "z": 11,
+          "phases": 32,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        112
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 18,
+          "c": 0,
+          "z": 17,
+          "phases": 1024,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        112
+      ],
+      "negativeMask": 4,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 49,
+          "b": 82,
+          "c": 0,
+          "z": 7,
+          "phases": 8,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        118
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 26,
+          "c": 0,
+          "z": 7,
+          "phases": 8,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        118
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 1,
+          "b": 10,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        118
+      ],
+      "negativeMask": 4,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 6,
+          "b": 8,
+          "c": 0,
+          "z": 9,
+          "phases": 16,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        14,
+        16,
+        32,
+        64,
+        118
+      ],
+      "negativeMask": 64,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 6,
+          "b": 11,
+          "c": 0,
+          "z": 9,
+          "phases": 8,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        28,
+        32,
+        64,
+        100
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 41,
+          "c": 0,
+          "z": 7,
+          "phases": 4,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        28,
+        32,
+        64,
+        100
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 128,
+          "c": 1,
+          "z": 9,
+          "phases": 4,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        28,
+        32,
+        64,
+        100
+      ],
+      "negativeMask": 8,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 13,
+          "b": 22,
+          "c": 0,
+          "z": 7,
+          "phases": 8,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        28,
+        32,
+        64,
+        100
+      ],
+      "negativeMask": 16,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 35,
+          "b": 67,
+          "c": 0,
+          "z": 9,
+          "phases": 8,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        56,
+        64,
+        88
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 31,
+          "b": 41,
+          "c": 0,
+          "z": 7,
+          "phases": 4,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        56,
+        64,
+        88
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 104,
+          "c": 0,
+          "z": 7,
+          "phases": 8,
+          "minSupport": 40,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 7,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        56,
+        64,
+        88
+      ],
+      "negativeMask": 16,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 24,
+          "b": 103,
+          "c": 0,
+          "z": 5,
+          "phases": 2,
+          "minSupport": 32,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        255
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 7,
+          "b": 56,
+          "c": 0,
+          "z": 10,
+          "phases": 8,
+          "minSupport": 31,
+          "supportPass": 3,
+          "minBudgetOver": 9,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 7,
+          "b": 56,
+          "c": 0,
+          "z": 10,
+          "phases": 8,
+          "minSupport": 31,
+          "supportPass": 3,
+          "minBudgetOver": 6,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        255
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 3,
+          "b": 5,
+          "c": 0,
+          "z": 22,
+          "phases": 32768,
+          "minSupport": 28,
+          "supportPass": 241,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        },
+        {
+          "mode": "cross",
+          "P": 16,
+          "a": 3,
+          "b": 5,
+          "c": 0,
+          "z": 22,
+          "phases": 32768,
+          "minSupport": 28,
+          "supportPass": 241,
+          "minBudgetOver": 0,
+          "colourPass": 6,
+          "crossPass": 0,
+          "crossHistogram": {
+            "10,18,0,3,40,27,20,7": 6
+          }
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        254
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 1,
+          "b": 14,
+          "c": 0,
+          "z": 14,
+          "phases": 128,
+          "minSupport": 26,
+          "supportPass": 1,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 6,
+          "b": 59,
+          "c": 0,
+          "z": 20,
+          "phases": 8192,
+          "minSupport": 29,
+          "supportPass": 19,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        254
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "colour",
+          "P": 13,
+          "a": 7,
+          "b": 25,
+          "c": 0,
+          "z": 19,
+          "phases": 4096,
+          "minSupport": 28,
+          "supportPass": 24,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        },
+        {
+          "mode": "colour",
+          "P": 16,
+          "a": 6,
+          "b": 57,
+          "c": 0,
+          "z": 23,
+          "phases": 65536,
+          "minSupport": 26,
+          "supportPass": 25,
+          "minBudgetOver": 3,
+          "colourPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        254
+      ],
+      "negativeMask": 4,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 4,
+          "b": 9,
+          "c": 0,
+          "z": 9,
+          "phases": 4,
+          "minSupport": 33,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        248
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 11,
+          "b": 21,
+          "c": 3,
+          "z": 12,
+          "phases": 32,
+          "minSupport": 33,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        248
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 7,
+          "b": 25,
+          "c": 3,
+          "z": 9,
+          "phases": 8,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        248
+      ],
+      "negativeMask": 16,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 1,
+          "b": 22,
+          "c": 0,
+          "z": 14,
+          "phases": 128,
+          "minSupport": 35,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        224
+      ],
+      "negativeMask": 0,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 97,
+          "b": 190,
+          "c": 1,
+          "z": 12,
+          "phases": 32,
+          "minSupport": 33,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        224
+      ],
+      "negativeMask": 1,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 31,
+          "b": 35,
+          "c": 3,
+          "z": 9,
+          "phases": 4,
+          "minSupport": 36,
+          "supportPass": 0
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "relation": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "points": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        224
+      ],
+      "negativeMask": 64,
+      "checks": [
+        {
+          "mode": "support",
+          "P": null,
+          "a": 47,
+          "b": 87,
+          "c": 1,
+          "z": 12,
+          "phases": 32,
+          "minSupport": 33,
+          "supportPass": 0
+        }
+      ]
+    }
+  ]
+}
