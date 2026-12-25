@@ -1,5 +1,7 @@
 # Open mathematics notes
 
+- **[General three-chart multiplicative resonance and metric noise test](ctmc-random-generator-occupation-depth/general-triples-multiplicative-test/README.md)**. Cofactor witness uses the product of the two smallest frequency gaps; optimal individual Hölder exponent, sharp a.e. dyadic series criterion and logarithmic endpoint. No individual arbitrary-angle constant-factor exact modulus; Gallagher's theorem is prior.
+
 - **[Complete rank-eight cut13 exclusion](four-role-parity-adjoint/cut13-final-insertion-slice/README.md)**. Complete 176 geometries/40,283 marked orbits, 41,190 genuine charts, 1,986,046 signs and exceptional two-slice autocorrelation obstruction. In specified full/full 19/22 D9, every nonconstant affine cut has both sides ≥14; ν(9)={41,44} unchanged.
 
 - **[Common-step multi-chart sharp inverse modulus](ctmc-random-generator-occupation-depth/common-step-order-modulus/README.md)**. Fixed integer slopes of an irrational step: p=m−1 product differences, sharp E_p=inf_q(1/q+δq^p), with cap/log holding floors. Bounded-type three-chart fixed-h rate δ^(1/3); genuinely unbounded known pure gains recover linear rate. No arbitrary incommensurate-triple result.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "cofactorRows": 36,
+  "extraGainDividedDifferences": 120,
+  "physicalPureWordCells": 396,
+  "physicalPairBlindCells": 216,
+  "dyadicSignedRectangles": 4093,
+  "finiteProductPackingBounds": 162,
+  "hyperbolaTailTests": 44,
+  "truncatedMomentTests": 44
+}
