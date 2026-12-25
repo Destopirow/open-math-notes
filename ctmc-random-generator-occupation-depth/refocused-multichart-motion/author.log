@@ -1,0 +1,19 @@
+{
+  "generalMixtures": 1630,
+  "componentInequalities": 8150,
+  "zeroMomentMixtures": 30,
+  "shiftedRootTargets": 2140,
+  "outlierTargets": 535,
+  "balancedWandering": 321,
+  "unitCircleKernels": 30,
+  "vanishedMomentRows": 150,
+  "nextNonvanishingRows": 30,
+  "sharpGapComparisons": 30,
+  "dilationInstances": 112080,
+  "singleGainUsed": 109070,
+  "partialToFull": 2620,
+  "allChartGapsChecked": 25680,
+  "budgetWindows": 2432,
+  "windowSatisfied": 1172,
+  "windowNotSatisfied": 1260
+}
