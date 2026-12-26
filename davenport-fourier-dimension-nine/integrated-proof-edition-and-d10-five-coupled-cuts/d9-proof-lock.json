@@ -1,0 +1,1869 @@
+{
+  "repo": "Destopirow/open-math-notes",
+  "commit": "418ef5bc4857fc8402bb9335a36745d8b5543b71",
+  "tree": "1bcb9dade4d0df611f4688a7a81a362d70e4fc80",
+  "preliminaries": [
+    {
+      "path": "davenport-fourier-dimension-nine/lower-bound.md",
+      "sha": "f7679101af01171df14136e3b1432e1d26911778",
+      "title": "# A 38-term obstruction in Liu's dimension-nine Fourier problem",
+      "use": "D9 gap: analytic exclusion of 38 (plus weight congruence)."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/signed-spread-construction.md",
+      "sha": "1fb21e6cb876593b5bde4effa728dba50014a78d",
+      "title": "# An 11-to-44 signed spread construction for binary Fourier sparsity",
+      "use": "Upper construction; explicitly rebuilt in the integrated text and terminal certificate."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/D9-41-7-34-CLOSURE.md",
+      "sha": "2410a342822c9b7bd5208b0dfb42bda6e64cbf39",
+      "title": "# Exclusion of the 41-term 7/34 sign profile in dimension nine",
+      "use": "Complete 7/34 sign-population assembly, not a geometric cut."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/D9-41-10-31-COMPLETE-INLET-AUDIT-GRAPH-AUTHOR.md",
+      "sha": "d1aa46029447b45bd3cdc57dca605954c871bce4",
+      "title": "# Whole physical 10/31 inlet: audited coverage graph, not ν9",
+      "use": "Complete 10/31 sign-population assembly, not a geometric cut."
+    },
+    {
+      "path": "davenport-fourier-dimension-eight-exact-thirty/README.md",
+      "sha": "9af1a938fbd3356721be6044764d2e4974dbbac5",
+      "title": "Demiuleo (德谬蕾), 2026-12-24. Independent non-author AI proof and finite certificate audit passed; not human peer reviewed.",
+      "use": "nu(8)=30 physical one-direction loss cap in doublet and colour-population computations."
+    },
+    {
+      "path": "d9-19-22-proper-affine-p-carrier-complete/README.md",
+      "sha": "3aaf813d755aea8fcea9ccafee98b3dba522fa84",
+      "title": "# Actual D9 19/22 profile: complete exclusion of proper affine P carrier (assembly)",
+      "use": "19/22: genuine P of proper affine span excluded."
+    },
+    {
+      "path": "d9-19-22-proper-affine-q-carrier-complete/README.md",
+      "sha": "915a4d2a88bf22ee5ca282f26b5d0d292f2e9e38",
+      "title": "# Actual 19/22: proper affine Q carrier exclusion (assembly) and joint rank conclusion",
+      "use": "19/22: genuine Q of proper affine span excluded."
+    },
+    {
+      "path": "four-role-parity-adjoint/README.md",
+      "sha": "b873a510178f050cc972e484962dd442bed5fbd8",
+      "title": "# Four-role parity-adjoint cross-defect bound and D9 cut11 z=5 exclusion (independently verified)",
+      "use": "19/22 full/full combined cut11 z=5 plus reference to the true z=7 terminal."
+    },
+    {
+      "path": "four-role-parity-adjoint/CUT12-SCALAR-AND-MOD8-GATE.md",
+      "sha": "77b6b6a2bbe0a60a254f4bb2fb7d7f09c7e511b3",
+      "title": "# Actual combined cut12: two scalar exclusions, modulo-eight projected defect carrier (independently verified partial)",
+      "use": "Full/full m=12 scalar +/-2 gate."
+    },
+    {
+      "path": "four-role-parity-adjoint/CUT12-PLANE-RANK45-COMPLETE-BLOCK-QUOTIENT.md",
+      "sha": "d90ad453d0bae6f1e7efbe915e48d3b0c9ec1bd6",
+      "title": "# z−4 plane: complete rank4/5 block-quotient exclusion (independently verified)",
+      "use": "Port of actual p=4 plane case; its lower-rank and intersection predecessors are also required."
+    },
+    {
+      "path": "four-role-parity-adjoint/beta8-final-two-negative-rank6/README.md",
+      "sha": "1f235b56e5bde3e69821f1231ea6bf40e3fe6a9b",
+      "title": "# Final two rank-six negative β8 shapes: restore the outer label and invert the real marked difference",
+      "use": "Port of final beta8 inlet only; stage 1 section I lists all required p=4 plane/tetra predecessors."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/16-25-proper-defect/README.md",
+      "sha": "60678c38a3e6c74788b6c7ea700eaf3ec1e2ab8c",
+      "title": "# 16/25: augmentation symbols and true capacities force full defect rank",
+      "use": "P=16,m=12,e=0 needs true defect span, independent of the all-profile upper bound."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/davenport-corollaries.md",
+      "sha": "d5accd306a9acd9d682252bc2b3ecc22f3f85d05",
+      "title": "# Davenport consequences of the nine-dimensional bracket",
+      "use": "Historical rank transfer for comparison; not required by the direct 8-dimensional construction in section 6."
+    },
+    {
+      "path": "davenport-fourier-dimension-nine/dimension-ten-bound.md",
+      "sha": "3b2d9f9ab6ea250cf1ade59354835e7334238593",
+      "title": "# Excluding Fourier support 48 in dimension ten",
+      "use": "Predecessor for D10/D11 extension only, not a hypothesis of the D9 proof."
+    }
+  ],
+  "stages": [
+    {
+      "id": 0,
+      "dir": "four-role-parity-adjoint/cut11-z7-complete",
+      "release": null,
+      "tree": "e18b77840843ae0763d1f4fd058bd5ab06839d7c",
+      "files": [
+        {
+          "name": "ALPHA5-PINNED-INDEPENDENT-INPUT.json",
+          "sha": "3f5e1990cba08e6f845048077d7cc3d0e2f861d5",
+          "size": 1100
+        },
+        {
+          "name": "ALPHA7-9-ALL-SIGNED-CLASSES-GENERATE.js",
+          "sha": "fddeef40be760db1568e797bc2d0310e64598b47",
+          "size": 1808
+        },
+        {
+          "name": "ALPHA7-9-ALL-SIGNED-CLASSES.json",
+          "sha": "8d9d5881342f7b63b47a99deb625020934a3a51e",
+          "size": 6804
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N7-D0-RESULTS.json",
+          "sha": "4c4814243bcfec1355fe70751731813b2135cf2f",
+          "size": 172
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N7-D1-RESULTS.json",
+          "sha": "6899d0b8f1ea03bc3482ddd631bbad2a5530977a",
+          "size": 1865
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N7-D2-RESULTS.json",
+          "sha": "527de1fd76c292bd14782c882854633dc7586932",
+          "size": 2321
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N7-D3-RESULTS.json",
+          "sha": "bc17fc909bd3219b56b541bd8a9b35dd5c352d71",
+          "size": 319
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N9-D1-RESULTS.json",
+          "sha": "6d086b1b29e10f8526f2befed2dab1f415269baa",
+          "size": 773
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N9-D2-RESULTS.json",
+          "sha": "0d46f9b63a56f50fa166ea079663ea1662eac2c6",
+          "size": 4011
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N9-D3-RESULTS.json",
+          "sha": "8b2730ebdd2cd60026a13e0d752e2391c0af7fb7",
+          "size": 10588
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-N9-D4-RESULTS.json",
+          "sha": "267f7117bc8f3c7d9d07bcaa9cdcc99198d9c891",
+          "size": 5393
+        },
+        {
+          "name": "ALPHA7-9-CUBIC-TRADE-SOLVE.js",
+          "sha": "476b5c5ef600450d933435c4f1eda6695aab0b98",
+          "size": 3171
+        },
+        {
+          "name": "CUBIC-TRADE-METHOD.md",
+          "sha": "e13ebbc96eaf608059538010a0a49bd6d4393489",
+          "size": 4037
+        },
+        {
+          "name": "CUBIC-TRADE-RANK-AND-SHARED-BUDGET-DP-RESULTS.json",
+          "sha": "61f0b4a46aad6adab097c4d92ab02f2529303e91",
+          "size": 10509
+        },
+        {
+          "name": "CUBIC-TRADE-RANK-AND-SHARED-BUDGET-DP.js",
+          "sha": "ae9997eacc1e18a2eefa5d8c8c5785dc6e6b49c0",
+          "size": 745
+        },
+        {
+          "name": "FIVE-POPULATIONS-TRUE-QUOTIENT-TERMINAL-CHECK.js",
+          "sha": "4cf1a9c9c659a6a62c64843a9b52e1f5f92b173e",
+          "size": 1919
+        },
+        {
+          "name": "FIVE-POPULATIONS-TRUE-QUOTIENT-TERMINAL-RESULTS.json",
+          "sha": "fe4a1fca342d9429edd6d7b2965e8d0cfd24d637",
+          "size": 282
+        },
+        {
+          "name": "INDEPENDENT-AUDIT.md",
+          "sha": "bffd8d2fb9caafde0244a60b420170b1e7c43cac",
+          "size": 6977
+        },
+        {
+          "name": "INDEPENDENT-QUOTIENT-TERMINAL-RESULTS.json",
+          "sha": "523ee748693e3abd0d82d38429bf27c14c0a2e43",
+          "size": 518
+        },
+        {
+          "name": "INDEPENDENT-QUOTIENT-TERMINAL.js",
+          "sha": "2e0a95d4ac12d43c4a8109e5f7c02399e5d1e597",
+          "size": 1888
+        },
+        {
+          "name": "INDEPENDENT-RANK-BUDGET-CHECK.js",
+          "sha": "733178406df4c973f67cb404f66a834bd579fc3c",
+          "size": 1626
+        },
+        {
+          "name": "INDEPENDENT-RANK-BUDGET-RESULTS.json",
+          "sha": "9932295c971ec7947fce6f5fa7e316d4186485fa",
+          "size": 11857
+        },
+        {
+          "name": "INDEPENDENT-SIGNED-CLASS-CHECK.js",
+          "sha": "b411e63dbcf7b80d39d30d8a471e09a717fae17a",
+          "size": 2719
+        },
+        {
+          "name": "INDEPENDENT-SIGNED-CLASS-RESULTS.json",
+          "sha": "b6fb58f1fd0ad94baaaf3ae5800566319d5195a1",
+          "size": 1208
+        },
+        {
+          "name": "INDEPENDENT-TRADE-CHECK.js",
+          "sha": "0b6b226d4ba05cf41439717d3a22a882372f4aa4",
+          "size": 2520
+        },
+        {
+          "name": "INDEPENDENT-TRADE-RESULTS.json",
+          "sha": "86df39e980a2b5162e735d341a6022ed298011ff",
+          "size": 34087
+        },
+        {
+          "name": "README.md",
+          "sha": "0330146b709a35f337473b769efa082c5e5f33fb",
+          "size": 9517
+        }
+      ],
+      "statement": "Full/full 19/22 only: scalar bank leaves z=5 or 7 at m=11; four-role parity removes z=5 and the physical quotient finishes z=7. Thus every cut has both sides at least 12.",
+      "stageInputs": []
+    },
+    {
+      "id": 1,
+      "dir": "four-role-parity-adjoint/cut12-local-two-demand",
+      "release": "bfe7d1ce60a3f8534844999e2285b2f1ed3205c1",
+      "tree": "4760b124fbe2269358dbdcfe404c55d45b1bf110",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "4464d51ab15779da5d54f606d0705b3cda78e1a8",
+          "size": 4336
+        },
+        {
+          "name": "README.md",
+          "sha": "639ab8e19eb0f2652ecfaf358a1daca7b2ed41fa",
+          "size": 8174
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "afd01dd1557f4152c974845c57f1cbb1c7ff1291",
+          "size": 2647
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "d0c1b296238fa9330d4df256eb5cd9daf1b215dd",
+          "size": 1964
+        },
+        {
+          "name": "results.json",
+          "sha": "20537094b9b6c80ad6f91f6e0fd40c7dd160e748",
+          "size": 3802
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "61c0166e3e690c72e911848ad22f95a5e585a158",
+          "size": 1768
+        }
+      ],
+      "statement": "Within full/full 19/22 at m=12: prior p=4 assembly is plane/tetra with actual beta=0,2,4,6,8, not just the last rank-six case. Local force makes small rank>=7; seven rank-seven necessary populations.",
+      "stageInputs": [
+        0
+      ],
+      "historicalVerifierSha": "61c0166e3e690c72e911848ad22f95a5e585a158"
+    },
+    {
+      "id": 2,
+      "dir": "four-role-parity-adjoint/cut12-anchored-rectangle-switch",
+      "release": "06e407f1326da02d9d8e955583e32a67b60a67f0",
+      "tree": "18530ece813243e5b703529afafaf295b60a99a8",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "0e7fe24c874fa06710f661b6a70b11b402ad91cb",
+          "size": 3370
+        },
+        {
+          "name": "README.md",
+          "sha": "e45c55589d838c7588cba036d5ebdf15b594c0fc",
+          "size": 7305
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "3206ac23aa17ecf1e5e3357880314dbcb29c95ed",
+          "size": 4747
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "9b10e0088092bcc9223f37ba590c73484784c241",
+          "size": 2104
+        },
+        {
+          "name": "results.json",
+          "sha": "3206ac23aa17ecf1e5e3357880314dbcb29c95ed",
+          "size": 4747
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "06365f105b0a3129bf2188d0bd04c33ee185de91",
+          "size": 2324
+        }
+      ],
+      "statement": "Common-anchor rectangle switching removes one necessary rank-seven population; six remain.",
+      "stageInputs": [
+        1
+      ],
+      "historicalVerifierSha": "06365f105b0a3129bf2188d0bd04c33ee185de91"
+    },
+    {
+      "id": 3,
+      "dir": "four-role-parity-adjoint/cut12-two-point-period-odd-anti-inverse",
+      "release": "95fd376fb3a6fdf1c5cde15b75069764624fc9f4",
+      "tree": "69266a9916e2ef5e12a902c005afa9393c32d943",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "20939c3259e3bc2b9ff3a9e0a92d25697adb8ae0",
+          "size": 4502
+        },
+        {
+          "name": "README.md",
+          "sha": "bce3cedc27d552cd6b5bdc20bb0ad56ae8df9daa",
+          "size": 8097
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "261f2eaa610e591267f89d1e9e999a180f88b90e",
+          "size": 9601
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "1c375a23482165c4d16ca6e2eec0c9797f718912",
+          "size": 4430
+        },
+        {
+          "name": "results.json",
+          "sha": "95c57758fc63d65d8e2b0aac71bed67e92fb41c2",
+          "size": 9577
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "248dc3b9f797c37c9b9eec7e1747cfe3baf4b882",
+          "size": 4698
+        }
+      ],
+      "statement": "True two-point period and e=4 registry reduce six to four rank-seven populations.",
+      "stageInputs": [
+        2
+      ],
+      "historicalVerifierSha": "248dc3b9f797c37c9b9eec7e1747cfe3baf4b882"
+    },
+    {
+      "id": 4,
+      "dir": "four-role-parity-adjoint/cut12-zero-defect-four-point-saturation",
+      "release": "160bdd2968329b2df5065ead69c716ee23ff43b4",
+      "tree": "8cc7c5c27dec2a90b80a63b37cae8a84567099bc",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "a4a7e4ae9ffb1c46ef7e1d858fa0facd1b49ae58",
+          "size": 4690
+        },
+        {
+          "name": "README.md",
+          "sha": "c4a02ba5a9cbd82acd9f284aaa39b3d54bb04348",
+          "size": 8711
+        },
+        {
+          "name": "independent-four-point-results.txt",
+          "sha": "b8b36a281ce2b16b98ab4621396cdeaa0bdb6f59",
+          "size": 149
+        },
+        {
+          "name": "independent-four-point.cpp",
+          "sha": "d0972454bf1bdb5f1005341f83f9dbc97efe54cc",
+          "size": 1591
+        },
+        {
+          "name": "results.json",
+          "sha": "e4e52450f8623ce95b5e41283bfb762c8ec258c2",
+          "size": 338
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "f7cfebd39a9dc2853affd0611ecc2327757ae1be",
+          "size": 2392
+        }
+      ],
+      "statement": "Four-point zero-defect actual saturation reduces four to three rank-seven populations.",
+      "stageInputs": [
+        3
+      ],
+      "historicalVerifierSha": "f7cfebd39a9dc2853affd0611ecc2327757ae1be"
+    },
+    {
+      "id": 5,
+      "dir": "four-role-parity-adjoint/cut12-minority-lift-coloured-switch",
+      "release": "6a5add67f1a6d7414045286168b6ecccef8b8356",
+      "tree": "bb2cf02725e723f8eac8868e4369688010c2460a",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "4e3f59111ccb9e1d49fc277fae79f91d1fc808aa",
+          "size": 5766
+        },
+        {
+          "name": "README.md",
+          "sha": "903fd37da669e4af4693ee8b20221508f24f2167",
+          "size": 10647
+        },
+        {
+          "name": "independent-item-matching-results.json",
+          "sha": "12855d3b9d5bc2c65fd4051a66ee78ef03a3e0a2",
+          "size": 11819
+        },
+        {
+          "name": "independent-item-matching.cjs",
+          "sha": "067058bb46fb84f7fa6a5a2aa4675236128314e1",
+          "size": 4782
+        },
+        {
+          "name": "results.json",
+          "sha": "e1f1766543e96842a26617eb55f3e39536dbdef2",
+          "size": 11082
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "df81d830082c983d1bf74cb3139a42f267f19a13",
+          "size": 5630
+        }
+      ],
+      "statement": "The p=10,e=6 actual cell: odd support <=7 removed; nine n=8/9 histograms are necessary only.",
+      "stageInputs": [
+        4
+      ],
+      "historicalVerifierSha": "df81d830082c983d1bf74cb3139a42f267f19a13"
+    },
+    {
+      "id": 6,
+      "dir": "four-role-parity-adjoint/cut12-complementary-doublets-rank7-p10",
+      "release": "eaa580a6e56d76daf4c6adb780dc528c89f85c92",
+      "tree": "7aa9befb71525c7afc60c453da2f987f80071e59",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "e0f8270c150ec50104e067963a557ce473fd25ce",
+          "size": 2945
+        },
+        {
+          "name": "README.md",
+          "sha": "6915d5ea9b938751a9b6d63fb9d12167245fbc26",
+          "size": 7970
+        },
+        {
+          "name": "independent-kernel.cjs",
+          "sha": "c55fd89cfaf46cb0a1d6c7159bc981a4d31e5f8a",
+          "size": 1870
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "c79bc70c2071c4660810a0489ea9b107c45cc4db",
+          "size": 659
+        },
+        {
+          "name": "results.json",
+          "sha": "c4fe32931bbd608209fbe8a791c66f3b743c7166",
+          "size": 678
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "bbeb23f2ef6bd7f1dc1aad0b8fe5a317735e7810",
+          "size": 2345
+        }
+      ],
+      "statement": "Parallel/transverse joint residue for the p=10 rank-seven cells removes that population, leaving p=8 and 11.",
+      "stageInputs": [
+        5
+      ],
+      "historicalVerifierSha": "bbeb23f2ef6bd7f1dc1aad0b8fe5a317735e7810"
+    },
+    {
+      "id": 7,
+      "dir": "four-role-parity-adjoint/cut12-three-point-missing-vertex-rank7-p8",
+      "release": "2ce56cbe7a8649080173d18fdb018cfa3c53eb66",
+      "tree": "558476dfee9b5b3e840d124f6de2d6b3407c067e",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "0fca7eb49732277ae1a26897d8a2742efb04c04c",
+          "size": 2691
+        },
+        {
+          "name": "README.md",
+          "sha": "1348e426e3181497717c8c0af20765bdba93ab23",
+          "size": 8664
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "fc8cd5f9ad6c1a8a16dc84f90d8f262cc565fc24",
+          "size": 2750
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "4940d6925e6d692e84e5e031b37996eb626bba2c",
+          "size": 2895
+        },
+        {
+          "name": "results.json",
+          "sha": "b44da8ebcdae535d50c5b6fb7345047e93e49245",
+          "size": 2548
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "027bb5de327a2f3455e4665b2f4b202d8b4b2c88",
+          "size": 3174
+        }
+      ],
+      "statement": "Genuine p=8 missing-vertex and common quotient pairing remove rank-seven p=8.",
+      "stageInputs": [
+        6
+      ],
+      "historicalVerifierSha": "027bb5de327a2f3455e4665b2f4b202d8b4b2c88"
+    },
+    {
+      "id": 8,
+      "dir": "four-role-parity-adjoint/cut12-singleton-triangle-residue-cover-rank7-p11",
+      "release": "3aae81d8be5bf887ea42e38297c4a588e815b99d",
+      "tree": "54ba42b4cb27be5967400ead2faaaa5980e5feae",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "30421aaa85703f886d46e1b874f00c8ec4961c8f",
+          "size": 2894
+        },
+        {
+          "name": "README.md",
+          "sha": "ae7ba4d813993386542c03056b85da24b58c7a4d",
+          "size": 6607
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "e025c796b7c33b0eedafad9d40573327a8ae64a4",
+          "size": 2017
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "9a356591dc6fc61340834607af840cb919614200",
+          "size": 2247
+        },
+        {
+          "name": "results.json",
+          "sha": "3d089c054ea51b2d35a69051b602e641f12fc4fa",
+          "size": 780
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "5155557344085e2582727d48a5863a86fb764c46",
+          "size": 1522
+        }
+      ],
+      "statement": "Genuine p=11 singleton-triangle bound removes the final rank-seven cut12 population. A 12-side must span rank 8.",
+      "stageInputs": [
+        7
+      ],
+      "historicalVerifierSha": "5155557344085e2582727d48a5863a86fb764c46"
+    },
+    {
+      "id": 9,
+      "dir": "four-role-parity-adjoint/cut12-rank8-singleton-complementary-charts",
+      "release": "f5f12a72fb509d8838ac1b6456235fe7d3a5c0dc",
+      "tree": "1fb3757f82c848f2acf383a18e515c64ed9707d5",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "f837e79689f93eddff07737f39081c6b35d7d87d",
+          "size": 3653
+        },
+        {
+          "name": "README.md",
+          "sha": "125262db5ee19210f173a2b15591a577833981bd",
+          "size": 9987
+        },
+        {
+          "name": "discovery.cjs",
+          "sha": "c2596b21c665b796af7b9bc5c6e5fffc4ae7bd1e",
+          "size": 3603
+        },
+        {
+          "name": "independent-check.cjs",
+          "sha": "874086796abbf6bcf5593fa3b924d99c84a8830f",
+          "size": 5379
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "2317d7ad7c8ed6968b9313012ae5b6a4bfd78ab7",
+          "size": 1167
+        },
+        {
+          "name": "results.json",
+          "sha": "3a06bd33d24538cc606d3c066825e89edcfee17a",
+          "size": 5095
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "3d9f065dbd3b3297e8980d62822a12917cb19509",
+          "size": 4522
+        },
+        {
+          "name": "witnesses.json",
+          "sha": "83b26f29ceb11e00a8b05edf5675b6b121eea5cf",
+          "size": 16269
+        }
+      ],
+      "statement": "Rank-eight singletons p=1,11 removed; only p=2,8,10 remain at m=12.",
+      "stageInputs": [
+        8
+      ],
+      "historicalVerifierSha": "3d9f065dbd3b3297e8980d62822a12917cb19509"
+    },
+    {
+      "id": 10,
+      "dir": "four-role-parity-adjoint/cut12-final-registered-two-credit",
+      "release": "d24e724f4b5f0d4cce9c8a804d24650d771346c7",
+      "tree": "54af501ed0a3187b2d1ac69743c8cc0ab9382e41",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "18197ba5a0170e0cdd5b8b39d8ac2d39d62b58a2",
+          "size": 3849
+        },
+        {
+          "name": "README.md",
+          "sha": "cb2bd0666ae155fd2841c0776a755e3719f46f8c",
+          "size": 9931
+        },
+        {
+          "name": "independent-check.cjs",
+          "sha": "f58e2504f84407162b6a7fd9661db1eb60f0f0e0",
+          "size": 5855
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "86873283160a084cd74a593f8d5d74fdf859a8a4",
+          "size": 19059
+        },
+        {
+          "name": "results.json",
+          "sha": "aced18faccb230f9ed941fc7c1d14c683fe5c0ff",
+          "size": 5178
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "7dcd3505f01a0fbba67f81262a18928e8fab025b",
+          "size": 4651
+        },
+        {
+          "name": "witnesses-2.json",
+          "sha": "248f78bbf594e5e59907124071f8d2e469d738d8",
+          "size": 30232
+        },
+        {
+          "name": "witnesses-4.json",
+          "sha": "843137fbe9dfa096d4c2a9ba3a8d23949f91eddb",
+          "size": 90313
+        }
+      ],
+      "statement": "Marked actual two-credit test removes p=2,8,10 at m=12. Combined with stage 0: minimum >=13 for this scope.",
+      "stageInputs": [
+        0,
+        8,
+        9
+      ],
+      "historicalVerifierSha": "7dcd3505f01a0fbba67f81262a18928e8fab025b"
+    },
+    {
+      "id": 11,
+      "dir": "four-role-parity-adjoint/cut13-three-cell-enumerator",
+      "release": "bb742402318faa471eb0eb96b9bf3af7d4ed0f2b",
+      "tree": "33c88ab3dcb44eea9aae3945782f6709b121dfeb",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "ca15b15bcd45f2f7cfae75da5d1112bea22864c1",
+          "size": 5919
+        },
+        {
+          "name": "README.md",
+          "sha": "66108068bef0bacd474987b76df0328d627d0c1b",
+          "size": 12098
+        },
+        {
+          "name": "independent-check.cjs",
+          "sha": "b63d0e2fb8d68a9ff1502eff490ebe08b9358db8",
+          "size": 6528
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "c193ea7eea7a0cdcdea8e5b1964ba6fbf02344d9",
+          "size": 4124
+        },
+        {
+          "name": "results.json",
+          "sha": "198d4e7120681580ef55ff21353b786174b78fca",
+          "size": 8663
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "8a910d33df0d6bd9eb048daaa339c0093746441a",
+          "size": 4806
+        }
+      ],
+      "statement": "If m=13 and small rank seven, 13/13/15 excluded. Only 13/14/14 and eleven necessary populations; no universal rank-eight conclusion yet.",
+      "stageInputs": [
+        10
+      ],
+      "historicalVerifierSha": "8a910d33df0d6bd9eb048daaa339c0093746441a"
+    },
+    {
+      "id": 12,
+      "dir": "four-role-parity-adjoint/cut13-low-rank-star-and-pair-closure",
+      "release": "185ad7a506a79c4685e4da2a6319df6e13861dee",
+      "tree": "9a3c218fc76f91e77bd05517c010bf71885060e1",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "d0b69e8af1facaeeb00117fcd8c82553b99da862",
+          "size": 3816
+        },
+        {
+          "name": "README.md",
+          "sha": "7463818cbc2dfb9bd98a8bb8408be82441db181c",
+          "size": 11239
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "dd0f819b0b606ab3ae78a625c645932a66458c83",
+          "size": 3808
+        },
+        {
+          "name": "results.json",
+          "sha": "f141189cf568c93c7d89e26c75d353e040462b31",
+          "size": 9883
+        },
+        {
+          "name": "spectrum.cpp",
+          "sha": "c45573c6601327616bd109d04ae85eb2147336b3",
+          "size": 2611
+        },
+        {
+          "name": "spectrum.log",
+          "sha": "0d7866fc5258102bba0cfa2b336f0980543ba475",
+          "size": 321
+        },
+        {
+          "name": "star-results.json",
+          "sha": "28037b24f8dbdc7e3bb2ff80cdc7f1fc16033dae",
+          "size": 7330
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "39a92d336f995145a0d053ca691fa33f2f6118b9",
+          "size": 6357
+        }
+      ],
+      "statement": "Low-rank 14 cells and complementary relation-weight closures exhaust rank-seven remainder. At m=13 full small rank eight is necessary.",
+      "stageInputs": [
+        11
+      ],
+      "historicalVerifierSha": "39a92d336f995145a0d053ca691fa33f2f6118b9"
+    },
+    {
+      "id": 13,
+      "dir": "four-role-parity-adjoint/cut13-final-insertion-slice",
+      "release": "982577a2dd6403aa8b8060daf52922b0e2664d00",
+      "tree": "781e952e4e605bb7cd58b897d7e5061c084ff206",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "2d193f85b200ee5c324b684df515149de6de14c4",
+          "size": 4376
+        },
+        {
+          "name": "README.md",
+          "sha": "38110eb94d38b73db334e0dfe248f64d8f31891f",
+          "size": 13500
+        },
+        {
+          "name": "atlas.json",
+          "sha": "d9416ab11bc34fed904dfdf2015ad7ad5160e4cc",
+          "size": 15121
+        },
+        {
+          "name": "audit-A.cjs",
+          "sha": "2bd8c1c6f4f3d5172fbb1bb34cca5ea4243525a3",
+          "size": 3523
+        },
+        {
+          "name": "audit-B.cjs",
+          "sha": "0d1e080e8bac7a994d89073f0ec31f03a2215007",
+          "size": 4924
+        },
+        {
+          "name": "results.json",
+          "sha": "ac2072e29a188d1b70f4cc0552b27a94c3b1bca6",
+          "size": 6019
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "aef20927c92e3d90fc8455fc949dcb1e71d17ad8",
+          "size": 8295
+        },
+        {
+          "name": "witnesses-1.json",
+          "sha": "81829a291476d8d32946ea1761525dd38ef86035",
+          "size": 10037
+        },
+        {
+          "name": "witnesses-3.json",
+          "sha": "1743d1ac36e9cee3f1c75a2f56e20f4b3f7cb8ca",
+          "size": 80621
+        },
+        {
+          "name": "witnesses-4.json",
+          "sha": "cce01f3d23e786605c71de9b99cedf2e4b7fe8a1",
+          "size": 151258
+        },
+        {
+          "name": "witnesses-6.json",
+          "sha": "86b29511809e5221a6b85ad2d801e1ef6a934c6c",
+          "size": 276869
+        }
+      ],
+      "statement": "Complete rank-eight m=13 marks/actual terminal slices removed. Scoped minimum >=14.",
+      "stageInputs": [
+        10,
+        12
+      ],
+      "historicalVerifierSha": "aef20927c92e3d90fc8455fc949dcb1e71d17ad8"
+    },
+    {
+      "id": 14,
+      "dir": "four-role-parity-adjoint/codim2-double-blocking",
+      "release": "6e833804b45d668abf74f9e17af25ec5cb248cd7",
+      "tree": "fe1a705bb315188a374eefc6555e1281bc1d48f1",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "d3a55c857e038d989c045d31738641b7be2de3d2",
+          "size": 5324
+        },
+        {
+          "name": "README.md",
+          "sha": "7fbdeb1a3e9136f687a3dc1df0ed796e113ecb41",
+          "size": 13769
+        },
+        {
+          "name": "atlas.json",
+          "sha": "83305b238de10bc86e11d42c28b9d8b3d001eea4",
+          "size": 32476
+        },
+        {
+          "name": "independent-results.json",
+          "sha": "24816dce8ef67b2e668ed714ec3f5645c77f1f73",
+          "size": 485
+        },
+        {
+          "name": "independent.cjs",
+          "sha": "9a80c91fef26668997b2945f4dca87e0dfc6f828",
+          "size": 5443
+        },
+        {
+          "name": "results.json",
+          "sha": "a733fee7258feac6699e54ab35228873df499430",
+          "size": 2816
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "e6f9b9f33bfd45bf35476275b4da49a32f2c7370",
+          "size": 7343
+        },
+        {
+          "name": "witnesses.json",
+          "sha": "445b0874d8cc474643fe41421ca5135e921eec18",
+          "size": 5106
+        }
+      ],
+      "statement": "In the same 19/22 problem no codimension-two singleton (nor empty cell): deleting one site in any half still spans.",
+      "stageInputs": [
+        13
+      ],
+      "historicalVerifierSha": "e6f9b9f33bfd45bf35476275b4da49a32f2c7370"
+    },
+    {
+      "id": 15,
+      "dir": "four-role-parity-adjoint/cut14-fine-coarse-pair-transfer",
+      "release": "406bed6657e14805c5217c363fd2e711a91a6ccf",
+      "tree": "fa5f049a1898e31312315c5634cbb0d853ca41f2",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "f1a9cfaff25891ddd9616169cc889d4810bf6b69",
+          "size": 7521
+        },
+        {
+          "name": "README.md",
+          "sha": "d36357ecfb413610edb9e07edef97b23b08d0639",
+          "size": 13666
+        },
+        {
+          "name": "atlas.json",
+          "sha": "5bd974be12d7a648e498b09524ebc40433084596",
+          "size": 64553
+        },
+        {
+          "name": "chart-2-000.txt",
+          "sha": "85fa37afe6e529de12038b13f99384e3fbdd1276",
+          "size": 52485
+        },
+        {
+          "name": "chart-3-000.txt",
+          "sha": "4d0d9ea3d653abd28bbae5a48a1250613fb313cc",
+          "size": 91825
+        },
+        {
+          "name": "chart-3-319.txt",
+          "sha": "615bd4bc07a77f0f4065ca69829e4ea82e69785a",
+          "size": 50495
+        },
+        {
+          "name": "chart-5-000.txt",
+          "sha": "da7a3f44be7ae670a772e9435f62449d55b74c91",
+          "size": 90180
+        },
+        {
+          "name": "chart-5-084.txt",
+          "sha": "419d35f9ca8e126c67ffeea314eebe213e05f2e4",
+          "size": 91028
+        },
+        {
+          "name": "chart-5-140.txt",
+          "sha": "048220a1fb4507361b115db6ab4690a68cc5f038",
+          "size": 91794
+        },
+        {
+          "name": "chart-5-218.txt",
+          "sha": "0bf4e717832335779de2ca420a12ff77450bf18b",
+          "size": 91934
+        },
+        {
+          "name": "chart-5-328.txt",
+          "sha": "a354c365fe9a3c2f6926aec2d9405d476dc5562a",
+          "size": 91680
+        },
+        {
+          "name": "chart-5-433.txt",
+          "sha": "396809b8b0ae6e656771b383e2e6dadab5c54034",
+          "size": 70025
+        },
+        {
+          "name": "chart-6-000.txt",
+          "sha": "bed1222342745fc63ce4405bd9196bf9b95c216d",
+          "size": 90057
+        },
+        {
+          "name": "chart-6-051.txt",
+          "sha": "ea4860790abdb93b65b702931f24198ee368bc5a",
+          "size": 90782
+        },
+        {
+          "name": "chart-6-104.txt",
+          "sha": "c3d12078c7196bd632e1a91bbc7712d4536109a3",
+          "size": 91819
+        },
+        {
+          "name": "chart-6-147.txt",
+          "sha": "2a18e28f1a7f0ebc25b65b14c96f7dc5b27b1a6d",
+          "size": 90693
+        },
+        {
+          "name": "chart-6-201.txt",
+          "sha": "e61352e524dca2cbac934f444bdab4a80f9e81e6",
+          "size": 91906
+        },
+        {
+          "name": "chart-6-280.txt",
+          "sha": "3e787e646c5ae49bde86b1cffd28c3097598b485",
+          "size": 89848
+        },
+        {
+          "name": "chart-6-350.txt",
+          "sha": "1cd0292c376e5960cbce858604b4a0f092f92d09",
+          "size": 90780
+        },
+        {
+          "name": "chart-6-428.txt",
+          "sha": "b06c5be011d8115f41d050de180957c102f4a826",
+          "size": 91502
+        },
+        {
+          "name": "chart-6-541.txt",
+          "sha": "869153bc6e15b3fd7d6eace548389c3b3e146b61",
+          "size": 10469
+        },
+        {
+          "name": "decode-log.txt",
+          "sha": "d9874310206c1e5d0e340d0506e0fccb410a20ae",
+          "size": 129
+        },
+        {
+          "name": "decode-order.cjs",
+          "sha": "fea6c2df406df072fd074a2a55abaa549f21279b",
+          "size": 1408
+        },
+        {
+          "name": "doublet-roles.json",
+          "sha": "61d3dedab5ffa87e6e2d13d093bcc8be29bae50f",
+          "size": 1376
+        },
+        {
+          "name": "independent-analytic.py",
+          "sha": "0429cc80b4ad9b26247259b50f26f885679f2fdd",
+          "size": 2678
+        },
+        {
+          "name": "independent-decode.cjs",
+          "sha": "54269c007e4db84be86bdf20caa059b465d9b008",
+          "size": 3743
+        },
+        {
+          "name": "independent-phases.cpp",
+          "sha": "e78445f4c7273b6281182c648600beca03ad0b21",
+          "size": 4391
+        },
+        {
+          "name": "manifest.json",
+          "sha": "3ba2df27f2c49a20099a5f45659ea051337e6a0c",
+          "size": 469
+        },
+        {
+          "name": "phases-log.txt",
+          "sha": "fe4969a5c601583807b96997b975830f06d2149d",
+          "size": 388
+        },
+        {
+          "name": "results.json",
+          "sha": "e491ece3aa0fc6a98b2622fe594fecdf8b4d7915",
+          "size": 14557
+        },
+        {
+          "name": "source-823.json",
+          "sha": "3bf4111534b2062f2939a722ddaa77044dc8a7ae",
+          "size": 54320
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "c52df8d74fe2b1aa1b2507bb00b1c746fb292a26",
+          "size": 8981
+        }
+      ],
+      "statement": "582 robust 14-geometries, registered fine/coarse pair transfer remove m=14 in scoped 19/22. Scoped minimum >=15.",
+      "stageInputs": [
+        13,
+        14
+      ],
+      "historicalVerifierSha": "c52df8d74fe2b1aa1b2507bb00b1c746fb292a26"
+    },
+    {
+      "id": 16,
+      "dir": "four-role-parity-adjoint/codim2-triple-blocking",
+      "release": "3ae9074fea5f3e088b6a30ad85f890cfb3e018ad",
+      "tree": "ad79ecbe8d94974f5dc5a0910b7818e2ea971600",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "8f02fab8162700163b2caeb45b203d43ec3161f7",
+          "size": 8590
+        },
+        {
+          "name": "README.md",
+          "sha": "9bf917dcfc8a6fe67b464baebe6c17d7e60b0b9d",
+          "size": 13183
+        },
+        {
+          "name": "atlas.json",
+          "sha": "83305b238de10bc86e11d42c28b9d8b3d001eea4",
+          "size": 32476
+        },
+        {
+          "name": "decode-order.cjs",
+          "sha": "64348a739b395db8533115393328ce185062e01c",
+          "size": 1384
+        },
+        {
+          "name": "directions.json",
+          "sha": "0c7da278f7e97e5fdfcaa43f4a5549adf0c6cfe1",
+          "size": 67725
+        },
+        {
+          "name": "geometry-log.txt",
+          "sha": "5f138ce898531e7a9d4bc9728be7cfae5bea6f12",
+          "size": 164
+        },
+        {
+          "name": "independent-compare.py",
+          "sha": "8b0808b3e1879271d9c77babd0b99ef1701db9d0",
+          "size": 665
+        },
+        {
+          "name": "independent-geometry.cjs",
+          "sha": "abaeb1ac444520478b69c8a45745e0082bd30a83",
+          "size": 2120
+        },
+        {
+          "name": "independent-join.py",
+          "sha": "4a5e273ba45ef2b70014d360356166c597b05305",
+          "size": 3761
+        },
+        {
+          "name": "independent-register.cpp",
+          "sha": "71fada90496cda0a13da94c398b915e36e51d60e",
+          "size": 3149
+        },
+        {
+          "name": "independent-sectors.cpp",
+          "sha": "de3dd41bffe848e8e44f803b959d336f2e7d2b55",
+          "size": 1504
+        },
+        {
+          "name": "join-log.txt",
+          "sha": "2aba3a73fd8a1a513e11312d9dcf1246e336f3ee",
+          "size": 110
+        },
+        {
+          "name": "pairs.json",
+          "sha": "8eda0f62f36edd3f7fdc50ae3858f8a658cf8d5b",
+          "size": 13517
+        },
+        {
+          "name": "register-log.txt",
+          "sha": "cfe8f8ac444338c1c3149887f790167b199aa83b",
+          "size": 8425
+        },
+        {
+          "name": "register-progress.txt",
+          "sha": "32998246f9bdf306ab8d548e7311e13512fab69b",
+          "size": 683
+        },
+        {
+          "name": "results.json",
+          "sha": "0a86f96467621b43ba7692744861697cd42fb5ab",
+          "size": 6997
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "f2172d6adfcfd236d715086da1f042bec79ed6ee",
+          "size": 11341
+        }
+      ],
+      "statement": "Genuine 2/13/13/13 doublet removed in scoped 19/22. Every codimension-two flat has >=3; deleting any two still spans.",
+      "stageInputs": [
+        15
+      ],
+      "historicalVerifierSha": "f2172d6adfcfd236d715086da1f042bec79ed6ee"
+    },
+    {
+      "id": 17,
+      "dir": "four-role-parity-adjoint/cut15-floating-exception",
+      "release": "0a3658ddfbce46a154216654f1c66f5ef7fd6fb3",
+      "tree": "d75f661b10e9a9e266ab1f789e4c922b05e27c60",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "6b01bb9702cb1328478ae3a5e519dbd677f4537c",
+          "size": 6910
+        },
+        {
+          "name": "README.md",
+          "sha": "2a6ed8e7c25831c2b15e48a4f6a723141e4c3c03",
+          "size": 12426
+        },
+        {
+          "name": "atlas15.json",
+          "sha": "a6c4a4df2bb3987bbd5213ba5ef1a1a526340095",
+          "size": 13985
+        },
+        {
+          "name": "coverage.json",
+          "sha": "0d8e477fd5d620e3508b4f82c25ac145922040a0",
+          "size": 123445
+        },
+        {
+          "name": "independent.cpp",
+          "sha": "24ec6d33bf3b69c9fd86b05b4aaadadd80f498fa",
+          "size": 6649
+        },
+        {
+          "name": "manifest.json",
+          "sha": "4c608733ed4dc75d7aad64e6c3b7e913ebe1a643",
+          "size": 103
+        },
+        {
+          "name": "parents14.json",
+          "sha": "5bd974be12d7a648e498b09524ebc40433084596",
+          "size": 64553
+        },
+        {
+          "name": "prepare.py",
+          "sha": "5c5e7f1205bd9bdc407bf144d90211f398e5bb8f",
+          "size": 365
+        },
+        {
+          "name": "results.json",
+          "sha": "897a23b74ebc2b97e62c80e04262d1db6b78d68e",
+          "size": 1206
+        },
+        {
+          "name": "root-charts-000.txt",
+          "sha": "fb3264deb52a6bf859d312519a4f3efd7989143f",
+          "size": 56926
+        },
+        {
+          "name": "root-charts-080.txt",
+          "sha": "79575e11237c58d52a40e7a846fe6f30052d9e76",
+          "size": 56344
+        },
+        {
+          "name": "root-charts-160.txt",
+          "sha": "759dc3883228e951baa4f5b5eee1e1eebdf3b4c8",
+          "size": 56746
+        },
+        {
+          "name": "root-charts-240.txt",
+          "sha": "65a51bcde80da7ab1e8648aa10da274e262505bb",
+          "size": 45629
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "24f3535abadc97ba5b967558fc8d26107e68377a",
+          "size": 6376
+        }
+      ],
+      "statement": "Unconditional local theorem for robust 15-set signings: a complementary partner has >=27. Applied to stages 15+16 gives scoped minimum >=16.",
+      "stageInputs": [
+        15,
+        16
+      ],
+      "historicalVerifierSha": "24f3535abadc97ba5b967558fc8d26107e68377a"
+    },
+    {
+      "id": 18,
+      "dir": "four-role-parity-adjoint/cut16-terminal-19-22",
+      "release": "b41a581e53d60c0be55fce175a8bc705278ec92e",
+      "tree": "60d754fa71fae33ad3406bc10d10ffa1f209dd84",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "49dbdfcf7934cdb453e5bb0a1023edf4309b06c6",
+          "size": 4804
+        },
+        {
+          "name": "README.md",
+          "sha": "a890b27cd36ddc67762abafa6ac1173fc20a27fa",
+          "size": 15639
+        },
+        {
+          "name": "atlas16.json",
+          "sha": "f405f0cf09f113570bcbf4cef99c8c1d722e480d",
+          "size": 9070
+        },
+        {
+          "name": "coverage.json",
+          "sha": "9338a1faa4c41fe3cd6a0bee5db1991e5ff5d374",
+          "size": 52457
+        },
+        {
+          "name": "independent.cpp",
+          "sha": "63fbe81a08ba3d38a429f8c903a28de226421293",
+          "size": 7635
+        },
+        {
+          "name": "independent.log",
+          "sha": "9748fa1bc35bcd66194ce1392e081aee66de2cde",
+          "size": 532
+        },
+        {
+          "name": "manifest.json",
+          "sha": "93f8711fb95414a528e1ee22dff23a0aa1f3eb3d",
+          "size": 103
+        },
+        {
+          "name": "parents15.json",
+          "sha": "a6c4a4df2bb3987bbd5213ba5ef1a1a526340095",
+          "size": 13985
+        },
+        {
+          "name": "prepare.py",
+          "sha": "96e29b3e5055458ef90407b1793c2da311815d9f",
+          "size": 386
+        },
+        {
+          "name": "results.json",
+          "sha": "4775720aebe24e29d8cb7d5f319a5390fa3218c1",
+          "size": 2011
+        },
+        {
+          "name": "root-cases.json",
+          "sha": "3ea2ad96991b9586fa7c2eb0e58476f69853fff7",
+          "size": 66098
+        },
+        {
+          "name": "root-charts-000.txt",
+          "sha": "03cc4c51a8a9c6e77074067301bd63aea2fdbae0",
+          "size": 67056
+        },
+        {
+          "name": "root-charts-046.txt",
+          "sha": "23b5734347ade64df7d3cb6d1deb194ef4d99eaf",
+          "size": 67170
+        },
+        {
+          "name": "root-charts-092.txt",
+          "sha": "2f691e762b0b6e67d3f57be64e4e0491d2e5148d",
+          "size": 66180
+        },
+        {
+          "name": "root-charts-138.txt",
+          "sha": "03b20bb1280ac32c0048071f477dc3a2d056892a",
+          "size": 64656
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "ca9f9bbb42116857cc3887f4a425197982cc030e",
+          "size": 7263
+        }
+      ],
+      "statement": "Global moment bound forces minimum <=16 in any 41-set; signed robust 16/25 physical obstruction forces <=15 for every signed single-zero 41-set. With stages 17 and proper-colour closures, removes the entire 19/22 population. Universal 15/doublet alternative uses no 19/22 assumptions.",
+      "stageInputs": [
+        17
+      ],
+      "historicalVerifierSha": "ca9f9bbb42116857cc3887f4a425197982cc030e"
+    },
+    {
+      "id": 19,
+      "dir": "four-role-parity-adjoint/all-profile-doublet-terminal",
+      "release": "d1296cb3efe7f350736a50722e2a64488e51267c",
+      "tree": "010b0a1fcce253ecea90632194ffea1315eab1ae",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "0f1e1b4afa5cfacb6c47ed63c40c035b478d6f87",
+          "size": 4458
+        },
+        {
+          "name": "README.md",
+          "sha": "dff3f9f3690ee9df62be89bf65181efc955ae3b1",
+          "size": 14079
+        },
+        {
+          "name": "arithmetic-log.txt",
+          "sha": "ab034b0b8bec37762b7a623f6d7ad178de127ae2",
+          "size": 159
+        },
+        {
+          "name": "atlas.json",
+          "sha": "83305b238de10bc86e11d42c28b9d8b3d001eea4",
+          "size": 32476
+        },
+        {
+          "name": "compare-log.txt",
+          "sha": "a20b41ac47a458af4f2c765f5302d93ab464203c",
+          "size": 416
+        },
+        {
+          "name": "decode-order.cjs",
+          "sha": "64348a739b395db8533115393328ce185062e01c",
+          "size": 1384
+        },
+        {
+          "name": "directions.json",
+          "sha": "0c7da278f7e97e5fdfcaa43f4a5549adf0c6cfe1",
+          "size": 67725
+        },
+        {
+          "name": "geometry-log.txt",
+          "sha": "5f138ce898531e7a9d4bc9728be7cfae5bea6f12",
+          "size": 164
+        },
+        {
+          "name": "independent-arithmetic.py",
+          "sha": "e06ea47b0be3b494568a62384f5235b0877d8a6a",
+          "size": 2234
+        },
+        {
+          "name": "independent-compare.py",
+          "sha": "bfadca1a005685e135ef3a94566bae719af4e834",
+          "size": 1394
+        },
+        {
+          "name": "independent-geometry.cjs",
+          "sha": "abaeb1ac444520478b69c8a45745e0082bd30a83",
+          "size": 2120
+        },
+        {
+          "name": "independent-join.py",
+          "sha": "050b4025b34c9fb3a2db1f98c5794ce78ceef233",
+          "size": 4119
+        },
+        {
+          "name": "independent-register.cpp",
+          "sha": "71fada90496cda0a13da94c398b915e36e51d60e",
+          "size": 3149
+        },
+        {
+          "name": "independent-sectors.cpp",
+          "sha": "de3dd41bffe848e8e44f803b959d336f2e7d2b55",
+          "size": 1504
+        },
+        {
+          "name": "join-log.txt",
+          "sha": "d1575451cc19ab6cabed516e58210084b1edc0a2",
+          "size": 112
+        },
+        {
+          "name": "pairs.json",
+          "sha": "09b5e1bf6983f3196d565b93529a190aae8836d9",
+          "size": 22161
+        },
+        {
+          "name": "previous-pairs.json",
+          "sha": "8eda0f62f36edd3f7fdc50ae3858f8a658cf8d5b",
+          "size": 13517
+        },
+        {
+          "name": "register-progress.txt",
+          "sha": "0fef2523da0fbb688bc5c2ad3c8dd7d23143326a",
+          "size": 827
+        },
+        {
+          "name": "results.json",
+          "sha": "a123bc57fffdde65052700fe9070cbfa4269703d",
+          "size": 22949
+        },
+        {
+          "name": "sector-progress.txt",
+          "sha": "d4ecb225c26af2af86ce6bd91018441132aef742",
+          "size": 36
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "1170831ca0734073e7c795025e98a00054b1d126",
+          "size": 12661
+        }
+      ],
+      "statement": "Profile-free actual doublet registration removes minimum 15. Thus minimum <=14 globally. Separate sign-profile closures leave 13/28,16/25. Scalar role budgets give minimum >=10; 16/25 proper defect excludes its m12,e0 row.",
+      "stageInputs": [
+        17,
+        18
+      ],
+      "historicalVerifierSha": "1170831ca0734073e7c795025e98a00054b1d126"
+    },
+    {
+      "id": 20,
+      "dir": "four-role-parity-adjoint/true-cut10-both-profiles",
+      "release": "3360024aad7eb2b94ed4c0e3dcd390ed2f6c692e",
+      "tree": "726b3d59475ad0f97c868132d9f07bbfaaa90fb9",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "9fae31ffe89c69c48bf6f5f4a877e966e0b378a1",
+          "size": 2984
+        },
+        {
+          "name": "README.md",
+          "sha": "b9f36f16d8767a3a56970d7d09c49bebeb701bd4",
+          "size": 10735
+        },
+        {
+          "name": "charts.json",
+          "sha": "e8c96d411389d2ee9badfc676df91f986d83b782",
+          "size": 6948
+        },
+        {
+          "name": "independent-log.txt",
+          "sha": "c169b4bbe4fa191ec5ac27873376fd5a6f4bfcb2",
+          "size": 442
+        },
+        {
+          "name": "independent.py",
+          "sha": "3d01b90bb9c105aa797120185b0c3d15eb1504ac",
+          "size": 5393
+        },
+        {
+          "name": "results.json",
+          "sha": "f9be48961fb2301d55602b72d50adc0a65a3f83c",
+          "size": 28008
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "925bb4c1f97b8f6a7beadd7b855d1bc0727f6313",
+          "size": 7098
+        }
+      ],
+      "statement": "Both remaining profiles at actual m=10, including the 6 physical overspends in the last ten-circuit; therefore minimum >=11.",
+      "stageInputs": [
+        19
+      ],
+      "historicalVerifierSha": "925bb4c1f97b8f6a7beadd7b855d1bc0727f6313"
+    },
+    {
+      "id": 21,
+      "dir": "four-role-parity-adjoint/seven-stencil-and-true-cut11",
+      "release": "6fb188f4db3a53d226e1b597fdb8a2fe31e01cc6",
+      "tree": "8f66e1f70439bf967d7c533f8cba4ac3ed121821",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "01f15aa5e5ec608836fd9017eb7af693e7dee7a6",
+          "size": 2934
+        },
+        {
+          "name": "README.md",
+          "sha": "a95fd84e1d4b90f9062d0bc744f7984c87a310e7",
+          "size": 13504
+        },
+        {
+          "name": "charts.json",
+          "sha": "c9b075e5ef1b21eda67dff8fbe0d8eb9d8462aa0",
+          "size": 8609
+        },
+        {
+          "name": "independent.log",
+          "sha": "e11e90050703698874ed12bfc99877d33a72ab6c",
+          "size": 720
+        },
+        {
+          "name": "independent.py",
+          "sha": "f19ef20df37dd1a73a7e621c18df3b84f1cf66d1",
+          "size": 7301
+        },
+        {
+          "name": "results.json",
+          "sha": "2b61dcee91efb6c469e40306e91a3e40a1badf72",
+          "size": 71101
+        },
+        {
+          "name": "rows.tsv",
+          "sha": "8579645de492d1743742e9cc11da8306543d9fd3",
+          "size": 34607
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "3aaa2d2f3c7a3641e39e1ca552a34a4ea4af98a2",
+          "size": 10698
+        }
+      ],
+      "statement": "Small-stencil dyadic theorem implies small rank >=7 for remaining sizes; 11-cuts eliminated for both signs. Minimum 12..14.",
+      "stageInputs": [
+        19,
+        20
+      ],
+      "historicalVerifierSha": "3aaa2d2f3c7a3641e39e1ca552a34a4ea4af98a2"
+    },
+    {
+      "id": 22,
+      "dir": "four-role-parity-adjoint/cut12-and-no-empty-sevenflat",
+      "release": "adb4a5cb33be3b40f9660c8b63200fe6613b0744",
+      "tree": "69e9426837fc811914f3174905f8e21af5dce47a",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "5ed7930fff537cd44459359e26a6c72e233e230d",
+          "size": 4442
+        },
+        {
+          "name": "README.md",
+          "sha": "c97ecc058b5160b0665f7b4a876522b06f11e8e4",
+          "size": 16798
+        },
+        {
+          "name": "clouds13.json",
+          "sha": "52e6000e27504e5b12b36286ac9d43d68bed0a81",
+          "size": 8916
+        },
+        {
+          "name": "clouds14.json",
+          "sha": "c3e0e087379765a47efc0d542d950c6e878f430d",
+          "size": 32766
+        },
+        {
+          "name": "enumerator.cpp",
+          "sha": "23d6713eba3f426e8086fa407c6068c449f43c8c",
+          "size": 1610
+        },
+        {
+          "name": "enumerator.log",
+          "sha": "070064c33cbad88f84db120e127dc65bf3ff80ea",
+          "size": 110
+        },
+        {
+          "name": "floating.json",
+          "sha": "c15cafc26a72761f01de232e2fbc4eeaf9134953",
+          "size": 49741
+        },
+        {
+          "name": "independent.log",
+          "sha": "1a72b3f7de6775ad857ca1375c6a1277d730b106",
+          "size": 949
+        },
+        {
+          "name": "independent.py",
+          "sha": "40c9881b5557dd84321be8582b8169d17aa135d9",
+          "size": 9312
+        },
+        {
+          "name": "index.cjs",
+          "sha": "ce6c255270dba04a7de1012bd661dd960d4ad110",
+          "size": 395
+        },
+        {
+          "name": "results.json",
+          "sha": "9772b9f47bacf1e4a76c4742144d72e0b1e08a1c",
+          "size": 8449
+        },
+        {
+          "name": "role-charts.json",
+          "sha": "b001c44a3d6b95dc125534966838c3b200709012",
+          "size": 43888
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "dda93bf7224a0e7d43a33761b3d634b0702a92db",
+          "size": 14646
+        }
+      ],
+      "statement": "All admissible m=12 signed roles/real sheets eliminated. Empty codim-two flat also eliminated (three actual clouds). Minimum 13..14 and every half spans its hyperplane.",
+      "stageInputs": [
+        19,
+        21
+      ],
+      "historicalVerifierSha": "dda93bf7224a0e7d43a33761b3d634b0702a92db"
+    },
+    {
+      "id": 23,
+      "dir": "four-role-parity-adjoint/all-profile-cut13-singleton",
+      "release": "7ddbb48c46204ae49a9b6d519ac1e73973b11664",
+      "tree": "bfc7b543e591ca3abf6038d8be8bdd761029e53e",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "78edbf820cfaecec34f7c49c56a3f9651c803c41",
+          "size": 4635
+        },
+        {
+          "name": "README.md",
+          "sha": "202f262b59e08d37bf862cb32f7b0e97a0051d4a",
+          "size": 18015
+        },
+        {
+          "name": "floating-0.json",
+          "sha": "40cca82f6d06852cbec0da1b6dcff11279bdec6e",
+          "size": 45930
+        },
+        {
+          "name": "floating-88.json",
+          "sha": "0f599002ac9608fc774c8a2c5fe79cd7a870f5aa",
+          "size": 42622
+        },
+        {
+          "name": "independent.log",
+          "sha": "7e6857f94d7ab4f739c7c1f7d540244750ebd84b",
+          "size": 1030
+        },
+        {
+          "name": "independent.py",
+          "sha": "aa38e56c25edb6698c1f368566216410930e9783",
+          "size": 10207
+        },
+        {
+          "name": "prior-singleton.json",
+          "sha": "445b0874d8cc474643fe41421ca5135e921eec18",
+          "size": 5106
+        },
+        {
+          "name": "rank7-13.json",
+          "sha": "3a62c1ebfd145b26e02d65f27ff8b4815f998fa7",
+          "size": 25304
+        },
+        {
+          "name": "rank8-13.json",
+          "sha": "c6322d10b95cc5d22cc04421bbe9a8ce93a0e088",
+          "size": 7146
+        },
+        {
+          "name": "results.json",
+          "sha": "e1233d0b3505a9720f73d047b9dcaba3c62877ac",
+          "size": 23501
+        },
+        {
+          "name": "singleton-charts.json",
+          "sha": "d9ad95119fc4a95533429414ea7e08fbade85920",
+          "size": 24081
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "4d662cb4dd310e5e593419411976ef6ce3edda08",
+          "size": 17757
+        }
+      ],
+      "statement": "All signings of a full-rank 13-set need >=31 sites for one exceptional unit; hence no m=13. With m=14, actual singleton/common spectra excluded for every remaining colour: each codim-two flat has >=2. Minimum exactly 14 and a true 14-side is robust after one deletion.",
+      "stageInputs": [
+        19,
+        22
+      ],
+      "historicalVerifierSha": "4d662cb4dd310e5e593419411976ef6ce3edda08"
+    },
+    {
+      "id": 24,
+      "dir": "four-role-parity-adjoint/fourteen-width-terminal",
+      "release": "418ef5bc4857fc8402bb9335a36745d8b5543b71",
+      "tree": "0541379996b8e2317c9340e529598d2f3288e615",
+      "files": [
+        {
+          "name": "AUDIT.md",
+          "sha": "084e6ea488e0cc6821ac3b382857c552da304d2c",
+          "size": 6063
+        },
+        {
+          "name": "README.md",
+          "sha": "b14a4dbfe269fe71fb7b8450ff4ab5d25af6098f",
+          "size": 16769
+        },
+        {
+          "name": "chart-parts.json",
+          "sha": "24985c82f1d767b75bef8d7efeb84d850e2b8eec",
+          "size": 182
+        },
+        {
+          "name": "independent-chart.cpp",
+          "sha": "5aa251ec07a817010f70a05a742ee19f9c876b49",
+          "size": 4249
+        },
+        {
+          "name": "independent-chart.log",
+          "sha": "5bfc383d9e1593129d57456c5bc7e4aead16ada1",
+          "size": 553
+        },
+        {
+          "name": "independent-input.py",
+          "sha": "7817d6fe275183e313762d2acf83f02ec5afb455",
+          "size": 1179
+        },
+        {
+          "name": "independent-upper.log",
+          "sha": "39f4e96330dd1b5f75a5170f5b683808060fdfac",
+          "size": 171
+        },
+        {
+          "name": "independent-upper.py",
+          "sha": "63f837ccd20ebb6d644e4a27bff291a774b5029c",
+          "size": 680
+        },
+        {
+          "name": "parents13.json",
+          "sha": "c6322d10b95cc5d22cc04421bbe9a8ce93a0e088",
+          "size": 7146
+        },
+        {
+          "name": "results.json",
+          "sha": "5747a9d4069ca7be7c7285f90c12493d9eb1b34a",
+          "size": 8565
+        },
+        {
+          "name": "reverse-check.cjs",
+          "sha": "5f10852a76f9e3584fb3ed465ae3efe1a22971cf",
+          "size": 3758
+        },
+        {
+          "name": "reverse-results.json",
+          "sha": "6f7a8a70ad7147f88d1f5014c816c81ea730bf99",
+          "size": 840
+        },
+        {
+          "name": "secondary.json",
+          "sha": "39c7af146fce153525c3f46293be1fa85349e2b9",
+          "size": 1972
+        },
+        {
+          "name": "shapes14.json",
+          "sha": "0a8d9c3f99cd6a6cd53e2ca67f702dc8cc119491",
+          "size": 24977
+        },
+        {
+          "name": "support-000.txt",
+          "sha": "5a8a9902cb735ac17f658b31c618cb00176c4047",
+          "size": 33117
+        },
+        {
+          "name": "support-064.txt",
+          "sha": "49815d3f33162ccc9a83f77eab40f871b8e2c8a7",
+          "size": 33336
+        },
+        {
+          "name": "support-128.txt",
+          "sha": "a7ae579bd4846542bad4711085862edc76861d11",
+          "size": 32913
+        },
+        {
+          "name": "support-192.txt",
+          "sha": "7d04e58b85e0220ba6e7b7c0780a232873e98c45",
+          "size": 32769
+        },
+        {
+          "name": "support-256.txt",
+          "sha": "92bff114e6bb8404e070b5c07e23ecb44155df57",
+          "size": 32952
+        },
+        {
+          "name": "support-320.txt",
+          "sha": "6059484302d7d15d8320c538f3e9a55a3c75a2be",
+          "size": 33342
+        },
+        {
+          "name": "support-384.txt",
+          "sha": "94e6adebdd8b7da63c400ab8b1ba8aa88cba0352",
+          "size": 33096
+        },
+        {
+          "name": "support-448.txt",
+          "sha": "6e7b621fd8e3c4388336f369ef131f1ed870fde6",
+          "size": 33078
+        },
+        {
+          "name": "support-512.txt",
+          "sha": "827dfc54e54bce07b43f4c61193f702e2c63e7b4",
+          "size": 33654
+        },
+        {
+          "name": "support-576.txt",
+          "sha": "f063d9bccb8ac949ad1dcae2d030ccf1801c38b8",
+          "size": 2781
+        },
+        {
+          "name": "verify.cjs",
+          "sha": "79a66ba6bac4bed124e59c552e55bc91f6abe215",
+          "size": 10663
+        }
+      ],
+      "statement": "Full robust 14-site chart obstruction using coupled ordinary width: contradicts actual 14/27. No 41 spectrum. Together with lower bracket and an actual 44 witness, nu(9)=44.",
+      "stageInputs": [
+        23
+      ],
+      "historicalVerifierSha": "79a66ba6bac4bed124e59c552e55bc91f6abe215"
+    }
+  ]
+}

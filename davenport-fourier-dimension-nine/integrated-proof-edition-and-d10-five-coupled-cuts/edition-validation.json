@@ -1,0 +1,148 @@
+{
+  "editionCommit": "418ef5bc4857fc8402bb9335a36745d8b5543b71",
+  "editionRootTree": "1bcb9dade4d0df611f4688a7a81a362d70e4fc80",
+  "verificationScope": "GitHub Contents versus Git tree: exact file names, Git object IDs and sizes within the 25 stage directories. All 64 printed chapter sources fetched at the integrated ref with individual Git blob ID checks. All 24 release verifiers individually fetched at their historical SHA and compared to the integrated object ID. All 24 integrated stage reference JSONs were freshly parsed. This is archival validation, not a new run of the 24 historical enumerations. The offline stock-Node driver was syntax checked in this hosted turn; not claimed executed as a native clone/Node run here.",
+  "preliminaryChapters": 14,
+  "directories": 25,
+  "indexedStageFiles": 289,
+  "indexedStageBytes": 5228202,
+  "renderedChapters": 64,
+  "renderedParts": [
+    {
+      "name": "reader-01.md",
+      "utf8Bytes": 59482
+    },
+    {
+      "name": "reader-02.md",
+      "utf8Bytes": 73178
+    },
+    {
+      "name": "reader-03.md",
+      "utf8Bytes": 72436
+    },
+    {
+      "name": "reader-04.md",
+      "utf8Bytes": 74032
+    },
+    {
+      "name": "reader-05.md",
+      "utf8Bytes": 71375
+    },
+    {
+      "name": "reader-06.md",
+      "utf8Bytes": 65116
+    },
+    {
+      "name": "reader-07.md",
+      "utf8Bytes": 63878
+    },
+    {
+      "name": "reader-08.md",
+      "utf8Bytes": 72926
+    },
+    {
+      "name": "reader-09.md",
+      "utf8Bytes": 46962
+    }
+  ],
+  "verifiersAtInitialAndIntegratedRef": 24,
+  "parsedResultsByStage": {
+    "1": {
+      "sha": "20537094b9b6c80ad6f91f6e0fd40c7dd160e748",
+      "resultKeys": 15
+    },
+    "2": {
+      "sha": "3206ac23aa17ecf1e5e3357880314dbcb29c95ed",
+      "resultKeys": 3
+    },
+    "3": {
+      "sha": "95c57758fc63d65d8e2b0aac71bed67e92fb41c2",
+      "resultKeys": 5
+    },
+    "4": {
+      "sha": "e4e52450f8623ce95b5e41283bfb762c8ec258c2",
+      "resultKeys": 3
+    },
+    "5": {
+      "sha": "e1f1766543e96842a26617eb55f3e39536dbdef2",
+      "resultKeys": 5
+    },
+    "6": {
+      "sha": "c4fe32931bbd608209fbe8a791c66f3b743c7166",
+      "resultKeys": 2
+    },
+    "7": {
+      "sha": "b44da8ebcdae535d50c5b6fb7345047e93e49245",
+      "resultKeys": 2
+    },
+    "8": {
+      "sha": "3d089c054ea51b2d35a69051b602e641f12fc4fa",
+      "resultKeys": 7
+    },
+    "9": {
+      "sha": "3a06bd33d24538cc606d3c066825e89edcfee17a",
+      "resultKeys": 3
+    },
+    "10": {
+      "sha": "aced18faccb230f9ed941fc7c1d14c683fe5c0ff",
+      "resultKeys": 2
+    },
+    "11": {
+      "sha": "198d4e7120681580ef55ff21353b786174b78fca",
+      "resultKeys": 5
+    },
+    "12": {
+      "sha": "f141189cf568c93c7d89e26c75d353e040462b31",
+      "resultKeys": 4
+    },
+    "13": {
+      "sha": "ac2072e29a188d1b70f4cc0552b27a94c3b1bca6",
+      "resultKeys": 5
+    },
+    "14": {
+      "sha": "a733fee7258feac6699e54ab35228873df499430",
+      "resultKeys": 3
+    },
+    "15": {
+      "sha": "e491ece3aa0fc6a98b2622fe594fecdf8b4d7915",
+      "resultKeys": 3
+    },
+    "16": {
+      "sha": "0a86f96467621b43ba7692744861697cd42fb5ab",
+      "resultKeys": 9
+    },
+    "17": {
+      "sha": "897a23b74ebc2b97e62c80e04262d1db6b78d68e",
+      "resultKeys": 2
+    },
+    "18": {
+      "sha": "4775720aebe24e29d8cb7d5f319a5390fa3218c1",
+      "resultKeys": 3
+    },
+    "19": {
+      "sha": "a123bc57fffdde65052700fe9070cbfa4269703d",
+      "resultKeys": 15
+    },
+    "20": {
+      "sha": "f9be48961fb2301d55602b72d50adc0a65a3f83c",
+      "resultKeys": 6
+    },
+    "21": {
+      "sha": "2b61dcee91efb6c469e40306e91a3e40a1badf72",
+      "resultKeys": 9
+    },
+    "22": {
+      "sha": "9772b9f47bacf1e4a76c4742144d72e0b1e08a1c",
+      "resultKeys": 8
+    },
+    "23": {
+      "sha": "e1233d0b3505a9720f73d047b9dcaba3c62877ac",
+      "resultKeys": 2
+    },
+    "24": {
+      "sha": "5747a9d4069ca7be7c7285f90c12493d9eb1b34a",
+      "resultKeys": 5
+    }
+  },
+  "newD10OptionalCheck": "Physically enumerates 455 parity-column population vectors and 62,370 five-pair matchings, post-freeze rerun required; no enumerations are needed in the analytic proof."
+}
