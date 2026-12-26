@@ -1,0 +1,33 @@
+# Worked physical and combinatorial controls
+
+## Signed forced vacancies, four labelled names
+
+Three public labels 0,1,2; four candidate names have weights (3,3,1,1) and allowed reply sets ({1,2},{0,2},{1},{0}). These are a synthetic diagnostic, not arena data. Labels 0 and 1 each have one unavoidable weight-1 name, signed baseline 1+1. Each mobile weight-3 name can gain at most 3 on empty label 2 or 1 on its forced competitor. Independent column maxima allow total 7. The gain>=1 matching has size 2 but gain>=3 has only one slot: total upper 2+2+(3−1)·1=6. A real consistent assignment attains 6. All 38,416 domain/weight combinations in the corresponding four-name, three-label guard were compared to all 331,776 labelled assignments; none underestimated. The tiered screen strictly improves the cheaper bound in 4,396 controls. This guard is separate from the real R joins.
+
+## A genuine signed policy and a genuine clipped exception
+
+F=15829, J=8888, unique original raw tree offset 7040732, 40 candidates. A physically legal G `34251` at cut 3 and its literal response-conditioned second queries improve 330 to 342; 40 correct-positive, no charged wrong or safe. Check the entire plan in final[8888], its native map in the verified J index, and the edit with key 15829. F=175, J=148 deliberately shows a nonzero charged-wrong outcome: real physical L `172` plus its continuation yields 29 on 17 names (16 correct, 1 wrong), formerly 27. The lower proof is signed, not a count of isolated names.
+
+Of 44 exact repriced max(floor,T) slots, 43 have an actually attained terminal word equal to the raw terminal ceiling. Slot 624 is the counterexample to calling the whole set raw exact: the genuine per-mode best menu is [6,6,20,16] while the per-mode caps are [18,24,30,30]. The real preserved alternate floor is 30. So max(floor,T)=30 exactly even though these certificates establish only 20<=T<=30. Nothing downstream relies on a stronger statement.
+
+## Actual first word versus an inconsistent response-by-response menu
+
+J=5319, registered group 2, mode R, cut marker 0: nine actual physical width-seven root words with real adaptive terminal policies (or actual stop values) were all independently priced on their complete group of literal replies. Best *within this displayed restricted menu* is 112 using R `4352143`. If the first word were allowed to depend on its yet unseen reply, summing the best value on each literal feedback string incorrectly gives 230. The certificate includes all maximizing reply/word pairs and their concrete fees: e.g. the all-zero reply takes 30 from `6352163`, the final-component-1 reply takes 24 from `1562356`, while the final-component-2 reply takes 26 from `0143523`. No single first word delivers that advertised split. Across 137 multielement restricted menus, 86 show a strict independent-label overestimate. **112 is not asserted to bound unrestricted J=5319, or even every feasible continuation of those words.** This test diagnoses the precise invalid substitution; certified upper and lower use the full prior plus actual physical incidence.
+
+## Two non-pivotal bottlenecks and exact optimistic cardinalities
+
+Every one/pair purchase is already ruled out at all 23 residual registered threshold comparisons, but merely finding individually forced slots misses two important cases. We checked all 68,672 subsets on the 16 parents with at most 16 variables.
+
+- J=7537: 7 competing words, 7 active slots, only one slot individually mandatory. Minimum optimistic purchase count is **4** with eight distinct size-4 offers. Histogram for purchase sizes 0 through 7: [0,0,0,0,8,12,6,1]. One minimum: slots [786,790,975,1187].
+- J=10338: **no individually mandatory slot** across 42 competing physical rows, 16 slots. Yet the optimistic minimum is **8**, with 256 distinct size-8 offers. Histogram by cardinality: [0,0,0,0,0,0,0,0,256,1024,1792,1792,1120,448,112,16,1]. One minimum is [511,512,513,514,538,539,540,593]. This is a necessity in the fixed attainable-credit market: it does NOT predict that the eight nominated slots actually reprice to the optimistic floor.
+- The other 21 remaining comparisons have at least three individually mandatory slots (up to 48). On J=74, no possible two repricings can address its 141 live words; 48 of its 90 active slots are individually mandatory under this model. Lookup of the full lists, signed model and each original first word needs no external solver.
+
+## What fractional prices did and did not prove
+
+All 1,970×4 menus yield 7,880 feasible rational cards; 7,456 have equal rational primal and dual and 7,558 have matching integer ceilings. 322 have different integer ceilings, and their entire unknown LP gap is retained. 582 cards give a stronger integer saving than the largest single named donor. With all older ceilings and real first-word competition kept, fractional rather than strongest single donor lowers only two parent ceilings: J=166 and J=421 both 30→29; a later physically priced phase is separate. No individual donor price is added to earnings. On five named slots (767,796,797,865,1273) the multi-deletion R certificate increases the certified saving by one relative to a fresh entire-market calculation using only single-coordinate bounds; this is not claimed as five changes to actual parent values.
+### Exact prime blocker structure (not inferred from the histograms)
+
+On the frozen optimistic inequalities the J=7537 cover condition is **exactly** the conjunction of the singleton {1187} and three disjoint alternatives {786,1022}, {790,1014}, {975,1124}: one must purchase at least one member of every set. For J=10338 it is **exactly** the conjunction of the following eight disjoint binary alternatives: {511,594}, {512,646}, {513,666}, {514,592}, {538,665}, {539,602}, {540,595}, {593,658}. This explains the size generating polynomials x⁴(2+x)³ and x⁸(2+x)⁸. It does NOT say either member must be purchased, or that any physically achieved price reduction reaches its optimistic maximum.
+
+Detection: for universe U, a deleted set B is a clause when U minus B still fails the simultaneous row budget. Every feasible offer must meet B by monotonicity. Test all singletons and all pairs not already containing a forced singleton. The implication in the OTHER direction need not hold in general; here the independent direct test of every subset against every actual physical row verifies both implications with zero discrepancies (128 and 65,536 subsets respectively). Pairwise disjointness is also checked. Run `node blocker-bases.cjs "$TREE" "$ROOT" ./results.json`; this optional stand-alone certificate binds the expected clauses and full subset histograms and reads the same immutable data.
+
