@@ -1,0 +1,24 @@
+const fs=require('fs'),zlib=require('zlib'),crypto=require('crypto'),A=require('../r10/author-index.json'),D=require('./results.json')
+const fail=(x,m)=>{if(!x)throw Error(m)},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=a=>a.reduce((x,y)=>x+y,0),fact=n=>n<2?1:n*fact(n-1),w=t=>fact(9-t.length),M=Math.max,m=Math.min
+function read(p,g){let base=p===16?'.':'../r'+p,idx=require(base+'/results.json');return idx.parts[g].flatMap(([f,h,n])=>{let b=fs.readFileSync(base+'/'+f);fail(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')===h,'blob');let t=b.toString().trimEnd();if(f.endsWith('.gz64'))t=t.split('\n').map(x=>zlib.gunzipSync(Buffer.from(x,'base64')).toString()).join('').trimEnd();t=t.split('\n').map(JSON.parse);fail(t.length===n,'row length');return t})}
+let gl=new Map;for(let [p,g,c]of [[10,'ledger',4],[11,'native',6],[12,'native',7],[13,'native',9],[14,'native',7],[15,'native',8]])for(let r of read(p,g))gl.set(r[0],[r[1],r[3],r[c]]);
+const G=A.J.map(()=>[-Infinity,Infinity]);for(let [j,l,h]of gl.values()){G[j][0]=M(G[j][0],l);G[j][1]=m(G[j][1],h)}
+let names=A.J.map(r=>r[0].split(',')),WM=names.map(a=>sum(a.map(w))),U=new Map(read(10,'upper')),modes='YLRG';
+const banks=G.map(([,cap],j)=>{let q=U.get(j)[6];return [cap,m(cap,M(...q.slice(0,3))),...Array(4).fill(m(cap,q[3]))]});
+let r15=read(15,'native'),r14=read(14,'native'),old=new Map(r15.filter(r=>r[3]<r[8]).map(r=>[r[0],r]));for(let r of r14){let b=banks[r[1]];b[1]=m(b[1],r[9]);for(let i=0;i<4;i++)b[i+2]=m(b[i+2],r[10][i])}for(let [j,r]of read(15,'transport'))for(let k=0;k<6;k++)banks[j][k]=m(banks[j][k],r.u,r.upper[k])
+const tar=k=>k===0?4:k===1?3:2;
+for(let [j,S]of names.entries()){fail([...'0123456789'].some(d=>S.every(s=>s.includes(d))||S.every(s=>!s.includes(d))),'Y padding');for(let i=3;i<9;i++)fail([...'0123456789'].some(d=>S.every(s=>s[i]===d)||S.every(s=>s[i]!==d)),'G padding');banks[j]=banks[j].map((c,k)=>m(c,tar(k)*WM[j]))}
+
+let j=421,S=names[j],targetSet=new Map(S.map((t,i)=>[t,i])),cnt={donors:0,pairs:0,maps:0,visits:0,eligible:[0,0]},support=[new Map(),new Map()],weights=S.map(w);
+const weight=s=>s.reduce((a,t)=>a+w(t),0),counts=s=>s.reduce((a,t)=>{a[t.length]=(a[t.length]??0)+1;return a},{}),sc=counts(S);
+function record(d,perm){cnt.maps++;let I=0,iw=0;for(let t of names[d]){let r=[...t].map(x=>perm[+x]).join('');let i=targetSet.get(r);if(i!==undefined){I|=1<<i;iw+=weights[i]}}for(let k=0;k<2;k++){let b=tar(k),v=(b+1)*iw-WM[d]-banks[d][k];if(v>0)support[k].set(I,M(v,support[k].get(I)??0))}}
+for(let d=0;d<names.length;d++){if(A.J[d][1]<4)continue;let C=names[d],dc=counts(C),maxI=sum(Object.entries(sc).map(([l,n])=>m(n,dc[l]??0)*fact(9-l)));let good=[0,1].filter(k=>(tar(k)+1)*maxI>WM[d]+banks[d][k]);if(!good.length)continue;cnt.donors++;good.forEach(k=>cnt.eligible[k]++);
+let active=new Set(C.flatMap(t=>[...t].map(Number))),needed=m(...good.map(k=>Math.floor((WM[d]+banks[d][k])/(tar(k)+1))+1));let seen=new Set,compatible=C.filter(t=>sc[t.length]);
+function extend(p,used){let q=[...active].filter(i=>p[i]===-1);function dfs(i){if(i===q.length){let key=[...active].map(k=>p[k]).join('');if(!seen.has(key)){seen.add(key);record(d,p)}return}for(let t=0;t<10;t++)if(!used[t]){p[q[i]]=t;used[t]=true;dfs(i+1);used[t]=false;p[q[i]]=-1}}dfs(0)}
+function mapPair(a,b,x,y){let p=Array(10).fill(-1),used=Array(10).fill(false);for(let [u,v]of [[a,x],[b,y]]){if(u.length!==v.length)return;for(let i=0;i<u.length;i++){let k=+u[i],val=+v[i];if(p[k]===val)continue;if(p[k]!==-1||used[val])return;p[k]=val;used[val]=true}}extend(p,used)}
+// Any positive intersection has at least two names unless the threshold is no larger than its heaviest possible name.
+if(needed<=M(...weights))for(let a of compatible)for(let x of S)if(a.length===x.length&&w(a)>=needed)mapPair(a,a,x,x);
+for(let i=0;i<compatible.length;i++)for(let l=i+1;l<compatible.length;l++){let a=compatible[i],b=compatible[l];for(let x of S){if(x.length!==a.length)continue;for(let y of S)if(x!==y&&y.length===b.length){cnt.pairs++;mapPair(a,b,x,y)}}}cnt.visits+=seen.size;
+}
+const ans=support.map((map,k)=>{let n=S.length,by=Array.from({length:n},()=>[]),best=0;for(let [s,v]of map){best=M(best,v);for(let i=0;i<n;i++)if(s>>i&1)by[i].push([s,v])}let memo=new Map;function solve(R){if(!R)return 0;if(memo.has(R))return memo.get(R);let i=0;while(!(R>>i&1))i++;let v=solve(R^(1<<i));for(let [s,w]of by[i])if((R&s)===s)v=M(v,w+solve(R^s));memo.set(R,v);return v}let opt=solve((1<<n)-1);
+let row=read(16,'orbit').find(r=>r[0]===421)[1].cert[6+k],den=BigInt(row[6][2]),y=Array(n).fill(0n);for(let [i,v]of row[8])y[i]=BigInt(v);for(let [s,v]of map){let c=0n;for(let i=0;i<n;i++)if(s>>i&1)c+=y[i];fail(c>=BigInt(v)*den,'dual violated')}fail(map.size===row[0]&&best===row[2],'complete-support count '+k);return {supports:map.size,best,opt,dual:sum(y.map(Number)),den:Number(den),memo:memo.size}});console.log({cnt,ans});

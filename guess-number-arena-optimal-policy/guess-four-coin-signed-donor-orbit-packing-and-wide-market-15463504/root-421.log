@@ -1,0 +1,27 @@
+{
+  cnt: {
+    donors: 1710,
+    pairs: 6720510,
+    maps: 33024,
+    visits: 33024,
+    eligible: [ 1710, 713 ]
+  },
+  ans: [
+    {
+      supports: 434,
+      best: 38,
+      opt: 42,
+      dual: 45613056,
+      den: 1048576,
+      memo: 11186
+    },
+    {
+      supports: 102,
+      best: 18,
+      opt: 22,
+      dual: 24641536,
+      den: 1048576,
+      memo: 715
+    }
+  ]
+}

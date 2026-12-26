@@ -1,0 +1,655 @@
+{
+  "stage": "Signed fractional donor-orbit prices and missing-width physical partition closure",
+  "review": "private author candidate; independent review required",
+  "reference": "17eebb62ae3a4c745cec18ddbf8d76621cd709cf",
+  "priorVerifier": "e5db13e936bfb96521f517aa84d20d372b22d3bd",
+  "priorManifest": "c05b078e4b6a18d7a21dde92d2996c92b0abfc33",
+  "official": "Yuritnos/guess-number-arena@c017a0d7f6a4fbc340f41c781b0493842b762b58",
+  "inertTree": {
+    "length": 7221932,
+    "sha256": "5850f2e8b8ea7a1de35059b0c21470766b6529629e475a880d580487347fdec4"
+  },
+  "rawArrays": [
+    [
+      0,
+      20464,
+      "fc8c48bb3dfc2fb4d4b980bd37a9ea994bd5cc3be2f43ad3232df5c626a2d401"
+    ],
+    [
+      1,
+      68379,
+      "a1c45d207f34f2c5b1e858c76df8b2b13bad0fb5d946768d36a99c8d027c6dbb"
+    ],
+    [
+      2,
+      10566,
+      "f25362fb4406560b896107380d61a0c31b62c34259d15df7f24c784cde3de071"
+    ],
+    [
+      3,
+      3007,
+      "89dfb39e4b08b9f8b17cd7cd27cf7b54d97690889a22425fccf611e5aedcbb02"
+    ]
+  ],
+  "scope": "Only immediate b4 cut of pinned policy for fixed upper; signed native edits are feasible global lower. No change to unrestricted upper.",
+  "parts": {
+    "high": [
+      [
+        "high-000.jsonl",
+        "0f0ae9ead0a869254a19e9728a5f3e859af3d423",
+        23
+      ]
+    ],
+    "paid": [
+      [
+        "paid-000.jsonl",
+        "de65132fce9913a99bb4c2965517c739957947ae",
+        32
+      ]
+    ],
+    "market": [
+      [
+        "market-000.jsonl",
+        "9b620c4d463012e030144f22e91f990e1f6637db",
+        685
+      ],
+      [
+        "market-001.jsonl",
+        "b0adc64d2a42a4d7ceb136ead8dda9dff1f152a2",
+        385
+      ]
+    ],
+    "orbit": [
+      [
+        "orbit-000.jsonl.gz64",
+        "01fa273efb47693eab9653ff301d41c53523c034",
+        32
+      ],
+      [
+        "orbit-001.jsonl.gz64",
+        "a0b185894e1fdb7868404c1d41c617ebcc54ec58",
+        34
+      ],
+      [
+        "orbit-002.jsonl.gz64",
+        "2f16dd9db74ee94bc7bf7d80f618e6d1e4916fa0",
+        37
+      ],
+      [
+        "orbit-003.jsonl.gz64",
+        "242b3016fd5a4a29307a44d75b21a0f53887364b",
+        33
+      ],
+      [
+        "orbit-004.jsonl.gz64",
+        "47646988927d7b0dde517496bc5c2a2d7294be01",
+        43
+      ],
+      [
+        "orbit-005.jsonl.gz64",
+        "4e8d0a27cddd2f450d30d63c933793bce021ee86",
+        49
+      ],
+      [
+        "orbit-006.jsonl.gz64",
+        "807d41b1169e004c453bb83bc880a72da48c9434",
+        42
+      ],
+      [
+        "orbit-007.jsonl.gz64",
+        "bbdd3f571ffd970ed115ca491d0eeeefbcf8a1de",
+        39
+      ],
+      [
+        "orbit-008.jsonl.gz64",
+        "00e54fc8a471256f0a8473e1f95ebb326445770b",
+        45
+      ],
+      [
+        "orbit-009.jsonl.gz64",
+        "5821dfe2f3508ef74cc1c5a10bcb919ee917aeff",
+        41
+      ],
+      [
+        "orbit-010.jsonl.gz64",
+        "c6b6196cf1f0b80372a78f0ae0d501d9c1be41f3",
+        43
+      ],
+      [
+        "orbit-011.jsonl.gz64",
+        "8c90322f85f134e55f6f0f7d740ffb74578e337a",
+        42
+      ],
+      [
+        "orbit-012.jsonl.gz64",
+        "03f4357dcac0a79edfdbbb88caffa70322260c3f",
+        45
+      ],
+      [
+        "orbit-013.jsonl.gz64",
+        "afbf29ac23b92d94cdc1720fdde4c4d5732d2291",
+        48
+      ],
+      [
+        "orbit-014.jsonl.gz64",
+        "fc9c85c882c2ba871faa5653d93ac00dce3862ee",
+        49
+      ],
+      [
+        "orbit-015.jsonl.gz64",
+        "41288315f185b33bd1ead7424938100da51b44fa",
+        31
+      ],
+      [
+        "orbit-016.jsonl.gz64",
+        "cb191d99312bf3f89d8a8870b468d6822bfd2b82",
+        31
+      ],
+      [
+        "orbit-017.jsonl.gz64",
+        "c7aeb4021a665310eb3a6bca23eadf7cb344cad1",
+        45
+      ],
+      [
+        "orbit-018.jsonl.gz64",
+        "74b1e5a1fee3fd2dec6a234587dbd6376c30de94",
+        58
+      ],
+      [
+        "orbit-019.jsonl.gz64",
+        "7dc4b5c35ada4a47d140b99c09d3ceb7c2246f5d",
+        33
+      ],
+      [
+        "orbit-020.jsonl.gz64",
+        "4b580fc057ae0c3dae3020bcc9df630e446d492f",
+        41
+      ],
+      [
+        "orbit-021.jsonl.gz64",
+        "e43f5606831aedb578065b2e158eefe3d2a30edc",
+        48
+      ],
+      [
+        "orbit-022.jsonl.gz64",
+        "758d82b21defa7019242a3c3c679cbe534892653",
+        43
+      ],
+      [
+        "orbit-023.jsonl.gz64",
+        "24cc710a1c36d6d6055f1ec991b98430ae10852f",
+        25
+      ],
+      [
+        "orbit-024.jsonl.gz64",
+        "76effd7676a837bf59f75025b1acf1ede3e09e12",
+        37
+      ],
+      [
+        "orbit-025.jsonl.gz64",
+        "68452028751cab63440e66a174a151cf573afdf1",
+        39
+      ],
+      [
+        "orbit-026.jsonl.gz64",
+        "9c6dc4437f9d6a23b42b693101001e775884bf8c",
+        43
+      ],
+      [
+        "orbit-027.jsonl.gz64",
+        "a5a8d8e536ebd781011c83b2174ba432e26e4727",
+        48
+      ],
+      [
+        "orbit-028.jsonl.gz64",
+        "ddffca4359d4ca9dda5ba4731f0543fa08b24ff1",
+        53
+      ],
+      [
+        "orbit-029.jsonl.gz64",
+        "9f532f81215bbea80404117854c28c0fd44432e2",
+        39
+      ],
+      [
+        "orbit-030.jsonl.gz64",
+        "394dca88eb3c3a19bcf6821d672225f880012437",
+        47
+      ],
+      [
+        "orbit-031.jsonl.gz64",
+        "ec31923662af12a3e8a0a9195b0509dbe59d0377",
+        43
+      ],
+      [
+        "orbit-032.jsonl.gz64",
+        "12c7d91fbbd7d7ae8dce5779fe2ca667562c2472",
+        48
+      ],
+      [
+        "orbit-033.jsonl.gz64",
+        "31b053471ce759de755a67117b39ad6dfd72cc34",
+        28
+      ]
+    ],
+    "native": [
+      [
+        "native-000.jsonl",
+        "3b0478d27eef891c265ad9d445ecf3a06f22c637",
+        1106
+      ],
+      [
+        "native-001.jsonl",
+        "1f391ad1f15b5ea86c8dd3581038ec2cd52945c1",
+        386
+      ]
+    ],
+    "edits": [
+      [
+        "edits-000.jsonl",
+        "64cda6214ac55daca302a26c4190f7a374083f4d",
+        24
+      ]
+    ]
+  },
+  "index": [
+    10566,
+    105544,
+    104470,
+    98341113,
+    "ddee0ce02420ab2ca8c84df8a977fc5255899d16499dc725e07dbdb51943819a"
+  ],
+  "sum": {
+    "hist": 2338,
+    "classes": 1402,
+    "roles": 1492,
+    "gain": 58,
+    "drop": [
+      2567,
+      0,
+      349
+    ],
+    "closed": 122,
+    "improved": 29,
+    "tightened": 203,
+    "oldGlobal": 15463446,
+    "oldLocal": [
+      1199916,
+      1280267
+    ],
+    "globalUpper": 21318993,
+    "kinds": {
+      "both": 2159,
+      "fresh": 57
+    },
+    "gaps": {
+      "both": 77062,
+      "fresh": 315
+    },
+    "sources": {
+      "paid": [
+        19,
+        37
+      ],
+      "market": [
+        3,
+        4
+      ],
+      "width": [
+        7,
+        17
+      ]
+    },
+    "wide": [
+      81,
+      70
+    ],
+    "paid": [
+      51,
+      19
+    ],
+    "market": [
+      1712,
+      4
+    ],
+    "exactLocal": 77377,
+    "signed": [
+      1096,
+      512,
+      5,
+      41
+    ],
+    "remaining": 2216,
+    "globalLower": 15463504,
+    "local": [
+      1199974,
+      1277351
+    ]
+  },
+  "integerExamples": [
+    [
+      421,
+      6,
+      42,
+      11186
+    ],
+    [
+      421,
+      7,
+      22,
+      715
+    ],
+    [
+      25,
+      6,
+      46,
+      78198
+    ],
+    [
+      25,
+      7,
+      24,
+      4088
+    ],
+    [
+      339,
+      6,
+      36,
+      441
+    ],
+    [
+      339,
+      7,
+      18,
+      84
+    ],
+    [
+      309,
+      6,
+      24,
+      335
+    ],
+    [
+      309,
+      7,
+      12,
+      42
+    ],
+    [
+      435,
+      6,
+      42,
+      14441
+    ],
+    [
+      435,
+      7,
+      22,
+      723
+    ]
+  ],
+  "previousAttempt": "Transient incomplete 2026-12-25 R16 work is not a premise. Numbers here were regenerated from R15; the uncommitted deeper terminal extension is not claimed.",
+  "diagnostics": {
+    "classes": 1402,
+    "anchors": [],
+    "columns": [
+      135518,
+      5286481
+    ],
+    "incidence": [
+      1114750,
+      37462283
+    ],
+    "joins": [
+      98341113,
+      74451535,
+      84899796,
+      53670924,
+      9050801,
+      4326243,
+      2508696,
+      2215862,
+      48717648
+    ],
+    "lpCards": [
+      8412,
+      8412
+    ],
+    "lpOptimal": [
+      8412,
+      6982
+    ],
+    "sameInteger": [
+      8412,
+      6988
+    ],
+    "nontrivial": [
+      6086,
+      8237
+    ],
+    "strictOverScalar": [
+      22,
+      70
+    ],
+    "integerGap": [
+      0,
+      45114
+    ],
+    "roleMass": [
+      213075,
+      213075,
+      213075,
+      212887,
+      212726
+    ],
+    "advantageHist": [
+      0,
+      42,
+      71
+    ],
+    "largest": [
+      [
+        142,
+        574,
+        0,
+        546,
+        5310,
+        174,
+        174,
+        174
+      ],
+      [
+        3946,
+        1214,
+        0,
+        208298,
+        1361882,
+        4687,
+        4687,
+        6575
+      ]
+    ],
+    "examples": [
+      [
+        145,
+        171,
+        1,
+        [
+          72,
+          72,
+          72,
+          72,
+          62
+        ]
+      ],
+      [
+        1897,
+        3149,
+        1,
+        [
+          63,
+          63,
+          63,
+          63,
+          55
+        ]
+      ],
+      [
+        1528,
+        2549,
+        1,
+        [
+          63,
+          63,
+          63,
+          61,
+          54
+        ]
+      ],
+      [
+        323,
+        417,
+        1,
+        [
+          64,
+          64,
+          64,
+          59,
+          53
+        ]
+      ],
+      [
+        421,
+        546,
+        1,
+        [
+          42,
+          42,
+          42,
+          42,
+          36
+        ]
+      ],
+      [
+        997,
+        1598,
+        1,
+        [
+          56,
+          56,
+          56,
+          56,
+          50
+        ]
+      ],
+      [
+        1841,
+        3040,
+        1,
+        [
+          60,
+          60,
+          60,
+          60,
+          54
+        ]
+      ],
+      [
+        10070,
+        18562,
+        1,
+        [
+          60,
+          60,
+          60,
+          60,
+          54
+        ]
+      ],
+      [
+        285,
+        364,
+        1,
+        [
+          60,
+          60,
+          60,
+          60,
+          55
+        ]
+      ],
+      [
+        419,
+        543,
+        1,
+        [
+          60,
+          60,
+          60,
+          60,
+          55
+        ]
+      ],
+      [
+        1976,
+        3319,
+        1,
+        [
+          60,
+          60,
+          60,
+          60,
+          55
+        ]
+      ],
+      [
+        2374,
+        4159,
+        1,
+        [
+          61,
+          61,
+          61,
+          61,
+          56
+        ]
+      ],
+      [
+        4,
+        4,
+        1,
+        [
+          56,
+          56,
+          56,
+          56,
+          52
+        ]
+      ],
+      [
+        25,
+        28,
+        1,
+        [
+          44,
+          44,
+          44,
+          44,
+          40
+        ]
+      ],
+      [
+        73,
+        77,
+        1,
+        [
+          58,
+          58,
+          58,
+          58,
+          54
+        ]
+      ]
+    ],
+    "fractional": 16
+  }
+}

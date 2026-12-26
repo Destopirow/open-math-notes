@@ -1,0 +1,6 @@
+lane-0
+{"globalCandidate":15463504,"unchangedGlobalUpper":21318993,"fixedB4":[1199974,1277351],"remaining":2216,"part":-1,"lane":[0,3],"full":true,"rawPrimal":true}
+lane-1
+{"globalCandidate":15463504,"unchangedGlobalUpper":21318993,"fixedB4":[1199974,1277351],"remaining":2216,"part":-1,"lane":[1,3],"full":true,"rawPrimal":true}
+lane-2
+{"globalCandidate":15463504,"unchangedGlobalUpper":21318993,"fixedB4":[1199974,1277351],"remaining":2216,"part":-1,"lane":[2,3],"full":true,"rawPrimal":true}
