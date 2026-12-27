@@ -1,0 +1,30 @@
+[
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 378,
+   "sha256": "060d262835bef826c616ab492d3eff974f7928a1f9e468bfd90b91515da091f8",
+   "text": "BANK 1 40 1\nBANK 2 400 26\nBANK 3 5000 119\nBANK 4 60000 604\nINDEPENDENT 16 threshold 42 paid 42 settle 0\nHORIZON 0 input 750 above 750 max 50 maxClosed 0 totalCap 50 states 0 by 1:1 2:26 3:119 4:604\nHORIZON 1 input 750 above 4 max 44 maxClosed 42 totalCap 44 states 1230 by 1:0 2:0 3:2 4:2\nHORIZON 2 input 4 above 0 max 42 maxClosed 42 totalCap 42 states 1340 by 1:0 2:0 3:0 4:0\n"
+  },
+  "stage": "window16"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 198,
+   "sha256": "8f88deb25c269f64cee17ca2bdc01fcd2d39afef37cf988ba00f4f5b30653b35",
+   "text": "OPTIMAL-TYPED 10 [('G', '0807', 1), ('G', '0817', 1), ('G', '0827', 1), ('G', '0837', 1), ('G', '0847', 1), ('G', '0857', 1), ('G', '0867', 1), ('G', '0877', 1), ('G', '0887', 1), ('G', '0897', 1)]\n"
+  },
+  "stage": "winner31"
+ }
+]

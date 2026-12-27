@@ -1,0 +1,1753 @@
+[
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "92d7962efe29f14eb1552427e7529530f8b40d764fd0d91784827019b93a7ae1",
+   "text": "RANK-SEAM G 2 8 67548 1000000000 0 0\nRECEIPT paid6slot15alt-G-2 27 345 361439d77640213834115e53567473e4fbc72cbc\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27alt-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 142,
+   "sha256": "9551b82aa7ab15c204bff4a8b3c2d0bb0e9e61b0fd6b770d45d1bb7aa10e1cda",
+   "text": "RANK-SEAM G 3 12 35362 1000000000 0 0\nRECEIPT paid6slot15alt-G-3 27 346 a2e4f86940650f5d8cbdae201681344f690e1b55\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27alt-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "39ea2211638bce9505a2538c2013f70efe938279e46db0670e5cfc561928eb1c",
+   "text": "RANK-SEAM G 4 58 7328 1000000000 0 0\nRECEIPT paid6slot15alt-G-4 27 358 dad233b20e4d68b37864a23a25cdb1e1d4e06a3a\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27alt-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 142,
+   "sha256": "68db098dfa3a9bb81d3ce45eba6862190bc6bf2db33d51a0417d4662be555eb3",
+   "text": "RANK-SEAM G 5 329 1259 1000000000 0 0\nRECEIPT paid6slot15alt-G-5 27 374 19ed0dc8c3491215c9a667ba13b8ebc48c6596fd\nSLOT6 1000000000 16 14 0 0 0\n"
+  },
+  "stage": "paid27alt-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 142,
+   "sha256": "57ca7cb7bfc3e30c8b9a4139e18630e17e8756e5b28030adf0335cbbeb57eec4",
+   "text": "RANK-SEAM G 6 1645 252 1000000000 0 0\nRECEIPT paid6slot15alt-G-6 27 375 73007524365ea7af21b7cab65aa7d42c82b49f8b\nSLOT6 1000000000 16 14 0 0 0\n"
+  },
+  "stage": "paid27alt-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "e66cc23d5fcc7337c9cc1351f916a8f05264a21c95a3b8e439124d860781d03d",
+   "text": "RANK-SEAM G 7 9200 42 1000000000 0 0\nRECEIPT paid6slot15alt-G-7 27 358 cc823072939ea7064ba1f4001cf38eeb26c564bb\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27alt-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "13175e05c3c0f69438156002a5081d145cb6fae9cd682031aca632e42a4e2cc2",
+   "text": "RANK-SEAM G 8 51600 7 1000000000 0 0\nRECEIPT paid6slot15alt-G-8 27 359 bbde36cc0ebc57a7f414ebbfbbd447aa7d5e0751\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27alt-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 145,
+   "sha256": "e8c25ff4ba1e7cf25634d016a3124133d1d4e4ad9744469ef7e05089202c9ee5",
+   "text": "RANK-SEAM L 0 20792 3398 1000000000 0 0\nRECEIPT paid6slot15alt-L-all 27 323 a5b27e33d834a870cbf297f2e292cbfebc5db232\nSLOT6 1000000000 16 7 0 0 0\n"
+  },
+  "stage": "paid27alt-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 486,
+   "sha256": "a5968f1d7dae2738a87137215a8c81de8ecdbe97c876671a37262c0fa3c6cc24",
+   "text": "RANK-SEAM R 0 358 22148 100000000 1 1\nRANK-SEAM R 1 457 28317 100000000 0 1\nRANK-SEAM R 2 457 29647 100000000 1 2\nRANK-SEAM R 3 398 26190 100000000 0 2\nRANK-SEAM R 4 457 24664 100000000 0 2\nRANK-SEAM R 5 419 26190 100000000 0 2\nRANK-SEAM R 6 345 25117 100000000 0 2\nRANK-SEAM R 7 369 27316 100000000 0 2\nRANK-SEAM R 8 398 28317 100000000 0 2\nRANK-SEAM R 9 319 20723 100000000 0 2\nRECEIPT paid6slot15alt-R-all 27 736 a626a136bb887cabe9944629c339cffb5e44b780\nSLOT6 1000000000 16 16 2 9 2\n"
+  },
+  "stage": "paid27alt-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 105,
+   "sha256": "0d26fc3e9630797759be8345931ffb3f752fa5d6eeb503823e39f98fc2475610",
+   "text": "RECEIPT paid6slot15alt-Y-all 27 258 231b4203de950b0d24fe6fa9d98f5827505ed8e7\nSLOT6 1000000000 16 1 0 0 0\n"
+  },
+  "stage": "paid27alt-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 16,
+   "sha256": "7de48777fc16db5936bdfdfba1ba26eaae78940be20ed25fcc442158ef0a36a6",
+   "text": "TRUE-B4 34 1224\n"
+  },
+  "stage": "partial4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 179,
+   "sha256": "05072079d926381e09f892345b090169a6b29a215de05ca86d00d11f89863e28",
+   "text": "RECEIPT portfolio45 9479 22615 29bf9d6f57de83c484e33eb017fe12f5cce1e87c\nPORT 84 38 [ [ 'R', '571432', 0 ], [ 'R', '231742345', 0 ] ] [ [ 1, 14, 1 ], [ 2, 36, 8 ], [ 6, 46, 79 ] ]\n"
+  },
+  "stage": "portfolio-45"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 179,
+   "sha256": "52b13cf627797356ad51206503235dfd2f31392b96bb9961d5a9ddce4e9ff753",
+   "text": "RECEIPT portfolio46 9479 21353 61c3555d2196d045a11bfb9c699b2885f0a6b068\nPORT 79 38 [ [ 'R', '571432', 0 ], [ 'R', '231742345', 0 ] ] [ [ 1, 14, 1 ], [ 2, 36, 8 ], [ 6, 46, 79 ] ]\n"
+  },
+  "stage": "portfolio-46"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "789eb9d62a3d7be96fec4369e072fbd8c497312511b5b18de5ddfb18996ef517",
+   "text": "RANK-SEAM G 1 6 34374 1000000000 0 10\nRECEIPT rankonly-G-1 31 188 2897d7b17bf9ec5c2976d483eaecb756ab2dd5a7\nRANKONLY 1000000000 10\n"
+  },
+  "stage": "rank31-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "fd98847c27e2c5be1eb25410feae0ea97b01dd19ce72059e2e127f9f1157db29",
+   "text": "RANK-SEAM G 2 36 5733 1000000000 0 12\nRECEIPT rankonly-G-2 31 205 877a89b8855556d5797c827927e9d97929fdcb7f\nRANKONLY 1000000000 12\n"
+  },
+  "stage": "rank31-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "d9de42b495828e9cc5713a9e3eb90e052214f07122fd1235e4c4f52b18d4506b",
+   "text": "RANK-SEAM G 3 72 4312 1000000000 0 12\nRECEIPT rankonly-G-3 31 205 efa97571990e1bced8cd18fb9147334ece7044d2\nRANKONLY 1000000000 12\n"
+  },
+  "stage": "rank31-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "07a4193286851edb3cb5746a518df2f88a7290869f2d861f6d8960f5362c9266",
+   "text": "RANK-SEAM G 4 503 616 1000000000 0 14\nRECEIPT rankonly-G-4 31 216 04c52c0fa8de578f721f26da3c871b97bdc7fb19\nRANKONLY 1000000000 14\n"
+  },
+  "stage": "rank31-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "50425142dd0a1057baef633f07e1651ee4de85f0f450da51918a507768e40d32",
+   "text": "RANK-SEAM G 5 754 413 1000000000 0 14\nRECEIPT rankonly-G-5 31 216 78d68e64496ede321ca38d68c307d564216ce94a\nRANKONLY 1000000000 14\n"
+  },
+  "stage": "rank31-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "0ac5bb19b48c8b40677c6f3f20ba90586b89f538d5131c3e929994ccb9a2c8f1",
+   "text": "RANK-SEAM G 6 3770 84 1000000000 0 11\nRECEIPT rankonly-G-6 31 198 ae0f2068df1aacf88977240682bcd75c9f6fde20\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "9e9396901f77aa11f27701898672239ba84476694f66d34fd10f440f257d72e6",
+   "text": "RANK-SEAM G 7 5025 42 1000000000 0 11\nRECEIPT rankonly-G-7 31 198 716b93e216baf27d1c309018cfee43a12abef825\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "d8762fe12d988483fa16e29cc2bc72c054b50d84b8c6b01f7907b14c4a95a615",
+   "text": "RANK-SEAM G 8 29396 7 1000000000 0 11\nRECEIPT rankonly-G-8 31 193 53b689811ba962a51e1ce069deb7840325fc3452\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "5f604bbf349efbc34e78be5fba8255e5a1556ec7930bd1cbe91babc9ff81969f",
+   "text": "RANK-SEAM R 0 4313 4671 100000000 0 13\nRECEIPT rankonly-R-0 31 189 c433572b5cb4fc0b079e43f3dd55f72c46b6e520\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31-R-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "ba00c33d2b5fe4c1ea558262c5356470e9f4a30b1ffc1811916209d128b7eb71",
+   "text": "RANK-SEAM R 1 4745 4620 100000000 0 13\nRECEIPT rankonly-R-1 31 190 0b2a92e80eee0972f220ed93d770c7a783b2a08d\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31-R-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "60c486e7d2962fe58320958eab124b8f440c9b6737d8991a10b7403b47996dbb",
+   "text": "RANK-SEAM R 2 4843 5070 100000000 0 14\nRECEIPT rankonly-R-2 31 191 c5702f21e799853add64f5b9149f2bda0d9e3717\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31-R-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "34642d0c03af3b20bf6a45c0dfaf9d38cfdf5f7e5f91dd6d3ae047f9b3ce741e",
+   "text": "RANK-SEAM R 3 4098 4353 100000000 0 15\nRECEIPT rankonly-R-3 31 194 7a2f44d8cd30f2c8824021641b80d877ce111834\nRANKONLY 100000000 15\n"
+  },
+  "stage": "rank31-R-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "2f58f16ae2300a76a23f9e005cf2ecfd8a3391bf7b80fcf4d8054d05111dce95",
+   "text": "RANK-SEAM R 4 4464 4516 100000000 0 14\nRECEIPT rankonly-R-4 31 192 23385e13f0e2a3c321c9c8b79cd70ae55a943366\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31-R-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "62c1db71f51a8cfb269fd358edfee660717f238c19406ad113af4fe8d07e451a",
+   "text": "RANK-SEAM R 5 4578 4246 100000000 0 14\nRECEIPT rankonly-R-5 31 192 27e662a8374380575351be9a5e5bb008c0654794\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31-R-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "685e842258903b3aa06e7bb250585ebabaae57c2d582a6aab2c00fff4332f861",
+   "text": "RANK-SEAM R 6 4431 4671 100000000 0 13\nRECEIPT rankonly-R-6 31 188 04e9ef5d5458ba492012d3e744a2624c335e384e\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31-R-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "5cdd3ebf90eac692c7c88c00a5c905b5b2ad202194603607639729bf3b087c8a",
+   "text": "RANK-SEAM R 7 4411 4902 100000000 0 13\nRECEIPT rankonly-R-7 31 189 8aab6290be5c3c64ce1cc70139e7b62377880322\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31-R-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "c6aaeb8e7804469a9990263035708a3b3d60281a56b6796f21896e517ef44be5",
+   "text": "RANK-SEAM R 8 4986 4496 100000000 0 14\nRECEIPT rankonly-R-8 31 193 18037ea22bcc66bb64a8d93f943181e92778ce9a\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31-R-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 130,
+   "sha256": "a9d7d4a77212b49f8a34b79309d31f04a07f4eb5ad672f124716280172f4ff4d",
+   "text": "RANK-SEAM R 9 3865 3999 100000000 0 11\nRECEIPT rankonly-R-9 31 177 7a36f6ab5d75c9bffc12c0bb99528f54f70ae2fb\nRANKONLY 100000000 11\n"
+  },
+  "stage": "rank31-R-9"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "0f3c0148615a5be5b11116a90c606e39361a86809b28bb8a3ea2c9a57388f1c0",
+   "text": "RANK-SEAM G 1 6 34374 1000000000 0 10\nRECEIPT rankonlyalt-G-1 31 188 2897d7b17bf9ec5c2976d483eaecb756ab2dd5a7\nRANKONLY 1000000000 10\n"
+  },
+  "stage": "rank31alt-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "8e986abf9d70e12548e1d93b833ab42a82c0ad8a36ce31afccc1370d22387e90",
+   "text": "RANK-SEAM G 2 36 5733 1000000000 0 12\nRECEIPT rankonlyalt-G-2 31 205 877a89b8855556d5797c827927e9d97929fdcb7f\nRANKONLY 1000000000 12\n"
+  },
+  "stage": "rank31alt-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "02fb12de1b59d36d908ca7fb5abb5501e27de5038eb068b7578088cbe21495d7",
+   "text": "RANK-SEAM G 3 72 4312 1000000000 0 12\nRECEIPT rankonlyalt-G-3 31 205 efa97571990e1bced8cd18fb9147334ece7044d2\nRANKONLY 1000000000 12\n"
+  },
+  "stage": "rank31alt-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "5bd9be7c584193596d5ef873443e622d65431db3491a192d434e821e7f6fc885",
+   "text": "RANK-SEAM G 4 503 616 1000000000 0 14\nRECEIPT rankonlyalt-G-4 31 216 04c52c0fa8de578f721f26da3c871b97bdc7fb19\nRANKONLY 1000000000 14\n"
+  },
+  "stage": "rank31alt-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "4a2f2e623c7a1f4755ab64d3e14db5fded4e9db56128680aa010f54e3e1e43b8",
+   "text": "RANK-SEAM G 5 754 413 1000000000 0 14\nRECEIPT rankonlyalt-G-5 31 216 78d68e64496ede321ca38d68c307d564216ce94a\nRANKONLY 1000000000 14\n"
+  },
+  "stage": "rank31alt-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "d3878ca2047722ae7fcfb4200d89689c5a0400fda5cccbcbb2097d738e64c362",
+   "text": "RANK-SEAM G 6 3770 84 1000000000 0 11\nRECEIPT rankonlyalt-G-6 31 198 ae0f2068df1aacf88977240682bcd75c9f6fde20\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31alt-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "1eea88213e5e0362d3ab1c33be25b29f29d4d3597344293b120ca8cbc2436e1f",
+   "text": "RANK-SEAM G 7 5025 42 1000000000 0 11\nRECEIPT rankonlyalt-G-7 31 198 716b93e216baf27d1c309018cfee43a12abef825\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31alt-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "a1ecc7567442e37279be81935001e9fe21ebc812885aba4aad6c6686fd4c42b1",
+   "text": "RANK-SEAM G 8 29396 7 1000000000 0 11\nRECEIPT rankonlyalt-G-8 31 193 53b689811ba962a51e1ce069deb7840325fc3452\nRANKONLY 1000000000 11\n"
+  },
+  "stage": "rank31alt-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "29551499159cd3c1109720092d056bc1ac3584bd69518fc1ab07f89943301f2f",
+   "text": "RANK-SEAM R 0 492 41101 100000000 0 14\nRECEIPT rankonlyalt-R-0 31 191 a1a0e8cfb009e90846f2dc4f415b0634326e0c90\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31alt-R-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "97bc14bf2a34b2fb5c7c4428c778dad5f6b4f5ba0007c818bf1983a00a6afb17",
+   "text": "RANK-SEAM R 1 540 40642 100000000 0 14\nRECEIPT rankonlyalt-R-1 31 192 a52723c4532f06a87f51f3fe59925c246af052de\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31alt-R-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "c8be23c24320982f2728674d9ce743ee1a22e7f112f080beb722f9f806687b7f",
+   "text": "RANK-SEAM R 2 550 44618 100000000 0 14\nRECEIPT rankonlyalt-R-2 31 191 bea8e9f2de5d99bd1671e14c55a032083dbc2e95\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31alt-R-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "a5c6799c38dd9e3333ddd6260e40109a2997f136427c8c9ec6aad3b5d55a2b21",
+   "text": "RANK-SEAM R 3 468 38356 100000000 0 13\nRECEIPT rankonlyalt-R-3 31 191 460ff07edb9133ddabb52057f87a86866cc5a735\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31alt-R-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "c0977950fa06c0995910f5567e24f7505605e599914c79799f873ed39ec5adf3",
+   "text": "RANK-SEAM R 4 507 39721 100000000 0 15\nRECEIPT rankonlyalt-R-4 31 194 b9ea245bfcd855951ea75da383d4b891e67e8b33\nRANKONLY 100000000 15\n"
+  },
+  "stage": "rank31alt-R-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "63d79f7da277195510a5aacf11e5ba5aad700f40138d82f92c096e88273425a1",
+   "text": "RANK-SEAM R 5 519 37472 100000000 0 14\nRECEIPT rankonlyalt-R-5 31 192 e8764c879c4f98c78ca2425e5ae609f76a179108\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31alt-R-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "ebea36025471ceeb87019b0e333c48e3c8c788f9b1eb5c59ae0d583ce3d2f123",
+   "text": "RANK-SEAM R 6 501 41101 100000000 0 13\nRECEIPT rankonlyalt-R-6 31 191 909bf44735a85a0480f564404196baf25e68c447\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31alt-R-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "5d93ec1236c42e75069122f0274cb23313738f54a158752ce04cbbfb1a2eb4b8",
+   "text": "RANK-SEAM R 7 504 43131 100000000 0 13\nRECEIPT rankonlyalt-R-7 31 187 1c2c7fe891935b1e91cc219d27f8c8aee5dd0e6d\nRANKONLY 100000000 13\n"
+  },
+  "stage": "rank31alt-R-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "6c7f1da833dcb4204241824314f1361780250d89fa4e4a63caadcaca1afd9e5f",
+   "text": "RANK-SEAM R 8 568 39543 100000000 0 14\nRECEIPT rankonlyalt-R-8 31 193 3dc64522a4daceeed66016b27bbc7f0e37d0cc8e\nRANKONLY 100000000 14\n"
+  },
+  "stage": "rank31alt-R-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 133,
+   "sha256": "8943bff135d4127d0cfbf72222a3e6822bef56ace62a1604f5285fa921c72b0f",
+   "text": "RANK-SEAM R 9 436 35216 100000000 0 12\nRECEIPT rankonlyalt-R-9 31 179 c765398a05f4bf17b1829d44dd325c687f788d54\nRANKONLY 100000000 12\n"
+  },
+  "stage": "rank31alt-R-9"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 582,
+   "sha256": "189b0244dffae84e2385f3386393b8b8e3f1b31ccaf48c806de0c32e5a7fcaa6",
+   "text": "WASTE 143 G 1 25750 0 28\nWASTE 143 G 2 25782 0 28\nWASTE 143 G 3 29016 0 28\nWASTE 143 G 4 25812 0 28\nWASTE 143 G 5 16170 0 28\nWASTE 143 G 6 16200 0 28\nWASTE 143 G 7 16200 0 28\nWASTE 143 G 8 16200 0 28\nWASTE 143 R 0 1220758 0 28\nWASTE 143 R 1 2131251 1 31\nWASTE 143 R 2 1347840 0 31\nWASTE 143 R 3 1231920 0 31\nWASTE 143 R 4 1622665 0 31\nWASTE 143 R 5 2131251 0 31\nWASTE 143 R 6 2008160 0 31\nWASTE 143 R 7 2008160 0 31\nWASTE 143 R 8 1775070 0 31\nWASTE 143 R 9 1010394 0 31\nWASTE 143 L 0 17647124 0 31\nRECEIPT paid 143 8686 98135f1c5e323b4a5dd6370d3364d7b665cd52b4\nUNCAPPED-PAID 143 31\n"
+  },
+  "stage": "rescue-paid-143"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 638,
+   "sha256": "57f8ef011f2130a8d4db03141f331332b7f370d6b2e04e4f4b304bebed030afb",
+   "text": "WASTE 1527 G 1 146185 4 26\nWASTE 1527 G 2 146425 608 26\nWASTE 1527 G 3 128920 1224 26\nWASTE 1527 G 4 192501 1836 26\nWASTE 1527 G 5 192208 1836 26\nWASTE 1527 G 6 128041 1224 26\nWASTE 1527 G 7 128478 287 28\nWASTE 1527 G 8 128478 0 28\nWASTE 1527 R 0 9300720 130 28\nWASTE 1527 R 1 8429070 102 30\nWASTE 1527 R 2 8322952 39 30\nWASTE 1527 R 3 6523104 25 30\nWASTE 1527 R 4 5603978 53 30\nWASTE 1527 R 5 7065162 40 30\nWASTE 1527 R 6 9300720 12 30\nWASTE 1527 R 7 8429070 18 30\nWASTE 1527 R 8 9300720 20 32\nWASTE 1527 R 9 5019930 0 32\nWASTE 1527 L 0 76244883 0 32\nRECEIPT paid 1527 4904 dde407d4423e4ee9f9a63cb490628d4a18c724f8\nUNCAPPED-PAID 1527 32\n"
+  },
+  "stage": "rescue-paid-1527"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 585,
+   "sha256": "ad488637855bcb016fcf05eff730d258aec635e06f1b774a5b217232cad37f8a",
+   "text": "WASTE 388 G 1 80454 0 31\nWASTE 388 G 2 80640 0 31\nWASTE 388 G 3 118440 0 31\nWASTE 388 G 4 118440 0 31\nWASTE 388 G 5 117600 0 31\nWASTE 388 G 6 78120 0 31\nWASTE 388 G 7 78120 0 31\nWASTE 388 G 8 78120 0 31\nWASTE 388 R 0 5683836 4 34\nWASTE 388 R 1 5366628 1 35\nWASTE 388 R 2 4645350 0 35\nWASTE 388 R 3 6662664 0 35\nWASTE 388 R 4 3909627 0 35\nWASTE 388 R 5 4280576 0 35\nWASTE 388 R 6 6662664 0 35\nWASTE 388 R 7 5994528 0 35\nWASTE 388 R 8 5466120 0 35\nWASTE 388 R 9 3020590 0 35\nWASTE 388 L 0 83791864 0 35\nRECEIPT paid 388 5209 9cb6592814ac576f0cf11384028f13979cabb9e9\nUNCAPPED-PAID 388 35\n"
+  },
+  "stage": "rescue-paid-388"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 616,
+   "sha256": "e83324326e048bafadb80104e2466ea1d47528e5b4fab7c4cff9539d55d5c935",
+   "text": "WASTE 7703 G 1 11940 85 33\nWASTE 7703 G 2 17920 120 33\nWASTE 7703 G 3 17940 120 33\nWASTE 7703 G 4 12000 80 33\nWASTE 7703 G 5 12000 136 35\nWASTE 7703 G 6 12000 100 35\nWASTE 7703 G 7 12000 0 35\nWASTE 7703 G 8 11852 0 35\nWASTE 7703 R 0 2391480 45 39\nWASTE 7703 R 1 1953042 14 39\nWASTE 7703 R 2 1568538 2 39\nWASTE 7703 R 3 1866076 12 39\nWASTE 7703 R 4 2708160 2 40\nWASTE 7703 R 5 2708160 2 40\nWASTE 7703 R 6 2708160 2 40\nWASTE 7703 R 7 2128680 2 40\nWASTE 7703 R 8 1371392 0 40\nWASTE 7703 R 9 1371392 0 40\nWASTE 7703 L 0 15705260 0 40\nRECEIPT paid 7703 5225 b8b77f90acd0b1e644a4fe693e36588d434cfd10\nUNCAPPED-PAID 7703 40\n"
+  },
+  "stage": "rescue-paid-7703"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 609,
+   "sha256": "d43347d89ff5622dda5fed0b3766a0235b70cfe207e4179cc486042c128e10f7",
+   "text": "WASTE 9245 G 1 11456 0 28\nWASTE 9245 G 2 11472 0 28\nWASTE 9245 G 3 17216 0 28\nWASTE 9245 G 4 17232 0 28\nWASTE 9245 G 5 17280 108 28\nWASTE 9245 G 6 17280 0 28\nWASTE 9245 G 7 11520 0 28\nWASTE 9245 G 8 11420 0 28\nWASTE 9245 R 0 5451600 169 31\nWASTE 9245 R 1 6277336 14 32\nWASTE 9245 R 2 3860940 34 33\nWASTE 9245 R 3 4463432 4 33\nWASTE 9245 R 4 5928520 2 33\nWASTE 9245 R 5 5758168 5 33\nWASTE 9245 R 6 4787116 3 33\nWASTE 9245 R 7 5409352 0 33\nWASTE 9245 R 8 3141917 0 33\nWASTE 9245 R 9 3141917 0 33\nWASTE 9245 L 0 24911009 0 33\nRECEIPT paid 9245 4903 039b8fd28258f70dad40dc3a73553e85145306bb\nUNCAPPED-PAID 9245 33\n"
+  },
+  "stage": "rescue-paid-9245"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 628,
+   "sha256": "caab082bdc514851b8e0ac1bd52acaceffac3ced92fa0444f75827d29399050e",
+   "text": "WASTE 9430 G 1 30060 1065 34\nWASTE 9430 G 2 30084 1215 37\nWASTE 9430 G 3 30240 801 37\nWASTE 9430 G 4 40320 1068 37\nWASTE 9430 G 5 30240 801 37\nWASTE 9430 G 6 30240 132 37\nWASTE 9430 G 7 30240 0 37\nWASTE 9430 G 8 29745 0 37\nWASTE 9430 R 0 6103920 283 38\nWASTE 9430 R 1 5840820 326 41\nWASTE 9430 R 2 6015234 25 41\nWASTE 9430 R 3 4283136 55 41\nWASTE 9430 R 4 4702266 50 41\nWASTE 9430 R 5 6386844 29 41\nWASTE 9430 R 6 6687864 23 41\nWASTE 9430 R 7 5490020 15 42\nWASTE 9430 R 8 3593166 0 42\nWASTE 9430 R 9 3593166 0 42\nWASTE 9430 L 0 33700988 0 42\nRECEIPT paid 9430 5128 92bdd92f6e02ff73ee9711770476c6eb8f0f9a6b\nUNCAPPED-PAID 9430 42\n"
+  },
+  "stage": "rescue-paid-9430"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 607,
+   "sha256": "6d1f1ff99b0136baf2298e07b04148dd48690afe0b7ada3ad037ec7fc42c9517",
+   "text": "WASTE 9479 G 1 118684 0 41\nWASTE 9479 G 2 118780 0 41\nWASTE 9479 G 3 118800 1 42\nWASTE 9479 G 4 90360 0 42\nWASTE 9479 G 5 90360 21 43\nWASTE 9479 G 6 90720 6 43\nWASTE 9479 G 7 89040 0 43\nWASTE 9479 G 8 88589 0 43\nWASTE 9479 R 0 5832288 0 43\nWASTE 9479 R 1 8495185 2 44\nWASTE 9479 R 2 8036943 0 44\nWASTE 9479 R 3 6720000 0 44\nWASTE 9479 R 4 8548992 1 45\nWASTE 9479 R 5 8258192 0 45\nWASTE 9479 R 6 8495185 0 45\nWASTE 9479 R 7 6727056 0 45\nWASTE 9479 R 8 4795488 0 45\nWASTE 9479 R 9 4795488 0 45\nWASTE 9479 L 0 25808823 0 45\nRECEIPT paid 9479 5133 742401025fc5a88abce4c9a15d71ccedf311ee23\nUNCAPPED-PAID 9479 45\n"
+  },
+  "stage": "rescue-paid-9479"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 634,
+   "sha256": "90bb5dbfe76300d48dc8fadde294ba5460c0efa3057b28430a99103f89a82231",
+   "text": "WASTE 9967 G 1 153910 422 62\nWASTE 9967 G 2 156484 1749 64\nWASTE 9967 G 3 158224 1707 64\nWASTE 9967 G 4 152320 1285 64\nWASTE 9967 G 5 150696 370 66\nWASTE 9967 G 6 150696 6 66\nWASTE 9967 G 7 142090 0 66\nWASTE 9967 G 8 142090 0 66\nWASTE 9967 R 0 3971088 703 70\nWASTE 9967 R 1 4005312 338 74\nWASTE 9967 R 2 3651480 102 78\nWASTE 9967 R 3 4046080 50 78\nWASTE 9967 R 4 4737931 29 78\nWASTE 9967 R 5 4737931 29 78\nWASTE 9967 R 6 4172520 60 78\nWASTE 9967 R 7 2732002 0 78\nWASTE 9967 R 8 2732002 0 78\nWASTE 9967 R 9 2732002 0 78\nWASTE 9967 L 0 11954530 0 78\nRECEIPT paid 9967 4950 6006e6e9df2a2ff3109ee7ee4f110aaafd0d8bba\nUNCAPPED-PAID 9967 78\n"
+  },
+  "stage": "rescue-paid-9967"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 232,
+   "sha256": "a3c3624a6a715ad5f0f4d9cae093f5b37d6d7d36ac288c17d9126aac4f334492",
+   "text": "WIDTH 143 1 33 148\nWIDTH 388 6 67 315\nWIDTH 407 5 66 355\nWIDTH 1645 3 73 518\nWIDTH 7488 12 109 2339\nFRONT 9245 rows 346 cells 541 donors 54 endpoints 33 33 33\nFRONT 9479 rows 92870 cells 141297 donors 12 endpoints 46 46 45\nPASS 0/2\n"
+  },
+  "stage": "root-front36-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 229,
+   "sha256": "d7c0fb350278458d8015acd43f0e134e38582e8a9f819263f191aae3ee3fcc03",
+   "text": "WIDTH 178 5 53 228\nWIDTH 394 3 57 347\nWIDTH 1527 5 78 458\nWIDTH 5671 8 124 58416\nWIDTH 7703 5 38 5887\nFRONT 9430 rows 2459 cells 4483 donors 2 endpoints 42 42 42\nFRONT 9967 rows 542 cells 772 donors 8 endpoints 78 78 78\nPASS 1/2\n"
+  },
+  "stage": "root-front36-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 209,
+   "sha256": "e59888738f14e0d7dd461d1a60b0cb52bf47ec881e1769a7d4b3a63438ae7bf5",
+   "text": "ROOT literal independent observed-prefix and signed replay 986410 3628800 741 3092 {'six': [362, 97, 0, 0], 'old5': [5801, 1001, 0, 0], 'old4': [1379, 644, 6, 120], 'new4': [1657, 1040, 9, 175]} gain 8 13 877\n"
+  },
+  "stage": "root-native25"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 159,
+   "sha256": "ec094bf117ac09d8a4bc6bbc820816ef330000bb4bc8fa0a837afe3bd3fbac1f",
+   "text": "width 1 named 3 raw 40\nwidth 2 named 46 raw 400\nwidth 3 named 259 raw 5000\nwidth 4 named 1285 raw 60000\nwidth 6 named 24757 raw 8000000\nTOTAL 18 26350 8065440\n"
+  },
+  "stage": "root-six-grammar-18"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 157,
+   "sha256": "363eccc30cfa457e638c34ac2ffa0b0fd97c3b94b8f53f594a2cc288ca8ee8cd",
+   "text": "width 1 named 4 raw 40\nwidth 2 named 59 raw 400\nwidth 3 named 361 raw 5000\nwidth 4 named 2836 raw 60000\nwidth 5 named 18055 raw 700000\nTOTAL 27 21315 765440\n"
+  },
+  "stage": "root-six-grammar-27"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 243,
+   "sha256": "423192b221f4b9193b11c6a323fdf203234a0a7185e762bc2d8e775ebb73b7a6",
+   "text": "width 1 named 8 raw 40\nwidth 2 named 121 raw 400\nwidth 3 named 800 raw 5000\nwidth 4 named 6086 raw 60000\nG0807/1 G0817/1 G0827/1 G0837/1 G0847/1 G0857/1 G0867/1 G0877/1 G0887/1 G0897/1 \nwidth 6 named 283355 raw 8000000\nTOTAL 31 290370 8065440\n"
+  },
+  "stage": "root-six-grammar-31"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 132,
+   "sha256": "97c82dc2858091982faca3ce23fb28dc549ecd163e9f6b975932a2dd3d20fdbd",
+   "text": "RANK-SEAM G 1 2 59342 1000000000 0 0\nRECEIPT slot45-G-1 9479 561 12e736d41421940a1fa275f51815f3cfb7f27c63\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 150,
+   "sha256": "5ab481c1eb5f3c89956e1b561ab655eb08839de96016fd6c5bd3fc5c372e96c4",
+   "text": "RANK-SEAM G 2 10 11878 1000000000 4048 1004\nRECEIPT slot45-G-2 9479 981 d1b7294e4914431d3c10bc3dbc784e14694abd41\nSLOT 1000000000 9 11 1004 40 2100000\n"
+  },
+  "stage": "slot45-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 151,
+   "sha256": "ddef19929e6c03175b2a8933ab138d19e126a605684fb69cb27e773926bdf6fd",
+   "text": "RANK-SEAM G 3 40 2970 1000000000 15768 3918\nRECEIPT slot45-G-3 9479 1343 d32436587f75932e33589fc055a288529e46db94\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot45-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 151,
+   "sha256": "823711324c34616452fa8edd230a49c937d11f7ed40a2af932bf37452e0a5422",
+   "text": "RANK-SEAM G 4 60 1506 1000000000 11844 3918\nRECEIPT slot45-G-4 9479 1342 f5c93020658eea9e362589b281fa4e2d3f202694\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot45-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 152,
+   "sha256": "0caa97193b6b8ff1a85489fd0cd3c2667f07d7873e9131b85b2967d507b19501",
+   "text": "RANK-SEAM G 5 360 251 1000000000 12366 4028\nRECEIPT slot45-G-5 9479 2127 97a2e5de799a72cc837c9a704b8c09e5cecad666\nSLOT 1000000000 9 14 4028 44 12868000\n"
+  },
+  "stage": "slot45-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 150,
+   "sha256": "b4ef83fd3c469e27865cbd55a374b89b8ea5d487fdbc9f536fe7fb8d2a7f27a3",
+   "text": "RANK-SEAM G 6 2160 42 1000000000 8787 2907\nRECEIPT slot45-G-6 9479 1340 cb2e6d4bc0d4fc0d68249105eaeea02bcf8b0ed9\nSLOT 1000000000 9 13 2907 40 8217000\n"
+  },
+  "stage": "slot45-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 149,
+   "sha256": "fc22f5759d9943b0551f22f1d72e1c53710eb44bfe27ffb4b0c9eeacd19263e2",
+   "text": "RANK-SEAM G 7 12720 7 1000000000 3192 1064\nRECEIPT slot45-G-7 9479 955 3c76ce7e4992f4d95cdee847e97bedc9361cdf1d\nSLOT 1000000000 9 11 1064 37 2476000\n"
+  },
+  "stage": "slot45-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 132,
+   "sha256": "091eb8e414a7bcd817e1835f475b40812a7be76a6a6ebd984f3bb1c9019db03c",
+   "text": "RANK-SEAM G 8 88589 1 1000000000 0 0\nRECEIPT slot45-G-8 9479 560 6a6af805670ac5697796cef28fe2ee32fdc43f30\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 137,
+   "sha256": "65130125d1bb972a21f09a0bb6caf7d617f1bcf52205b4b688e0d6dc95fb433f",
+   "text": "RANK-SEAM L 0 2105 12327 1000000000 0 0\nRECEIPT slot45-L-all 9479 566 93ecd0af474ccb4c090c0491637da9d91c9dec5f\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 579,
+   "sha256": "3f77df514d222af9564bff34040529b4a79436b3321afee8e6681fd352031e85",
+   "text": "RANK-SEAM R 0 2135 2627 100000000 25256 21083\nRANK-SEAM R 1 3086 2754 100000000 86744 91654\nRANK-SEAM R 2 2798 2905 100000000 99337 166789\nRANK-SEAM R 3 2439 2729 100000000 100009 233597\nRANK-SEAM R 4 2944 2905 100000000 80557 286391\nRANK-SEAM R 5 2955 2773 100000000 100046 345593\nRANK-SEAM R 6 3086 2754 100000000 86744 392901\nRANK-SEAM R 7 2601 2597 100000000 78795 434516\nRANK-SEAM R 8 2135 2135 100000000 4742 434684\nRANK-SEAM R 9 2135 2135 100000000 4742 434684\nRECEIPT slot45-R-all 9479 2648 52e748cb5f568252a2d06435a10782c37db538b1\nSLOT 1000000000 9 15 434684 42 1057898\n"
+  },
+  "stage": "slot45-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 97,
+   "sha256": "48395ded187508be92ccaf2a999edd64d5d3758086c38967daa21cbe28c8561a",
+   "text": "RECEIPT slot45-Y-all 9479 506 e7dc6a70d84cb8fb90cfab2d097fec9ead8850a1\nSLOT 1000000000 9 1 0 0 0\n"
+  },
+  "stage": "slot45-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 135,
+   "sha256": "254ffcecdf975dfa8ef3bc78a92e3ec6667b70bbdbefe5b9db387a844c1e171f",
+   "text": "RANK-SEAM G 1 2 59342 1000000000 0 0\nRECEIPT slot45alt-G-1 9479 561 12e736d41421940a1fa275f51815f3cfb7f27c63\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45alt-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 153,
+   "sha256": "36259cd9d2c6207cb574aeefc8391adc3902beea64b7289026c4b4ba1c190558",
+   "text": "RANK-SEAM G 2 10 11878 1000000000 4048 1004\nRECEIPT slot45alt-G-2 9479 981 d1b7294e4914431d3c10bc3dbc784e14694abd41\nSLOT 1000000000 9 11 1004 40 2100000\n"
+  },
+  "stage": "slot45alt-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 154,
+   "sha256": "98f9adcebde35c35187c5d9c6a54dafc836570e7670122ae69ae220c1faebb7a",
+   "text": "RANK-SEAM G 3 40 2970 1000000000 15768 3918\nRECEIPT slot45alt-G-3 9479 1343 d32436587f75932e33589fc055a288529e46db94\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot45alt-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 154,
+   "sha256": "d9dcb65030bc8c09bdc7378d398f1183cf3454ca305f12a1a2fbcce37e49ed58",
+   "text": "RANK-SEAM G 4 60 1506 1000000000 11844 3918\nRECEIPT slot45alt-G-4 9479 1342 f5c93020658eea9e362589b281fa4e2d3f202694\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot45alt-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 155,
+   "sha256": "add00907fe51d48b38c6ea010daaac90f2779e43444d7869e49421c154f1eae0",
+   "text": "RANK-SEAM G 5 360 251 1000000000 12366 4028\nRECEIPT slot45alt-G-5 9479 2127 97a2e5de799a72cc837c9a704b8c09e5cecad666\nSLOT 1000000000 9 14 4028 44 12868000\n"
+  },
+  "stage": "slot45alt-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 153,
+   "sha256": "88f58010c5d170d1f290b485459a4346bad09ee28e5c8872fa62795ce0482e18",
+   "text": "RANK-SEAM G 6 2160 42 1000000000 8787 2907\nRECEIPT slot45alt-G-6 9479 1340 cb2e6d4bc0d4fc0d68249105eaeea02bcf8b0ed9\nSLOT 1000000000 9 13 2907 40 8217000\n"
+  },
+  "stage": "slot45alt-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 152,
+   "sha256": "8d7e097dfee7e52bc8301b8e8461f536a9f1429e65df25d64eb5a50a4181da0b",
+   "text": "RANK-SEAM G 7 12720 7 1000000000 3192 1064\nRECEIPT slot45alt-G-7 9479 955 3c76ce7e4992f4d95cdee847e97bedc9361cdf1d\nSLOT 1000000000 9 11 1064 37 2476000\n"
+  },
+  "stage": "slot45alt-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 135,
+   "sha256": "0e159e9a72753908cc3ac839f3fe5bde9a9f11311c496481e3ad9fc136f9effa",
+   "text": "RANK-SEAM G 8 88589 1 1000000000 0 0\nRECEIPT slot45alt-G-8 9479 560 6a6af805670ac5697796cef28fe2ee32fdc43f30\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45alt-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 140,
+   "sha256": "3daaf409a4638a3baf08f765061c666aa56544d02e9b7e015b45d3fc71a7df52",
+   "text": "RANK-SEAM L 0 11943 2161 1000000000 0 0\nRECEIPT slot45alt-L-all 9479 566 78258f5e2a51b67e3c6dc89895a0e7fe0d43f97f\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot45alt-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 581,
+   "sha256": "bd4ff5438a27a186242a3093af35105cf5052b8278d9202097b8d4e87dce1ada",
+   "text": "RANK-SEAM R 0 288 20251 100000000 23246 19546\nRANK-SEAM R 1 401 21185 100000000 84613 88975\nRANK-SEAM R 2 361 22263 100000000 90598 156484\nRANK-SEAM R 3 320 21000 100000000 118901 234403\nRANK-SEAM R 4 384 22263 100000000 79443 286356\nRANK-SEAM R 5 388 21284 100000000 93940 342583\nRANK-SEAM R 6 401 21185 100000000 84613 390235\nRANK-SEAM R 7 336 20021 100000000 82505 434684\nRANK-SEAM R 8 288 16651 100000000 5182 434684\nRANK-SEAM R 9 288 16651 100000000 5182 434684\nRECEIPT slot45alt-R-all 9479 2647 85a1147ffe253519451f924a5cd6c5f4145fb55a\nSLOT 1000000000 9 15 434684 42 1057898\n"
+  },
+  "stage": "slot45alt-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 100,
+   "sha256": "f6c26e4ad83d85765433ba61c22091636dc981c00d27949b8813f75b6b2e9c0d",
+   "text": "RECEIPT slot45alt-Y-all 9479 506 e7dc6a70d84cb8fb90cfab2d097fec9ead8850a1\nSLOT 1000000000 9 1 0 0 0\n"
+  },
+  "stage": "slot45alt-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 132,
+   "sha256": "93fa19989e719a0c5edb18a2ca6a2b5713d3dfdd9f278835fc556a1677a26226",
+   "text": "RANK-SEAM G 1 2 59342 1000000000 0 0\nRECEIPT slot46-G-1 9479 546 bda4cc822f008331ad9a5b514efe35ce19bd3a85\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot46-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 150,
+   "sha256": "0735bd14f81e29d74af63f9c01db5191e491fb5e38b77e91f55416a20941ba72",
+   "text": "RANK-SEAM G 2 10 11878 1000000000 4048 1004\nRECEIPT slot46-G-2 9479 966 518a8fb1e46cb8a617faed20a9d934727ef6e25c\nSLOT 1000000000 9 11 1004 40 2100000\n"
+  },
+  "stage": "slot46-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 151,
+   "sha256": "328a27149df84a779d145fa4d66569a73ef85fcee0d37875e199978797d5fcd3",
+   "text": "RANK-SEAM G 3 40 2970 1000000000 15768 3918\nRECEIPT slot46-G-3 9479 1267 4021fb24a4a3729e8cd99f876b105c17d3a26ee4\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot46-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 151,
+   "sha256": "f72b0a111c9c2b0ac8ee4f1d62b2f13bae086ef842a81072e982ebd931e1dd87",
+   "text": "RANK-SEAM G 4 60 1506 1000000000 11844 3918\nRECEIPT slot46-G-4 9479 1266 ab5813c43c69ea054a97d8fb74619cf0749b3682\nSLOT 1000000000 9 13 3918 42 9502000\n"
+  },
+  "stage": "slot46-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 152,
+   "sha256": "17315a83793e349ccddec5271bdf129dbcfa350e1530bce0d69e1c42f7aa11a0",
+   "text": "RANK-SEAM G 5 360 251 1000000000 12366 4028\nRECEIPT slot46-G-5 9479 1962 6554f81e929cceb6a2c7c4b638ad3307de9a9b0e\nSLOT 1000000000 9 14 4028 44 12868000\n"
+  },
+  "stage": "slot46-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 150,
+   "sha256": "895c574d52f4c88e2e46647b80b8c7d91655dc0f40ce705636d6911acd45b3a7",
+   "text": "RANK-SEAM G 6 2160 42 1000000000 8787 2907\nRECEIPT slot46-G-6 9479 1264 68d0d09f47053045147f117a50fd91d4fed2c181\nSLOT 1000000000 9 13 2907 40 8217000\n"
+  },
+  "stage": "slot46-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 149,
+   "sha256": "bb7ca6be27f27950ddc7b1f953409a0d75630409b24f1eaf2b7993561420ef63",
+   "text": "RANK-SEAM G 7 12720 7 1000000000 3192 1064\nRECEIPT slot46-G-7 9479 940 185d5428e32ecd8e0c80f8462457618bee23d30a\nSLOT 1000000000 9 11 1064 37 2476000\n"
+  },
+  "stage": "slot46-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 132,
+   "sha256": "5e33d1970a855161d6fe6c2ec99d5348ca02a3ae69b621b05af1ae95c185b200",
+   "text": "RANK-SEAM G 8 88589 1 1000000000 0 0\nRECEIPT slot46-G-8 9479 545 d68edd4057032a7e8a0161a4156394aee176a886\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot46-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 137,
+   "sha256": "d276e77c830152bc69ef5cbd4465dc9c8dd9d29fb011345e4a5c52c5ef256f18",
+   "text": "RANK-SEAM L 0 2105 12327 1000000000 0 0\nRECEIPT slot46-L-all 9479 551 3601a1618e56fee6b9f596d771e16a1a0e122a7f\nSLOT 1000000000 9 6 0 0 0\n"
+  },
+  "stage": "slot46-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 579,
+   "sha256": "d36682cd577b0c6bee4bb661faaf3d286c502143bbd2c15c9cb5a856edbd4691",
+   "text": "RANK-SEAM R 0 2135 2627 100000000 25256 21083\nRANK-SEAM R 1 3086 2754 100000000 86744 91654\nRANK-SEAM R 2 2798 2905 100000000 99337 166789\nRANK-SEAM R 3 2439 2729 100000000 100009 233597\nRANK-SEAM R 4 2944 2905 100000000 80557 286391\nRANK-SEAM R 5 2955 2773 100000000 100046 345593\nRANK-SEAM R 6 3086 2754 100000000 86744 392901\nRANK-SEAM R 7 2601 2597 100000000 78795 434516\nRANK-SEAM R 8 2135 2135 100000000 4742 434684\nRANK-SEAM R 9 2135 2135 100000000 4742 434684\nRECEIPT slot46-R-all 9479 2483 562fc5d0f58033f3352f445dd191e0603a8acf75\nSLOT 1000000000 9 15 434684 42 1057898\n"
+  },
+  "stage": "slot46-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 97,
+   "sha256": "fcd7d963c1ad6dfea8ca162711cecd153a16a745f10fa0f02297861508bc24ae",
+   "text": "RECEIPT slot46-Y-all 9479 491 79ea6e0d685e103afe7a10090e391bea5d5afb32\nSLOT 1000000000 9 1 0 0 0\n"
+  },
+  "stage": "slot46-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 81,
+   "sha256": "94f50bab4c8987a14a7233145b27f04963b379d2d8ce112c15b6925f976b6acd",
+   "text": "BANK 1 40 3\nBANK 2 400 46\nBANK 3 5000 259\nBANK 4 60000 1285\nBANK 6 8000000 24757\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 726,
+   "sha256": "84cb37ef6e31c1c900b3baae7584bea2588ff25f61f5c1059b8056375201e671",
+   "text": "OPT 18 928 90 90 states 649576 13020 30054372 112835583\nNODE 0 262143 6 94 90 90 R 310652 0\nNODE 1 32817 5 30 20 20 L 7231 0\nNODE 2 1 4 14 4 4 Z - 0\nNODE 2 16 4 14 4 4 Z - 0\nNODE 2 32 4 14 8 8 Z - 0\nNODE 2 32768 4 14 4 4 Z - 0\nNODE 1 2 5 30 10 10 Z - 0\nNODE 1 4 5 30 5 5 Z - 0\nNODE 1 1032 5 30 8 8 R 1073 0\nNODE 2 8 4 14 4 4 Z - 0\nNODE 2 1024 4 14 4 4 Z - 0\nNODE 1 152128 5 30 26 26 L 2712 0\nNODE 2 20480 4 14 6 6 L 127 0\nNODE 3 4096 3 6 3 3 Z - 0\nNODE 3 16384 3 6 3 3 Z - 0\nNODE 2 64 4 14 8 8 Z - 0\nNODE 2 512 4 14 4 4 Z - 0\nNODE 2 131072 4 14 8 8 Z - 0\nNODE 1 10624 5 30 16 16 R 0726 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 2 128 4 14 4 4 Z - 0\nNODE 2 256 4 14 4 4 Z - 0\nNODE 2 2048 4 14 4 4 Z - 0\nNODE 1 65536 5 30 5 5 Z - 0\nEND\n"
+  },
+  "stage": "stock18"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 109,
+   "sha256": "5eef20c95298bd7861876ffd7e73ea96538621389720eaf405648a0aaa76d6fd",
+   "text": "NATIVE-36-PORTFOLIOS 18 6 [('paid1', [45, 36, 0, 0]), ('fresh1', [44, 34, 0, 2]), ('free2', [46, 36, 0, 0])]\n"
+  },
+  "stage": "tariff-native"
+ },
+ {
+  "classification": "expected open threshold, not a successful closure",
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 2,
+  "out": {
+   "bytes": 1302,
+   "sha256": "76d59eb08b25b82521fa9fcd7df10e21c14695edb5092d818f879522124ea9f0",
+   "text": "BANK 1 40 5\nBANK 2 400 61\nBANK 3 5000 317\nBANK 4 60000 1642\nBANK 5 700000 8589\nINDEPENDENT 39 threshold 134 paid 135 settle 0\nHORIZON 0 input 10614 above 10614 max 174 maxClosed 0 totalCap 174 states 0 by 1:5 2:61 3:317 4:1642 5:8589\nHORIZON 1 input 10614 above 9962 max 146 maxClosed 134 totalCap 146 states 20056 by 1:1 2:45 3:289 4:1584 5:8043\nCAND 2 138 3 Y 112 0\nCAND 2 140 3 L 127 0\nCAND 2 140 3 L 172 0\nCAND 2 140 3 L 217 0\nCAND 2 140 3 L 271 0\nCAND 2 139 3 L 712 0\nCAND 2 139 3 L 721 0\nCAND 2 135 3 L 012 0\nCAND 2 135 3 L 013 0\nCAND 2 135 3 L 021 0\nCAND 2 135 3 L 023 0\nCAND 2 137 3 L 102 0\nCAND 2 135 3 L 107 0\nCAND 2 136 3 L 120 0\nCAND 2 135 3 L 142 0\nCAND 2 136 3 L 170 0\nCAND 2 137 3 L 201 0\nCAND 2 135 3 L 207 0\nCAND 2 136 3 L 210 0\nCAND 2 135 3 L 241 0\nCAND 2 136 3 L 270 0\nCAND 2 135 3 L 310 0\nCAND 2 135 3 L 312 0\nCAND 2 135 3 L 320 0\nCAND 2 135 3 L 321 0\nCAND 2 136 3 L 371 0\nCAND 2 136 3 L 372 0\nCAND 2 136 3 L 701 0\nCAND 2 136 3 L 702 0\nCAND 2 135 3 L 703 0\nCAND 2 136 3 L 710 0\nCAND 2 136 3 L 720 0\nCAND 2 136 3 L 741 0\nCAND 2 136 3 L 742 0\nCAND 2 136 4 R 1702 0\nCAND 2 136 4 R 2701 0\nCAND 2 136 4 R 4013 0\nCAND 2 136 4 R 4023 0\nCAND 2 135 4 R 4120 0\nCAND 2 135 4 R 4210 0\nHORIZON 2 input 9962 above 804 max 142 maxClosed 134 totalCap 142 states 3778294 by 1:0 2:0 3:34 4:208 5:562\n"
+  },
+  "stage": "threat39"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 100,
+   "sha256": "ecc182aa00965a01861a4c649e16cb18949d98001b12462daf7f1b4f1c51b6aa",
+   "text": "RECEIPT uncap-0-8 9245 1296 b7453386c0d803da0c9e35facf64364ec28427d6\nPASS exact bill slice 9245 0 8\n"
+  },
+  "stage": "uncap-9245-0-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "568904d099d53aa20b880192e39fb3d42018cc3e0131699d2e317c18f70fc04b",
+   "text": "RECEIPT uncap-16-8 9245 1291 c30d70314a1d8f9248abf9b793496687fcf2742b\nPASS exact bill slice 9245 16 8\n"
+  },
+  "stage": "uncap-9245-16-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "29c92428af0e0af7932de0c662e2c4e5f5783e419bb93e1c16050e9467502771",
+   "text": "RECEIPT uncap-24-8 9245 1285 6c4a49da910412deac4afe499242495b482c61d3\nPASS exact bill slice 9245 24 8\n"
+  },
+  "stage": "uncap-9245-24-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "569f407bd334776d0f8d3ede1ce5ad7dcb70ab5bf67d3295ef657a054f4e577d",
+   "text": "RECEIPT uncap-32-8 9245 1298 fa5f6a883e447320d16fa434b7cf256195731230\nPASS exact bill slice 9245 32 8\n"
+  },
+  "stage": "uncap-9245-32-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "8f8d270d14bc07173e83d11f350c207f4ce305b659138a275b647a7020eae90d",
+   "text": "RECEIPT uncap-40-8 9245 1278 a95593be1d52899bd08a57cae562019abd0aa6c6\nPASS exact bill slice 9245 40 8\n"
+  },
+  "stage": "uncap-9245-40-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 101,
+   "sha256": "55fcc4df3e4357f017558799dbb992fa86a46c58ab4fc5202f42cdd2e1b8830f",
+   "text": "RECEIPT uncap-48-6 9245 974 1e51ca98c2433bd37f47edf32a46ac417f58ba07\nPASS exact bill slice 9245 48 6\n"
+  },
+  "stage": "uncap-9245-48-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 100,
+   "sha256": "62db89397a442f4ca4e35a34055c483fe4f68b246881d3d15d39a28854035d10",
+   "text": "RECEIPT uncap-8-8 9245 1287 c200190180949ce6a8a26e6c3970f7824953f105\nPASS exact bill slice 9245 8 8\n"
+  },
+  "stage": "uncap-9245-8-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 99,
+   "sha256": "5a45949b4fcbf1ab29995d5c6c5614a67706ecb0b877998ebc2968c6c1e03d56",
+   "text": "RECEIPT uncap-0-2 9430 326 0eae020f1b0339f4698d072037f3e467c34d3c45\nPASS exact bill slice 9430 0 2\n"
+  },
+  "stage": "uncap-9430-0-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 100,
+   "sha256": "50983564e098819e6d3c0e0c95f41f0f4faa23aa6305a1ecfb164edfa22be375",
+   "text": "RECEIPT uncap-0-8 9479 1293 5357768ba4904ef8d135b64f6fc93bc1110c8a8b\nPASS exact bill slice 9479 0 8\n"
+  },
+  "stage": "uncap-9479-0-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 99,
+   "sha256": "688c3d9813f668433d0db6c9ff2254f037aa995c519f2df9b43f998d03b3d493",
+   "text": "RECEIPT uncap-8-4 9479 652 7d064b0d8c0e89bd129c2c1e1c2fcd0f6a072142\nPASS exact bill slice 9479 8 4\n"
+  },
+  "stage": "uncap-9479-8-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 100,
+   "sha256": "c9b9c8f7e63b9e0dc73c3fc486d273fb7c5137eaca1a46d046fceb085980b8e7",
+   "text": "RECEIPT uncap-0-8 9967 1312 1b66140ba4ea9fdd877d67d5e268cebfea7f0f45\nPASS exact bill slice 9967 0 8\n"
+  },
+  "stage": "uncap-9967-0-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 652,
+   "sha256": "696ee0bfb5dd03b9e66b6fb5da78537abd6db861e28c8608d3aec6a3e068fde9",
+   "text": "{'partial': True, 'worlds': 986410, 'mass': 3628800, 'nodes': 741, 'counts': defaultdict(<class 'int'>, {'six': 3, 'old5': 181, 'old4': 22, 'new4': 34}), 'signed': defaultdict(<function <lambda> at 0x7fe67e7a5580>, {'six': [362, 97, 0, 0], 'old5': [5801, 1001, 0, 0], 'old4': [1379, 644, 6, 120], 'new4': [1657, 1040, 9, 175]}), 'R6': [[27, 95, 98, 3, 'look-27.txt'], [31, 128, 130, 2, 'fast-31.txt'], [39, 131, 134, 3, 'held-39.txt']], 'covered': 3092, 'subsumed5': [3, 81, 85, 86, 90, 91], 'subsumed4': [], 'gain6': 8, 'gain4': 13, 'upperDrop4': 877, 'strict4': [393, 256, 2, 102], 'fixed': [1200779, 1261178], 'globalBracket': [15464681, 21318993]}\n"
+  },
+  "stage": "union25"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "04dfb77c050f482f4c0e7827d642be59991bbff700594b4773ed1d060dceb605",
+   "text": "RECEIPT width 143 532 47db2a8f1d74704c745ba253019625dfee294634\n"
+  },
+  "stage": "width-143"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "bcda0cd4f40ab5915891940c103540ec298a36beb5ac9cdeec16ebf230169cfc",
+   "text": "RECEIPT width 1527 536 bfc220d86e3f20629c9f22a6baa61e6cc08355c0\n"
+  },
+  "stage": "width-1527"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "7f09ce5d6da9f749f9b4b767c17350d20d0ec9204364a6797fac52c802cc1f8a",
+   "text": "RECEIPT width 1645 538 bf59191decdf1e8d43812635f0da3b22aafaed06\n"
+  },
+  "stage": "width-1645"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "7a8eafd9dc5978e1420edb1e6df38df52ccf23c5b5e0af4f77ffaef45b895977",
+   "text": "RECEIPT width 178 533 1ed5776c9dac5f1dac291d705ea135cce4bc9221\n"
+  },
+  "stage": "width-178"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "29ff1b9fd30e9d19776e698ce71a7a36a836b951fd613ecef551261fe4ee5363",
+   "text": "RECEIPT width 388 534 1e2e1569479b0f689ee112181a34dec1ebbc4e0b\n"
+  },
+  "stage": "width-388"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "a49918b5aef6a96a1dc76fb873d50bd5921f740ccf99bfeba783bc8f6358532b",
+   "text": "RECEIPT width 394 537 1142909d1d9601457465e7bde772353f60ac0ad7\n"
+  },
+  "stage": "width-394"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "78db6295ac725a1ec6335897670ea869e429bee55e2576c2c66060ca974bf6a3",
+   "text": "RECEIPT width 407 535 65a4aa9495e71a0af4f56c2864f9c0c5a3223d07\n"
+  },
+  "stage": "width-407"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "56080986fb340ffcd79ecab6e21e3d5daba0c8a24fb0b701aa85abb0856482b2",
+   "text": "RECEIPT width 5671 552 44b1458cf953ad89af56d4a26a46268b74a1ff63\n"
+  },
+  "stage": "width-5671"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "368b96c6dbc7737d45453a8fd1a4b5c18f721806d035f4ca8a6e7d09a6d90308",
+   "text": "RECEIPT width 7488 548 6bda0e0c0bb598e1dc32b78b5b027512db13b3de\n"
+  },
+  "stage": "width-7488"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "bbb46f8b5df69bf98e9d1db7ac8410a0e61600e0ecc29999838821f087e141db",
+   "text": "RECEIPT width 7703 547 27ead5aac9b1c7519b5970ae5fb2eef653f3c1a6\n"
+  },
+  "stage": "width-7703"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "9d46f90bab62701ba7149ab0169cf91fa40be7d9702686c9689b00fcd8054ae1",
+   "text": "RECEIPT width 9245 535 21f014fd827f33bba9d8cf5fdeedba3f1f22b8fc\n"
+  },
+  "stage": "width-9245"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "7e18ce84e440006aaab12b02c923f20ae26f3bd5cce18d3633e21b2cb93aa4c0",
+   "text": "RECEIPT width 9430 542 fcb47032908412e54f235d4e8ec8e0a3076e0d81\n"
+  },
+  "stage": "width-9430"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "c9dde37b0f418f974d1840b88afb1734f19a9d5087ee1e73b64d0f4ecc065601",
+   "text": "RECEIPT width 9479 554 72e71e98adfb9ed22edf28373ebaf6475d661672\n"
+  },
+  "stage": "width-9479"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "749e3febb83a214f1611abef2068683b25d5d8f8dd2bd30fe77c94e807b0811e",
+   "text": "RECEIPT width 9967 535 d2fe3c28e6a432985a3e4f67ca8a53ed88f4d326\n"
+  },
+  "stage": "width-9967"
+ }
+]

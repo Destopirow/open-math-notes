@@ -1,0 +1,18 @@
+{
+ "failed": {
+  "classification": "1450 MiB Node heap limit before completed retry; not mathematical counterexample and not counted as passed",
+  "err": {
+   "bytes": 856,
+   "sha256": "9d710cefa488e8c986ada72d4efbda6a3ef31f16837689ad87354ef8daf26985",
+   "text": "\n<--- Last few GCs --->\n\n[204:0x40ebf000]   204380 ms: Scavenge 1428.7 (1438.3) -> 1421.9 (1454.8) MB, pooled: 0 MB, 7.02 / 0.00 ms  (average mu = 0.220, current mu = 0.131) allocation failure; \n[204:0x40ebf000]   205837 ms: Mark-Compact (reduce) 1422.0 (1454.8) -> 1421.9 (1424.3) MB, pooled: 0 MB, 1447.73 / 0.00 ms  (+ 0.8 ms in 1 steps since start of marking, biggest step 0.8 ms, walltime since start of marking 1457 ms) (average mu = 0.242, cur\nFATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\n----- Native stack trace -----\n\n 1: 0x920550  [node]\n 2: 0x759596 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]\n 3: 0xc98e80  [node]\n 4: 0xc98f7f  [node]\n 5: 0xf48d55  [node]\n 6: 0xf48d82  [node]\n 7: 0xf4907c  [node]\n 8: 0xf5ae0a  [node]\n 9: 0xf5f2c0  [node]\n10: 0x1a63c41  [node]\n"
+  },
+  "exit": 134,
+  "out": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "stage": "agenda-5671"
+ },
+ "successful_retry": "agenda-5671, front-5671, width-5671 in ROOT-RECEIPTS; 3200 MiB heap"
+}

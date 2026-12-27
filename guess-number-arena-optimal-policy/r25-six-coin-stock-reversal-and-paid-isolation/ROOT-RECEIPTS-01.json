@@ -1,0 +1,1669 @@
+[
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 90,
+   "sha256": "59efd9b46dc1391dbc311a0366bf090cbeecae2127a2ed9fde537e23d6d3b4fe",
+   "text": "RECEIPT agenda 143 40960 fd32387e9a9650713569b60ee257936fbdf5a00a\nVALUES 31 31 9 31 31 34\n"
+  },
+  "stage": "agenda-143"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 92,
+   "sha256": "143f94d149ea2aacca8ad08ac439bd449c9b619b4152a0c5c17080c3cd73ea83",
+   "text": "RECEIPT agenda 1527 46409 43d4c7a8658025b03785879a65784a24221160d2\nVALUES 32 32 17 32 32 45\n"
+  },
+  "stage": "agenda-1527"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 92,
+   "sha256": "e654ccd6ca202b77312536817aa167e856f770eb9767f29b3146f49013807081",
+   "text": "RECEIPT agenda 1645 26445 8284a95786db7a1f4f10e29a42540ebe32fb6e92\nVALUES 39 38 20 39 38 19\n"
+  },
+  "stage": "agenda-1645"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "556f7f35ad75504837a4555c4dc29b120a6e0affeea8529efecf43ee6f7257fa",
+   "text": "RECEIPT agenda 178 24363 2868f362ca499ef3792b9b3195ca45e02a889f8c\nVALUES 41 41 24 41 41 18\n"
+  },
+  "stage": "agenda-178"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "29b843fe402b6b5ca02152736413c55c0e09eeb055c10e2a9aaa5a91ae99c1e6",
+   "text": "RECEIPT agenda 388 41611 3d3163fb710b402f36b01233f963bfe935998b4d\nVALUES 35 35 13 35 35 38\n"
+  },
+  "stage": "agenda-388"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "bac91bfebcf1d2145185f50511a3b452d3af43d7172414528f668c252ce9aaaf",
+   "text": "RECEIPT agenda 394 43064 b5b3a8c110ac5676b8cce175c1f0286daa737dbe\nVALUES 39 39 21 39 39 41\n"
+  },
+  "stage": "agenda-394"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "294cf83f329cb4974e8875cfb764c4fc8eff0790b51d23def6d30b731cac7cd2",
+   "text": "RECEIPT agenda 407 18081 0fbc2998ca6e5b06be6f6d0766c1c7b626939e65\nVALUES 41 41 24 41 41 10\n"
+  },
+  "stage": "agenda-407"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 96,
+   "sha256": "34fb747a9a2239e26a068d1101a642a9f0f74c46de66d8eca8ec2f3711c42929",
+   "text": "RECEIPT agenda 5671 11907 fdc1d045a0255a872e6debc2e76afb157a305407\nVALUES 130 108 125 130 130 0\n"
+  },
+  "stage": "agenda-5671"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 92,
+   "sha256": "0bba822e432bf6e81efbf9cbaaad4e57674e5e11a22740842a5cb0f5dc65bca5",
+   "text": "RECEIPT agenda 7488 60795 8c345a6269661a836c7162a2b96d3fb0f6ac2868\nVALUES 82 66 81 82 81 63\n"
+  },
+  "stage": "agenda-7488"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 94,
+   "sha256": "ded9da98131dde11f6ec1ed0918b2a76d096d7847893618cafe23ac787cd65b7",
+   "text": "RECEIPT agenda 7703 112874 866120afc9f88cca85efb5cbdbf9faf83c67c6a7\nVALUES 40 40 21 40 40 126\n"
+  },
+  "stage": "agenda-7703"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 92,
+   "sha256": "810229cfb6f755111523a4ccdc4b3fe86f6c96cbabc5ed249950a91fa07194a4",
+   "text": "RECEIPT agenda 9245 53065 4b4a9554c0551fe3726c19a549e945dc983a07d2\nVALUES 33 33 18 33 33 53\n"
+  },
+  "stage": "agenda-9245"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "64d2dd396b6a0cf1748abcea5cf3a19aa0ff9ec5f97aecaeee28e640e821f475",
+   "text": "RECEIPT agenda 9430 12027 8f030244927bffd85a877f2257f10ea3f09f3e08\nVALUES 42 42 24 42 42 1\n"
+  },
+  "stage": "agenda-9430"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 92,
+   "sha256": "5f0a2d58f0b4064ef716f8e39fac9c4381c6da13641de1ef5d6e309c2cc49f81",
+   "text": "RECEIPT agenda 9479 21095 fc270339ab8b1cb8607c937bd4a9f4d9ff95e7ae\nVALUES 46 45 26 46 45 11\n"
+  },
+  "stage": "agenda-9479"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 91,
+   "sha256": "ef38e3f127ab11f366fd706bffdd58a3cd5e24445aa423e9e96e1d7c59280e8c",
+   "text": "RECEIPT agenda 9967 16473 dd924e6c0bda863db36e9d635c42dee8b2b35adf\nVALUES 78 78 36 78 78 7\n"
+  },
+  "stage": "agenda-9967"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 94,
+   "sha256": "5dcf552fd9370c2e28e22f4ebeb56106e38bd15b5370a59def5a603c22d8d07b",
+   "text": "CROSS-SEAMS 11000000000 9000000000 11000000000 10000000000 support [1, 3, 1, 3, 4] CASH-39 24\n"
+  },
+  "stage": "check-ranks"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "f82826f26935b9e166f11a0660ae970c9f173646e42c31415f8cd7f1a03a8c6c",
+   "text": "RECEIPT cover 9479 2451 3d37216035140f1db67acdb3a8a270f58de56a72\nCOVER 125 [ 45, 36, 0, 0 ] 2 [ 46, 36, 0, 0 ]\n"
+  },
+  "stage": "cover36"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 323,
+   "sha256": "3a94e242ebc1ce6899e0893231b1ebd41ad4fb9e2b42265166101374a3dffb63",
+   "text": "BANK 1 40 3\nBANK 2 400 46\nBANK 3 5000 259\nBANK 4 60000 1285\nBANK 6 8000000 24757\nINDEPENDENT 18 threshold 90 paid 88 settle 0\nHORIZON 0 input 26350 above 1301 max 94 maxClosed 90 totalCap 94 states 0 by 1:0 2:0 3:0 4:15 6:1286\nHORIZON 1 input 1301 above 0 max 90 maxClosed 90 totalCap 90 states 2206 by 1:0 2:0 3:0 4:0 6:0\n"
+  },
+  "stage": "cut18"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 430,
+   "sha256": "f02b3eaec780208e2d80443bb83918ad135b1406caa046f0384fabc480d3ad98",
+   "text": "BANK 1 40 4\nBANK 2 400 59\nBANK 3 5000 361\nBANK 4 60000 2836\nBANK 5 700000 18055\nINDEPENDENT 27 threshold 98 paid 95 settle 0\nHORIZON 0 input 21315 above 21315 max 112 maxClosed 0 totalCap 112 states 0 by 1:4 2:59 3:361 4:2836 5:18055\nHORIZON 1 input 21315 above 10 max 101 maxClosed 98 totalCap 101 states 31147 by 1:0 2:0 3:0 4:2 5:8\nHORIZON 2 input 10 above 0 max 98 maxClosed 98 totalCap 98 states 32940 by 1:0 2:0 3:0 4:0 5:0\n"
+  },
+  "stage": "cut27"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 101,
+   "sha256": "f02317b66ea89ce4334eab5de36bfc9d0cadc68b747578554e1eb9642a7653a0",
+   "text": "SIX-BASES [\n  [ 18, 87, 90, 0 ],\n  [ 27, 92, 95, 0 ],\n  [ 31, 126, 128, 0 ],\n  [ 39, 128, 131, 0 ]\n]\n"
+  },
+  "stage": "early-ledger6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 282,
+   "sha256": "9d298348ebc74781bc73814aaaacb0247a7b9de6b99dd7b1cc89578a97b99c30",
+   "text": "ORIGINAL-PLAY [('six-18.out', 90, [90, 18, 0, 0]), ('held-27.txt', 95, [95, 27, 0, 0]), ('look-27.txt', 95, [98, 27, 0, 0]), ('fast-31.txt', 128, [130, 31, 0, 0]), ('fast6-31.txt', 128, [129, 31, 0, 0]), ('held-31.txt', 128, [128, 31, 0, 0]), ('held-39.txt', 131, [134, 39, 0, 0])]\n"
+  },
+  "stage": "early-native6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 16,
+   "sha256": "f61f8fe2859f8a0a5d3c07b054ee3baab0162de3b14c454c2acaf45c10fdc65d",
+   "text": "ENTRANCES 31 51\n"
+  },
+  "stage": "entrances"
+ },
+ {
+  "err": {
+   "bytes": 196,
+   "sha256": "56bc8debbfd1cc3f969c21efbdc2f2438efd14edda659abe7d0629cd0c897789",
+   "text": "BANK 1 40 8\nBANK 2 400 121\nBANK 3 5000 800\nBANK 4 60000 6086\nBANK 6 8000000 283355\nWINDOW 1 0 states 8\nWINDOW 2 0 states 138\nWINDOW 3 0 states 1045\nWINDOW 4 2 states 7842\nWINDOW 6 3 states 240751\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1293,
+   "sha256": "188cc1b244ad20c9ab84e11d0f8a7be7f249532b833766337ce391cc34a62e23",
+   "text": "WINDOW 31 seed 128 allowed 5 freshUB 130 paidUB 136\nDIST 129 3\nDIST 130 2\nWIN 129 129 R 754308 0\nWIN 130 130 G 0807 1\nWINDOW-END 130 136\nNODE 0 2147483647 6 94 130 130 G 0807 1\nNODE 1 65791 5 78 36 36 R 462518 0\nNODE 2 1 4 14 4 4 Z - 0\nNODE 2 2 4 14 4 4 Z - 0\nNODE 2 4 4 14 4 4 Z - 0\nNODE 2 8 4 14 4 4 Z - 0\nNODE 2 16 4 14 4 4 Z - 0\nNODE 2 32 4 14 4 4 Z - 0\nNODE 2 65728 4 14 12 12 L 127 0\nNODE 3 64 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 3 65536 3 6 6 6 Z - 0\nNODE 1 40704 5 78 32 32 R 254313 0\nNODE 2 256 4 14 4 4 Z - 0\nNODE 2 2048 4 14 4 4 Z - 0\nNODE 2 4096 4 14 4 4 Z - 0\nNODE 2 1024 4 14 4 4 Z - 0\nNODE 2 512 4 14 8 8 Z - 0\nNODE 2 32768 4 14 8 8 Z - 0\nNODE 1 24576 5 78 8 8 R 126854 0\nNODE 2 16384 4 14 4 4 Z - 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 1 452067328 5 78 30 30 R 301543 0\nNODE 2 33685504 4 14 6 6 L 127 0\nNODE 3 33554432 3 6 3 3 Z - 0\nNODE 3 131072 3 6 3 3 Z - 0\nNODE 2 268435456 4 14 4 4 Z - 0\nNODE 2 1048576 4 14 4 4 Z - 0\nNODE 2 2097152 4 14 4 4 Z - 0\nNODE 2 4194304 4 14 4 4 Z - 0\nNODE 2 8388608 4 14 4 4 Z - 0\nNODE 2 134217728 4 14 4 4 Z - 0\nNODE 1 1695285248 5 78 24 24 R 124307 0\nNODE 2 67108864 4 14 4 4 Z - 0\nNODE 2 524288 4 14 4 4 Z - 0\nNODE 2 1073741824 4 14 4 4 Z - 0\nNODE 2 262144 4 14 4 4 Z - 0\nNODE 2 536870912 4 14 4 4 Z - 0\nNODE 2 16777216 4 14 4 4 Z - 0\nEND\n"
+  },
+  "stage": "fast31"
+ },
+ {
+  "err": {
+   "bytes": 108,
+   "sha256": "db78027581644ea2608d27c7f7f4eae06088c3d550841c366d78f524649fd6e7",
+   "text": "BANK 1 40 8\nBANK 2 400 121\nBANK 3 5000 800\nBANK 4 60000 6086\nBANK 6 8000000 283355\nWINDOW 6 3 states 232909\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1345,
+   "sha256": "b1a17271446557537cde8072a367940b77c30e0a926bc196e5265e5d9f5ee80b",
+   "text": "WINDOW 31 seed 128 allowed 3 freshUB 130 paidUB 136\nDIST 129 2\nDIST 130 1\nWIN 129 129 R 754308 0\nWINDOW-END 129 136\nNODE 0 2147483647 6 94 129 130 R 754308 0\nNODE 1 102891535 5 30 27 27 G 4408 1\nNODE 2 2097155 4 14 9 9 R 251 0\nNODE 3 1 3 6 3 3 Z - 0\nNODE 3 2 3 6 3 3 Z - 0\nNODE 3 2097152 3 6 3 3 Z - 0\nNODE 2 12 4 14 6 6 L 271 0\nNODE 3 8 3 6 3 3 Z - 0\nNODE 3 4 3 6 3 3 Z - 0\nNODE 2 131072 4 14 4 4 Z - 0\nNODE 2 33554432 4 14 4 4 Z - 0\nNODE 2 67108864 4 14 4 4 Z - 0\nNODE 1 1350631664 5 30 32 32 G 0708 2\nNODE 2 8388608 4 14 4 4 Z - 0\nNODE 2 65536 4 14 8 8 Z - 0\nNODE 2 48 4 14 6 6 R 431 0\nNODE 3 16 3 6 3 3 Z - 0\nNODE 3 32 3 6 3 3 Z - 0\nNODE 2 192 4 14 6 6 L 127 0\nNODE 3 64 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 2 1073741824 4 14 4 4 Z - 0\nNODE 2 268435456 4 14 4 4 Z - 0\nNODE 1 6400 5 30 12 12 L 1320 0\nNODE 2 256 4 14 4 4 Z - 0\nNODE 2 4096 4 14 4 4 Z - 0\nNODE 2 2048 4 14 4 4 Z - 0\nNODE 1 34304 5 30 20 20 L 4257 0\nNODE 2 1024 4 14 4 4 Z - 0\nNODE 2 512 4 14 8 8 Z - 0\nNODE 2 32768 4 14 8 8 Z - 0\nNODE 1 24576 5 30 8 8 R 1268 0\nNODE 2 16384 4 14 4 4 Z - 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 1 262144 5 30 5 5 Z - 0\nNODE 1 689438720 5 30 20 20 G 7207 1\nNODE 2 16777216 4 14 4 4 Z - 0\nNODE 2 1048576 4 14 4 4 Z - 0\nNODE 2 524288 4 14 4 4 Z - 0\nNODE 2 134217728 4 14 4 4 Z - 0\nNODE 2 536870912 4 14 4 4 Z - 0\nNODE 1 4194304 5 30 5 5 Z - 0\nEND\n"
+  },
+  "stage": "fast6-31"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 98,
+   "sha256": "94cf39047c7242f810e02603c92fc640aac4f8f2713c33f031a1c2bce616885a",
+   "text": "RECEIPT freshOne 9479 1292 dcba78cfca6d377099191f3d0f61d1f95870663d\nFRESH-ONE 44 [ 44, 34, 0, 2 ]\n"
+  },
+  "stage": "freshOne36"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "fa5c1edeb3ba753a1a3f83def35592d4e2464e17f7a729188f4aac28edd9aeae",
+   "text": "RECEIPT front 143 101 39b7e72c883e7090a67460b1ea9708a9f2e55ff8\n"
+  },
+  "stage": "front-143"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "a086dfd41ec1ef7b427a2f1e81f18114c2bf6b9233911b83e2a00a5db93fc83d",
+   "text": "RECEIPT front 1527 104 0685e3b51f289f136660024dae147f07b6619a7d\n"
+  },
+  "stage": "front-1527"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "f3c1e34bcfc00aa5f30d2a27140a66988cc680a22fb3f764c39f73e1a27b60ad",
+   "text": "RECEIPT front 1645 104 ccb2717b69f7c819f9c9ced7ff4835fda29600bf\n"
+  },
+  "stage": "front-1645"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "ad98c0eb00952c34b702d3d072b4879cd1c81d9518509e27afdf9b90e89173e2",
+   "text": "RECEIPT front 178 103 3372e9b0b341e4a22f8d63ca746dc8e03fb5408e\n"
+  },
+  "stage": "front-178"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "3a3a102fc914cd1fcc457946111298c92e88226e9ad2fdfc2c650d129a8e3024",
+   "text": "RECEIPT front 388 103 2d0021d42cce4cca85acc1d590b1d28ce7862985\n"
+  },
+  "stage": "front-388"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "88643a41284982b9e481a7de1a248d81e665922747f542620e4861c2b578766c",
+   "text": "RECEIPT front 394 103 24696beba8f8a5c67adba47fdbf18d88f70145dc\n"
+  },
+  "stage": "front-394"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 63,
+   "sha256": "7ed493c21063d0229dcf1d39834de9af7357fe64c9bbfc332cb62069dfbf7f4c",
+   "text": "RECEIPT front 407 103 3f51d9a4c79f1df145df4cc772c22e038e7b0f5d\n"
+  },
+  "stage": "front-407"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "a4f758f6e31fdc4e9fa2da87d0a415b51398a5d721d2e924ce91fbf8255848d8",
+   "text": "RECEIPT front 5671 118 fc12a6531c3cb253f81c4fe16420a13a7b15209b\n"
+  },
+  "stage": "front-5671"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "dcdc1ea64bbe5dabfa96793e1e5f2e60ca8041197f79aee74eaaa2ba22c59293",
+   "text": "RECEIPT front 7488 109 6d1cc86ee325605dfc5c7547422ac9af5a3b458b\n"
+  },
+  "stage": "front-7488"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "e700aa5698350be48b80e111f08519508b8b01bcf94c5e34f0a76e9d7f1b9932",
+   "text": "RECEIPT front 7703 109 d15ce81d092cc9f8683c76cde3077cc7ce99e339\n"
+  },
+  "stage": "front-7703"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "76e26fe15feb506899c68ce4fe00a5b1eac5450f6608010b101fb83b7fae559c",
+   "text": "RECEIPT front 9245 104 f19ad7b332eeaac0cb41761ddbef5e015732f851\n"
+  },
+  "stage": "front-9245"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "a1d7fc433e0ebd5929e247a0770b79301fc5b90868a605d6b8a78b3f7ee50b25",
+   "text": "RECEIPT front 9430 106 cc6fa8d7a032b54187fce6b135d8b2f78ee7ea2a\n"
+  },
+  "stage": "front-9430"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "9b3eeab0c97b4865ae4bc88f3ae5ce59f7f0c25d99b279e4f8cbce72fa7716b4",
+   "text": "RECEIPT front 9479 111 aac32ed7adfaf8086ec06d628951cc421351ae87\n"
+  },
+  "stage": "front-9479"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 64,
+   "sha256": "0d548075c7cd6ca91683b05896255543a537299ca2e8c6799d3aba52ed69ff06",
+   "text": "RECEIPT front 9967 103 bbc5c57f37a26f7c5da7a4f0e5cd5c5a6a5e5336\n"
+  },
+  "stage": "front-9967"
+ },
+ {
+  "err": {
+   "bytes": 103,
+   "sha256": "4b0870f58bb3f2ea9eae9a17644d63f5fc4e4e9b2d6e87d4daf8a59e54af9c81",
+   "text": "BANK 1 40 4\nBANK 2 400 59\nBANK 3 5000 361\nBANK 4 60000 2836\nBANK 5 700000 18055\nHELD 95 95 states 2522\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1246,
+   "sha256": "054d3d98536f4ede99f974bb14c5003cf86b227e054ea9fe325e5a1de519a1a4",
+   "text": "HELD 27 95 95 PAID-CAP 108\nCELL 9232 12 12\nCELL 1081634 18 18\nCELL 2293953 21 21\nCELL 4456448 8 8\nCELL 25713164 28 28\nCELL 100663296 8 8\nCERTIFIED-FIXED 27 95 95\nNODE 1 9232 5 30 12 12 R 7184 0\nNODE 2 1024 4 14 4 4 Z - 0\nNODE 2 16 4 14 4 4 Z - 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 1 1081634 5 30 18 18 R 6517 0\nNODE 2 34 4 14 6 6 L 183 0\nNODE 3 2 3 6 3 3 Z - 0\nNODE 3 32 3 6 3 3 Z - 0\nNODE 2 256 4 14 4 4 Z - 0\nNODE 2 32768 4 14 4 4 Z - 0\nNODE 2 1048576 4 14 4 4 Z - 0\nNODE 1 2293953 5 30 21 21 L 1372 0\nNODE 2 131201 4 14 9 9 L 518 0\nNODE 3 1 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 3 131072 3 6 3 3 Z - 0\nNODE 2 65536 4 14 4 4 Z - 0\nNODE 2 64 4 14 4 4 Z - 0\nNODE 2 2097152 4 14 4 4 Z - 0\nNODE 1 4456448 5 30 8 8 R 3174 0\nNODE 2 4194304 4 14 4 4 Z - 0\nNODE 2 262144 4 14 4 4 Z - 0\nNODE 1 25713164 5 30 28 28 R 1347 0\nNODE 2 524288 4 14 4 4 Z - 0\nNODE 2 6152 4 14 9 9 L 182 0\nNODE 3 2048 3 6 3 3 Z - 0\nNODE 3 8 3 6 3 3 Z - 0\nNODE 3 4096 3 6 3 3 Z - 0\nNODE 2 16900 4 14 9 9 R 184 0\nNODE 3 16384 3 6 3 3 Z - 0\nNODE 3 4 3 6 3 3 Z - 0\nNODE 3 512 3 6 3 3 Z - 0\nNODE 2 25165824 4 14 6 6 L 528 0\nNODE 3 16777216 3 6 3 3 Z - 0\nNODE 3 8388608 3 6 3 3 Z - 0\nNODE 1 100663296 5 30 8 8 R 3174 0\nNODE 2 67108864 4 14 4 4 Z - 0\nNODE 2 33554432 4 14 4 4 Z - 0\n"
+  },
+  "stage": "held-27"
+ },
+ {
+  "err": {
+   "bytes": 106,
+   "sha256": "375f44110c59e2c5d5d68cd5f1a10f7ea92aadf6ae170e41897c2b8906305926",
+   "text": "BANK 1 40 8\nBANK 2 400 121\nBANK 3 5000 800\nBANK 4 60000 6086\nBANK 6 8000000 283355\nHELD 128 128 states 77\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1428,
+   "sha256": "4cbcf65187b9df28b8bd36a12442edcb4423c66d45b98f323fded2bfe246bacb",
+   "text": "HELD 31 128 128 PAID-CAP 136\nCELL 15 16 16\nCELL 6400 12 12\nCELL 58880 26 26\nCELL 12582912 8 8\nCELL 33685504 8 8\nCELL 67174640 25 25\nCELL 406585344 21 21\nCELL 1627389952 12 12\nCERTIFIED-FIXED 31 128 128\nNODE 1 15 5 30 16 16 R 7251 0\nNODE 2 1 4 14 4 4 Z - 0\nNODE 2 2 4 14 4 4 Z - 0\nNODE 2 4 4 14 4 4 Z - 0\nNODE 2 8 4 14 4 4 Z - 0\nNODE 1 6400 5 30 12 12 L 1320 0\nNODE 2 256 4 14 4 4 Z - 0\nNODE 2 4096 4 14 4 4 Z - 0\nNODE 2 2048 4 14 4 4 Z - 0\nNODE 1 58880 5 30 26 26 L 7217 0\nNODE 2 17408 4 14 6 6 L 127 0\nNODE 3 1024 3 6 3 3 Z - 0\nNODE 3 16384 3 6 3 3 Z - 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 2 512 4 14 8 8 Z - 0\nNODE 2 32768 4 14 8 8 Z - 0\nNODE 1 12582912 5 30 8 8 R 4307 0\nNODE 2 8388608 4 14 4 4 Z - 0\nNODE 2 4194304 4 14 4 4 Z - 0\nNODE 1 33685504 5 30 8 8 G 0708 2\nNODE 2 131072 4 14 4 4 Z - 0\nNODE 2 33554432 4 14 4 4 Z - 0\nNODE 1 67174640 5 30 25 25 L 7281 0\nNODE 2 67108864 4 14 4 4 Z - 0\nNODE 2 208 4 14 9 9 L 218 0\nNODE 3 16 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 3 64 3 6 3 3 Z - 0\nNODE 2 32 4 14 4 4 Z - 0\nNODE 2 65536 4 14 8 8 Z - 0\nNODE 1 406585344 5 30 21 21 R 4312 0\nNODE 2 2097152 4 14 4 4 Z - 0\nNODE 2 268435456 4 14 4 4 Z - 0\nNODE 2 134217728 4 14 4 4 Z - 0\nNODE 2 1835008 4 14 9 9 L 708 0\nNODE 3 524288 3 6 3 3 Z - 0\nNODE 3 262144 3 6 3 3 Z - 0\nNODE 3 1048576 3 6 3 3 Z - 0\nNODE 1 1627389952 5 30 12 12 R 4307 0\nNODE 2 1073741824 4 14 4 4 Z - 0\nNODE 2 536870912 4 14 4 4 Z - 0\nNODE 2 16777216 4 14 4 4 Z - 0\n"
+  },
+  "stage": "held-31"
+ },
+ {
+  "err": {
+   "bytes": 105,
+   "sha256": "0317a11adc875d3a49439fa99eded072ddaff1f488231547c8dc50ace96f1a18",
+   "text": "BANK 1 40 5\nBANK 2 400 61\nBANK 3 5000 317\nBANK 4 60000 1642\nBANK 5 700000 8589\nHELD 134 140 states 61746\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1795,
+   "sha256": "84a887fb499f93d3a25bc38031cd6543906e32c693fd867f88b4b1d5fef7cd6a",
+   "text": "HELD 39 134 140 PAID-CAP 168\nCELL 7 12 12\nCELL 570425464 21 21\nCELL 6442500224 22 22\nCELL 25771836160 37 37\nCELL 516971052032 42 48\nCERTIFIED-FIXED 39 134 140\nNODE 1 7 5 30 12 12 R 4023 0\nNODE 2 1 4 14 4 4 Z - 0\nNODE 2 2 4 14 4 4 Z - 0\nNODE 2 4 4 14 4 4 Z - 0\nNODE 1 570425464 5 30 21 21 R 4201 0\nNODE 2 64 4 14 4 4 Z - 0\nNODE 2 56 4 14 9 9 R 273 0\nNODE 3 32 3 6 3 3 Z - 0\nNODE 3 8 3 6 3 3 Z - 0\nNODE 3 16 3 6 3 3 Z - 0\nNODE 2 33554432 4 14 4 4 Z - 0\nNODE 2 536870912 4 14 4 4 Z - 0\nNODE 1 6442500224 5 30 22 22 L 7023 0\nNODE 2 4294967296 4 14 4 4 Z - 0\nNODE 2 32896 4 14 6 6 L 217 0\nNODE 3 32768 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 2 16384 4 14 8 8 Z - 0\nNODE 2 2147483648 4 14 4 4 Z - 0\nNODE 1 25771836160 5 30 37 37 L 721 0\nNODE 2 65536 4 22 8 8 Z - 0\nNODE 2 393984 4 22 12 12 R 0712 0\nNODE 3 131072 3 6 3 3 Z - 0\nNODE 3 512 3 6 3 3 Z - 0\nNODE 3 256 3 6 3 3 Z - 0\nNODE 3 262144 3 6 3 3 Z - 0\nNODE 2 25770328064 4 22 9 9 R 4023 0\nNODE 3 17179869184 3 6 3 3 Z - 0\nNODE 3 524288 3 6 3 3 Z - 0\nNODE 3 8589934592 3 6 3 3 Z - 0\nNODE 2 1048576 4 22 8 8 Z - 0\nNODE 1 516971052032 5 30 42 48 L 213 0\nNODE 2 104236843008 4 22 13 13 R 4710 0\nNODE 3 103079215104 3 6 4 4 R 30 0\nNODE 4 34359738368 2 2 2 2 Z - 0\nNODE 4 68719476736 2 2 2 2 Z - 0\nNODE 3 16777216 3 6 3 3 Z - 0\nNODE 3 67108864 3 6 3 3 Z - 0\nNODE 3 1073741824 3 6 3 3 Z - 0\nNODE 2 412316875776 4 22 14 14 R 7103 0\nNODE 3 274877908992 3 6 4 4 L 72 0\nNODE 4 2048 2 2 2 2 Z - 0\nNODE 4 274877906944 2 2 2 2 Z - 0\nNODE 3 9216 3 6 4 4 L 71 0\nNODE 4 1024 2 2 2 2 Z - 0\nNODE 4 8192 2 2 2 2 Z - 0\nNODE 3 4096 3 6 3 3 Z - 0\nNODE 3 137438953472 3 6 3 3 Z - 0\nNODE 2 417333248 4 22 15 15 R 4120 0\nNODE 3 134217728 3 6 3 3 Z - 0\nNODE 3 4194304 3 6 3 3 Z - 0\nNODE 3 2097152 3 6 3 3 Z - 0\nNODE 3 8388608 3 6 3 3 Z - 0\nNODE 3 268435456 3 6 3 3 Z - 0\n"
+  },
+  "stage": "held-39"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 66,
+   "sha256": "f29309dd720ee74f8391e1f496fbc79845d12bd8a152f4b2ba56d5126bc1038a",
+   "text": "PINNED-PARENTS [(18, 928), (27, 960), (31, 928), (39, 960)] 137 4\n"
+  },
+  "stage": "inputs"
+ },
+ {
+  "classification": "expected open threshold, not a successful closure",
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 2,
+  "out": {
+   "bytes": 636,
+   "sha256": "661e2a269016167e6101c96058fd7be0283f38b8284e84a9ff663d153a3c304d",
+   "text": "BANK 1 40 8\nBANK 2 400 121\nBANK 3 5000 800\nBANK 4 60000 6086\nBANK 6 8000000 283355\nINDEPENDENT 31 threshold 129 paid 119 settle 0\nHORIZON 0 input 290370 above 290370 max 141 maxClosed 0 totalCap 141 states 0 by 1:8 2:121 3:800 4:6086 6:283355\nHORIZON 1 input 290370 above 2 max 130 maxClosed 129 totalCap 130 states 362356 by 1:0 2:0 3:0 4:1 6:1\nHORIZON 2 input 2 above 1 max 130 maxClosed 129 totalCap 130 states 362386 by 1:0 2:0 3:0 4:1 6:0\nHORIZON 3 input 1 above 1 max 130 maxClosed 0 totalCap 130 states 362409 by 1:0 2:0 3:0 4:1 6:0\nHORIZON 4 input 1 above 1 max 130 maxClosed 0 totalCap 130 states 362438 by 1:0 2:0 3:0 4:1 6:0\n"
+  },
+  "stage": "iso31-129"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 346,
+   "sha256": "a8e3d9301c571fa6a07388fd340271d32fe7d189f06082cbfd23980c8edb5cbb",
+   "text": "BANK 1 40 8\nBANK 2 400 121\nBANK 3 5000 800\nBANK 4 60000 6086\nBANK 6 8000000 283355\nINDEPENDENT 31 threshold 130 paid 119 settle 0\nHORIZON 0 input 290370 above 290370 max 141 maxClosed 0 totalCap 141 states 0 by 1:8 2:121 3:800 4:6086 6:283355\nHORIZON 1 input 290370 above 0 max 130 maxClosed 130 totalCap 130 states 362356 by 1:0 2:0 3:0 4:0 6:0\n"
+  },
+  "stage": "iso31-130"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "8058b1c96f91a6d0a4713f441753568da093ff9143ae5cae71e2e280a349d1e6",
+   "text": "RECEIPT paidiso-G-1 39 161 00ad6dfa74d73040b303dce4fd89d68491ed314d\nISO 1000000000 2 5 [ 'G', '000000900', 1 ]\n"
+  },
+  "stage": "iso39-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "f29ddacb81ff7a4e4690876bf2f0bd2c171c9fa2b20085e341d1ad49d84435d9",
+   "text": "RECEIPT paidiso-G-2 39 176 3f12dcd723b67c96dfc1d5a4728dbf791c8f3d54\nISO 1000000000 4 9 [ 'G', '010000132', 2 ]\n"
+  },
+  "stage": "iso39-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "d265e751ec0b2fde9e3d691958abebb28367badce95feb5e6cbcb7e085771d66",
+   "text": "RECEIPT paidiso-G-3 39 176 8ba50bed60be506a046464eb6613f373e679ecd1\nISO 1000000000 4 9 [ 'G', '010000132', 3 ]\n"
+  },
+  "stage": "iso39-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "cc764af95dafb6c647666a63a6ddb6e38977656db69b4c7fbec22c7441d1d6db",
+   "text": "RECEIPT paidiso-G-4 39 176 b76c9115f9e7825d3e2480de759fc415c51d4a8b\nISO 1000000000 4 9 [ 'G', '010000132', 4 ]\n"
+  },
+  "stage": "iso39-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "b25d132f5679a31bc494f72bc36813e02c3558115b008b2d09e7cb32e63734d4",
+   "text": "RECEIPT paidiso-G-5 39 175 6a59d9cbbd20b003a541bc130774b58e0cc8ceaa\nISO 1000000000 4 9 [ 'G', '010000132', 5 ]\n"
+  },
+  "stage": "iso39-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 112,
+   "sha256": "d5e044f967fc7d2ec9d06608d24b09a475c7b7065ca1fc898ab3c1ba40b0a304",
+   "text": "RECEIPT paidiso-G-6 39 186 a9d6446cfe8ee754f11e376fbd2566b3caf91c3f\nISO 1000000000 5 11 [ 'G', '010000132', 6 ]\n"
+  },
+  "stage": "iso39-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 112,
+   "sha256": "389db068bce121becb968de03db5e90a3552f948829bfebee0046c9fe93b819c",
+   "text": "RECEIPT paidiso-G-7 39 186 2b393b4007290cb039f3180e514179f0c56a9ef4\nISO 1000000000 5 11 [ 'G', '010002707', 7 ]\n"
+  },
+  "stage": "iso39-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "429479418b3dc3b922b9b9149cfedf30d901df367165cb87ece806104f82ffdc",
+   "text": "RECEIPT paidiso-G-8 39 183 3729b60c92a113162555171d666f6c8fe40b42e1\nISO 1000000000 5 9 [ 'G', '010000721', 8 ]\n"
+  },
+  "stage": "iso39-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "a06004f602acfaab8e1d13f45f2d7f19b76de585eeff3078897a947ad7c7cce5",
+   "text": "RECEIPT paidiso-L-0 39 181 b7543bb2653271cbdd98c93d22df739dbe97791f\nISO 1000000000 4 5 [ 'L', '008107329', 0 ]\n"
+  },
+  "stage": "iso39-L-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "6c89fd63916e172f3419fb4c85158b06ac3e5f76ec4c2af015993cc78ceb8091",
+   "text": "RECEIPT paidiso-R-0 39 198 c7ecf049ad4ba74e849f0027fde5f64112af963f\nISO 100000000 9 13 [ 'R', '541702036', 0 ]\n"
+  },
+  "stage": "iso39-R-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "2970ddea8b59612a574df86ad22d3d1beb46b47749168543216e970cfe7ce735",
+   "text": "RECEIPT paidiso-R-1 39 197 bd24b15bcf06b3f04ef462fbd0ed7b5d4766676d\nISO 100000000 9 14 [ 'R', '654710365', 0 ]\n"
+  },
+  "stage": "iso39-R-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "2ad1769d6e3719dfe9cdcd2f9fc6c01874abd91de70062b64d3fe35c20a46178",
+   "text": "RECEIPT paidiso-R-2 39 197 9de764cd290b23a7e195482bf920ed6e30a0f96e\nISO 100000000 9 14 [ 'R', '654720365', 0 ]\n"
+  },
+  "stage": "iso39-R-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "69d4bf41b5f780e6752864e7df10b8aa52c82b572dd7c5eb09bb73c4c85fc6e8",
+   "text": "RECEIPT paidiso-R-3 39 197 779805803e7126ba0d7bc9578ffa17b63af8da56\nISO 100000000 9 13 [ 'R', '540132765', 0 ]\n"
+  },
+  "stage": "iso39-R-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "eea813cd7399a0f89a2d6b57fe773c2d8990bcebead00693a72acb36132ebe4c",
+   "text": "RECEIPT paidiso-R-4 39 196 3d624351002fd1117cfa13ce6326ead6c70c7ea4\nISO 100000000 9 13 [ 'R', '103542707', 0 ]\n"
+  },
+  "stage": "iso39-R-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "294fa6dd3df2b0de4f978c2ed97a630e96f9bab923f85492e881fba0eb050446",
+   "text": "RECEIPT paidiso-R-5 39 195 59a9891065c841b26062dc764d11e5ec2e5b1db1\nISO 100000000 9 13 [ 'R', '176554023', 0 ]\n"
+  },
+  "stage": "iso39-R-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "a7becdedcf7df7b44852ecb51680dfbac46eafa7c838676904a4ac0d8c0afa15",
+   "text": "RECEIPT paidiso-R-6 39 193 8176d0abe54a0dc2a499c94da35f969abfd8bdba\nISO 100000000 8 13 [ 'R', '720165472', 0 ]\n"
+  },
+  "stage": "iso39-R-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "9117a1472c9e39a5fb706a460d61a1fb54efe4de35eeb7b2ba42808aa6e2a809",
+   "text": "RECEIPT paidiso-R-7 39 197 64380cb0ea9cbb746b1c3b88e09ce611a670141d\nISO 100000000 9 14 [ 'R', '654170320', 0 ]\n"
+  },
+  "stage": "iso39-R-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "e1d8ece8d3b6e54199a7d1732959d1277879ac33f09b17bce95028b2be8b08a7",
+   "text": "RECEIPT paidiso-R-8 39 191 582777e54c02dc4ae8e2897df564d7371a060929\nISO 100000000 8 12 [ 'R', '547183710', 0 ]\n"
+  },
+  "stage": "iso39-R-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 111,
+   "sha256": "431c8c0b513872deb5979dc65df58dc99532cdfc41469a1953765164e7b2a692",
+   "text": "RECEIPT paidiso-R-9 39 187 8c0af62dd01cf6a8d0b1c40246299dddf273493c\nISO 100000000 7 11 [ 'R', '421091036', 0 ]\n"
+  },
+  "stage": "iso39-R-9"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "c14ae0563b45bebbefc05cd3125e5464b960474c7d086eb57ceedf512e8a8131",
+   "text": "RECEIPT paidisoalt-G-1 39 171 111d8b83ac2a712691e45af4de579d758e10bb47\nISO 1000000000 2 5 [ 'G', '000000900', 1 ]\n"
+  },
+  "stage": "iso39alt-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "5dec27cddd0a3e88590b40682de6c7ac6efa5c9f17bd01ebb9531dea8874b1c9",
+   "text": "RECEIPT paidisoalt-G-2 39 186 afe03d5ff32ab71b20c233554a74e5842b88e70c\nISO 1000000000 4 9 [ 'G', '010000132', 2 ]\n"
+  },
+  "stage": "iso39alt-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "4be1aac3a56cda02facd2bc588bcf56918585881ee84ec0e49c039c32bb7a99a",
+   "text": "RECEIPT paidisoalt-G-3 39 186 6d411589b768599eaace492bb3dd02689d245b9a\nISO 1000000000 4 9 [ 'G', '010000132', 3 ]\n"
+  },
+  "stage": "iso39alt-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "bce21d31c380f4301abc7ca656c228d429c967d17c1839aa2bcbffd689699bda",
+   "text": "RECEIPT paidisoalt-G-4 39 186 42e28c35e7b63b7420433ef3c3a0c580223cda51\nISO 1000000000 4 9 [ 'G', '010000132', 4 ]\n"
+  },
+  "stage": "iso39alt-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "4adfcdcbf7a59fee6d2186095fe0182670d75377d97a72a44b71a9c542116b19",
+   "text": "RECEIPT paidisoalt-G-5 39 185 a6c76e299196122dc721261217e66c4e004c4217\nISO 1000000000 4 9 [ 'G', '010000132', 5 ]\n"
+  },
+  "stage": "iso39alt-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 115,
+   "sha256": "c17137e4087c38cb4b90d62b6c94deffb71b86c942420872184b2a27fdc47feb",
+   "text": "RECEIPT paidisoalt-G-6 39 196 082b133e02f503dbef86db31ced629a29b45f01e\nISO 1000000000 5 11 [ 'G', '010000132', 6 ]\n"
+  },
+  "stage": "iso39alt-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 115,
+   "sha256": "1cb406b7f78d81efd9cccf41a03cd527f2c59e9acf3438e0219a4ed0f5d1bcd6",
+   "text": "RECEIPT paidisoalt-G-7 39 196 26d001514170b417d14e81ccfc32806a58ecb566\nISO 1000000000 5 11 [ 'G', '010002707', 7 ]\n"
+  },
+  "stage": "iso39alt-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "aa06f3c12ae413aaef280ab4c166143a5e1751bddc24240ae89233ef167ca0f6",
+   "text": "RECEIPT paidisoalt-G-8 39 193 66abd1af6f58664149910b56f5c39463d9a0e074\nISO 1000000000 5 9 [ 'G', '010000721', 8 ]\n"
+  },
+  "stage": "iso39alt-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "57b0cec9724d937763d1f3e8315c87eceef6081486d404f108f0d4352baaa99b",
+   "text": "RECEIPT paidisoalt-L-0 39 191 f70e00bebf42b88c96c15a17ea9793fe479bac76\nISO 1000000000 4 5 [ 'L', '008107932', 0 ]\n"
+  },
+  "stage": "iso39alt-L-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "ff5f27705eb3f524f11330517f50b845b9c31007b3001d698942831231683cc9",
+   "text": "RECEIPT paidisoalt-R-0 39 205 0627b0a4b10545be48d4cc698a2f3324301cf3fa\nISO 100000000 8 14 [ 'R', '711034210', 0 ]\n"
+  },
+  "stage": "iso39alt-R-0"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "40d6d8cc7ac4b124581d3b3e6a7373f6f121df1a11c8168128eb38ec5bcd257b",
+   "text": "RECEIPT paidisoalt-R-1 39 335 3f00674f0d802456753136f7455f20266d8830ec\nISO 100000000 9 14 [ 'R', '540132765', 0 ]\n"
+  },
+  "stage": "iso39alt-R-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "f5f8e44e2ed601288a1814c17f30687342adc10d683124b4e6620c23b6f0ceb6",
+   "text": "RECEIPT paidisoalt-R-2 39 335 9bfe4ed3d13fe2d7afe69508982d5afe82771140\nISO 100000000 9 14 [ 'R', '540231765', 0 ]\n"
+  },
+  "stage": "iso39alt-R-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "0c6f93fe12cef4102c9d04da07963016bf8a8f7ef14f4badc51a375f8ab97770",
+   "text": "RECEIPT paidisoalt-R-3 39 205 68ab6ccbd549ee664a2452371e8a2a81b46680c2\nISO 100000000 8 13 [ 'R', '210365427', 0 ]\n"
+  },
+  "stage": "iso39alt-R-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "82a3fd7522208f792f7111e7a263191ea555b92eb0351e88be15e56c0bff8f3e",
+   "text": "RECEIPT paidisoalt-R-4 39 377 a70677e9761252ab34564a181722a3b340ee19dc\nISO 100000000 9 13 [ 'R', '365471010', 0 ]\n"
+  },
+  "stage": "iso39alt-R-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "67ff81df2153348e246a8246f6e483d4394f08cbf67b30e8cb24402e96beb4f3",
+   "text": "RECEIPT paidisoalt-R-5 39 548 3f0bd766aae8eb82b15623c45e9b586c2bb69b45\nISO 100000000 9 13 [ 'R', '103542707', 0 ]\n"
+  },
+  "stage": "iso39alt-R-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "ddd19df7e5d74d66386b083bcb9ad034cf4718dfa093473531a87f2c71f68cd6",
+   "text": "RECEIPT paidisoalt-R-6 39 202 51a164469d172bcb1b092efbb2cdecb4fb714d7c\nISO 100000000 8 13 [ 'R', '401654723', 0 ]\n"
+  },
+  "stage": "iso39alt-R-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "a481b5bdcce41960cf3df844f2722ddc867df8eb75cf6b5f8190062fe7f8af25",
+   "text": "RECEIPT paidisoalt-R-7 39 464 c72324b2232298488d9627babffb89cfeed726eb\nISO 100000000 9 13 [ 'R', '541702036', 0 ]\n"
+  },
+  "stage": "iso39alt-R-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "53b44f3a8f777c53bc388fc91c2ceea0b46c58f574c50b1ef066f47bd26e6e06",
+   "text": "RECEIPT paidisoalt-R-8 39 202 9fff1c09c4fbcac0e54cf59ebda31030674010e4\nISO 100000000 8 12 [ 'R', '710825471', 0 ]\n"
+  },
+  "stage": "iso39alt-R-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 114,
+   "sha256": "a9236d9ee5867bfe5e7f83477686b9ff542a7f554f18aa2e90f3976b39aa1532",
+   "text": "RECEIPT paidisoalt-R-9 39 197 6ebb63c8d884e90358b6668703649e279e207edb\nISO 100000000 7 11 [ 'R', '103954270', 0 ]\n"
+  },
+  "stage": "iso39alt-R-9"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 101,
+   "sha256": "f02317b66ea89ce4334eab5de36bfc9d0cadc68b747578554e1eb9642a7653a0",
+   "text": "SIX-BASES [\n  [ 18, 87, 90, 0 ],\n  [ 27, 92, 95, 0 ],\n  [ 31, 126, 128, 0 ],\n  [ 39, 128, 131, 0 ]\n]\n"
+  },
+  "stage": "ledger6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 189,
+   "sha256": "2ba48c7249b6bd25707744a98ddaf481f4f9a14036cc5f8c88e86b2c5e0671fb",
+   "text": "RECEIPT literal45 9479 10203 14a91c87f69e4d2dd88b3e6e6a4a04f647f00a58\nACTUAL-NAMES-TYPED-FIRST 880 84 [\n  [ 0, 0, 0, 0 ],\n  [ 0, 0, 0, 0 ],\n  [\n    0,   0,  80, 0,\n    0, 400, 400, 0\n  ]\n]\n"
+  },
+  "stage": "literal-45"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 188,
+   "sha256": "71ef5724aad551054836956df16b7406ae017d18239469bbb22019821313bbf0",
+   "text": "RECEIPT literal46 9479 9679 babf0ad4320e0a82bef29adafa043b75b460dcc8\nACTUAL-NAMES-TYPED-FIRST 875 79 [\n  [ 0, 0, 0, 0 ],\n  [ 0, 0, 0, 0 ],\n  [\n    0,   0,  75, 0,\n    0, 400, 400, 0\n  ]\n]\n"
+  },
+  "stage": "literal-46"
+ },
+ {
+  "err": {
+   "bytes": 193,
+   "sha256": "d93fa3d11a64ce2043942147bd69b08da8aea1ee3ac4140f692b9ef5470b2296",
+   "text": "BANK 1 40 4\nBANK 2 400 59\nBANK 3 5000 361\nBANK 4 60000 2836\nBANK 5 700000 18055\nWINDOW 1 0 states 5\nWINDOW 2 0 states 78\nWINDOW 3 1 states 545\nWINDOW 4 71 states 4389\nWINDOW 5 160 states 25520\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1249,
+   "sha256": "2c6110f85ff22482e1e406383135c6e55075bfb3cc0ac1fb7af2d29acebed476",
+   "text": "WINDOW 27 seed 95 allowed 232 freshUB 101 paidUB 108\nDIST 96 145\nDIST 97 52\nDIST 98 25\nDIST 99 7\nDIST 100 2\nDIST 101 1\nWIN 98 98 R 06531 0\nWINDOW-END 98 108\nNODE 0 134217727 6 62 98 101 R 06531 0\nNODE 1 82919 5 30 30 30 R 4784 0\nNODE 2 129 4 14 6 6 L 518 0\nNODE 3 1 3 6 3 3 Z - 0\nNODE 3 128 3 6 3 3 Z - 0\nNODE 2 290 4 14 9 9 R 238 0\nNODE 3 256 3 6 3 3 Z - 0\nNODE 3 2 3 6 3 3 Z - 0\nNODE 3 32 3 6 3 3 Z - 0\nNODE 2 516 4 14 6 6 L 518 0\nNODE 3 4 3 6 3 3 Z - 0\nNODE 3 512 3 6 3 3 Z - 0\nNODE 2 81984 4 14 9 9 L 243 0\nNODE 3 65536 3 6 3 3 Z - 0\nNODE 3 16384 3 6 3 3 Z - 0\nNODE 3 64 3 6 3 3 Z - 0\nNODE 1 12312 5 30 16 16 R 4720 0\nNODE 2 4096 4 14 4 4 Z - 0\nNODE 2 8 4 14 4 4 Z - 0\nNODE 2 16 4 14 4 4 Z - 0\nNODE 2 8192 4 14 4 4 Z - 0\nNODE 1 3072 5 30 8 8 R 3174 0\nNODE 2 1024 4 14 4 4 Z - 0\nNODE 2 2048 4 14 4 4 Z - 0\nNODE 1 35684352 5 30 12 12 R 4753 0\nNODE 2 32768 4 14 4 4 Z - 0\nNODE 2 2097152 4 14 4 4 Z - 0\nNODE 2 33554432 4 14 4 4 Z - 0\nNODE 1 71696384 5 30 16 16 R 3417 0\nNODE 2 131072 4 14 4 4 Z - 0\nNODE 2 67108864 4 14 4 4 Z - 0\nNODE 2 262144 4 14 4 4 Z - 0\nNODE 2 4194304 4 14 4 4 Z - 0\nNODE 1 26738688 5 30 16 16 R 3527 0\nNODE 2 524288 4 14 4 4 Z - 0\nNODE 2 8388608 4 14 4 4 Z - 0\nNODE 2 1048576 4 14 4 4 Z - 0\nNODE 2 16777216 4 14 4 4 Z - 0\nEND\n"
+  },
+  "stage": "look27"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 282,
+   "sha256": "9d298348ebc74781bc73814aaaacb0247a7b9de6b99dd7b1cc89578a97b99c30",
+   "text": "ORIGINAL-PLAY [('six-18.out', 90, [90, 18, 0, 0]), ('held-27.txt', 95, [95, 27, 0, 0]), ('look-27.txt', 95, [98, 27, 0, 0]), ('fast-31.txt', 128, [130, 31, 0, 0]), ('fast6-31.txt', 128, [129, 31, 0, 0]), ('held-31.txt', 128, [128, 31, 0, 0]), ('held-39.txt', 131, [134, 39, 0, 0])]\n"
+  },
+  "stage": "native6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 187,
+   "sha256": "5233349297a12dfaf6a32e586219d302d8bed10d8ced36c15514d63cb23d3876",
+   "text": "NEXT37 14 14 19 455 [[9196,16389,6,3,38,55,43,55,37],[5284,10255,1,5,116,182,182,138,37],[7971,14313,1,3,76,106,91,106,37],[6145,11629,1,5,48,77,77,60,37],[2675,4856,1,3,36,64,47,64,37]]\n"
+  },
+  "stage": "next37"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 234,
+   "sha256": "ffff451f6bb9d9884a1d0554f1c0f0d92ca15c5df028f7c201688feacd8abe46",
+   "text": "AUTHENTIC-SEVEN [(129, 144, 832, ['G', '8460030', 6], [('[2,0]', 39)]), (133, 138, 800, ['G', '0261503', 5], [('[3,1]', 31)]), (243, 259, 896, ['G', '300574', 2], [('[1,1]', 27)]), (276, 296, 896, ['G', '84174', 2], [('[2,0]', 18)])]\n"
+  },
+  "stage": "next7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 72,
+   "sha256": "1a2d2fce9b1a286541cd75a4d20d0c5d1330116530d56a36bbe589087bad15a5",
+   "text": "RECEIPT paid 1645 5074 0d57476cbe36e4c9549c5a01d03b87b37871294c\nPAID 38\n"
+  },
+  "stage": "paid-1645"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 71,
+   "sha256": "7d6f16468af3dbbe4bb9ee0307109152e840ce8983e535167d331c4e9672e847",
+   "text": "RECEIPT paid 178 4910 e6246d30329e35a20ba23953a2f3ecce7f6011ad\nPAID 41\n"
+  },
+  "stage": "paid-178"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 71,
+   "sha256": "ffcb0658cb901aa188a527c3e4bbd952d1186e981ed993587ba7079f2fa9039d",
+   "text": "RECEIPT paid 394 4895 33aecac77d546fc1ef508135ef700770ebc0e28d\nPAID 39\n"
+  },
+  "stage": "paid-394"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 71,
+   "sha256": "db8818e11fd0da3deba7c8c1f1e9c772a06a0573b16ba8124ec0d6362736f523",
+   "text": "RECEIPT paid 407 4780 3766c09d39ae34299497d98ae67950c079082ece\nPAID 41\n"
+  },
+  "stage": "paid-407"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 73,
+   "sha256": "d724a224b457c48995cf6fe1f2168c4f61b91b7766a091630fed6d6a2d24f1ed",
+   "text": "RECEIPT paid 5671 4395 6f8fd197e06380ee31ee3eb45955509c9dad3d7b\nPAID 108\n"
+  },
+  "stage": "paid-5671"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 72,
+   "sha256": "33c9e8faa013efa1c82a19f9b2191726c52efae73fe84029e04c094fc96ca4a1",
+   "text": "RECEIPT paid 7488 4889 b11a587839c35f83ea4d24dd46ecdf265b07fe10\nPAID 66\n"
+  },
+  "stage": "paid-7488"
+ },
+ {
+  "err": {
+   "bytes": 79,
+   "sha256": "1a3a450079b6f130c96f7c0c5997cd09a655c69f133af3f084a54ad6a9192b91",
+   "text": "BANK 1 40 5\nBANK 2 400 61\nBANK 3 5000 317\nBANK 4 60000 1642\nBANK 5 700000 8589\n"
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 1947,
+   "sha256": "3c28e97afe70a3d8523f6df646e357f577374e8f3eccddc124063c3fee5ccdf7",
+   "text": "WORD R 365471010 0 1 16449632:11:7 33865728:5:5 6442451328:4:4 403726929439:13:4 ROOF 122\nWORD R 365471036 0 1 17039360:2:2 50053152:14:6 34359739656:4:4 375809641111:13:4 ROOF 118\nWORD R 365472020 0 1 4915200:5:5 118812672:11:7 25769803779:4:4 487478792092:13:4 ROOF 122\nWORD R 365472036 0 1 2621440:2:2 123195392:14:6 137438954506:4:4 375809641365:13:4 ROOF 118\nWORD R 103542707 0 1 35574809382:13:5 101746698433:20:6 ROOF 113\nWORD R 203541707 0 1 138295513862:13:5 308366401745:20:6 ROOF 113\nWORD R 106542703 0 1 35571925024:6:4 101749582791:27:6 ROOF 112\nWORD R 206541703 0 1 138277949440:6:4 308383966167:27:6 ROOF 112\nWORD R 176554023 0 1 142609472:5:5 1998598200:12:4 68719476738:2:2 446678483844:14:5 ROOF 118\nWORD R 276554013 0 1 603987992:5:5 1507859552:12:4 240520200711:14:5 274877907200:2:2 ROOF 118\nWORD R 107542703 0 1 35574809382:13:5 101746698433:20:6 ROOF 113\nWORD R 207541703 0 1 138295513862:13:5 308366401745:20:6 ROOF 113\nWORD R 540231765 0 1 142609472:5:5 1998598200:12:4 68719477250:3:3 446678483332:13:5 ROOF 119\nWORD R 401230137 0 1 34632043028:13:5 138743387176:11:4 301218406658:9:4 ROOF 115\nWORD R 654270310 0 1 52751794720:8:4 84569713095:25:6 ROOF 112\nWORD R 541702036 0 1 973144072:7:4 164368273409:15:5 281320367062:11:4 ROOF 115\nWORD R 541707203 0 1 537395202:3:3 138831860548:12:4 307292659857:18:6 ROOF 115\nWORD R 542701036 0 1 1749042176:7:4 41083142304:15:5 94489291591:11:4 ROOF 115\nWORD R 542707103 0 1 134480128:3:3 35708772902:12:4 101478254785:18:6 ROOF 115\nWORD R 654710365 0 1 50053120:13:6 34359739656:4:4 137455992832:3:3 375809641111:13:4 ROOF 119\nWORD R 654720365 0 1 123191296:13:6 34362359808:3:3 137438954506:4:4 375809641365:13:4 ROOF 119\nWORD R 540132765 0 1 603987992:5:5 1507859552:12:4 240520200707:13:5 274877907204:3:3 ROOF 119\nWORD R 402130237 0 1 35276198952:11:4 75300864322:9:4 138530834964:13:5 ROOF 115\nWORD R 654170320 0 1 142572916740:8:4 304088998867:25:6 ROOF 112\nFILTER 24 122\n"
+  },
+  "stage": "paid-filter"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 136,
+   "sha256": "55de6d27bda0590ac27eab319a6430bbc8f1a410f107a3c01955f14eae696fda",
+   "text": "RANK-SEAM G 1 2 6056 1000000000 0 0\nRECEIPT paid6slot11-G-1 16 302 dcf8e7e21756f887e8ccf2c298c9333570a4d2ef\nSLOT6 1000000000 12 5 0 0 0\n"
+  },
+  "stage": "paid16-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 136,
+   "sha256": "363cac6c311c615ec8b6488b92024368c9778d17ed5ef36890d9da873de06e01",
+   "text": "RANK-SEAM G 2 8 1536 1000000000 0 0\nRECEIPT paid6slot11-G-2 16 336 c94f181d96ff52917bf5ef27135d6d0e5158b7b7\nSLOT6 1000000000 12 9 0 0 0\n"
+  },
+  "stage": "paid16-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 137,
+   "sha256": "089bcb80af70490e36e0540e5c924844e76a295baca7f23c27302ccde81550ed",
+   "text": "RANK-SEAM G 3 12 1157 1000000000 0 0\nRECEIPT paid6slot11-G-3 16 337 5ad88b9490818b9838f199391eb88996d70caa6e\nSLOT6 1000000000 12 9 0 0 0\n"
+  },
+  "stage": "paid16-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 136,
+   "sha256": "7ec54d8b186719cbb9a09689df4884ae63239fc84e3123ee6bc9f08c74b45bcc",
+   "text": "RANK-SEAM G 4 16 778 1000000000 0 0\nRECEIPT paid6slot11-G-4 16 336 7eb98845d216b610d6dab1727451108fd261df71\nSLOT6 1000000000 12 9 0 0 0\n"
+  },
+  "stage": "paid16-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 136,
+   "sha256": "1d3b2c08c45af9feb583aaf7b0dd424785afc328b07139b16db9852669fe846e",
+   "text": "RANK-SEAM G 5 20 399 1000000000 0 0\nRECEIPT paid6slot11-G-5 16 335 b7f724e6bf127556d3b762bfc9c4941cd584b7d0\nSLOT6 1000000000 12 9 0 0 0\n"
+  },
+  "stage": "paid16-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 137,
+   "sha256": "9bb77f5136acf4abd5b7e9a6568fd10a56cf80175473ae3c4dad74f4040fd4a6",
+   "text": "RANK-SEAM G 6 80 100 1000000000 0 0\nRECEIPT paid6slot11-G-6 16 348 1f5ea9ff4d7cceda1e4a76776ecd567c6e260542\nSLOT6 1000000000 12 11 0 0 0\n"
+  },
+  "stage": "paid16-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 137,
+   "sha256": "224fff7c19fb95b669946344916bcf529baa955d8aee0cc1158277a5e4a23d7e",
+   "text": "RANK-SEAM G 7 320 25 1000000000 0 0\nRECEIPT paid6slot11-G-7 16 343 255edb3aa27ce54b116f40620e28556b6370276e\nSLOT6 1000000000 12 10 0 0 0\n"
+  },
+  "stage": "paid16-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 136,
+   "sha256": "03a91f7eb613777311689e5c16c9e87f81e579ed3138da77c726db48287aaade",
+   "text": "RANK-SEAM G 8 1584 5 1000000000 0 0\nRECEIPT paid6slot11-G-8 16 327 b9e2e52fcfb392475980731cfea3c6074661e5e5\nSLOT6 1000000000 12 8 0 0 0\n"
+  },
+  "stage": "paid16-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "27f3d3ccdd1c8d77309bb9953a1ea0e6bbf3905b79954ab3c078534328c58044",
+   "text": "RANK-SEAM L 0 1982 9031 1000000000 0 0\nRECEIPT paid6slot11-L-all 16 303 fe6b65115837d04782177a13634ed6136a960121\nSLOT6 1000000000 12 4 0 0 0\n"
+  },
+  "stage": "paid16-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 480,
+   "sha256": "35f6c35d27ec2dd70dae7a52268adc83931ce52dd0835b4c36b0f8ccf2e7631c",
+   "text": "RANK-SEAM R 0 1258 1209 100000000 0 0\nRANK-SEAM R 1 1225 1304 100000000 0 0\nRANK-SEAM R 2 1438 1437 100000000 0 0\nRANK-SEAM R 3 1388 1123 100000000 0 0\nRANK-SEAM R 4 1019 1146 100000000 0 0\nRANK-SEAM R 5 1002 965 100000000 3 3\nRANK-SEAM R 6 1155 1014 100000000 0 3\nRANK-SEAM R 7 1438 1437 100000000 3 6\nRANK-SEAM R 8 884 1209 100000000 0 6\nRANK-SEAM R 9 884 884 100000000 0 6\nRECEIPT paid6slot11-R-all 16 716 70edfd4766e2cf0764e0fcdd0fa987bacd1df001\nSLOT6 1000000000 12 12 6 10 6\n"
+  },
+  "stage": "paid16-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "d1855ec1918c5cab90c9457c4613d57c0279b6a506adb44d33c6f6a9b25b012a",
+   "text": "RECEIPT paid6slot11-Y-all 16 258 f3f5136a4daa517aae1d4533cfa74a50ec93844f\nSLOT6 1000000000 12 1 0 0 0\n"
+  },
+  "stage": "paid16-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 138,
+   "sha256": "4d8d945b1490dcb40b2c43a48ccc493a9a17742cf1bd4ef5dff40e66378a13d9",
+   "text": "RANK-SEAM G 1 4 99734 1000000000 0 0\nRECEIPT paid6slot15-G-1 27 345 7da1fee63e75d0e9bdeb32f3ef27e6b8984a9976\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27-G-1"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 138,
+   "sha256": "d023625950e480db6230ff79041719a78178e63ee15a4f730a2293f393670a94",
+   "text": "RANK-SEAM G 2 8 67548 1000000000 0 0\nRECEIPT paid6slot15-G-2 27 345 361439d77640213834115e53567473e4fbc72cbc\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27-G-2"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 139,
+   "sha256": "26bb00632fb0933f85bbcd2ccf787cf82070086e47fc166ae290bb1ae556c2e5",
+   "text": "RANK-SEAM G 3 12 35362 1000000000 0 0\nRECEIPT paid6slot15-G-3 27 346 a2e4f86940650f5d8cbdae201681344f690e1b55\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27-G-3"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 138,
+   "sha256": "42f226686054427a6ffff6ddc77000da12c660151984de6ce1672297838f935f",
+   "text": "RANK-SEAM G 4 58 7328 1000000000 0 0\nRECEIPT paid6slot15-G-4 27 358 dad233b20e4d68b37864a23a25cdb1e1d4e06a3a\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27-G-4"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 139,
+   "sha256": "14e04245b00ba45c4888dfa27b93bb06b30b3a06fbce8c609890cc4d474f6706",
+   "text": "RANK-SEAM G 5 329 1259 1000000000 0 0\nRECEIPT paid6slot15-G-5 27 374 19ed0dc8c3491215c9a667ba13b8ebc48c6596fd\nSLOT6 1000000000 16 14 0 0 0\n"
+  },
+  "stage": "paid27-G-5"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 139,
+   "sha256": "bf6a3a869a7fdea4418eab53476ae443a91cef5d10bc49f2c34db697f5747143",
+   "text": "RANK-SEAM G 6 1645 252 1000000000 0 0\nRECEIPT paid6slot15-G-6 27 375 73007524365ea7af21b7cab65aa7d42c82b49f8b\nSLOT6 1000000000 16 14 0 0 0\n"
+  },
+  "stage": "paid27-G-6"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 138,
+   "sha256": "68360023091f86fcbe0a5bacf60b9d2e685d53ab7c3dd12c46d6a8478e06abcb",
+   "text": "RANK-SEAM G 7 9200 42 1000000000 0 0\nRECEIPT paid6slot15-G-7 27 358 cc823072939ea7064ba1f4001cf38eeb26c564bb\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27-G-7"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 138,
+   "sha256": "268ccc496e6a9577072fc3e89cc62626f2766a07e2a6a7feb1122cc9ebb55b9f",
+   "text": "RANK-SEAM G 8 51600 7 1000000000 0 0\nRECEIPT paid6slot15-G-8 27 359 bbde36cc0ebc57a7f414ebbfbbd447aa7d5e0751\nSLOT6 1000000000 16 12 0 0 0\n"
+  },
+  "stage": "paid27-G-8"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 142,
+   "sha256": "4ae38a2c0eef70b6de51cb50b32f5ff758ceaec47a1b97362ff69d31a67a901f",
+   "text": "RANK-SEAM L 0 3307 21649 1000000000 0 0\nRECEIPT paid6slot15-L-all 27 323 d8483b7733fb9e1430a92815eb85fc20d9af82f7\nSLOT6 1000000000 16 7 0 0 0\n"
+  },
+  "stage": "paid27-L-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 483,
+   "sha256": "fa811712138ff8f2fe1d45285ee9045de4867d25bb28a6b786042ed3af36db0b",
+   "text": "RANK-SEAM R 0 2890 2712 100000000 1 1\nRANK-SEAM R 1 3665 3507 100000000 0 1\nRANK-SEAM R 2 3665 3683 100000000 0 1\nRANK-SEAM R 3 3223 3238 100000000 0 1\nRANK-SEAM R 4 3665 3042 100000000 0 1\nRANK-SEAM R 5 3350 3238 100000000 0 1\nRANK-SEAM R 6 2733 3099 100000000 1 2\nRANK-SEAM R 7 2998 3386 100000000 0 2\nRANK-SEAM R 8 3223 3507 100000000 0 2\nRANK-SEAM R 9 2529 2529 100000000 0 2\nRECEIPT paid6slot15-R-all 27 736 b3ca5a75088f4feb223e4f6b30079cb12a66ff4a\nSLOT6 1000000000 16 16 2 9 2\n"
+  },
+  "stage": "paid27-R-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 102,
+   "sha256": "bea1ac4e127284c25c317b6b4791c6c059be7a00f3ac2536b1928b74f5a59ca7",
+   "text": "RECEIPT paid6slot15-Y-all 27 258 231b4203de950b0d24fe6fa9d98f5827505ed8e7\nSLOT6 1000000000 16 1 0 0 0\n"
+  },
+  "stage": "paid27-Y-all"
+ },
+ {
+  "err": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "text": ""
+  },
+  "exit": 0,
+  "out": {
+   "bytes": 141,
+   "sha256": "b86fe1fc53a0ff90ec950759f2716653c3e0b5d0399f051764da80a96a7c65e6",
+   "text": "RANK-SEAM G 1 4 99734 1000000000 0 0\nRECEIPT paid6slot15alt-G-1 27 345 7da1fee63e75d0e9bdeb32f3ef27e6b8984a9976\nSLOT6 1000000000 16 10 0 0 0\n"
+  },
+  "stage": "paid27alt-G-1"
+ }
+]
