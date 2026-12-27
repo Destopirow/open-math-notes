@@ -1,0 +1,1 @@
+{"j":1255,"id":2039,"mask":1000,"opt":12,"stats":{"single":{"cards":33,"saturated":2,"requiresSwitch":2,"regretSum":4,"maxRegret":3,"regretHistogram":{"0":31,"1":1,"3":1}},"pair":{"cards":528,"saturated":0,"requiresSwitch":127,"regretSum":208,"maxRegret":5,"regretHistogram":{"0":401,"1":87,"2":13,"3":14,"4":12,"5":1}}},"real":16,"slots":29,"actions":11864,"reachableSw":2}

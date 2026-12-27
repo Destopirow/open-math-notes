@@ -1,0 +1,1 @@
+function direct(D,qs){let w=D.map(wt),U=2**D.length-1,W=w.reduce((a,b)=>a+b),q0=null,v0=0;for(let q of qs){let h=groups(D,q).reduce((s,x)=>{let ws=w.filter((_,i)=>has(x,i));return s+Math.max(0,2*Math.max(...ws)-ws.reduce((a,b)=>a+b,0))},0);if(h>v0){v0=h;q0=q}}let a=terminal({C:D},{mass:s=>W},U,0,W,v0);return {n:D.length,initial:v0,seed:q0,a,q:a.q??q0}}

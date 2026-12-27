@@ -1,0 +1,28 @@
+WIDE 235 5440 7238 1189 231 cards 0 switch 0 real 0/0
+WIDE 259 700440 1122337 206863 2976 cards 0 switch 0 real 0/0
+WIDE 287 5440 8955 1571 336 cards 0 switch 0 real 0/0
+WIDE 296 5440 9848 2029 374 cards 0 switch 0 real 0/0
+WIDE 1206 5440 9316 1242 442 cards 0 switch 0 real 0/0
+WIDE 1255 60440 99508 14750 1085 cards 561 switch 129 real 16/2
+WIDE 1566 5440 9633 1930 444 cards 0 switch 0 real 0/0
+WIDE 1652 5440 8285 1436 254 cards 0 switch 0 real 0/0
+WIDE 1897 5440 7981 880 309 cards 0 switch 0 real 0/0
+WIDE 1921 5440 9566 1521 370 cards 0 switch 0 real 0/0
+WIDE 1980 5440 8813 1576 264 cards 0 switch 0 real 0/0
+WIDE 2293 5440 9128 1667 473 cards 0 switch 0 real 0/0
+WIDE 5682 5440 10052 1418 315 cards 0 switch 0 real 0/0
+WIDE 6159 700440 1240358 258885 3320 cards 0 switch 0 real 0/0
+WIDE 7545 60440 93243 20779 722 cards 0 switch 0 real 0/0
+WIDE 7759 5440 10787 1820 431 cards 0 switch 0 real 0/0
+WIDE 7889 5440 9592 1786 304 cards 0 switch 0 real 0/0
+WIDE 8399 5440 11561 2328 461 cards 561 switch 100 real 26/9
+WIDE 9190 5440 9265 1440 287 cards 0 switch 0 real 0/0
+WIDE 9726 5440 10308 1682 495 cards 561 switch 36 real 10/0
+FACE 1255 ties 1 words 1 atoms 2 total 3 holes 2:1
+FACE 1255-1073512321 ties 5 words 8 atoms 8 total 39 holes 2:10
+FACE 1255-3287064480 ties 1 words 1 atoms 5 total 18 holes 2:2
+FACE 8399 ties 4 words 43 atoms 0 total 1 holes
+FACE 8399-2147368959 ties 16 words 24 atoms 11 total 38 holes 2:37 3:1
+FACE 8399-7482613631 ties 12 words 16 atoms 6 total 40 holes 2:0 3:6 4:1
+FACE 9726 ties 7 words 604 atoms 2 total 3 holes 2:1
+PASS 1608800 2705774 526792 1683 265 52 11

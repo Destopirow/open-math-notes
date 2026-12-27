@@ -1,0 +1,1 @@
+function original(g,verbose=false){let E=engine(g),j=g.j,O=twoD.anchor(g,E),f=(j===9726?rawF:j===8399?one.fresh:twoD.fresh)(g,E,j===9726?{log:verbose}:{log:verbose,exact:true,spread:true,donor:O}),p=rootPaid(g,E,j===9726||j===8399?g.rr[0][3]:Math.max(g.rr[0][3],f.actual),'GRLY',false);return {a:O,f,p}}
