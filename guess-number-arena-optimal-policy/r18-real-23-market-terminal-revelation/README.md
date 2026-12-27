@@ -1,0 +1,28 @@
+# Terminal revelation closes the registered fresh-only residual
+
+Independently AI-audited mathematical and computational certificate, 27 December 2026; [audit](AUDIT.md). Not human peer reviewed. Research collective: 德谬蕾 (Demiuleo). Base: public R17 `5aedf84fb832de9d4026a2c2c8dd9f7c779befe7`. All whole-game numeric bounds are factorial-scaled offline expectations, not timed contest results.
+
+| Quantity | R17 | Audited R18 |
+|---|---:|---:|
+| Unrestricted feasible lower numerator | 15,463,692 | **15,463,710** (+18) |
+| Unrestricted upper numerator | 21,318,993 | 21,318,993 (unchanged) |
+| Fixed immediate-b4 section | [1,200,162, 1,273,757] | **[1,200,180, 1,273,646]** |
+| Unclosed actual histories | 1,957 (1,932 both, 25 fresh-only) | **1,932, all both-obstacle** |
+| Conditional gap | 73,595 | **73,466** |
+
+The certified unrestricted interval is **[15,463,710, 21,318,993]/10!**. All 23 remaining registered threshold markets (25 actual histories) are now conditionally exact. Across seven disjoint native changes, weighted score rises 609→627 on 198 target incidences (193 correct-positive, one charged wrong, four safe-zero). The other 18 of the 25 are genuine optimality closures with no lower improvement. This exhausts the registered **fresh-only** residual of R17, not all 1,932 remaining histories.
+
+## What buying the true price changed
+
+All **842** formerly competitive physical first-word inequalities now have certified attainable row values. Their 733 distinct real shared terminal slots are exact after clipping against the preserved alternatives. In fact 729 also prove the *raw* terminal optimum by a matching physical lower and upper. Slots **631, 635, 661, 663** do not establish that stronger claim. No sum mixes different first words before a response is known.
+
+At the old attained/paid targets, the frozen optimistic price model needs **444** purchases to cover all 23 markets simultaneously (469 primes, 441 components, largest 7; 483 distinct local minimal clauses before removing global supersets). This optimistic success cannot be bought: seven old thresholds are physically impossible because real policies achieve more—J=2478, 4315, 4492, 7544, 8459, 8895 and 10059. For the *same newly attained* target vector, the common minimum moves from **347 optimistic to 349 true**. J=74 costs 66→67 at the unchanged target 33, and J=1564 costs 119→120 at unchanged 38. At these new targets each of 667 remaining competitive rows individually admits a single true disclosure: the extra cost is cross-row compatibility, not a row individually demanding two purchases. [Two named rows, the exact counts, and an attaining signed edit](WORKED.md). These are minima under the specified frozen old-roof disclosure model, **not** a necessary number of in-game questions or a minimum among all possible mathematical certificates.
+
+## Why the prices are physical
+
+* Every R nine-digit word belongs to a real shared-center join. Over the searched centers (stopping on a prior cap is allowed) 12,142,593,142 initial signature pairs become 5,397,040,698 direct physical scored joins after safe side pruning/merging. Counts are operations, not numbers of distinct full words in the game. Disclosed words replay under the literal rules. The exhaustive-center logs show zero retained cross-name bundles or pruning wins over the unbundled marginal solely due to bundling; do **not** attribute the entire join reduction to the new one-free bound.
+* The R bigram feedback has a sharp identifiability boundary: comparing `pab` to `paa` reads the directed edge a→b. Thus with two unrestricted final digits no two different injective targets of length at least two have the same full response trace. With one unrestricted digit, names may travel together as their labels vary. Aggregating (total mass, heaviest) by identical trace gives strict signed Hall gains on 751 of 1,466 native one-free cylinders; 127 now clear the inherited threshold when the unbundled tiered Hall test does not. A real ten-word cylinder has old upper 32 versus **exact 4**. Across all 1,466 companion two-free cylinders there are no cross-name merges, as required by the theorem.
+* The LCS direction inequality orders would-be winners under **one** L word. Once positive labels are chosen, any other name whose whole allowed interval falls on those labels must lose its mass. Among 747 raw mode cards (733 relevant slots plus 14 previously identified off-market tighter controls), 320 meet actual L witnesses; 319 were not already exact on the old score/roof endpoints. 298 stored physical L words improve the old raw mode lower. The raw winner computation visits 370,984,247 list nodes and evaluates compulsory losses 194,371,708 times; the finite guard checks all 11,536 scalar profiles across 255 named controls. The mere diameter bound suffices at the relevant **clipped** L thresholds on these 733 markets after R scout; attributing all market closure to the stronger raw L theorem would be incorrect.
+* Each per-parent and common purchase certificate includes prime clauses, an attaining minimum set, exact minimum multiplicity and a component-factorized size polynomial. Classic cover/matching machinery is not claimed as new. The substantive difference is the computed *real* value of every relevant shared response price and the signed first-word policies that justify or disprove old targets.
+
+[Proof and scope](PROOF.md) · [controls and real examples](WORKED.md) · [machine-readable summary](summary.json) · [raw data index](index.json) · [reproduce](REPRODUCE.md) · [precedent](PRIOR.md) · [remaining actual frontier](NEXT.md).

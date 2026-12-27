@@ -1,0 +1,13 @@
+# Actual author checks (Dot cloud)
+
+The available OpenAI-managed Dot cloud was selected; no Windows device, external solver, contestant program or carrier import was used. The input was the retained inert 7,221,932-byte tree and pinned R17/R16 researcher artifacts. Linux read-only workspace, Node v24.24.0. Calculation and reproduction used in-memory Node standard library processes; the final fixed source and logical files were loaded in memory for the author rerun. This is an internal author report, not independent validation.
+
+* R producer: ended normally (exit 0), **733** distinct output rows. All 7,007 visited centers covered; 12,142,593,142 initial signature pairs, 5,397,040,698 residual scalar joins, 2,643,369 certified pass-row removals and 3,503,924 merged pass-row duplicates. Exactly 129 outputs carry a newly found strictly better R word than the initiating clip. The rest inherit an actual earlier word or the documented alternative floor; early stopping is at a previously certified upper only.
+* L producer: ended normally (exit 0), **747** output cards, 370,984,247 visited list nodes, 194,371,708 scored loser-toll lists. Lower-word proposer stored 298 L improvements; R scout stored 224 improvements across the prior register. All included lower witnesses were checked literally. Cheap span is enough for the whole-terminal clipping needed on the selected 733; stronger raw cards have their own record.
+* Consequence builder: ended normally, regenerated 23 markets / 842 physical rows, counts, shared revealed costs, 25 native endpoints and 7 grafts. Default assembly repeated all named row markets, inclusive native costs, actual physical replay, the literal one-free cylinder diagnostic and the directed finite guard. Raw full production is not described as a second all-slot rerun after assembly.
+* Post-assembly default verifier (exit 0):
+  `{"pass":true,"full":false,"lane":[0,1],"directR":0,"winnerL":0,"global":[15463710,21318993],"fixed":[1200180,1273646],"conditional":[23,842,733],"actualHistories":25}`
+* Post-assembly actual full-logic spot residue (exit 0):
+  `{"pass":true,"full":true,"lane":[631,1970],"directR":1,"winnerL":1,"global":[15463710,21318993],"fixed":[1200180,1273646],"conditional":[23,842,733],"actualHistories":25}`
+  This is a one-slot additional replay of both expensive kernels, not complete residue coverage. For independent full checking run the unqualified `--full` or all residues.
+* Both fixed R17 manifests were read back at the stated public/private commits and have identical Git blob `1df2b1de1f1791f52c2557bc176938076e96bb19`. Public canonical remains unmodified by the author.
