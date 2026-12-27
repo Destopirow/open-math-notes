@@ -1,0 +1,14 @@
+// Sixteen equiprobable names. A high-isolation red word must carry a four-gram, or, at width 9,
+// in the unique maximal no-four-gram shell must realize three disjoint triples of one target.
+#include<bits/stdc++.h>
+using namespace std;const int N=16;vector<string>T;bool four[10000];int p10[10]={1},state[10][256],digit[9];unsigned hit[10][10],posm[9][10];long long visited;int k,top;string wit;
+int eval(){int obs[N]={};for(int j=1;j<k;j++){auto v=hit[digit[j-1]][digit[j]];for(int i=0;i<N;i++)obs[i]=(obs[i]<<1)|((v>>i)&1);}int ct[64]={},u=0;for(int i=0;i<N;i++)ct[state[k][obs[i]]]++;for(auto c:ct)u+=c==1;if(u>top){top=u;wit="";for(int i=0;i<k;i++)wit+=char(48+digit[i]);}visited++;return u;}
+int val4(int z){return ((digit[z]*10+digit[z+1])*10+digit[z+2])*10+digit[z+3];}
+void vary(int j,int a){if(j==k){for(int i=0;i<a;i++)if(four[val4(i)])return;eval();return;}if(j==a){vary(j+4,a);return;}for(int d=0;d<10;d++){digit[j]=d;vary(j+1,a);}}
+long long gWords=0;int giso;vector<vector<pair<unsigned,int>>>cols;void green(int j,int m[],long long count){if(j==k){gWords+=count*(k-1);for(int c=1;c<k;c++){int ct[100]={};for(int i=0;i<N;i++){int l=__builtin_popcount(m[i]&((1<<c)-1));ct[10*l+__builtin_popcount(m[i])-l]++;}int s=0;for(int h:ct)s+=h==1;giso=max(giso,s);}return;}for(auto [mask,ct]:cols[j]){int next[N];for(int i=0;i<N;i++)next[i]=m[i]|((mask>>i&1)<<j);green(j+1,next,ct*count);}}
+int main(){int n;cin>>n;assert(n==N);for(int i=0;i<N;i++){string t;cin>>t;T.push_back(t);assert(t.size()==9);for(int j=0;j<9;j++){posm[j][t[j]-48]|=1u<<i;if(j)hit[t[j-1]-48][t[j]-48]|=1u<<i;if(j>=3)four[stoi(t.substr(j-3,4))]=1;}}for(int i=1;i<10;i++)p10[i]=10*p10[i-1];for(int j=0;j<9;j++){map<unsigned,int>z;for(int d=0;d<10;d++)z[posm[j][d]]++;cols.emplace_back(z.begin(),z.end());}
+ for(k=5;k<=9;k++){map<vector<int>,int>reg;set<int>noquad;for(int h=0;h<1<<(k-1);h++){vector<int>r;for(int u=1;u<k;u++){int c=0;for(int j=0;j<k-u;j++)c+=((h>>j)&((1<<u)-1))==((1<<u)-1);r.push_back(c);}auto[it,ok]=reg.try_emplace(r,reg.size());state[k][h]=it->second;if(r[2]==0)noquad.insert(it->second);}
+ top=0;visited=0;wit="";for(int g=0;g<10000;g++)if(four[g])for(int a=0;a<=k-4;a++){int v=g;for(int j=a+3;j>=a;j--){digit[j]=v%10;v/=10;}vary(0,a);}
+ long long A=visited;set<string>B;if(k==9)for(auto&t:T)for(int i=0;i<7;i++)for(int j=0;j<7;j++)for(int l=0;l<7;l++){string w=t.substr(i,3)+t.substr(j,3)+t.substr(l,3);bool good=1;for(int z=0;z<6;z++)if(four[stoi(w.substr(z,4))])good=0;if(good)B.insert(w);}
+ for(auto&w:B){for(int i=0;i<k;i++)digit[i]=w[i]-48;eval();}
+ int withheld=int(noquad.size())-(k==9?1:0);assert(withheld<16);int upper=max(top,withheld-1);int z[N]={};giso=0;gWords=0;green(0,z,1);assert(gWords==int64_t(k-1)*p10[k]);cout<<"WIDTH "<<k<<" redA "<<A<<" redB "<<B.size()<<" noQuadRank "<<noquad.size()<<" isolatedEnumerated "<<top<<" witness "<<wit<<" omittedUpper "<<withheld-1<<" completeRedUpper "<<upper<<" green "<<giso<<" rawG "<<gWords<<"\n"<<flush;}}
