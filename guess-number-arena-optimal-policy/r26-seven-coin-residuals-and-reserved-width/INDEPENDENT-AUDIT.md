@@ -1,0 +1,11 @@
+# Independent AI audit (not human peer review)
+
+The root reviewer downloaded every immutable author file and compared it against the live branch, all lengths and both Git/SHA-256 identities. Verified 762 packed immutable data items. Independent literal observations (substring counting, full dynamic-programming LCS and exact tariff accounting) route all 986,410 original names of mass 3,628,800 through the actual observed prefix trie; 771 nodes, 3,763 names in the covered cuts; signed gains +40/+12/+33. [Root signed replay](ROOT-native26.log) and [source](root-native26.py). No contender program or live submission used.
+
+Independently regenerated all 20 paid/agenda/front/width stages of the five closed shell IDs, 5 uint64 complete independent frontiers and 35 held/tax caps. All 432 physical paidiso slices (ordinary and alternate implementations) matched exact archived byte receipts, fixed 129/133 opener ranges 562/562, [542,550], 583/583, 583/583, actual reserved-width feasible 593 versus hypothetical 529 upper. The same named bit 36 has weight two, cheap upper 100 and full 118. Three coarse paid rows verified, plus five independent ungated fresh-front computations. See the ROOT-* logs.
+
+## Intermediate receipt correction
+
+The packed author's `records/bare-four-proofs.json` was an intermediate snapshot: J6145 measuredPaid=null, upper 60. The completed paid receipt yields 46 and the independently regenerated bare fresh bound is 51, so its final upper is 51, exactly the summary. The independently extended calculation also includes J1821 (41). [Corrected root rows](ROOT-BARE-FOUR-PROOFS.json) and [regenerator](root-bare-upper.py). The three open-host reductions 64→51, 59→41, 77→51 total 57; none is falsely declared closed. Other two rows are diagnostic, superseded by independently exact closed-shell agenda witnesses. Original intermediate preserved for provenance; the global and conditional final summary is unchanged.
+
+[Root initial and resumed original receipts](ROOT-reproduce-r26.log), [continuation](ROOT-resume-r26.log), [5284](ROOT-parallel5284.log), [5762/9196](ROOT-parallel5762-9196.log), [coarse paid](ROOT-coarse-paid.log), [432 dual slices](ROOT-iso-recheck.log), [full native front rows](ROOT-firm-front.log).

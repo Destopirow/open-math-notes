@@ -1,0 +1,5 @@
+function quick(g){let E=agendaEngine(g),I=init23(g,E,[],false),s0=E.stop(4,E.U),v=s0,plan=null,which='stop',bestFresh=-1,seedPaid=-1,freshUpper=-1;for(let e of I.rows){
+ let val=0,up=0,C=[];for(let [b,x,y] of e.cells){let z=Math.max(b.h,b.l),how=z>Math.max(x,y)?3:e.k[x>=y?0:1];val+=Math.max(x,y,z);up+=Math.max(x,y,b.h,b.u);C.push([b,how]);}freshUpper=Math.max(freshUpper,up);bestFresh=Math.max(bestFresh,val);
+ if(val>v){v=val;which='fresh';let kids=[];for(let [b,how]of C){let c=E.child(b.s,e.tag,how,b);if(c)kids.push([first(b.s),c]);}plan=[e.q,kids];}}
+ for(let[q,P]of I.paid){let val=0,kids=[];for(let bt of P){let[z,act]=E.two(bt,7,true);val+=z;if(act)kids.push([first(bt),[act,[]]])}seedPaid=Math.max(seedPaid,val);if(val>v){v=val;which='paid';plan=[q,kids]}}
+ let orig=g.orig.map(o=>nativeReplay(g,plan,o));for(let s of orig)eq(s.gains[0],v,'independent true named lower');return {j:g.j,status:'feasible only: no exhaustive paid query price',F:v,which,lowerFresh:bestFresh,lowerPaid:seedPaid,upperFreshOnly:freshUpper,rows:I.rows.length,paidSeeds:I.paid.length,policy:plan,orig}}
