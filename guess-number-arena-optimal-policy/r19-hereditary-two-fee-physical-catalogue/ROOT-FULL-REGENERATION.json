@@ -1,0 +1,181 @@
+{
+  "pass": true,
+  "domain": [
+    "host",
+    "terminal",
+    "paid",
+    "bank_exchange",
+    "ablation"
+  ],
+  "complete_counts": [
+    7,
+    161,
+    106,
+    382,
+    382
+  ],
+  "runs": [
+    {
+      "log": "root-lane-0.log",
+      "sha256": "a5c33ce47158805f51c74178531efadb691eccf098d65754b83e42f201645c71",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "all",
+      "lane": [
+        0,
+        3
+      ],
+      "regenerated": [
+        3,
+        54,
+        36,
+        128,
+        128
+      ]
+    },
+    {
+      "log": "root-stage-host-1.log",
+      "sha256": "2ff0cf5a0d5128084dbceba25ad4839b6641e44852faa03961be9eb1fcfe0250",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "host",
+      "lane": [
+        1,
+        3
+      ],
+      "regenerated": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-stage-host-2.log",
+      "sha256": "93e26fb2cd478c179aa986c952347fca36ecfcac713f91a5a1b225a7ec7dc166",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "host",
+      "lane": [
+        2,
+        3
+      ],
+      "regenerated": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-live-terminal-1.log",
+      "sha256": "2057c2a7425c5340c4fa2930d0e8895482948a660a2bb42d0ec4dd3d1560d411",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "terminal",
+      "lane": [
+        1,
+        3
+      ],
+      "regenerated": [
+        0,
+        54,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-live-terminal-2.log",
+      "sha256": "0aed08cc25c4c67c4b7456a94eae730bce447f428d04b05fc57c44a4cda75807",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "terminal",
+      "lane": [
+        2,
+        3
+      ],
+      "regenerated": [
+        0,
+        53,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-live-paid-1.log",
+      "sha256": "b7f9b9efa673599ccd8261f2119b6afa233a288618154a7b69c2b6482be873fc",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "paid",
+      "lane": [
+        1,
+        3
+      ],
+      "regenerated": [
+        0,
+        0,
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-live-paid-2.log",
+      "sha256": "3224ee5676c075fe1d95a002e301a7b038799d4b96fc3107258f3ca8f22d8995",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "paid",
+      "lane": [
+        2,
+        3
+      ],
+      "regenerated": [
+        0,
+        0,
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "log": "root-live-exchange-1.log",
+      "sha256": "595bc0837fcdcf49b1a6b1d6aa9e18f556389d383491ed31e543d04a91e65638",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "exchange",
+      "lane": [
+        1,
+        3
+      ],
+      "regenerated": [
+        0,
+        0,
+        0,
+        127,
+        127
+      ]
+    },
+    {
+      "log": "root-live-exchange-2.log",
+      "sha256": "a18c6eaeaf96d86b4daed9536f1a9bcdbe547ce0bd0227be06bcc139bf6b8438",
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stage": "exchange",
+      "lane": [
+        2,
+        3
+      ],
+      "regenerated": [
+        0,
+        0,
+        0,
+        127,
+        127
+      ]
+    }
+  ]
+}

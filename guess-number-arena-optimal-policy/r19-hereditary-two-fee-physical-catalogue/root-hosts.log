@@ -1,0 +1,12 @@
+4292 Y calls 48620 distinct 5 stored 6516 PASS
+4292 G calls 53588 distinct 216 stored 6516 PASS
+4292 R calls 3718117 distinct 38728 stored 6516 PASS
+4292 L raw halves 1514 6108
+4292 L calls 12965629 distinct 40096 stored 6516 PASS
+4292 exhaustive all four modes, antichain, literal verified PASS
+309 Y calls 48620 distinct 1 stored 6738 PASS
+309 G calls 76160 distinct 660 stored 6738 PASS
+309 R calls 12859828 distinct 143914 stored 6738 PASS
+309 L raw halves 2062 10839
+309 L calls 35209846 distinct 151544 stored 6738 PASS
+309 exhaustive all four modes, antichain, literal verified PASS

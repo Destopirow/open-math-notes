@@ -1,0 +1,30 @@
+4634 Y calls 48620 distinct 2 stored 1 PASS
+4634 G calls 53811 distinct 102 stored 1 PASS
+4634 R calls 2196651 distinct 1729 stored 1 PASS
+4634 L raw halves 1509 4961
+4634 L calls 9682800 distinct 2001 stored 1 PASS
+4634 exhaustive all four modes, antichain, literal verified PASS
+693 Y calls 48620 distinct 15 stored 20087 PASS
+693 G calls 79655 distinct 1124 stored 20087 PASS
+693 R calls 12446431 distinct 152348 stored 20087 PASS
+693 L raw halves 3090 16660
+693 L calls 63925831 distinct 194350 stored 20087 PASS
+693 exhaustive all four modes, antichain, literal verified PASS
+1981 Y calls 48620 distinct 15 stored 25839 PASS
+1981 G calls 172424 distinct 6459 stored 25839 PASS
+1981 R calls 9198249 distinct 190893 stored 25839 PASS
+1981 L raw halves 2495 18241
+1981 L calls 54709544 distinct 213743 stored 25839 PASS
+1981 exhaustive all four modes, antichain, literal verified PASS
+2323 Y calls 48620 distinct 5 stored 19491 PASS
+2323 G calls 1033802 distinct 50778 stored 19491 PASS
+2323 R calls 42159003 distinct 601207 stored 19491 PASS
+2323 L raw halves 4404 27941
+2323 L calls 165211167 distinct 751366 stored 19491 PASS
+2323 exhaustive all four modes, antichain, literal verified PASS
+10072 Y calls 48620 distinct 15 stored 35383 PASS
+10072 G calls 238548 distinct 8998 stored 35383 PASS
+10072 R calls 24640318 distinct 344350 stored 35383 PASS
+10072 L raw halves 3244 20083
+10072 L calls 89789570 distinct 378157 stored 35383 PASS
+10072 exhaustive all four modes, antichain, literal verified PASS
