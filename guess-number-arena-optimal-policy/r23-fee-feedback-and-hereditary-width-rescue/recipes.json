@@ -1,0 +1,151 @@
+{
+  "format": "R23 original source coordinates",
+  "baseline": [
+    "Destopirow/open-math-notes",
+    "guess-number-arena-optimal-policy/r22-signed-erasure-decks-first-wide-shell",
+    "1b4f94fd579f31447761626273ee1347a130c3e0"
+  ],
+  "hosts": {
+    "58": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "192": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "285": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "291": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "419": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "561": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "1205": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "1841": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "1898": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "1976": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "5277": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "5689": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "5969": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "5976": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "7010": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "7578": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "7617": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "7639": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "7754": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "8404": {
+      "withRaw": true,
+      "open": true,
+      "payHint": false
+    },
+    "8663": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "9480": {
+      "withRaw": false,
+      "open": false,
+      "payHint": true
+    },
+    "9909": {
+      "withRaw": true,
+      "open": false,
+      "payHint": false
+    },
+    "9913": {
+      "withRaw": true,
+      "open": true,
+      "payHint": false
+    },
+    "10070": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "10114": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "10174": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    },
+    "10324": {
+      "withRaw": false,
+      "open": false,
+      "payHint": false
+    }
+  },
+  "note": "withRaw uses the complete unprotected two orientations first, then reuses only genuinely purchased conditional predecessor tariffs; the other cases compute the actual paid-first direction in the main schedule. For case 9480 payHint is the independent same wide-engine paid run before the front. Gate order and witness choices are deterministic."
+}

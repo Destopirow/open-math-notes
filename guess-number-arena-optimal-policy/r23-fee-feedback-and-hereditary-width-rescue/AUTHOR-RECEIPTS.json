@@ -1,0 +1,1399 @@
+{
+  "format": "R23 actual offline author receipts",
+  "clock": {
+    "begin": "2026-12-27 09:54:49 UTC",
+    "assembled": "2026-12-27 11:04:07 UTC",
+    "note": "Assembly gate timestamp, not a backdated freeze time."
+  },
+  "environment": "one assigned Dot cloud, Node v24.24.0, standard library",
+  "fullOriginalRepeats": [
+    {
+      "j": 58,
+      "bytes": 9497,
+      "hash": "815f1dbad28f30e1d2e7d01c7fa646e782145539",
+      "values": [
+        36,
+        36,
+        36
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 192,
+      "bytes": 9098,
+      "hash": "5c184364da6c1f8932be14d6bda24657acbc5d49",
+      "values": [
+        31,
+        31,
+        31
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 285,
+      "bytes": 26174,
+      "hash": "8ccd5b55214315ad99cb9b2a82e8920c56178c3c",
+      "values": [
+        37,
+        37,
+        37
+      ],
+      "facts": 16,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 291,
+      "bytes": 13399,
+      "hash": "bc1981a5d270dcc88ec33c4fcee1d656a52e7d2c",
+      "values": [
+        37,
+        37,
+        36
+      ],
+      "facts": 4,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 419,
+      "bytes": 13224,
+      "hash": "cd9449a2daab4e107427db0bb2b0e6f84d6f9379",
+      "values": [
+        34,
+        34,
+        34
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 561,
+      "bytes": 83582,
+      "hash": "c9e52cda483c21420093f53aa305360829f91c35",
+      "values": [
+        35,
+        35,
+        35
+      ],
+      "facts": 90,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 1205,
+      "bytes": 35981,
+      "hash": "b393fd543dfbdd40eafa3bdb611298aa49d588a1",
+      "values": [
+        33,
+        33,
+        33
+      ],
+      "facts": 33,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 1841,
+      "bytes": 12589,
+      "hash": "8962d53dde03d14463f2f14008bfe4d31fd18c91",
+      "values": [
+        43,
+        43,
+        43
+      ],
+      "facts": 3,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 1898,
+      "bytes": 21376,
+      "hash": "dcb57ae4e5cf083dc61cf84396744ed68957ecb8",
+      "values": [
+        39,
+        39,
+        39
+      ],
+      "facts": 14,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 1976,
+      "bytes": 37165,
+      "hash": "26283736411632e04a759b4b0d38b62696fc2299",
+      "values": [
+        33,
+        33,
+        33
+      ],
+      "facts": 34,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 5277,
+      "bytes": 19914,
+      "hash": "c592ebfa187a0f8288b97fa585323b21dce6d50e",
+      "values": [
+        104,
+        104,
+        100
+      ],
+      "facts": 9,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 5689,
+      "bytes": 13723,
+      "hash": "70b60326ea98f21e682d0456271dff6afb382138",
+      "values": [
+        70,
+        70,
+        63
+      ],
+      "facts": 5,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 5969,
+      "bytes": 69438,
+      "hash": "49913979b4ea941ee00fed98c961ea9ac7c5f61a",
+      "values": [
+        31,
+        31,
+        31
+      ],
+      "facts": 71,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 5976,
+      "bytes": 21721,
+      "hash": "c287e3365c3504e64a5e6bd6052ef4af0140ee5c",
+      "values": [
+        37,
+        37,
+        36
+      ],
+      "facts": 14,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 7010,
+      "bytes": 13521,
+      "hash": "58afea86a958aa0904990a3b8444f7ee4d46c84a",
+      "values": [
+        100,
+        100,
+        90
+      ],
+      "facts": 1,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 7578,
+      "bytes": 16108,
+      "hash": "4fe8a4ec8f3c1c81472e90c26d3efa06d85465ac",
+      "values": [
+        66,
+        66,
+        66
+      ],
+      "facts": 8,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 7617,
+      "bytes": 33200,
+      "hash": "6dedfd95ba603bcb45d651af53612ad0177e819a",
+      "values": [
+        33,
+        33,
+        33
+      ],
+      "facts": 29,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 7639,
+      "bytes": 29668,
+      "hash": "f6dd9d23821df9ca83ccbf1679a5eb9abaa29259",
+      "values": [
+        71,
+        71,
+        62
+      ],
+      "facts": 23,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 7754,
+      "bytes": 9815,
+      "hash": "feb35bf3921c834c497fba46c7e7f4a34e27c501",
+      "values": [
+        76,
+        76,
+        75
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 8404,
+      "bytes": 81402,
+      "hash": "b7e375ccd359417575e5e7a6fc8bbd94aac2242a",
+      "values": [
+        90,
+        90,
+        84
+      ],
+      "facts": 85,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 8663,
+      "bytes": 27489,
+      "hash": "10578db9adbe56d32d0d3c9e37f2ede9d0cb66b3",
+      "values": [
+        76,
+        76,
+        76
+      ],
+      "facts": 20,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 9480,
+      "bytes": 40995,
+      "hash": "6c697d8a2a47f59c8dc4206cc8c4c48c83dcd85c",
+      "values": [
+        44,
+        44,
+        42
+      ],
+      "facts": 35,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 9909,
+      "bytes": 8928,
+      "hash": "3503deec30077288738f2a7afd23c803f9738ebe",
+      "values": [
+        62,
+        62,
+        62
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 9913,
+      "bytes": 10914,
+      "hash": "672ce9d83e26cce4504213321a705c8cd4335281",
+      "values": [
+        76,
+        76,
+        74
+      ],
+      "facts": 0,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 10070,
+      "bytes": 27716,
+      "hash": "130e79934bfeac09fcfa45c4f353abb173f2f5ca",
+      "values": [
+        40,
+        40,
+        40
+      ],
+      "facts": 21,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 10114,
+      "bytes": 14689,
+      "hash": "ef7834823182315087b8d47195d28e9e1f43a131",
+      "values": [
+        34,
+        34,
+        34
+      ],
+      "facts": 6,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 10174,
+      "bytes": 51638,
+      "hash": "ee82d6066df23db47ca5681e25e910c38a38c8f3",
+      "values": [
+        38,
+        38,
+        37
+      ],
+      "facts": 51,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    },
+    {
+      "j": 10324,
+      "bytes": 50740,
+      "hash": "cab3fb84a2959084e183cab2c054985e7861e2af",
+      "values": [
+        31,
+        31,
+        31
+      ],
+      "facts": 51,
+      "kind": "fresh second execution; full original UTF-8 hash"
+    }
+  ],
+  "ledger": [
+    {
+      "j": 58,
+      "old": [
+        [
+          61,
+          35,
+          60
+        ]
+      ],
+      "real": [
+        [
+          61,
+          1,
+          [
+            36,
+            25,
+            0,
+            9
+          ]
+        ]
+      ],
+      "record": "815f1dbad28f30e1d2e7d01c7fa646e782145539",
+      "fullOriginal": true,
+      "directFresh": 360,
+      "uncapped": 41,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 360,
+      "feeController": null
+    },
+    {
+      "j": 192,
+      "old": [
+        [
+          229,
+          31,
+          45
+        ]
+      ],
+      "real": [
+        [
+          229,
+          1,
+          [
+            31,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "record": "5c184364da6c1f8932be14d6bda24657acbc5d49",
+      "fullOriginal": true,
+      "directFresh": 181,
+      "uncapped": 97,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 181,
+      "feeController": null
+    },
+    {
+      "j": 285,
+      "old": [
+        [
+          364,
+          37,
+          55
+        ],
+        [
+          632,
+          37,
+          55
+        ]
+      ],
+      "real": [
+        [
+          364,
+          1,
+          [
+            37,
+            26,
+            0,
+            8
+          ]
+        ],
+        [
+          632,
+          1,
+          [
+            37,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "record": "8ccd5b55214315ad99cb9b2a82e8920c56178c3c",
+      "fullOriginal": true,
+      "directFresh": 275,
+      "uncapped": 17,
+      "explicitCalendarWalks": 12,
+      "independentLegacyWalks": 14,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 275,
+      "feeController": null
+    },
+    {
+      "j": 291,
+      "old": [
+        [
+          371,
+          36,
+          68
+        ]
+      ],
+      "real": [
+        [
+          371,
+          1,
+          [
+            37,
+            27,
+            0,
+            7
+          ]
+        ]
+      ],
+      "record": "bc1981a5d270dcc88ec33c4fcee1d656a52e7d2c",
+      "fullOriginal": true,
+      "directFresh": 559,
+      "uncapped": 89,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 559,
+      "feeController": null
+    },
+    {
+      "j": 419,
+      "old": [
+        [
+          543,
+          34,
+          55
+        ],
+        [
+          18482,
+          34,
+          55
+        ]
+      ],
+      "real": [
+        [
+          543,
+          1,
+          [
+            34,
+            25,
+            0,
+            9
+          ]
+        ],
+        [
+          18482,
+          1,
+          [
+            34,
+            25,
+            0,
+            9
+          ]
+        ]
+      ],
+      "record": "cd9449a2daab4e107427db0bb2b0e6f84d6f9379",
+      "fullOriginal": true,
+      "directFresh": 275,
+      "uncapped": 44,
+      "explicitCalendarWalks": 12,
+      "independentLegacyWalks": 14,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 275,
+      "feeController": null
+    },
+    {
+      "j": 561,
+      "old": [
+        [
+          777,
+          35,
+          60
+        ]
+      ],
+      "real": [
+        [
+          777,
+          1,
+          [
+            35,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "record": "c9e52cda483c21420093f53aa305360829f91c35",
+      "fullOriginal": true,
+      "directFresh": 544,
+      "uncapped": 91,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 544,
+      "feeController": null
+    },
+    {
+      "j": 1205,
+      "old": [
+        [
+          1944,
+          33,
+          48
+        ]
+      ],
+      "real": [
+        [
+          1944,
+          1,
+          [
+            33,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "record": "b393fd543dfbdd40eafa3bdb611298aa49d588a1",
+      "fullOriginal": true,
+      "directFresh": 227,
+      "uncapped": 34,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 227,
+      "feeController": null
+    },
+    {
+      "j": 1841,
+      "old": [
+        [
+          3040,
+          43,
+          54
+        ]
+      ],
+      "real": [
+        [
+          3040,
+          1,
+          [
+            43,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "record": "8962d53dde03d14463f2f14008bfe4d31fd18c91",
+      "fullOriginal": true,
+      "directFresh": 1919,
+      "uncapped": 4,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 1919,
+      "feeController": null
+    },
+    {
+      "j": 1898,
+      "old": [
+        [
+          3151,
+          39,
+          63
+        ]
+      ],
+      "real": [
+        [
+          3151,
+          1,
+          [
+            39,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "record": "dcb57ae4e5cf083dc61cf84396744ed68957ecb8",
+      "fullOriginal": true,
+      "directFresh": 562,
+      "uncapped": 15,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 562,
+      "feeController": null
+    },
+    {
+      "j": 1976,
+      "old": [
+        [
+          3319,
+          31,
+          55
+        ]
+      ],
+      "real": [
+        [
+          3319,
+          1,
+          [
+            33,
+            23,
+            0,
+            11
+          ]
+        ]
+      ],
+      "record": "26283736411632e04a759b4b0d38b62696fc2299",
+      "fullOriginal": true,
+      "directFresh": 270,
+      "uncapped": 35,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 270,
+      "feeController": null
+    },
+    {
+      "j": 5277,
+      "old": [
+        [
+          10247,
+          104,
+          170
+        ]
+      ],
+      "real": [
+        [
+          10247,
+          1,
+          [
+            104,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "record": "c592ebfa187a0f8288b97fa585323b21dce6d50e",
+      "fullOriginal": true,
+      "directFresh": 11326,
+      "uncapped": 10,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 1,
+      "literalFeeSignRows": 11326,
+      "feeController": null
+    },
+    {
+      "j": 5689,
+      "old": [
+        [
+          10887,
+          70,
+          91
+        ]
+      ],
+      "real": [
+        [
+          10887,
+          1,
+          [
+            70,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "record": "70b60326ea98f21e682d0456271dff6afb382138",
+      "fullOriginal": true,
+      "directFresh": 661,
+      "uncapped": 10,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 6,
+      "literalFeeSignRows": 661,
+      "feeController": null
+    },
+    {
+      "j": 5969,
+      "old": [
+        [
+          11307,
+          30,
+          44
+        ]
+      ],
+      "real": [
+        [
+          11307,
+          1,
+          [
+            31,
+            31,
+            0,
+            3
+          ]
+        ]
+      ],
+      "record": "49913979b4ea941ee00fed98c961ea9ac7c5f61a",
+      "fullOriginal": true,
+      "directFresh": 297,
+      "uncapped": 72,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 297,
+      "feeController": null
+    },
+    {
+      "j": 5976,
+      "old": [
+        [
+          11319,
+          35,
+          53
+        ]
+      ],
+      "real": [
+        [
+          11319,
+          1,
+          [
+            37,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "record": "c287e3365c3504e64a5e6bd6052ef4af0140ee5c",
+      "fullOriginal": true,
+      "directFresh": 411,
+      "uncapped": 15,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 411,
+      "feeController": null
+    },
+    {
+      "j": 7010,
+      "old": [
+        [
+          12780,
+          98,
+          144
+        ]
+      ],
+      "real": [
+        [
+          12780,
+          1,
+          [
+            100,
+            33,
+            1,
+            0
+          ]
+        ]
+      ],
+      "record": "58afea86a958aa0904990a3b8444f7ee4d46c84a",
+      "fullOriginal": true,
+      "directFresh": 23495,
+      "uncapped": 2,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 6,
+      "literalFeeSignRows": 23495,
+      "feeController": null
+    },
+    {
+      "j": 7578,
+      "old": [
+        [
+          13699,
+          66,
+          85
+        ]
+      ],
+      "real": [
+        [
+          13699,
+          1,
+          [
+            66,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "record": "4fe8a4ec8f3c1c81472e90c26d3efa06d85465ac",
+      "fullOriginal": true,
+      "directFresh": 625,
+      "uncapped": 9,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 625,
+      "feeController": null
+    },
+    {
+      "j": 7617,
+      "old": [
+        [
+          13760,
+          33,
+          44
+        ]
+      ],
+      "real": [
+        [
+          13760,
+          1,
+          [
+            33,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "record": "6dedfd95ba603bcb45d651af53612ad0177e819a",
+      "fullOriginal": true,
+      "directFresh": 277,
+      "uncapped": 30,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 277,
+      "feeController": null
+    },
+    {
+      "j": 7639,
+      "old": [
+        [
+          13790,
+          71,
+          96
+        ]
+      ],
+      "real": [
+        [
+          13790,
+          1,
+          [
+            71,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "record": "f6dd9d23821df9ca83ccbf1679a5eb9abaa29259",
+      "fullOriginal": true,
+      "directFresh": 819,
+      "uncapped": 31,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 8,
+      "literalFeeSignRows": 819,
+      "feeController": null
+    },
+    {
+      "j": 7754,
+      "old": [
+        [
+          13981,
+          76,
+          103
+        ]
+      ],
+      "real": [
+        [
+          13981,
+          1,
+          [
+            76,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "record": "feb35bf3921c834c497fba46c7e7f4a34e27c501",
+      "fullOriginal": true,
+      "directFresh": 813,
+      "uncapped": 12,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 4,
+      "literalFeeSignRows": 813,
+      "feeController": null
+    },
+    {
+      "j": 8404,
+      "old": [
+        [
+          15035,
+          90,
+          130
+        ]
+      ],
+      "real": [
+        [
+          15035,
+          1,
+          [
+            90,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "record": "b7e375ccd359417575e5e7a6fc8bbd94aac2242a",
+      "fullOriginal": true,
+      "directFresh": 584,
+      "uncapped": 148,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 11000000000,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 584,
+      "feeController": null
+    },
+    {
+      "j": 8663,
+      "old": [
+        [
+          15446,
+          72,
+          108
+        ]
+      ],
+      "real": [
+        [
+          15446,
+          1,
+          [
+            76,
+            32,
+            0,
+            2
+          ]
+        ]
+      ],
+      "record": "10578db9adbe56d32d0d3c9e37f2ede9d0cb66b3",
+      "fullOriginal": true,
+      "directFresh": 1798,
+      "uncapped": 21,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 1798,
+      "feeController": null
+    },
+    {
+      "j": 9480,
+      "old": [
+        [
+          17016,
+          43,
+          71
+        ]
+      ],
+      "real": [
+        [
+          17016,
+          6,
+          [
+            44,
+            34,
+            0,
+            0
+          ]
+        ]
+      ],
+      "record": "6c697d8a2a47f59c8dc4206cc8c4c48c83dcd85c",
+      "fullOriginal": true,
+      "directFresh": 95594,
+      "uncapped": 36,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 11000000000,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": null,
+      "feeController": "all original firsts including post-six all-subsets"
+    },
+    {
+      "j": 9909,
+      "old": [
+        [
+          18191,
+          62,
+          88
+        ]
+      ],
+      "real": [
+        [
+          18191,
+          5,
+          [
+            62,
+            23,
+            0,
+            11
+          ]
+        ]
+      ],
+      "record": "3503deec30077288738f2a7afd23c803f9738ebe",
+      "fullOriginal": true,
+      "directFresh": 181,
+      "uncapped": 100,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 11000000000,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 181,
+      "feeController": null
+    },
+    {
+      "j": 9913,
+      "old": [
+        [
+          18195,
+          76,
+          104
+        ]
+      ],
+      "real": [
+        [
+          18195,
+          5,
+          [
+            76,
+            34,
+            0,
+            0
+          ]
+        ]
+      ],
+      "record": "672ce9d83e26cce4504213321a705c8cd4335281",
+      "fullOriginal": true,
+      "directFresh": 406,
+      "uncapped": 12,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 11000000000,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 406,
+      "feeController": null
+    },
+    {
+      "j": 10070,
+      "old": [
+        [
+          18562,
+          38,
+          54
+        ]
+      ],
+      "real": [
+        [
+          18562,
+          1,
+          [
+            40,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "record": "130e79934bfeac09fcfa45c4f353abb173f2f5ca",
+      "fullOriginal": true,
+      "directFresh": 1872,
+      "uncapped": 22,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 1872,
+      "feeController": null
+    },
+    {
+      "j": 10114,
+      "old": [
+        [
+          18718,
+          31,
+          56
+        ]
+      ],
+      "real": [
+        [
+          18718,
+          1,
+          [
+            34,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "record": "ef7834823182315087b8d47195d28e9e1f43a131",
+      "fullOriginal": true,
+      "directFresh": 266,
+      "uncapped": 7,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 266,
+      "feeController": null
+    },
+    {
+      "j": 10174,
+      "old": [
+        [
+          18927,
+          38,
+          62
+        ]
+      ],
+      "real": [
+        [
+          18927,
+          1,
+          [
+            38,
+            29,
+            0,
+            5
+          ]
+        ]
+      ],
+      "record": "ee82d6066df23db47ca5681e25e910c38a38c8f3",
+      "fullOriginal": true,
+      "directFresh": 475,
+      "uncapped": 52,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 475,
+      "feeController": null
+    },
+    {
+      "j": 10324,
+      "old": [
+        [
+          19537,
+          31,
+          51
+        ]
+      ],
+      "real": [
+        [
+          19537,
+          1,
+          [
+            31,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "record": "cab3fb84a2959084e183cab2c054985e7861e2af",
+      "fullOriginal": true,
+      "directFresh": 269,
+      "uncapped": 52,
+      "explicitCalendarWalks": 6,
+      "independentLegacyWalks": 7,
+      "initialPaidUncapped": 0,
+      "auxiliaryUncapped": 0,
+      "literalFeeSignRows": 269,
+      "feeController": null
+    }
+  ],
+  "auxiliaryUncapped": [
+    [
+      5277,
+      1
+    ],
+    [
+      5689,
+      6
+    ],
+    [
+      7010,
+      6
+    ],
+    [
+      7639,
+      8
+    ],
+    [
+      7754,
+      4
+    ]
+  ],
+  "controls": {
+    "genuineFourPaid": [
+      [
+        8404,
+        11000000000,
+        84
+      ],
+      [
+        9480,
+        11000000000,
+        42
+      ],
+      [
+        9909,
+        11000000000,
+        62
+      ],
+      [
+        9913,
+        11000000000,
+        74
+      ]
+    ],
+    "wholePowerset": {
+      "j": 9480,
+      "initialMask": 952,
+      "oneSecond": [
+        13,
+        15
+      ],
+      "onePaid": 9,
+      "twoByTag": [
+        5,
+        104,
+        0
+      ],
+      "twoStrictHistoryFlips": 97,
+      "postSixNonemptySubsets": "17179869183",
+      "rawFreshFirsts": 8000440,
+      "allTypedInitialWords": 12098765440,
+      "afterPaid": "b=2; any positive further measurement can be cheap",
+      "rule": "book paid iff fresh first width=6 and posterior count>=3; allow settlement; otherwise cheap"
+    },
+    "commonBills": 109,
+    "strip": 248,
+    "scopeBoundary": {
+      "edges": 4467,
+      "possible": 1177,
+      "strict": 170,
+      "infoAndCost": 160,
+      "neutralInfo": 10
+    },
+    "joint": [
+      "12208396c7041af88e5838492b523bc7db48b6bc69a43c3819f02d43b0ff78ec",
+      "12208396c7041af88e5838492b523bc7db48b6bc69a43c3819f02d43b0ff78ec",
+      {
+        "blind": {
+          "score": 38,
+          "n": 1000,
+          "q": [
+            "G",
+            "014022470",
+            5
+          ],
+          "v": [
+            4,
+            12,
+            4
+          ]
+        },
+        "pair": {
+          "score": 16,
+          "n": 1004,
+          "q": [
+            "G",
+            "014022470",
+            5
+          ],
+          "v": [
+            4,
+            12,
+            4
+          ]
+        },
+        "high1": {
+          "score": 42,
+          "n": 3005,
+          "q": [
+            "G",
+            "076021470",
+            6
+          ],
+          "v": [
+            4,
+            12,
+            1
+          ]
+        }
+      }
+    ],
+    "coldPass": "Original data complete; branch freeze and root review are separate operations."
+  }
+}

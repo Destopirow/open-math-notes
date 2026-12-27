@@ -1,0 +1,1 @@
+function censusExtra(g,a,b){let by=new Map;function add(s,v,q){if(by.has(s))eq(by.get(s)[1],v,'alias tariff identity');else by.set(s,[s,v,q])}for(let[s,,d,q]of a?.bills||[])add(s,d.ub,q);for(let[s,v,q]of b?.prices||[])add(s,v,q);return alternateBills(g,[...by.values()])}

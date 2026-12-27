@@ -1,0 +1,2112 @@
+{
+  "scope": "Independent AI root audit, not human peer review. Original and partial per-case receipts are distinguished. All completed lanes exited zero with empty stderr.",
+  "completeLaneCount": 196,
+  "completeAgendaHosts": [
+    58,
+    192,
+    285,
+    291,
+    419,
+    561,
+    1205,
+    1841,
+    1898,
+    1976,
+    5277,
+    5689,
+    5969,
+    5976,
+    7010,
+    7578,
+    7617,
+    7639,
+    7754,
+    8404,
+    8663,
+    9480,
+    9909,
+    9913,
+    10070,
+    10114,
+    10174,
+    10324
+  ],
+  "completeRawHosts": [
+    58,
+    192,
+    291,
+    419,
+    5689,
+    7639,
+    7754,
+    8404,
+    9909,
+    9913
+  ],
+  "completeBillHosts": [
+    58,
+    192,
+    285,
+    291,
+    419,
+    561,
+    1205,
+    1841,
+    1898,
+    1976,
+    5277,
+    5689,
+    5969,
+    5976,
+    7010,
+    7578,
+    7617,
+    7639,
+    7754,
+    8404,
+    8663,
+    9480,
+    9909,
+    9913,
+    10070,
+    10114,
+    10174,
+    10324
+  ],
+  "billChunks": [
+    [
+      291,
+      0,
+      8
+    ],
+    [
+      291,
+      8,
+      16
+    ],
+    [
+      291,
+      16,
+      24
+    ],
+    [
+      291,
+      24,
+      32
+    ],
+    [
+      291,
+      32,
+      40
+    ],
+    [
+      291,
+      40,
+      48
+    ],
+    [
+      291,
+      48,
+      56
+    ],
+    [
+      291,
+      56,
+      64
+    ],
+    [
+      291,
+      64,
+      72
+    ],
+    [
+      291,
+      72,
+      80
+    ],
+    [
+      291,
+      80,
+      88
+    ],
+    [
+      291,
+      88,
+      89
+    ],
+    [
+      419,
+      0,
+      8
+    ],
+    [
+      419,
+      8,
+      16
+    ],
+    [
+      419,
+      16,
+      24
+    ],
+    [
+      419,
+      24,
+      32
+    ],
+    [
+      419,
+      32,
+      40
+    ],
+    [
+      419,
+      40,
+      44
+    ],
+    [
+      561,
+      0,
+      8
+    ],
+    [
+      561,
+      8,
+      16
+    ],
+    [
+      561,
+      16,
+      24
+    ],
+    [
+      561,
+      24,
+      32
+    ],
+    [
+      561,
+      32,
+      40
+    ],
+    [
+      561,
+      40,
+      48
+    ],
+    [
+      561,
+      48,
+      56
+    ],
+    [
+      561,
+      56,
+      64
+    ],
+    [
+      561,
+      64,
+      72
+    ],
+    [
+      561,
+      72,
+      80
+    ],
+    [
+      561,
+      80,
+      88
+    ],
+    [
+      561,
+      88,
+      91
+    ],
+    [
+      1205,
+      0,
+      8
+    ],
+    [
+      1205,
+      8,
+      16
+    ],
+    [
+      1205,
+      16,
+      24
+    ],
+    [
+      1205,
+      24,
+      32
+    ],
+    [
+      1205,
+      32,
+      34
+    ],
+    [
+      1841,
+      0,
+      4
+    ],
+    [
+      1898,
+      0,
+      8
+    ],
+    [
+      1898,
+      8,
+      15
+    ],
+    [
+      1976,
+      0,
+      8
+    ],
+    [
+      1976,
+      8,
+      16
+    ],
+    [
+      1976,
+      16,
+      24
+    ],
+    [
+      1976,
+      24,
+      32
+    ],
+    [
+      1976,
+      32,
+      35
+    ],
+    [
+      5277,
+      0,
+      8
+    ],
+    [
+      5277,
+      8,
+      10
+    ],
+    [
+      5689,
+      0,
+      8
+    ],
+    [
+      5689,
+      8,
+      10
+    ],
+    [
+      5969,
+      0,
+      8
+    ],
+    [
+      5969,
+      8,
+      16
+    ],
+    [
+      5969,
+      16,
+      24
+    ],
+    [
+      5969,
+      24,
+      32
+    ],
+    [
+      5969,
+      32,
+      40
+    ],
+    [
+      5969,
+      40,
+      48
+    ],
+    [
+      5969,
+      48,
+      56
+    ],
+    [
+      5969,
+      56,
+      64
+    ],
+    [
+      5969,
+      64,
+      72
+    ],
+    [
+      5976,
+      0,
+      8
+    ],
+    [
+      5976,
+      8,
+      15
+    ],
+    [
+      7010,
+      0,
+      2
+    ],
+    [
+      7578,
+      0,
+      8
+    ],
+    [
+      7578,
+      8,
+      9
+    ],
+    [
+      7617,
+      0,
+      8
+    ],
+    [
+      7617,
+      8,
+      16
+    ],
+    [
+      7617,
+      16,
+      24
+    ],
+    [
+      7617,
+      24,
+      30
+    ],
+    [
+      7639,
+      0,
+      8
+    ],
+    [
+      7639,
+      8,
+      16
+    ],
+    [
+      7639,
+      16,
+      24
+    ],
+    [
+      7639,
+      24,
+      31
+    ],
+    [
+      7754,
+      0,
+      8
+    ],
+    [
+      7754,
+      8,
+      12
+    ],
+    [
+      8404,
+      0,
+      8
+    ],
+    [
+      8404,
+      8,
+      16
+    ],
+    [
+      8404,
+      16,
+      24
+    ],
+    [
+      8404,
+      24,
+      32
+    ],
+    [
+      8404,
+      32,
+      40
+    ],
+    [
+      8404,
+      40,
+      48
+    ],
+    [
+      8404,
+      48,
+      56
+    ],
+    [
+      8404,
+      56,
+      64
+    ],
+    [
+      8404,
+      64,
+      72
+    ],
+    [
+      8404,
+      72,
+      80
+    ],
+    [
+      8404,
+      80,
+      88
+    ],
+    [
+      8404,
+      88,
+      96
+    ],
+    [
+      8404,
+      96,
+      104
+    ],
+    [
+      8404,
+      104,
+      112
+    ],
+    [
+      8404,
+      112,
+      120
+    ],
+    [
+      8404,
+      120,
+      128
+    ],
+    [
+      8404,
+      128,
+      136
+    ],
+    [
+      8404,
+      136,
+      144
+    ],
+    [
+      8404,
+      144,
+      148
+    ],
+    [
+      8663,
+      0,
+      8
+    ],
+    [
+      8663,
+      8,
+      16
+    ],
+    [
+      8663,
+      16,
+      21
+    ],
+    [
+      9480,
+      0,
+      8
+    ],
+    [
+      9480,
+      8,
+      16
+    ],
+    [
+      9480,
+      16,
+      24
+    ],
+    [
+      9480,
+      24,
+      32
+    ],
+    [
+      9480,
+      32,
+      36
+    ],
+    [
+      9909,
+      0,
+      8
+    ],
+    [
+      9909,
+      8,
+      16
+    ],
+    [
+      9909,
+      16,
+      24
+    ],
+    [
+      9909,
+      24,
+      32
+    ],
+    [
+      9909,
+      32,
+      40
+    ],
+    [
+      9909,
+      40,
+      48
+    ],
+    [
+      9909,
+      48,
+      56
+    ],
+    [
+      9909,
+      56,
+      64
+    ],
+    [
+      9909,
+      64,
+      72
+    ],
+    [
+      9909,
+      72,
+      80
+    ],
+    [
+      9909,
+      80,
+      88
+    ],
+    [
+      9909,
+      88,
+      96
+    ],
+    [
+      9909,
+      96,
+      100
+    ],
+    [
+      9913,
+      0,
+      8
+    ],
+    [
+      9913,
+      8,
+      12
+    ],
+    [
+      10070,
+      0,
+      8
+    ],
+    [
+      10070,
+      8,
+      16
+    ],
+    [
+      10070,
+      16,
+      22
+    ],
+    [
+      10114,
+      0,
+      7
+    ],
+    [
+      10174,
+      0,
+      8
+    ],
+    [
+      10174,
+      8,
+      16
+    ],
+    [
+      10174,
+      16,
+      24
+    ],
+    [
+      10174,
+      24,
+      32
+    ],
+    [
+      10174,
+      32,
+      40
+    ],
+    [
+      10174,
+      40,
+      48
+    ],
+    [
+      10174,
+      48,
+      52
+    ],
+    [
+      10324,
+      0,
+      8
+    ],
+    [
+      10324,
+      8,
+      16
+    ],
+    [
+      10324,
+      16,
+      24
+    ],
+    [
+      10324,
+      24,
+      32
+    ],
+    [
+      10324,
+      32,
+      40
+    ],
+    [
+      10324,
+      40,
+      48
+    ],
+    [
+      10324,
+      48,
+      52
+    ]
+  ],
+  "interruptedOriginalOutputWithPerCaseAssertionsOnly": {
+    "agenda": "ORIGINAL-AGENDA 58 36 36 36 0\nORIGINAL-AGENDA 192 31 31 31 0\nORIGINAL-AGENDA 285 37 37 37 16\nORIGINAL-AGENDA 291 37 37 36 4\nORIGINAL-AGENDA 419 34 34 34 0\n",
+    "raw": "UNCLIPPED-FIRST 58 34 36\nUNCLIPPED-FIRST 192 28 31\n",
+    "bills": "UNCUT 58 25 41\nUNCUT-ALTERNATE 58 41\nUNCUT 192 25 97\nUNCUT 192 50 97\nUNCUT 192 75 97\nUNCUT-ALTERNATE 192 97\nUNCUT-ALTERNATE 285 17\nUNCUT 291 25 89\n"
+  },
+  "completeReceipts": [
+    {
+      "lane": "agenda-10070",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 10070 40 40 40 21\nREC repeat-10070 {\"j\":10070,\"bytes\":27716,\"hash\":\"130e79934bfeac09fcfa45c4f353abb173f2f5ca\",\"values\":[40,40,40],\"facts\":21}\nPASS agenda\n",
+      "stdoutSHA256": "be23f3a5ffcababf2a521e078517184e80253fc06d25eeb2f9e88b68dc056bb6"
+    },
+    {
+      "lane": "agenda-10114",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 10114 34 34 34 6\nREC repeat-10114 {\"j\":10114,\"bytes\":14689,\"hash\":\"ef7834823182315087b8d47195d28e9e1f43a131\",\"values\":[34,34,34],\"facts\":6}\nPASS agenda\n",
+      "stdoutSHA256": "d257f4dd4325752461db5288fa99b24a48b70afa7c92889d771479c14d63623b"
+    },
+    {
+      "lane": "agenda-10174",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 10174 38 38 37 51\nREC repeat-10174 {\"j\":10174,\"bytes\":51638,\"hash\":\"ee82d6066df23db47ca5681e25e910c38a38c8f3\",\"values\":[38,38,37],\"facts\":51}\nPASS agenda\n",
+      "stdoutSHA256": "66ae93afe44ab25e42d6cdc9a3c6d93cda114c9ca5bccfabc3352438fcf76213"
+    },
+    {
+      "lane": "agenda-10324",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 10324 31 31 31 51\nREC repeat-10324 {\"j\":10324,\"bytes\":50740,\"hash\":\"cab3fb84a2959084e183cab2c054985e7861e2af\",\"values\":[31,31,31],\"facts\":51}\nPASS agenda\n",
+      "stdoutSHA256": "fdaa9baf55492b4c86a2e44be19f7a89b323a4a98abf6b782e44ed6c84770635"
+    },
+    {
+      "lane": "agenda-1205",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 1205 33 33 33 33\nREC repeat-1205 {\"j\":1205,\"bytes\":35981,\"hash\":\"b393fd543dfbdd40eafa3bdb611298aa49d588a1\",\"values\":[33,33,33],\"facts\":33}\nPASS agenda\n",
+      "stdoutSHA256": "e70685da437b7c21670707b871ffa42b06b1bcae1737c4abc2e0692ff16ce29e"
+    },
+    {
+      "lane": "agenda-1841",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 1841 43 43 43 3\nREC repeat-1841 {\"j\":1841,\"bytes\":12589,\"hash\":\"8962d53dde03d14463f2f14008bfe4d31fd18c91\",\"values\":[43,43,43],\"facts\":3}\nPASS agenda\n",
+      "stdoutSHA256": "7618d20d8f7a1b7a3108d092923542b11bdef2cf1ebc6e0370652e769238f80a"
+    },
+    {
+      "lane": "agenda-1898",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 1898 39 39 39 14\nREC repeat-1898 {\"j\":1898,\"bytes\":21376,\"hash\":\"dcb57ae4e5cf083dc61cf84396744ed68957ecb8\",\"values\":[39,39,39],\"facts\":14}\nPASS agenda\n",
+      "stdoutSHA256": "4485acadab9dc0b9537773107b4f4210ddf5d2e0d26fbbe280a89dfe1ef22057"
+    },
+    {
+      "lane": "agenda-1976",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 1976 33 33 33 34\nREC repeat-1976 {\"j\":1976,\"bytes\":37165,\"hash\":\"26283736411632e04a759b4b0d38b62696fc2299\",\"values\":[33,33,33],\"facts\":34}\nPASS agenda\n",
+      "stdoutSHA256": "ebbb030ba19399b82f363fd6b1a95bf02c9ab9fbec7e9c63d10cfd44b44e012d"
+    },
+    {
+      "lane": "agenda-5277",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 5277 104 104 100 9\nREC repeat-5277 {\"j\":5277,\"bytes\":19914,\"hash\":\"c592ebfa187a0f8288b97fa585323b21dce6d50e\",\"values\":[104,104,100],\"facts\":9}\nPASS agenda\n",
+      "stdoutSHA256": "4d5b56e5619080ff2975b60190367a4d31efb020f8054e0de0777d94c23e548b"
+    },
+    {
+      "lane": "agenda-561",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 561 35 35 35 90\nREC repeat-561 {\"j\":561,\"bytes\":83582,\"hash\":\"c9e52cda483c21420093f53aa305360829f91c35\",\"values\":[35,35,35],\"facts\":90}\nPASS agenda\n",
+      "stdoutSHA256": "cdd097f6537504fae94bf5a8f8bde017a04cdf7737a5ae897e81ec13fb058536"
+    },
+    {
+      "lane": "agenda-5689",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 5689 70 70 63 5\nREC repeat-5689 {\"j\":5689,\"bytes\":13723,\"hash\":\"70b60326ea98f21e682d0456271dff6afb382138\",\"values\":[70,70,63],\"facts\":5}\nPASS agenda\n",
+      "stdoutSHA256": "0d35f3c3f72ac40d6684c7240276e46cee50b79e41b3ee7e2c619bdee9fed9b3"
+    },
+    {
+      "lane": "agenda-5969",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 5969 31 31 31 71\nREC repeat-5969 {\"j\":5969,\"bytes\":69438,\"hash\":\"49913979b4ea941ee00fed98c961ea9ac7c5f61a\",\"values\":[31,31,31],\"facts\":71}\nPASS agenda\n",
+      "stdoutSHA256": "8760013bef9d2681594b83e4526dc4af46e9df798d5d2babe7c52cbe8103e4a3"
+    },
+    {
+      "lane": "agenda-5976",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 5976 37 37 36 14\nREC repeat-5976 {\"j\":5976,\"bytes\":21721,\"hash\":\"c287e3365c3504e64a5e6bd6052ef4af0140ee5c\",\"values\":[37,37,36],\"facts\":14}\nPASS agenda\n",
+      "stdoutSHA256": "7a671645d2575fb56370f28b8596fb896d3bfa60f2ae6a876053c774637c1b73"
+    },
+    {
+      "lane": "agenda-7010",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 7010 100 100 90 1\nREC repeat-7010 {\"j\":7010,\"bytes\":13521,\"hash\":\"58afea86a958aa0904990a3b8444f7ee4d46c84a\",\"values\":[100,100,90],\"facts\":1}\nPASS agenda\n",
+      "stdoutSHA256": "baed384f78e4c19cc4823c461bacce26082b4d76f97616aed871ff76b13e45a0"
+    },
+    {
+      "lane": "agenda-7578",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 7578 66 66 66 8\nREC repeat-7578 {\"j\":7578,\"bytes\":16108,\"hash\":\"4fe8a4ec8f3c1c81472e90c26d3efa06d85465ac\",\"values\":[66,66,66],\"facts\":8}\nPASS agenda\n",
+      "stdoutSHA256": "ab13f60fcad57dab91433e0ebd1047fed1d97c3a855c823c3c4675b4218d7877"
+    },
+    {
+      "lane": "agenda-7617",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 7617 33 33 33 29\nREC repeat-7617 {\"j\":7617,\"bytes\":33200,\"hash\":\"6dedfd95ba603bcb45d651af53612ad0177e819a\",\"values\":[33,33,33],\"facts\":29}\nPASS agenda\n",
+      "stdoutSHA256": "c134727c1979933084bd5d9b19eb641a751d0d780ae548186e2a4ac67836349c"
+    },
+    {
+      "lane": "agenda-7639",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 7639 71 71 62 23\nREC repeat-7639 {\"j\":7639,\"bytes\":29668,\"hash\":\"f6dd9d23821df9ca83ccbf1679a5eb9abaa29259\",\"values\":[71,71,62],\"facts\":23}\nPASS agenda\n",
+      "stdoutSHA256": "d232ff03dcea959457426a5a75432bceeedd65ac4d7e9b6e29608e51105b05ec"
+    },
+    {
+      "lane": "agenda-7754",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 7754 76 76 75 0\nREC repeat-7754 {\"j\":7754,\"bytes\":9815,\"hash\":\"feb35bf3921c834c497fba46c7e7f4a34e27c501\",\"values\":[76,76,75],\"facts\":0}\nPASS agenda\n",
+      "stdoutSHA256": "4bacf75ce0e1f6da41c4db3841ff4676b7182d0eae5b93cfa451cd618de17642"
+    },
+    {
+      "lane": "agenda-8404",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 8404 90 90 84 85\nREC repeat-8404 {\"j\":8404,\"bytes\":81402,\"hash\":\"b7e375ccd359417575e5e7a6fc8bbd94aac2242a\",\"values\":[90,90,84],\"facts\":85}\nPASS agenda\n",
+      "stdoutSHA256": "135c598baff0376fc9dc504eb4cae1e1c5dbe5e386a3e65028fff6e746a938a4"
+    },
+    {
+      "lane": "agenda-8663",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 8663 76 76 76 20\nREC repeat-8663 {\"j\":8663,\"bytes\":27489,\"hash\":\"10578db9adbe56d32d0d3c9e37f2ede9d0cb66b3\",\"values\":[76,76,76],\"facts\":20}\nPASS agenda\n",
+      "stdoutSHA256": "5f30cb9d9483ef84a86c99ce5c8a52590bedab6865c54faa7699c67a3d717629"
+    },
+    {
+      "lane": "agenda-9480",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 9480 44 44 42 35\nREC repeat-9480 {\"j\":9480,\"bytes\":40995,\"hash\":\"6c697d8a2a47f59c8dc4206cc8c4c48c83dcd85c\",\"values\":[44,44,42],\"facts\":35}\nPASS agenda\n",
+      "stdoutSHA256": "51e3fafea99f8884e348d6e0f032837217a3adc14dd159b2b541ec1f422d2299"
+    },
+    {
+      "lane": "agenda-9909",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 9909 62 62 62 0\nREC repeat-9909 {\"j\":9909,\"bytes\":8928,\"hash\":\"3503deec30077288738f2a7afd23c803f9738ebe\",\"values\":[62,62,62],\"facts\":0}\nPASS agenda\n",
+      "stdoutSHA256": "bcfedfa7752b46e77e95080eedc5bfcd24f1565a7a616dd8367a6fea078e72dd"
+    },
+    {
+      "lane": "agenda-9913",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-AGENDA 9913 76 76 74 0\nREC repeat-9913 {\"j\":9913,\"bytes\":10914,\"hash\":\"672ce9d83e26cce4504213321a705c8cd4335281\",\"values\":[76,76,74],\"facts\":0}\nPASS agenda\n",
+      "stdoutSHA256": "53b58df2f7d0a15bd06720e07050d3804ab718cc13e64e59a3f1a4651f241e0c"
+    },
+    {
+      "lane": "bill-shards-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCUT 561 25 31\nUNCUT 561 25 30\nUNCUT 561 25 30\nALL-UNCUT-SHARDS 91\nPASS bill-shards\n",
+      "stdoutSHA256": "5bbaf75c747ca12c2d9d469d4934aca1e15297a0850fbdba64283dee96a000ea"
+    },
+    {
+      "lane": "billchunk-10070-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10070 0 8 32bb03d460ac7c718b30606a878e9bfd2869e1086a8f79ce6e9058b92c8a274c\n",
+      "stdoutSHA256": "6d1eb6acc9d404a9503a01f6941ecab7577be6b5cb51432edf5491b669ee3696"
+    },
+    {
+      "lane": "billchunk-10070-16-22",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10070 16 22 c3c1242df0eb7ddb5c86ff0ef7874e7773b33dd1841e078206b354977234157e\n",
+      "stdoutSHA256": "b4f1e95549e9296b844a64175f3e2e211e306fbccde6c205e212533cffe80c5e"
+    },
+    {
+      "lane": "billchunk-10070-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10070 8 16 d95df415ed09493811e26ebe27af2b42b68530a5a19966ae55e4eb6941ad43a0\n",
+      "stdoutSHA256": "02aca5d3d89bf84e48971b7ee890524611dc7bc21620e2ef8d737698ff3c1193"
+    },
+    {
+      "lane": "billchunk-10114-0-7",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10114 0 7 5d5710c67ec00bd64f3a8cb1fa97f0605bf4400839e2e6e3936f4c4dc99849db\n",
+      "stdoutSHA256": "c5ee8efce597df022ef06d263c0261c0eac898917f1a53cb55179957fc206069"
+    },
+    {
+      "lane": "billchunk-10174-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 0 8 5c3c1074ae4bf6b6fc8096932c7e96990819ddb5911b195a145ff6b99db773f4\n",
+      "stdoutSHA256": "5e918b298d39c49839d004a622925210998014e7b8f03876613df1a41506647c"
+    },
+    {
+      "lane": "billchunk-10174-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 16 24 448c6a0a470b41b7b8cdbd612ddfe65edc9fa9f951d3eb3b6cc84da34bf693cd\n",
+      "stdoutSHA256": "24cf3902a4040fb4b3b7ce9669fd1cfd1037d0ec0d2d5a9527c2c760c20ee99d"
+    },
+    {
+      "lane": "billchunk-10174-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 24 32 3c33f910bbaf8c693a54f2b10b05a22916e5e6ac716132ec7245caa5421d33a3\n",
+      "stdoutSHA256": "e5b92951927279d6b23ac3861ce5fc394f5484044a0ac2a9e329d965f8733dbb"
+    },
+    {
+      "lane": "billchunk-10174-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 32 40 7df23bfac5efe452d2fbb7518f8041a17fe270aa0753f0c46f4f243b66b7dd32\n",
+      "stdoutSHA256": "a47b0df60a62a6fafe4d6cd7386d0ee4bdc3bb6cdb30d93705160f570cc88dac"
+    },
+    {
+      "lane": "billchunk-10174-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 40 48 29e0e9c4b201e43f29f4fd52d4fadaa8e4bafe7f5c3a9d74dee6d10374c16832\n",
+      "stdoutSHA256": "11c066e06e33f768394e3ef825f761a6c08db4e5c35c8e16bc862b827373c5b3"
+    },
+    {
+      "lane": "billchunk-10174-48-52",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 48 52 9527c067ba34d19fa55b8aaf5354dc7e325d08872169be82bc26981f22f40ca9\n",
+      "stdoutSHA256": "a834c47dc12d69e302c22986d26bc2b6920bb07e0be7ab70a51b5ff9295d253e"
+    },
+    {
+      "lane": "billchunk-10174-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10174 8 16 aed7ed340066b342b24364d8e9357f2bfd99d76dfe5bd228674e31f3640c29bd\n",
+      "stdoutSHA256": "56cbbbaace67566c816d98ab6d824fa766c86fe321f93efb602b9f8a1250e078"
+    },
+    {
+      "lane": "billchunk-10324-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 0 8 4ba6cb796f5e1bea772ec69556b43fecc01effd842826c720fe3e0234c4eb87c\n",
+      "stdoutSHA256": "d07902cbf7b1d2642345c693a49c5ca2439e9536956eaa1cda73b3d3b302c1ff"
+    },
+    {
+      "lane": "billchunk-10324-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 16 24 72e0dfbd15c056d14a1609b8a7c85c96d27a1828a5dcfc589227e7851bd06a81\n",
+      "stdoutSHA256": "3ffafc29d565f9ad86a347c8fb0df9b18a4a9676af43b94acaa94dbda7d60de7"
+    },
+    {
+      "lane": "billchunk-10324-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 24 32 da548381276328d30eda2a215bdb5d8135828c540024f706988169d69b24a22d\n",
+      "stdoutSHA256": "94c7e2656cf835a108e56f55ea4963814c9d8da79100c23352fb216f7433edd1"
+    },
+    {
+      "lane": "billchunk-10324-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 32 40 c363b058e081220318d39bf706ec7e473ac797c3f5209f1536342e50eeb2ba53\n",
+      "stdoutSHA256": "1510327c1a5133a952fd5ee7c476946096dbdc08ad4bd4126cc216f519b844d4"
+    },
+    {
+      "lane": "billchunk-10324-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 40 48 8def5138ef2605f1d0c208b1a6ca4f5e9c8a4157068af146fd42535d461a9437\n",
+      "stdoutSHA256": "197c6f69e62f042a9ef3838b0c619a55091d4d4f6ca1cf57065b6b974c17e9be"
+    },
+    {
+      "lane": "billchunk-10324-48-52",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 48 52 a62e00b439668475f2d812263468144a30222418df32e52afb3a480c80f6ef83\n",
+      "stdoutSHA256": "c54e11d99c1e5b7ce0f8e08597eea7b822eb501a0367eac073f2d62faf9b59dd"
+    },
+    {
+      "lane": "billchunk-10324-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 10324 8 16 5e07ba229f97eed8595c14d582ef6e680cf20be141dfa329b23aa55abeecb793\n",
+      "stdoutSHA256": "ef1f9c0bbed57df218ce08f9deca23ee6b465fcc8d929b9d26e6b5cbf3fd3ab3"
+    },
+    {
+      "lane": "billchunk-1205-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1205 0 8 302282ff814b9df79f4fbcc901c2f364eb63e5153ab01a9250187749130e1dfb\n",
+      "stdoutSHA256": "62e7c9b4530c67b6d72310c2cbd0ae34c8d77e149933c43509f99af6a6b23b6f"
+    },
+    {
+      "lane": "billchunk-1205-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1205 16 24 3b225e8d4b9378be04bb3099ce80002386eb1570d72a668856a26d9c75685630\n",
+      "stdoutSHA256": "1c62665c2e6d841a0e153177e366cb0c0f2cb3e802290aa69a92fb3be1450768"
+    },
+    {
+      "lane": "billchunk-1205-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1205 24 32 2c650985885442d47eedb5600ef8f926fcca1503eeafcc5c7bf2fbb7a0789f18\n",
+      "stdoutSHA256": "c264dc962564f2b4cf637749c832ced0545de852db20ee8bfb2b49a6608e35c8"
+    },
+    {
+      "lane": "billchunk-1205-32-34",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1205 32 34 d4e130589638ab1b2dff0e6281c253fb6bf26686b659509540a98ce5ff186fa9\n",
+      "stdoutSHA256": "7962f450d8d3540210094cd8a89492859857d9270125873537d4efd7f9ba35a0"
+    },
+    {
+      "lane": "billchunk-1205-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1205 8 16 4c3194edd981e0aaf19ce632b8adbd1ea462e3c757e22679b6c02d136179780d\n",
+      "stdoutSHA256": "6067748191a8f1a75fa9423e82f1bb8fcdbce14aca355d000b60c0378e76fba8"
+    },
+    {
+      "lane": "billchunk-1841-0-4",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1841 0 4 44f8eaa36ab2daa6ef6249397116adac9adf214ed33f9b1983986e3a5d64e44c\n",
+      "stdoutSHA256": "685a6d7aef96307d412706e9bc48a9f7934de8edc29ed72dbf6d91251c0510db"
+    },
+    {
+      "lane": "billchunk-1898-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1898 0 8 6f1f63c5abf22a64d1ac600b599514c8c322490015014510de5d243fef231c93\n",
+      "stdoutSHA256": "1bbecbc36c8945340345f04924cb2385187a4eb3f1f137af3864ed33e81f50d6"
+    },
+    {
+      "lane": "billchunk-1898-8-15",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1898 8 15 747f609708b36c7f7aa2f237f0de93a05aaa2d370b31544b18b3c276ebba1bde\n",
+      "stdoutSHA256": "ca6ab200b0bdfc358909316e04ec311660fcbed2a63ef5267c53c709be2f93e2"
+    },
+    {
+      "lane": "billchunk-1976-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1976 0 8 1cdbdb693565fdad82ad3bc71391e2f3fd0cb81313048cb90a94427dfecc3d47\n",
+      "stdoutSHA256": "6d47370b310774a77b407c85f8288380ce9c244542195fc4040900fcda459916"
+    },
+    {
+      "lane": "billchunk-1976-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1976 16 24 962a237229d5ec69c0a1a31c4372f6bebd6f5db383375b625725354923fcbc60\n",
+      "stdoutSHA256": "9348d3a603890e08cadb35135fcc8f513ab5d61438e6853feff511b4282ce510"
+    },
+    {
+      "lane": "billchunk-1976-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1976 24 32 30cfdadc517c8e082cf44d16d3ff8a4b02b8a14790555b64a2d3cfaae3998667\n",
+      "stdoutSHA256": "1b1c729c70aa462b5a8d02bd6281725d03c3bbe87a4635fd93b069db9f4eb9cd"
+    },
+    {
+      "lane": "billchunk-1976-32-35",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1976 32 35 a32af4fedfd763cbe97e7f7e37a420d0dea26cad40c9400b381a9baa75f2ffdf\n",
+      "stdoutSHA256": "cb0bc24bebde0be1182ee2df7e89f6b01ac45d19a23bcd7c868dbc0e8cc75659"
+    },
+    {
+      "lane": "billchunk-1976-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 1976 8 16 b8335119b63bbe8ff738f074e0c9fda870a901d85ecbc1346c5de03b640bf3cd\n",
+      "stdoutSHA256": "9e6fd61e1b8f3b74d970f88ee3902ff05e7ac6bf93332edf5c572523404725de"
+    },
+    {
+      "lane": "billchunk-291-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 0 8 7f4ee223f354003feffa14130e7749ca2c424ff827e7b28d4e3f99a7232f9da2\n",
+      "stdoutSHA256": "550f1ddb9387d4a137ded5b10704a921aa4e3b01ad54a1cc6f71eb7dabdc9703"
+    },
+    {
+      "lane": "billchunk-291-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 16 24 52f1774df991b3a036c2ce6b66c4721b96f0eac730d2e056e1265a1702c87ecc\n",
+      "stdoutSHA256": "a47379e6c77876898e21d0a92d083043bb70523d385e95031548f8e498e12aea"
+    },
+    {
+      "lane": "billchunk-291-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 24 32 077dc9748ac77c13d5ecfcae23859f17e498518fbcc15cbd43b86369082f407a\n",
+      "stdoutSHA256": "bf604d525bc803da6027bae587d29e0e063543f0024da039865a2398cbf9ba17"
+    },
+    {
+      "lane": "billchunk-291-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 32 40 064c9465164763a673033daad4f6dacdbe36128aa846780c9ba1588a468b7d6b\n",
+      "stdoutSHA256": "53a70038ad6ff2238eb5f8a43faf951711ffc441364a10c2cb29af322e888d35"
+    },
+    {
+      "lane": "billchunk-291-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 40 48 33e02ed5b85cf76a06cf0ee89d427444aefa788bbe7c7460fdd5c05623c7f7ee\n",
+      "stdoutSHA256": "74deff0ce5ffcbe0fbf43b70d6a3f4dc3ecdfb7fe5f18e95682fc808250529e0"
+    },
+    {
+      "lane": "billchunk-291-48-56",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 48 56 a416dabc5085d49487e1c73a2c736ec0a4c7a1bc6d4b820b195d5e3c86740989\n",
+      "stdoutSHA256": "ec565b77d992b87d4a8579823b0fcf88a6c264543f8b51b4688bac4a4b125151"
+    },
+    {
+      "lane": "billchunk-291-56-64",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 56 64 4aae47883a1423f967cdde94b669eb7d2b18291d1d63df884f4be3a93aaeb043\n",
+      "stdoutSHA256": "187d51ed80de8ab57bf8424d99a53636657b7e4c2a2a32c1c9f0b4ff65d690cd"
+    },
+    {
+      "lane": "billchunk-291-64-72",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 64 72 4064689e5c9b1e33b456b8190ff0e1df7624cd56f53ffa0f302b9287d170d582\n",
+      "stdoutSHA256": "f70817f8be0465487723a6a4c09003ab2e3fd5e9c4af0b42ab09192681331b98"
+    },
+    {
+      "lane": "billchunk-291-72-80",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 72 80 c3ffb5ab57fe6a4e6957ed624afad5dc6062fbe68adabd1baff0a346fb9589d5\n",
+      "stdoutSHA256": "7f9968073855a1693d35f6d114c7b287a4178751b6a9270e60303912d99841f6"
+    },
+    {
+      "lane": "billchunk-291-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 8 16 6b2da28ab6a50ba9c0be5d1618326af2c488073aebb4e759494d0ffc16af4dcf\n",
+      "stdoutSHA256": "78a3ceae55bb7bf9233411e232c364fa23837c6e9c8579014de67e28a73d9c35"
+    },
+    {
+      "lane": "billchunk-291-80-88",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 80 88 5be06a6991aaaad0497bfc09a5d7027bdc15976072c05eaa04b9900b2f51a131\n",
+      "stdoutSHA256": "d360c81afd396eef52aa98cecfda668d3b0477e09cb0ba251de6ebbce5440b73"
+    },
+    {
+      "lane": "billchunk-291-88-89",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 291 88 89 0a3bce15216f78839a5ddf135067728bcaa44667c7dd34df223179eb990c7442\n",
+      "stdoutSHA256": "8b26515472ebb32f18122edac18f61099f93844d85180d88c970ca6ea0f198c5"
+    },
+    {
+      "lane": "billchunk-419-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 0 8 256c2ea8ffd10a6cb4ee221061634808e1aa52f14ccb39bebac16f46b91dc5d5\n",
+      "stdoutSHA256": "fe981a6b5993f5185d02fc3dbec56a579aeec303d9ce35c256fae9eb2e05b74b"
+    },
+    {
+      "lane": "billchunk-419-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 16 24 affbc08a17ba1f54262c45dbe59c2517d73a30c2f61e200bbba26360fa795540\n",
+      "stdoutSHA256": "190fb61345f026f2e5d142fafd69952d1e12b58d8555380b3861b1f03d0645a5"
+    },
+    {
+      "lane": "billchunk-419-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 24 32 da1c6360dd65ae74102069c7082bc08f2d9c7c1fa6a5017c171c4519d24cc69b\n",
+      "stdoutSHA256": "246e51be287dc5fdd9181d8af1905ca24881ead39f86ce1ca235ca149b4c0230"
+    },
+    {
+      "lane": "billchunk-419-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 32 40 d3aea8ed5bc28ce207095c2a85f684ef7bfbf737f9c18c9b51d60899a11ad350\n",
+      "stdoutSHA256": "96a95d2011688cf917c78ff47aed63c744a1916b362e8a8fccf8bf26b791ad88"
+    },
+    {
+      "lane": "billchunk-419-40-44",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 40 44 69612dc065300bb57a8eb8d093b17fe2293aae9679d8fb1a14911cd020453fff\n",
+      "stdoutSHA256": "e90dec3ebd115ccc22d1626d68d1ebe1268909ba8ef62fa64d4d6cbacad7177f"
+    },
+    {
+      "lane": "billchunk-419-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 419 8 16 2f3c20c7c93752a76026f051548458fcac0248335fcf2de18e0941499bb6d21f\n",
+      "stdoutSHA256": "aab14999b985401b511ba33b0d49296ce047c17a8ed3d0f9a02372d44d551db6"
+    },
+    {
+      "lane": "billchunk-5277-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5277 0 8 46e40d381ad05f25195b18173062ec3efa3ad383253dc4c326cdda02e331ad82\n",
+      "stdoutSHA256": "a4c8b381dd4e41b09620a825568d458fd129f67210f79208f54a6be5ed29c7cb"
+    },
+    {
+      "lane": "billchunk-5277-8-10",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5277 8 10 b56833eeea22bfbdbb4a265703211fc9329e3edd0ae45c5d92c0c4c041fdfde0\n",
+      "stdoutSHA256": "cff903699344bafe20a163f49de891ef2729698f81e9e41deafa2b9f44374724"
+    },
+    {
+      "lane": "billchunk-561-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 0 8 651143316c7d75e1a3b4dd8ea7f859ca4ede8e857e892ea59911739397e3efec\n",
+      "stdoutSHA256": "cbf4591de548b648e8633156f0a176f79b5d4cfede4df855468ebf6095d86ae2"
+    },
+    {
+      "lane": "billchunk-561-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 16 24 61584a51dbe0537ae604115aa01d9fb98fb8c801939a292c1db158e09fc28c60\n",
+      "stdoutSHA256": "c5225b2cae75032846998dc58f37ca978c6c4d26e64a04eac0fc003a8c4bd2ca"
+    },
+    {
+      "lane": "billchunk-561-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 24 32 d8825e6c7f00cdc403cbdfee0889bf7e0bd9f43ac16f98ec8fac9f1e9664cabf\n",
+      "stdoutSHA256": "a5ae9ca381806d08f0b24b81f99c533b6b4821f3e9ee1643f9ba22e545e92ee4"
+    },
+    {
+      "lane": "billchunk-561-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 32 40 8cebdcfb398927b89596678fa67162c324480a5359acbd1b02313876228da95f\n",
+      "stdoutSHA256": "fbe4b0fb65103c5df1e0522ef5e46b4ef847c52713aedc6d98cd9e1de85a70e0"
+    },
+    {
+      "lane": "billchunk-561-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 40 48 34c8090ea0b2a4fe9a1d45765244c660f311c9d95588925d9dcd58f2f8624fce\n",
+      "stdoutSHA256": "aceeca85b198a0fda32bab8c26086be64079f02a3ecd2bd48749deaf1e542a8b"
+    },
+    {
+      "lane": "billchunk-561-48-56",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 48 56 26f38dfb8a83e925a4c31484a8bc4beb1cb3cc445a5e9027b96650048c231e1b\n",
+      "stdoutSHA256": "b4aa1ddfd7ef075aa4df45dd0815a9ded9a24225cf3d4a0beb378834d4941c7b"
+    },
+    {
+      "lane": "billchunk-561-56-64",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 56 64 337fd136a69568dfd9b3b1e24517d41d8fca904fdfc6846288a359e77f39cad1\n",
+      "stdoutSHA256": "0798a20a6cc240b92c964e8e7923c16883ec37a36792c0bcae7c66dd6185bcc3"
+    },
+    {
+      "lane": "billchunk-561-64-72",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 64 72 b89b472b97feec9d8f11202fa85b9a77b60c43114df01b74d9feb894bece6f55\n",
+      "stdoutSHA256": "6f7a0b4e762b3a1f0b3ec89dc6923edc9ee0bec999670c87cb8e361c944e151f"
+    },
+    {
+      "lane": "billchunk-561-72-80",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 72 80 5e0b65fc9325f028ee209e8928a62837f5aeffb325565565f3f53942fa2e0f69\n",
+      "stdoutSHA256": "6ab67e37d3b0bcaad3332e22d9e611c6f5180f0a91434bc1fa7f41a51ed60752"
+    },
+    {
+      "lane": "billchunk-561-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 8 16 314970d210942ca1f31658dd07fdf61feb322f5a411f2a76e40a4caf44dca68f\n",
+      "stdoutSHA256": "b44858d698edf010af78525979eb110fcf5f3f06756f991331951a06c6b03c7c"
+    },
+    {
+      "lane": "billchunk-561-80-88",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 80 88 e2e7dbff7f0adb82081699be7a6ba4ad594ba875f4ebc74a52476a1447092812\n",
+      "stdoutSHA256": "f7b7dfc32cfd9cec58685651b9602e2c2fb818ddd6126807da02968319eaaf2e"
+    },
+    {
+      "lane": "billchunk-561-88-91",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 561 88 91 d602fe8388d3ad2bd21fcd227107499f7f8147651a21da43c5c38992656c3910\n",
+      "stdoutSHA256": "69e37baf0fd3344dacdbf54d3839ac98ed14def254531c0963abd6d1ca283571"
+    },
+    {
+      "lane": "billchunk-5689-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5689 0 8 61e044b340181d7b0c98238104223afac253bb9b2a87a3f2f88ba52f6c5e066b\n",
+      "stdoutSHA256": "1cb034c27f2d343820b7a0636a62c365dc52402d7daacbfaad9e0326b45699c4"
+    },
+    {
+      "lane": "billchunk-5689-8-10",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5689 8 10 3468011dd033c4ead24f83e2315b22778664588f7c2d6b1f73478889c7839835\n",
+      "stdoutSHA256": "d168a200ce4d9a10071ba89a75ef998278fe3931fa7fc2b91fafbbccc11b9d36"
+    },
+    {
+      "lane": "billchunk-5969-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 0 8 89f02b494b08024d0eaeb994fa22a7d0204c38f6db767228f9d8a172ed407fd1\n",
+      "stdoutSHA256": "3e8f6738eb3174a2a8bc80de9ef787475893e1e9f40b407ef33f07da4c4ce000"
+    },
+    {
+      "lane": "billchunk-5969-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 16 24 6e2b757b950d2011e0a397ddfabf6e5804b293675e13862deb90c17c535f3755\n",
+      "stdoutSHA256": "604c510e084661f2d2737c721cfb44f02d37b990f2fde63b280dbb78e3ec825a"
+    },
+    {
+      "lane": "billchunk-5969-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 24 32 03e02d21ada7252cda9ae1f8a56c8e47250510b8181c3dfcbfcea9c4d3dc7f08\n",
+      "stdoutSHA256": "164b698a41241d1941d822c6d286ee6c39399fbae42ae3c9efaab879e0b74287"
+    },
+    {
+      "lane": "billchunk-5969-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 32 40 d1e61a974c65e29129f4e2d9069e998dd4ebd5194a335f802b410dcb56e6cfbb\n",
+      "stdoutSHA256": "1b6feb8248b1b48ba2b229f6c0ce789063e84ac27d86d18eb2f3f6d235db94d3"
+    },
+    {
+      "lane": "billchunk-5969-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 40 48 39fb2d78f39712774e69cff6b6849b44063c9407290cf671ac3d6568d0a4fd8c\n",
+      "stdoutSHA256": "e210e97bbda06540d6e8f58ade022e54deff568e2ecbf185fcc6b12ad70b6a84"
+    },
+    {
+      "lane": "billchunk-5969-48-56",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 48 56 1bdeca58f8169ef4f96f036c8482e03c732f0fbc20696092cb976662792565dc\n",
+      "stdoutSHA256": "098b876abe1a02ac52c96ff3d41d818fe7df6409bbdd0a90297749e396b47449"
+    },
+    {
+      "lane": "billchunk-5969-56-64",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 56 64 b45c313d2607a8eb9cab5beebd9df13d4971e436d14321edcecb9016d3b2261b\n",
+      "stdoutSHA256": "c8709afee2947a5de5483d4bc51d60f8846eb1a9fb97eabdf583949fd11814b7"
+    },
+    {
+      "lane": "billchunk-5969-64-72",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 64 72 1b4701fc6baf27724b3d368c6a5d09ede41be7f74aa9983a39b3c1e277525dc0\n",
+      "stdoutSHA256": "3d4aa22993324c4bd4510ccb11e14156e5e4b22bd710ba4c7dca99cdda6d9d6a"
+    },
+    {
+      "lane": "billchunk-5969-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5969 8 16 52907aceec3becdc2281adf4787c053c369f7ff12c142a8e0c889a1b318bf0ec\n",
+      "stdoutSHA256": "9f8dd580fb54793323f25662168997381ce2ebd6a2208fa85b72c49ee6068de9"
+    },
+    {
+      "lane": "billchunk-5976-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5976 0 8 742df91637e846c114ef8af3b917424bad23b8662d99575ef1f0d698e1cc6d2e\n",
+      "stdoutSHA256": "cb32654d258a491a19cf0ec05b494983198f2d40a1e8a2722ae2e3e5f785513e"
+    },
+    {
+      "lane": "billchunk-5976-8-15",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 5976 8 15 c3e8ea1b5bf45a6ae502c7ce04a27e0e4880d459447307e7daaea24cd4556dc2\n",
+      "stdoutSHA256": "57ac800f53fca5443d30ab6a2c380bbd05aba18516f80d745cc2165609008888"
+    },
+    {
+      "lane": "billchunk-7010-0-2",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7010 0 2 341d9b59fe077a8c58549f2cf5809231f968d57648218852b76d060a1bf9d90f\n",
+      "stdoutSHA256": "dcff86c4c00ca78b9cff6baa60e2eb7b5cc24d22e261088fe66bb70a5ef264da"
+    },
+    {
+      "lane": "billchunk-7578-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7578 0 8 874f9a12d48ceda85d04fd10614dccbe6b0e8603564d124de1d078099cc23c0b\n",
+      "stdoutSHA256": "8321413b2b6d7c1a55d238bdba57cc5c82471a595bcee3155462c5db803daf6b"
+    },
+    {
+      "lane": "billchunk-7578-8-9",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7578 8 9 284560696e505bb7f72767925c11d2ec15511b4d2a2a5256265cb91f05bda28c\n",
+      "stdoutSHA256": "a2cd935baa89029aafbe9a54c7bd129aac5a06f990a3f7d76b206bea55a62d0c"
+    },
+    {
+      "lane": "billchunk-7617-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7617 0 8 b262d68f5f8f86078c0fe8e035016e29b4b93b760c1b05bb4b0a4f688c3a37d8\n",
+      "stdoutSHA256": "30535aa707f5a37d2c2185cfd93f47948fc94d0bc2d3bea9fe4b656431b20c9c"
+    },
+    {
+      "lane": "billchunk-7617-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7617 16 24 6b948935577bfb7263685558eed3e0e11982a0277c59dc9e11f8c92c4ec2eb6c\n",
+      "stdoutSHA256": "2a59bd51c24948777072a82a0805029856527c12bb73ba419be9bc0280486ba3"
+    },
+    {
+      "lane": "billchunk-7617-24-30",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7617 24 30 bd9e08614d73f2cf6450a5b338005966cd88575737ac24f86b4586ae6aad32ba\n",
+      "stdoutSHA256": "50b7b313f39a01e6478ebbd72a91bc61dc169bc19a1d37d9b0db1621922fa403"
+    },
+    {
+      "lane": "billchunk-7617-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7617 8 16 11b5117a71c73f1499026d08d7f5c3eed1190b243998ca2079f263c20029d051\n",
+      "stdoutSHA256": "f1c7fc26d3dc5b1af019cef4a04b95fc57350f9a7dc72fe6f2e9f1535e8dff5a"
+    },
+    {
+      "lane": "billchunk-7639-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7639 0 8 da8b60dec5ba5a25083058235c0de82c82ae9f86a990ccb85e57d7bde943cad9\n",
+      "stdoutSHA256": "eba1a7f34d73cb0e012f46fb718b64a6f8ac4fc812288da1832c8811e805588e"
+    },
+    {
+      "lane": "billchunk-7639-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7639 16 24 27a2e04da1760b2f278a87de0e9b89b085d3d6b86b457b745507898f5d291d6e\n",
+      "stdoutSHA256": "aee3809113a408d691f2e452c8387460629c0433919c55cabf47e5fb34b6b7ed"
+    },
+    {
+      "lane": "billchunk-7639-24-31",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7639 24 31 684f3f485b44c40d8ffaa5e418c75086940f95feb7f1e3621aeff8b04899660b\n",
+      "stdoutSHA256": "7427d16ddd449e53744707e714535c4f0c212fd229107fa476a5e1544ebbc421"
+    },
+    {
+      "lane": "billchunk-7639-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7639 8 16 83168401cc26f87e7f74a036a879df24a9d7c913034f906ceb8030846bccf2a2\n",
+      "stdoutSHA256": "051a389caa2bdedec6aff091488bdf50e56f8cda6dd8d82057002d9bc21fe55a"
+    },
+    {
+      "lane": "billchunk-7754-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7754 0 8 87494c666d26d9d1e647853017910d4bd284575bc840a10345a71d622d1d087b\n",
+      "stdoutSHA256": "cddcaceae9bb7b8b2f5a93cdc854c89dd3a41f9fb2490e9d8cfb4bb2719e0803"
+    },
+    {
+      "lane": "billchunk-7754-8-12",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 7754 8 12 a56a075747dcdc2c9784b51c9f0e116c0c86e1c47b12f533ffc0022136fc0dbb\n",
+      "stdoutSHA256": "e76c3b92b0c9eb978762a8350d21bb4ef009609e4ee55f5a2c850ee3a0e21163"
+    },
+    {
+      "lane": "billchunk-8404-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 0 8 d4d639dfb1d71032450f587c64f3999711bfc7eade1c5b3fde591c83d73d4bc8\n",
+      "stdoutSHA256": "4ade7b7f6c450b5392056dbe4ee45f5de7e8a585787cf983f26445b3553a95c2"
+    },
+    {
+      "lane": "billchunk-8404-104-112",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 104 112 e37c4cbe22bf1ab70af8a6a7c30c9fa1bb3f29a90471c55db913410f6adf4482\n",
+      "stdoutSHA256": "6fe97f61db73fb1a3b14681257970578ed89320a8b48b60d311e3936c6b3abf8"
+    },
+    {
+      "lane": "billchunk-8404-112-120",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 112 120 004ed321ae85cce5de86466a2bd0610c1b378e8acfce16c6934e9a9fb82ae90a\n",
+      "stdoutSHA256": "65d436224341a6b8e3a889118776c21048c95d37707176e7beb81302fce10778"
+    },
+    {
+      "lane": "billchunk-8404-120-128",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 120 128 4981d8f44cad8a275c1d3d47e2c5ab365cc98d662426fcc8c56f79ccc8615985\n",
+      "stdoutSHA256": "c47c6f3fa77356cae41e2bca1fd967cd238898a55b0ea73ba334c8bd6e24ec36"
+    },
+    {
+      "lane": "billchunk-8404-128-136",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 128 136 44a24df2cdbc93ce6181a2bbfa3176c62cac8566d929308eddac4913252beea7\n",
+      "stdoutSHA256": "e180de5b46f7c4e320ea1746ffd7fb1182fc3598155dc48168ce002d99b2ce72"
+    },
+    {
+      "lane": "billchunk-8404-136-144",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 136 144 4a5bd37980aaf92ba51965fdfde5c4801003385a5c21c8a9d6f92923aee83a7f\n",
+      "stdoutSHA256": "f5bb259c6074a25b10b8fe9ddd4f93b6eba394f9482f98c3922846d4cab9a336"
+    },
+    {
+      "lane": "billchunk-8404-144-148",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 144 148 1821a9ee2fef2183b17ccd50c4a5536626a791186edfac71e2b6e7f1d9fa39d9\n",
+      "stdoutSHA256": "72610a0ee07d85a8a02f86788f03433df7a4cb7f47408349f025fdfaca055192"
+    },
+    {
+      "lane": "billchunk-8404-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 16 24 d0fc681b7aefd63e1e527105e2ea23a48e0dbae85194578910251fa0d05dffa6\n",
+      "stdoutSHA256": "16b659ede5b0dd40569ed2b42e917a0831c1a6075557269fd5ce111cb6147416"
+    },
+    {
+      "lane": "billchunk-8404-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 24 32 6e3c2f892384a489dd29ebf26c74446610d4569ede6153bdb40d79cc24933eaf\n",
+      "stdoutSHA256": "54f91d56c76d840811c47df9520bd5a18aba44e5a42be1f76a6c652ce63f8a10"
+    },
+    {
+      "lane": "billchunk-8404-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 32 40 14495b936d99080854fe81c0acccbcbaa88460cbed4ee3d523eb21935a1e00b0\n",
+      "stdoutSHA256": "9574fa1e137048d7c3bc52b3a4c789ecfaf173a23760b8e747bb523c9b7abfe0"
+    },
+    {
+      "lane": "billchunk-8404-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 40 48 af4715ba605f50e744e281362419a071d4a449dc8da77bfb55527cd040b7c193\n",
+      "stdoutSHA256": "c00d6d230dd25f1265ad939edeb8d178f482f0b72ee3df1783fa3101a138ec6b"
+    },
+    {
+      "lane": "billchunk-8404-48-56",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 48 56 5160b50f2e23f3f8403894bcbf34c877abcf3b967805d175d22fc4411c1b0245\n",
+      "stdoutSHA256": "8b03e78bc6832c74ac12613118cce05d1655e18a789257475c9d69d8e323f847"
+    },
+    {
+      "lane": "billchunk-8404-56-64",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 56 64 ad4052b51578c966b7d21cd2e61f3d6e6ea567034483e528c1be2b5692f95f15\n",
+      "stdoutSHA256": "d97a723d1316c86cfb2f63fe55a0517abedce2cc5fb7c1110cb60c9cafe7436c"
+    },
+    {
+      "lane": "billchunk-8404-64-72",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 64 72 8e9e5d5034ef2d2442db876d97e5e5df489f59ce2823442d15d8d0a0b23450df\n",
+      "stdoutSHA256": "6d7ce520123e36ea55449deb390f10d2d3e6703274cd3031e2a9770f3debd8ef"
+    },
+    {
+      "lane": "billchunk-8404-72-80",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 72 80 c246edf3cbcf91977465f7d1b21affb1e3ce248fe229efe297fd2a910526be8f\n",
+      "stdoutSHA256": "97477660ca9d5a884441ed352130eed6ea305bc89b7f64564d357534402904b4"
+    },
+    {
+      "lane": "billchunk-8404-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 8 16 066eb74d3e1f04773e7d1a37eae016eeb3d486ea811f89b2aaf2f483c636c409\n",
+      "stdoutSHA256": "2e4b11c9ccb505aaec3ac29eacdf6c9c408f63db91af12c4dca2082dbb878577"
+    },
+    {
+      "lane": "billchunk-8404-80-88",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 80 88 723015ec8ec19b79eddfb1c19cdd6f71b20011c4727154b6ba335b57a94510a9\n",
+      "stdoutSHA256": "bc3951daf93185ecc6e3da65fb229fe030eb6ece7584987e8af1107579e7975d"
+    },
+    {
+      "lane": "billchunk-8404-88-96",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 88 96 68a793c33cec5920877d7c45f533d4fd05056584490c5e73a0ece75a630d2e42\n",
+      "stdoutSHA256": "f3323fcee0dc2c34bed90c3ab3cf3eb68ec0f4f759129ff72fce96567776b301"
+    },
+    {
+      "lane": "billchunk-8404-96-104",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8404 96 104 4d702ffa9a0bc0c828407338bbfe6411a5cbbeb2dcd08c8d2075de2e795391c2\n",
+      "stdoutSHA256": "ee5ebc80af54c2658c4854ca34ad8c539d03b7464cb77464ec3c646374f11ee8"
+    },
+    {
+      "lane": "billchunk-8663-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8663 0 8 426c21f610179f5944a41ed8541fb4d5bb51294c3fa55eddacdd00a33855a190\n",
+      "stdoutSHA256": "dd5e3a480f3ae85ee758ccee0840ca5bc3f9d73c6e8f2478a70a8d90676f4b47"
+    },
+    {
+      "lane": "billchunk-8663-16-21",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8663 16 21 3132adaac428c8eae5db8c841e9ee1427eb320b96290069607611e8e3df55ddc\n",
+      "stdoutSHA256": "a8b086a78802e095e29d2c4bbdcd9e8a026c78f861b07242752126a418e73a40"
+    },
+    {
+      "lane": "billchunk-8663-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 8663 8 16 30cb148a40a4f1e913407f139ed931c329c82c58d32f15fb286489e0e614f222\n",
+      "stdoutSHA256": "d143ab491f35ef1b7cdbb266dff93be4ab165aae622576471fe50277bb88bc8f"
+    },
+    {
+      "lane": "billchunk-9480-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9480 0 8 64163e6860f5bfd8e364fe7bf93b9a2799d1195b69455e78306cc91116095a78\n",
+      "stdoutSHA256": "161219fac14de1ce28ef9b086c79862607024e91db5190d26d03cee6dc1b1751"
+    },
+    {
+      "lane": "billchunk-9480-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9480 16 24 531d5988b0b2a6f8b429f5c61f80edd38652c9bc67585742d896faf159b3b4d2\n",
+      "stdoutSHA256": "bb9a371724cb78f938989624083486b78946a854e60d39ecbf32d43991f708ea"
+    },
+    {
+      "lane": "billchunk-9480-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9480 24 32 51efc0f37502b038caaeaeb237690a643ce889254509279d9c0f6d43c24dec30\n",
+      "stdoutSHA256": "92ca1dd4292ed731c802b0938a2e57526f4fb2d556d7dbe801132e4db132dec1"
+    },
+    {
+      "lane": "billchunk-9480-32-36",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9480 32 36 43586e014d73abf079361e99115822923ae62142d4277ba3fd12de1ecbaf75de\n",
+      "stdoutSHA256": "6f952bf78caba792474cee84c7bbf73f89deef51ff18ccce1944a0007a462c85"
+    },
+    {
+      "lane": "billchunk-9480-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9480 8 16 726f0b54d52ed345035af9a076668e23e9de3d9a5fd8ebb952b5a78dc42bc195\n",
+      "stdoutSHA256": "c7b35fe4dd21c8eadcf3ea7f3382e4c670f1f281ee053b8591d4e6e32e645e0d"
+    },
+    {
+      "lane": "billchunk-9909-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 0 8 143d5617887fcae399657276f94aef034f6a0bf44b119a5cd791efe921e9faee\n",
+      "stdoutSHA256": "a8144011d051cde3c3e167714f6c87281a761f3ac7a578c799e28feaa48c1231"
+    },
+    {
+      "lane": "billchunk-9909-16-24",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 16 24 25225bb19e421a5ab30605e8f8152ca2dfeea5ab1f7370f942a131bcbea5001e\n",
+      "stdoutSHA256": "4c4271adaacb5e8ba6d6802aeedc187e5d3518bb130b24eadc5e7195a52028a9"
+    },
+    {
+      "lane": "billchunk-9909-24-32",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 24 32 10fc205f310095e524a14070d9d63002900d51f9e8c6da965bfd9350d9f16d85\n",
+      "stdoutSHA256": "7f4ba5396952752237339e6a09568ab1deb86fb3fbbb6caa800ee2a9bf1a4ca1"
+    },
+    {
+      "lane": "billchunk-9909-32-40",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 32 40 f596b67ec0093a0c92d9878b0c0e514df4c1a55e8a5289c72038c73f226b04ee\n",
+      "stdoutSHA256": "684332808885a82ed4b61c4ae8d16cc9ecf374c433beb3ecb57a7c9804a92bfa"
+    },
+    {
+      "lane": "billchunk-9909-40-48",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 40 48 ffc5d86a903058e381fec061cb0110dfb0e70cb30d27b26f303c0e7d865b9975\n",
+      "stdoutSHA256": "c196bf3e924dc760bbc9567d6c35c9ba18bc55d35d2ed60f838989c634724b78"
+    },
+    {
+      "lane": "billchunk-9909-48-56",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 48 56 a02c8f8c250d84716dd98850ef621d2d362229de5b5aae2b31cf789c9bb3f495\n",
+      "stdoutSHA256": "5306ff19068aa3e39e3793af2a5d098d45c9def92f23c169a90aa8fcefd9472b"
+    },
+    {
+      "lane": "billchunk-9909-56-64",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 56 64 7804cb73c071fd2117da46f7b83535184bc7f5e6ebe0946d0d55674ed6965bc2\n",
+      "stdoutSHA256": "a66a04ddec97e5c845e528da358d3658725979bfd4cf5b2ca36dad915fcf1a95"
+    },
+    {
+      "lane": "billchunk-9909-64-72",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 64 72 7d203596f74fccc5bb4dc7bde342cf89382be3db0345d6ec0bd876af40b0e280\n",
+      "stdoutSHA256": "a5743d4d8eae752541d14c2738a03e0c842d700510925c5155f3ee9f1131fd98"
+    },
+    {
+      "lane": "billchunk-9909-72-80",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 72 80 7bf3e399090525bb1e21b6c91a8490fb5c2763223ab697509e464ca373ed146b\n",
+      "stdoutSHA256": "6b1ede24351e76353ded0570eba80b051d5fadc9b2f8c2cfe2449f05d4bcc5af"
+    },
+    {
+      "lane": "billchunk-9909-8-16",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 8 16 7eeb444d1217ede30d5bb345c7ea592864137fd20af241a937ab2878f7ef1bb6\n",
+      "stdoutSHA256": "f9d17578ed955cb00ba63d79b6e12bbb49cfb6d6831c9fd2ba12ab3214def0d7"
+    },
+    {
+      "lane": "billchunk-9909-80-88",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 80 88 af363dc35c512a57b5c8e12698867f2edc1d9c48298b3a1b825d90371a43a04a\n",
+      "stdoutSHA256": "1ceca161d551422873bfe0ff9575046ed9f84b66e1dfcf80d7f02f3c9a52aa0b"
+    },
+    {
+      "lane": "billchunk-9909-88-96",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 88 96 f35aa38ec38a305d428ad1d7dd90d93dac6b3862caeacfd218669dd9887b92f6\n",
+      "stdoutSHA256": "5d3a224734f2b361ab23acddac7c0b3e4006d027cf52c4641efdcd2719232428"
+    },
+    {
+      "lane": "billchunk-9909-96-100",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9909 96 100 3c2be1471038af07aa05750735a67b16e2fea5f7ae7602a8db1ba20ce275d467\n",
+      "stdoutSHA256": "1e20ebee635cbcd80831df2e6a6c5e9041890da4cefeb2777651ab75854fb060"
+    },
+    {
+      "lane": "billchunk-9913-0-8",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9913 0 8 43de82d85617a2d93aece7fd694fb6396d4a5c93dc5ac74296a51db88f00c5a2\n",
+      "stdoutSHA256": "1955d0f520ff22e9fca7dc8da27d5b46c172d2369202905a16cbd216b1d84d37"
+    },
+    {
+      "lane": "billchunk-9913-8-12",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BILL-CHUNK-PASS 9913 8 12 a23dc1a339551151c527be788c10bf34f420bc44b063ed11b00860606b18c614\n",
+      "stdoutSHA256": "7b7e642092cca403afca42a96759e2a5a8238679cf2c9b207535ae55426c2ca7"
+    },
+    {
+      "lane": "census-extra-bills-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCUT-TELEMETRY 5277 1\nUNCUT-TELEMETRY 5689 6\nUNCUT-TELEMETRY 7010 6\nUNCUT-TELEMETRY 7639 8\nUNCUT-TELEMETRY 7754 4\nPASS census-extra-bills\n",
+      "stdoutSHA256": "e08e7229883a6d90a84cbd26e3ffc7a1e634a85a58de431beb8cfbb18ed73672"
+    },
+    {
+      "lane": "census",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ROW-TELEMETRY 58 360 [ [ 3, 3, 0, 0, 0 ], [ 57, 57, 0, 0, 0 ], [ 300, 300, 0, 0, 0 ] ]\nROW-TELEMETRY 192 181 [ [ 1, 1, 0, 0, 0 ], [ 34, 34, 0, 0, 0 ], [ 146, 146, 0, 0, 0 ] ]\nROW-TELEMETRY 285 275 [ [ 3, 3, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nROW-TELEMETRY 291 559 [ [ 10, 10, 0, 0, 0 ], [ 89, 89, 0, 0, 0 ], [ 460, 460, 0, 0, 0 ] ]\nROW-TELEMETRY 419 275 [ [ 3, 3, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nROW-TELEMETRY 561 544 [ [ 5, 5, 0, 0, 0 ], [ 72, 72, 0, 0, 0 ], [ 467, 467, 0, 0, 0 ] ]\nROW-TELEMETRY 1205 227 [ [ 1, 1, 0, 0, 0 ], [ 41, 41, 0, 0, 0 ], [ 185, 185, 0, 0, 0 ] ]\nROW-TELEMETRY 1841 1919 [ [ 3, 3, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 1858, 1858, 0, 0, 0 ] ]\nROW-TELEMETRY 1898 562 [ [ 9, 9, 0, 0, 0 ], [ 77, 77, 0, 0, 0 ], [ 476, 476, 0, 0, 0 ] ]\nROW-TELEMETRY 1976 270 [ [ 5, 5, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 217, 217, 0, 0, 0 ] ]\nROW-TELEMETRY 5277 11326 [ [ 2, 2, 0, 0, 0 ], [ 53, 53, 0, 0, 0 ], [ 11271, 11270, 0, 1, 0 ] ]\nROW-TELEMETRY 5689 661 [ [ 8, 8, 0, 0, 0 ], [ 78, 78, 0, 0, 0 ], [ 575, 572, 0, 3, 0 ] ]\nROW-TELEMETRY 5969 297 [ [ 1, 1, 0, 0, 0 ], [ 49, 49, 0, 0, 0 ], [ 247, 247, 0, 0, 0 ] ]\nROW-TELEMETRY 5976 411 [ [ 4, 4, 0, 0, 0 ], [ 51, 51, 0, 0, 0 ], [ 356, 353, 3, 0, 1 ] ]\nROW-TELEMETRY 7010 23495 [\n  [ 5, 5, 0, 0, 0 ],\n  [ 74, 73, 0, 1, 0 ],\n  [ 23416, 23266, 150, 0, 38 ]\n]\nROW-TELEMETRY 7578 625 [ [ 9, 9, 0, 0, 0 ], [ 81, 81, 0, 0, 0 ], [ 535, 535, 0, 0, 0 ] ]\nROW-TELEMETRY 7617 277 [ [ 1, 1, 0, 0, 0 ], [ 43, 43, 0, 0, 0 ], [ 233, 233, 0, 0, 0 ] ]\nROW-TELEMETRY 7639 819 [ [ 10, 10, 0, 0, 0 ], [ 114, 114, 0, 0, 0 ], [ 695, 691, 0, 4, 0 ] ]\nROW-TELEMETRY 7754 813 [ [ 12, 12, 0, 0, 0 ], [ 132, 131, 0, 1, 0 ], [ 669, 668, 0, 1, 0 ] ]\nROW-TELEMETRY 8404 584 [ [ 6, 6, 0, 0, 0 ], [ 76, 76, 0, 0, 0 ], [ 502, 502, 0, 0, 0 ] ]\nROW-TELEMETRY 8663 1798 [ [ 1, 1, 0, 0, 0 ], [ 45, 45, 0, 0, 0 ], [ 1752, 1752, 0, 0, 0 ] ]\nROW-TELEMETRY 9909 181 [ [ 1, 1, 0, 0, 0 ], [ 34, 34, 0, 0, 0 ], [ 146, 146, 0, 0, 0 ] ]\nROW-TELEMETRY 9913 406 [ [ 4, 4, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 344, 344, 0, 0, 0 ] ]\nROW-TELEMETRY 10070 1872 [ [ 5, 5, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 1809, 1809, 0, 0, 0 ] ]\nROW-TELEMETRY 10114 266 [ [ 1, 1, 0, 0, 0 ], [ 43, 43, 0, 0, 0 ], [ 222, 222, 0, 0, 0 ] ]\nROW-TELEMETRY 10174 475 [ [ 9, 9, 0, 0, 0 ], [ 68, 68, 0, 0, 0 ], [ 398, 398, 0, 0, 0 ] ]\nROW-TELEMETRY 10324 269 [ [ 1, 1, 0, 0, 0 ], [ 44, 44, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nPASS census\n",
+      "stdoutSHA256": "bb42fa8a9e20471ab3c79c32c91f7ea762ee6669f09cb360ba2bbed605fe5fce"
+    },
+    {
+      "lane": "controller-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ALL-FIRST-CONTROLLER 12098765440 [ 5, 104, 0 ]\nPASS controller\n",
+      "stdoutSHA256": "831de2e0759b5d9629de19b1f0f0632d3d907f29ce4a96ea759681bfb3a2d7d2"
+    },
+    {
+      "lane": "cross",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "MORE-INFO-LESS-SCORE {\n  edges: 4467,\n  possible: 1177,\n  strict: 170,\n  infoAndCost: 160,\n  neutralInfo: 10\n} [ [ 26, 16, 19 ], [ 26, 16, 19 ], [ 24, 16, 18 ] ]\nPASS cross\n",
+      "stdoutSHA256": "732d46dc73e0f620d55fc2844579afdb22ec89007d4ff3b86c8c91eabdb8cce3"
+    },
+    {
+      "lane": "front",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "LITERAL-UNPRUNED 58 360 [ 34, 34, 34, 16, 16 ]\nLITERAL-UNPRUNED 192 181 [ 28, 28, 28, 8, 8 ]\nLITERAL-UNPRUNED 285 275 [ 37, 37, 36, 16, 16 ]\nLITERAL-UNPRUNED 291 559 [ 37, 37, 36, 28, 28 ]\nLITERAL-UNPRUNED 419 275 [ 32, 32, 32, 16, 16 ]\nLITERAL-UNPRUNED 561 544 [ 35, 35, 35, 20, 20 ]\nLITERAL-UNPRUNED 1205 227 [ 33, 33, 33, 9, 9 ]\nLITERAL-UNPRUNED 1841 1919 [ 43, 43, 42, 22, 22 ]\nLITERAL-UNPRUNED 1898 562 [ 39, 39, 39, 23, 23 ]\nLITERAL-UNPRUNED 1976 270 [ 33, 33, 33, 16, 16 ]\nLITERAL-UNPRUNED 5277 11326 [ 104, 104, 100, 86, 80 ]\nLITERAL-UNPRUNED 5689 661 [ 70, 70, 62, 56, 55 ]\nLITERAL-UNPRUNED 5969 297 [ 31, 31, 31, 10, 10 ]\nLITERAL-UNPRUNED 5976 411 [ 37, 37, 36, 20, 20 ]\nLITERAL-UNPRUNED 7010 23495 [ 100, 100, 88, 80, 80 ]\nLITERAL-UNPRUNED 7578 625 [ 66, 66, 66, 56, 56 ]\nLITERAL-UNPRUNED 7617 277 [ 33, 33, 33, 9, 9 ]\nLITERAL-UNPRUNED 7639 819 [ 71, 71, 62, 62, 62 ]\nLITERAL-UNPRUNED 7754 813 [ 76, 76, 72, 75, 75 ]\nLITERAL-UNPRUNED 8404 584 [ 90, 90, 76, 74, 74 ]\nLITERAL-UNPRUNED 8663 1798 [ 76, 76, 76, 32, 32 ]\nLITERAL-UNPRUNED 9480 95594 [ 44, 44, 42, 28, 28 ]\nLITERAL-UNPRUNED 9909 181 [ 56, 56, 56, 16, 16 ]\nLITERAL-UNPRUNED 9913 406 [ 76, 76, 68, 42, 40 ]\nLITERAL-UNPRUNED 10070 1872 [ 40, 40, 40, 23, 23 ]\nLITERAL-UNPRUNED 10114 266 [ 34, 34, 34, 10, 10 ]\nLITERAL-UNPRUNED 10174 475 [ 38, 38, 37, 24, 24 ]\nLITERAL-UNPRUNED 10324 269 [ 31, 31, 31, 10, 10 ]\nPASS front\n",
+      "stdoutSHA256": "bcde03278529710ebb75d4a1c1ed82a3f2727d68fa9279d6aafe46b76d1222cf"
+    },
+    {
+      "lane": "grammar",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "RAW-WIDTH 58 [ 40, 400, 5000 ]\nRAW-WIDTH 192 [ 40, 400, 5000 ]\nRAW-WIDTH 285 [ 40, 400, 5000 ]\nRAW-WIDTH 291 [ 40, 400, 5000 ]\nRAW-WIDTH 419 [ 40, 400, 5000 ]\nRAW-WIDTH 561 [ 40, 400, 5000 ]\nRAW-WIDTH 1205 [ 40, 400, 5000 ]\nRAW-WIDTH 1841 [ 40, 400, 60000 ]\nRAW-WIDTH 1898 [ 40, 400, 5000 ]\nRAW-WIDTH 1976 [ 40, 400, 5000 ]\nRAW-WIDTH 5277 [ 40, 400, 700000 ]\nRAW-WIDTH 5689 [ 40, 400, 5000 ]\nRAW-WIDTH 5969 [ 40, 400, 5000 ]\nRAW-WIDTH 5976 [ 40, 400, 5000 ]\nRAW-WIDTH 7010 [ 40, 400, 700000 ]\nRAW-WIDTH 7578 [ 40, 400, 5000 ]\nRAW-WIDTH 7617 [ 40, 400, 5000 ]\nRAW-WIDTH 7639 [ 40, 400, 5000 ]\nRAW-WIDTH 7754 [ 40, 400, 5000 ]\nRAW-WIDTH 8404 [ 40, 400, 5000 ]\nRAW-WIDTH 8663 [ 40, 400, 60000 ]\nRAW-WIDTH 9480 [ 40, 400, 8000000 ]\nRAW-WIDTH 9909 [ 40, 400, 5000 ]\nRAW-WIDTH 9913 [ 40, 400, 5000 ]\nRAW-WIDTH 10070 [ 40, 400, 60000 ]\nRAW-WIDTH 10114 [ 40, 400, 5000 ]\nRAW-WIDTH 10174 [ 40, 400, 5000 ]\nRAW-WIDTH 10324 [ 40, 400, 5000 ]\nPASS grammar\n",
+      "stdoutSHA256": "49762e7708eb8d1645af14206c9ea297997a8f194e3d2894fe08a61d9d2f2146"
+    },
+    {
+      "lane": "hereditary",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "WHOLE-POWERSET 17179869183 [ 5984, 46376 ] 156\nPASS hereditary\n",
+      "stdoutSHA256": "3be4c2d5ba09c86965eb635d2c0da4414e8ce32a52eb16322381d5206503f276"
+    },
+    {
+      "lane": "history-control-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "SAME-PADDING 400 506 97\nUNCUT 9480 25 109\nUNCUT 9480 50 109\nUNCUT 9480 75 109\nUNCUT 9480 100 109\nUNCUT-COMMON 109\nPASS history-control\n",
+      "stdoutSHA256": "1ad335d5495eb76fdc0a3669f4a030f9ab849bff43cd2fb9e9cd3ab3968f2c04"
+    },
+    {
+      "lane": "history",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "COMMON-FEE 9480 4 31 10\nCOMMON-FEE 9480 8 30 10\nCOMMON-FEE 9480 12 30 9\nCOMMON-FEE 9480 16 30 9\nCOMMON-FEE 9480 20 29 10\nCOMMON-FEE 9480 24 28 9\nCOMMON-FEE 9480 28 27 9\nCOMMON-FEE 9480 32 25 10\nCOMMON-FEE 9480 36 24 10\nCOMMON-FEE 9480 40 23 9\nCOMMON-FEE 9480 44 20 9\nCOMMON-FEE 9480 48 19 10\nCOMMON-FEE 9480 52 18 10\nCOMMON-FEE 9480 56 16 10\nCOMMON-FEE 9480 60 15 11\nCOMMON-FEE 9480 64 13 10\nCOMMON-FEE 9480 68 10 8\nCOMMON-FEE 9480 72 6 6\nSAME-CELLS 109 { same: 0, gap: 55, strictTurns: 97 }\nPASS history\n",
+      "stdoutSHA256": "392d7a56ccc1f8a90c7b080360a92f1b5ae0ce53d611d0109f660d569afb49d8"
+    },
+    {
+      "lane": "legacy",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ORIGINAL-TARGET-SIGNED 58 7\nORIGINAL-TARGET-SIGNED 192 7\nORIGINAL-TARGET-SIGNED 285 7\nORIGINAL-TARGET-SIGNED 291 7\nORIGINAL-TARGET-SIGNED 419 7\nORIGINAL-TARGET-SIGNED 561 7\nORIGINAL-TARGET-SIGNED 1205 7\nORIGINAL-TARGET-SIGNED 1841 7\nORIGINAL-TARGET-SIGNED 1898 7\nORIGINAL-TARGET-SIGNED 1976 7\nORIGINAL-TARGET-SIGNED 5277 7\nORIGINAL-TARGET-SIGNED 5689 7\nORIGINAL-TARGET-SIGNED 5969 7\nORIGINAL-TARGET-SIGNED 5976 7\nORIGINAL-TARGET-SIGNED 7010 7\nORIGINAL-TARGET-SIGNED 7578 7\nORIGINAL-TARGET-SIGNED 7617 7\nORIGINAL-TARGET-SIGNED 7639 7\nORIGINAL-TARGET-SIGNED 7754 7\nORIGINAL-TARGET-SIGNED 8404 7\nORIGINAL-TARGET-SIGNED 8663 7\nORIGINAL-TARGET-SIGNED 9480 7\nORIGINAL-TARGET-SIGNED 9909 7\nORIGINAL-TARGET-SIGNED 9913 7\nORIGINAL-TARGET-SIGNED 10070 7\nORIGINAL-TARGET-SIGNED 10114 7\nORIGINAL-TARGET-SIGNED 10174 7\nORIGINAL-TARGET-SIGNED 10324 7\n",
+      "stdoutSHA256": "3f41c28dcec63e8161ba1cf5b2aa2ce289ca28a2842490b0eea7d9e9383f7c40"
+    },
+    {
+      "lane": "literal-signs",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "LITERAL-FEE-SIGNS 58 [ [ 3, 3, 0, 0, 0 ], [ 57, 57, 0, 0, 0 ], [ 300, 300, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 192 [ [ 1, 1, 0, 0, 0 ], [ 34, 34, 0, 0, 0 ], [ 146, 146, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 285 [ [ 3, 3, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 291 [ [ 10, 10, 0, 0, 0 ], [ 89, 89, 0, 0, 0 ], [ 460, 460, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 419 [ [ 3, 3, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 561 [ [ 5, 5, 0, 0, 0 ], [ 72, 72, 0, 0, 0 ], [ 467, 467, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 1205 [ [ 1, 1, 0, 0, 0 ], [ 41, 41, 0, 0, 0 ], [ 185, 185, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 1841 [ [ 3, 3, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 1858, 1858, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 1898 [ [ 9, 9, 0, 0, 0 ], [ 77, 77, 0, 0, 0 ], [ 476, 476, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 1976 [ [ 5, 5, 0, 0, 0 ], [ 48, 48, 0, 0, 0 ], [ 217, 217, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 5277 [ [ 2, 2, 0, 0, 0 ], [ 53, 53, 0, 0, 0 ], [ 11271, 11271, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 5689 [ [ 8, 8, 0, 0, 0 ], [ 78, 78, 0, 0, 0 ], [ 575, 575, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 5969 [ [ 1, 1, 0, 0, 0 ], [ 49, 49, 0, 0, 0 ], [ 247, 247, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 5976 [ [ 4, 4, 0, 0, 0 ], [ 51, 51, 0, 0, 0 ], [ 356, 353, 3, 0, 1 ] ]\nLITERAL-FEE-SIGNS 7010 [\n  [ 5, 5, 0, 0, 0 ],\n  [ 74, 74, 0, 0, 0 ],\n  [ 23416, 23266, 150, 0, 38 ]\n]\nLITERAL-FEE-SIGNS 7578 [ [ 9, 9, 0, 0, 0 ], [ 81, 81, 0, 0, 0 ], [ 535, 535, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 7617 [ [ 1, 1, 0, 0, 0 ], [ 43, 43, 0, 0, 0 ], [ 233, 233, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 7639 [ [ 10, 10, 0, 0, 0 ], [ 114, 114, 0, 0, 0 ], [ 695, 695, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 7754 [ [ 12, 12, 0, 0, 0 ], [ 132, 132, 0, 0, 0 ], [ 669, 668, 1, 0, 0 ] ]\nLITERAL-FEE-SIGNS 8404 [ [ 6, 6, 0, 0, 0 ], [ 76, 76, 0, 0, 0 ], [ 502, 502, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 8663 [ [ 1, 1, 0, 0, 0 ], [ 45, 45, 0, 0, 0 ], [ 1752, 1752, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 9909 [ [ 1, 1, 0, 0, 0 ], [ 34, 34, 0, 0, 0 ], [ 146, 146, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 9913 [ [ 4, 4, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 344, 344, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 10070 [ [ 5, 5, 0, 0, 0 ], [ 58, 58, 0, 0, 0 ], [ 1809, 1809, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 10114 [ [ 1, 1, 0, 0, 0 ], [ 43, 43, 0, 0, 0 ], [ 222, 222, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 10174 [ [ 9, 9, 0, 0, 0 ], [ 68, 68, 0, 0, 0 ], [ 398, 398, 0, 0, 0 ] ]\nLITERAL-FEE-SIGNS 10324 [ [ 1, 1, 0, 0, 0 ], [ 44, 44, 0, 0, 0 ], [ 224, 224, 0, 0, 0 ] ]\nPASS literal-signs\n",
+      "stdoutSHA256": "1341eea07df18dabeea806807eaa5dafc9044f3ef9a4dda1067945cea4f4a36d"
+    },
+    {
+      "lane": "manifest",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "MANIFEST 382 300 28\nPASS manifest\n",
+      "stdoutSHA256": "28cb68d1943fefcae22fdf6f6d2195b560ab90519165258e1da276246cb76ad4"
+    },
+    {
+      "lane": "market",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "REAL-PORTFOLIOS [\n  [ 'terminal9', 39, 42 ],\n  [ 'terminal8plus', 42, 42 ],\n  [ 'paid42', 36, 42 ],\n  [ 'highBoth', 38, 42 ],\n  [ 'hereditary30', 40, 42 ],\n  [ 'wholeSlabPlusRescue', 42, 42 ]\n]\nPASS market\n",
+      "stdoutSHA256": "52967ab03a5912d62aea9d01bf4d4ee14e5113fe90d37ae83d890550b8c43d33"
+    },
+    {
+      "lane": "native-root",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "{\"parents\":35443,\"roles\":20464,\"children\":120957,\"open\":1365,\"remain\":1322,\"classes\":28,\"other\":710,\"rgap\":61823,\"wgap\":1094,\"gain\":24,\"drop\":1070,\"edits\":15,\"signed\":[688,462,2,46],\"oldClosed\":37,\"recovery\":10974}\nPASS\nPASS all 55 pairs, J7010, three J9480 menu plans, recovery 96030\n",
+      "stdoutSHA256": "2ee32338670ba375b8052568a1d8a3f431899d5bdff563e2e6964870eb9dfaf0"
+    },
+    {
+      "lane": "next35",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "NEXT-35 15 16 22 534\n",
+      "stdoutSHA256": "2a91eaec23c39fd694abb49c30a0d00455df549587668af660f96bf9c78fee64"
+    },
+    {
+      "lane": "origin",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ENTRANCES 28 43\nPASS origin\n",
+      "stdoutSHA256": "abfc6f6dcfd193e14812f4476c53107cae9ef9bf69ae3ab9b614f51244194c4e"
+    },
+    {
+      "lane": "paid-alternate",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "RAW-TYPED-NINES 8404 11000000000 84\nRAW-TYPED-NINES 9480 11000000000 42\nRAW-TYPED-NINES 9909 11000000000 62\nRAW-TYPED-NINES 9913 11000000000 74\nPASS paid-alternate\n",
+      "stdoutSHA256": "b32f4bf4b699bd294d74fe6145987f125df44eb0c062dbf9f65a77f151ce68f4"
+    },
+    {
+      "lane": "paid-six",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "PAID-SIX 9480\nPASS paid-six\n",
+      "stdoutSHA256": "f607278d3eef3b7ee157d6d782c597aa710b4b67217a1317074865801c0f1200"
+    },
+    {
+      "lane": "probes-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "ONE-MERGE-PROBE 7010 3 {\n  rows: 23495,\n  alias: 151,\n  aliasCertified: 25,\n  covers: 54,\n  possible: 49,\n  certified: 0,\n  nonmaxToMax: 0\n} 3\nONE-MERGE-PROBE 9480 0 {\n  rows: 95594,\n  alias: 1,\n  aliasCertified: 0,\n  covers: 1,\n  possible: 0,\n  certified: 0,\n  nonmaxToMax: 0\n} 0\nONE-MERGE-PROBE 9913 0 {\n  rows: 406,\n  alias: 0,\n  aliasCertified: 0,\n  covers: 0,\n  possible: 0,\n  certified: 0,\n  nonmaxToMax: 0\n} 0\nONE-MERGE-PROBE 10114 0 {\n  rows: 266,\n  alias: 0,\n  aliasCertified: 0,\n  covers: 0,\n  possible: 0,\n  certified: 0,\n  nonmaxToMax: 0\n} 0\nPASS probes\n",
+      "stdoutSHA256": "54913b6b6fc581d6d11d90c1bc07f500caaa49fc201a950d832f7ec20a7049ab"
+    },
+    {
+      "lane": "raw-291",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 291 37 36\nPASS raw\n",
+      "stdoutSHA256": "7d798c95cd769a4a6a754ae4cd10b78b07ad157dd16afea67358348c1177535b"
+    },
+    {
+      "lane": "raw-419",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 419 32 34\nPASS raw\n",
+      "stdoutSHA256": "43884484bdc185adb8454551a9185a75633a772520c6eab29ee85ffcb3519c0b"
+    },
+    {
+      "lane": "raw-5689",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 5689 70 63\nPASS raw\n",
+      "stdoutSHA256": "d5a8e985ce1241adbba7f2aeb438b25aa7be2fa1de1135d8d3ef593e098ce56b"
+    },
+    {
+      "lane": "raw-7639",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 7639 71 58\nPASS raw\n",
+      "stdoutSHA256": "b71859a5fcdfc5e7980cdd4c3465465f7e9e00615f062dded898662f1f5f0584"
+    },
+    {
+      "lane": "raw-7754",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 7754 76 62\nPASS raw\n",
+      "stdoutSHA256": "36fb2cafa4e8d3cbbd75e325d54598654e1676b0ebb0dcd34acb667e4421b818"
+    },
+    {
+      "lane": "raw-8404",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 8404 90 84\nPASS raw\n",
+      "stdoutSHA256": "f7780cc6bd30b2142267323d73f7f107cefc4a4e9176a219b1c28c5753647e68"
+    },
+    {
+      "lane": "raw-9909",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 9909 56 62\nPASS raw\n",
+      "stdoutSHA256": "e8b527ccb6349339063ad6140cf9c11c7e60e95ccfcfb3f24b40d99fc9c1196d"
+    },
+    {
+      "lane": "raw-9913",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "UNCLIPPED-FIRST 9913 76 74\nPASS raw\n",
+      "stdoutSHA256": "5780885063ab791b5909542f3ee0eb1e2d3f9b620b5e1c08a18f468f4afd738b"
+    },
+    {
+      "lane": "resolve-census-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "EXACT-ROW-FEE-COUNTS 5277 [ 1, 0, 0 ]\nEXACT-ROW-FEE-COUNTS 5689 [ 6, 0, 0 ]\nEXACT-ROW-FEE-COUNTS 7010 [ 2, 0, 150 ]\nREAL-FEE-CONFLICT 7010 52 48\nEXACT-ROW-FEE-COUNTS 7639 [ 8, 0, 0 ]\nEXACT-ROW-FEE-COUNTS 7754 [ 4, 0, 1 ]\nPASS resolve-census\n",
+      "stdoutSHA256": "6afcbff4fcf18843a363645bd5ce882eca96bdd411d16477d774395d06f9b495"
+    },
+    {
+      "lane": "restricted-native",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "BOOKED-NATIVE 58 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 192 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 285 [ [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ] ]\nBOOKED-NATIVE 291 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 419 [ [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ], [ 0, 0 ] ]\nBOOKED-NATIVE 561 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 1205 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 1841 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 1898 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 1976 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 5277 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 5689 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 5969 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 5976 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 7010 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 7578 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 7617 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 7639 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 7754 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 8404 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 8663 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 9480 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 9909 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 9913 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 10070 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 10114 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 10174 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nBOOKED-NATIVE 10324 [ [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ], [ 0 ] ]\nPASS restricted-native\n",
+      "stdoutSHA256": "169a5442d089331ab14846e00241934cc2454857a77eb1fabcefc00857a360cd"
+    },
+    {
+      "lane": "root-cpp-0",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "FRONT 58 rows 360 cells 588 donors 41 endpoints 36 36 36\nFRONT 419 rows 275 cells 469 donors 44 endpoints 34 34 34\nFRONT 1898 rows 562 cells 882 donors 15 endpoints 39 39 39\nFRONT 5969 rows 297 cells 598 donors 72 endpoints 31 31 31\nFRONT 7617 rows 277 cells 507 donors 30 endpoints 33 33 33\nFRONT 8663 rows 1798 cells 3293 donors 21 endpoints 76 76 76\nFRONT 10070 rows 1872 cells 3180 donors 22 endpoints 40 40 40\nPASS 0/4\n",
+      "stdoutSHA256": "23461de24f1e7aae8b06c7d020a5e02bdecda055497911f8ad7f3c6df066d3b3"
+    },
+    {
+      "lane": "root-cpp-1",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "FRONT 192 rows 181 cells 369 donors 97 endpoints 31 31 31\nFRONT 561 rows 544 cells 939 donors 91 endpoints 35 35 35\nFRONT 1976 rows 270 cells 456 donors 35 endpoints 33 33 33\nFRONT 5976 rows 411 cells 708 donors 15 endpoints 37 37 36\nFRONT 7639 rows 819 cells 1264 donors 31 endpoints 71 71 62\nFRONT 9480 rows 95594 cells 145327 donors 36 endpoints 44 44 42\nFRONT 10114 rows 266 cells 466 donors 7 endpoints 34 34 34\nPASS 1/4\n",
+      "stdoutSHA256": "8d2557a120a0a26dd55abdc564fe5e88118a0a1331c6d08280e5c191d00d5279"
+    },
+    {
+      "lane": "root-cpp-2",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "FRONT 285 rows 275 cells 469 donors 17 endpoints 37 37 37\nFRONT 1205 rows 227 cells 399 donors 34 endpoints 33 33 33\nFRONT 5277 rows 11326 cells 19029 donors 10 endpoints 104 104 100\nFRONT 7010 rows 23495 cells 33796 donors 2 endpoints 100 100 90\nFRONT 7754 rows 813 cells 1281 donors 12 endpoints 76 76 75\nFRONT 9909 rows 181 cells 369 donors 100 endpoints 62 62 62\nFRONT 10174 rows 475 cells 803 donors 52 endpoints 38 38 37\nPASS 2/4\n",
+      "stdoutSHA256": "fbe94518a2d0d07a742c12dceef857f19e5b88ef610eb05a65d627d0a7818d1e"
+    },
+    {
+      "lane": "root-cpp-3",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "FRONT 291 rows 559 cells 911 donors 89 endpoints 37 37 36\nFRONT 1841 rows 1919 cells 3247 donors 4 endpoints 43 43 43\nFRONT 5689 rows 661 cells 1024 donors 10 endpoints 70 70 63\nFRONT 7578 rows 625 cells 936 donors 9 endpoints 66 66 66\nFRONT 8404 rows 584 cells 966 donors 148 endpoints 90 90 84\nFRONT 9913 rows 406 cells 725 donors 12 endpoints 76 76 74\nFRONT 10324 rows 269 cells 499 donors 52 endpoints 31 31 31\nPASS 3/4\n",
+      "stdoutSHA256": "fcf3a5a405db6bec31d5d52c69901b37e2f6c48e439ff700e382d4db9dbebe57"
+    },
+    {
+      "lane": "shared-alt",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "SAME-PAID-WORD 11000000000 [ 38, [ 'G', '014022470', 5 ] ] [ [ 44, 34, 0, 0 ] ]\nPASS shared\n",
+      "stdoutSHA256": "01237e5831ad594df56ba35ccbb792e41368c53249276c7b6026255bf9c2d3cd"
+    },
+    {
+      "lane": "shared-control-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "SHARED-GATE-CUT {\n  blind: { score: 38, n: 1000, q: [ 'G', '014022470', 5 ], v: [ 4, 12, 4 ] },\n  pair: { score: 16, n: 1004, q: [ 'G', '014022470', 5 ], v: [ 4, 12, 4 ] },\n  high1: { score: 42, n: 3005, q: [ 'G', '076021470', 6 ], v: [ 4, 12, 1 ] }\n} [ 3000, 5, 0 ]\nPASS shared-control\n",
+      "stdoutSHA256": "63ef4c421231e6386846bb0bb1979eb0a5ef438cad30a28371c7b18b5e3ae059"
+    },
+    {
+      "lane": "shared-recovery",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "SAME-PAID-WORD 11000000000 [ 38, [ 'G', '014022470', 5 ] ] [ [ 44, 34, 0, 0 ] ]\nPASS shared\n",
+      "stdoutSHA256": "01237e5831ad594df56ba35ccbb792e41368c53249276c7b6026255bf9c2d3cd"
+    },
+    {
+      "lane": "strip-alt",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "TQ-STRIP 2389 248 24ded767b2da52f05be350f9e9ee897409ab49baae0dbaddcd48dad45b975e89\nPASS strip\n",
+      "stdoutSHA256": "b88c746c674e826f5db123aeca137f019d4e1a04883958cf7eb5db05a8de5afe"
+    },
+    {
+      "lane": "strip",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "TQ-STRIP 2389 248 24ded767b2da52f05be350f9e9ee897409ab49baae0dbaddcd48dad45b975e89\nPASS strip\n",
+      "stdoutSHA256": "b88c746c674e826f5db123aeca137f019d4e1a04883958cf7eb5db05a8de5afe"
+    },
+    {
+      "lane": "structure-root",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "PASS {\"triples\": 5984, \"quartets\": 46376, \"short\": [1, 2], \"menuEdges\": 346, \"sharedVectors\": 713, \"raw\": 11000000000, \"sharedBest\": [38, 16, 42], \"complete\": [3000, 5, 0], \"stripRows\": 248, \"stripWords\": 2389, \"fiveBest\": 156}\n",
+      "stdoutSHA256": "81d28cfa6db70e8978beabe1f373bbf6edfd2213238a01ea60df935c5aedf291"
+    },
+    {
+      "lane": "summary",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "SUMMARY [ 15464290, 21318993 ] [ 1200760, 1262583 ] [ 24, 1070, 43, 15 ] [ 62, 0 ] [ 688, 462, 2, 46 ]\nPASS summary\n",
+      "stdoutSHA256": "9c99733fd182e40069d9ec80546250a6eaaa265325f1985629713c75944f402d"
+    },
+    {
+      "lane": "zero-control",
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "Genuine zero recovery at both fees [ 26, 26 ]\nPASS zero-control\n",
+      "stdoutSHA256": "6d189be4a05db304f8e94338c90899367006771ac597666de9c10c9aad42d775"
+    }
+  ]
+}

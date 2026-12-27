@@ -1,0 +1,1 @@
+function paid23(g){let E=agendaEngine(g),r=rawPaid(g,E,[]),n=g.orig.map(o=>nativeReplay(g,r.plan,o));return {r,n}}

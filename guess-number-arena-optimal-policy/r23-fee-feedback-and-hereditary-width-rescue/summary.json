@@ -1,0 +1,1259 @@
+{
+  "base": {
+    "public": "1b4f94fd579f31447761626273ee1347a130c3e0",
+    "global": [
+      15464266,
+      21318993
+    ],
+    "fixed": [
+      1200736,
+      1263653
+    ],
+    "remaining": [
+      1365,
+      738,
+      62917
+    ]
+  },
+  "delta": [
+    24,
+    1070,
+    43,
+    15
+  ],
+  "feeLoss": [
+    62,
+    0
+  ],
+  "signed": [
+    688,
+    462,
+    2,
+    46
+  ],
+  "global": [
+    15464290,
+    21318993
+  ],
+  "fixed": [
+    1200760,
+    1262583
+  ],
+  "remaining": [
+    1322,
+    710,
+    61823
+  ],
+  "stats": {
+    "transports": 30,
+    "physical": 9702320,
+    "named": 145341,
+    "split": 4475137,
+    "bills": 1108,
+    "facts": 623,
+    "repoCases": 28,
+    "replays": 210,
+    "actualBookedRecoveryPrefixes": 0,
+    "all43Signed": [
+      2280,
+      1178,
+      4,
+      280
+    ]
+  },
+  "telemetry": {
+    "columns": [
+      "all width/partitions",
+      "no histogram loss",
+      "strict histogram loss",
+      "unresolved",
+      "strict among noncofinal firsts"
+    ],
+    "total": [
+      145341,
+      145187,
+      154,
+      0,
+      39
+    ],
+    "conflictHosts": [
+      [
+        5976,
+        [
+          411,
+          408,
+          3,
+          0,
+          1
+        ]
+      ],
+      [
+        7010,
+        [
+          23495,
+          23345,
+          150,
+          0,
+          38
+        ]
+      ],
+      [
+        7754,
+        [
+          813,
+          812,
+          1,
+          0,
+          0
+        ]
+      ]
+    ],
+    "afterSix": "J9480 reaches its complete row classification via the stronger universal fee controller and actual short replies."
+  },
+  "rows": [
+    {
+      "j": 58,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          61,
+          1,
+          35,
+          60,
+          [
+            36,
+            25,
+            0,
+            9
+          ]
+        ]
+      ],
+      "adaptive": 36,
+      "histogram": 36,
+      "booked": 36,
+      "upfront": 36,
+      "cheap": 16,
+      "fixedCheap": 16,
+      "policy": [
+        "R",
+        "182345674",
+        0
+      ],
+      "fees": 41,
+      "facts": 0,
+      "unpruned": 360,
+      "telemetry": [
+        360,
+        360,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 192,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          229,
+          1,
+          31,
+          45,
+          [
+            31,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "adaptive": 31,
+      "histogram": 31,
+      "booked": 31,
+      "upfront": 31,
+      "cheap": 8,
+      "fixedCheap": 8,
+      "policy": [
+        "R",
+        "123458467",
+        0
+      ],
+      "fees": 97,
+      "facts": 0,
+      "unpruned": 181,
+      "telemetry": [
+        181,
+        181,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 285,
+      "m": 3,
+      "ct": 2,
+      "nat": [
+        [
+          364,
+          1,
+          37,
+          55,
+          [
+            37,
+            26,
+            0,
+            8
+          ]
+        ],
+        [
+          632,
+          1,
+          37,
+          55,
+          [
+            37,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "adaptive": 37,
+      "histogram": 37,
+      "booked": 37,
+      "upfront": 37,
+      "cheap": 16,
+      "fixedCheap": 16,
+      "policy": [
+        "R",
+        "567123456",
+        0
+      ],
+      "fees": 17,
+      "facts": 16,
+      "unpruned": 275,
+      "telemetry": [
+        275,
+        275,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 291,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          371,
+          1,
+          36,
+          68,
+          [
+            37,
+            27,
+            0,
+            7
+          ]
+        ]
+      ],
+      "adaptive": 37,
+      "histogram": 37,
+      "booked": 36,
+      "upfront": 36,
+      "cheap": 28,
+      "fixedCheap": 28,
+      "policy": [
+        "L",
+        "875",
+        0
+      ],
+      "fees": 89,
+      "facts": 4,
+      "unpruned": 559,
+      "telemetry": [
+        559,
+        559,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 419,
+      "m": 3,
+      "ct": 2,
+      "nat": [
+        [
+          543,
+          1,
+          34,
+          55,
+          [
+            34,
+            25,
+            0,
+            9
+          ]
+        ],
+        [
+          18482,
+          1,
+          34,
+          55,
+          [
+            34,
+            25,
+            0,
+            9
+          ]
+        ]
+      ],
+      "adaptive": 34,
+      "histogram": 34,
+      "booked": 34,
+      "upfront": 34,
+      "cheap": 16,
+      "fixedCheap": 16,
+      "policy": [
+        "R",
+        "567123456",
+        0
+      ],
+      "fees": 44,
+      "facts": 0,
+      "unpruned": 275,
+      "telemetry": [
+        275,
+        275,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 561,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          777,
+          1,
+          35,
+          60,
+          [
+            35,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "adaptive": 35,
+      "histogram": 35,
+      "booked": 35,
+      "upfront": 35,
+      "cheap": 20,
+      "fixedCheap": 20,
+      "policy": [
+        "R",
+        "761234865",
+        0
+      ],
+      "fees": 91,
+      "facts": 90,
+      "unpruned": 544,
+      "telemetry": [
+        544,
+        544,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 1205,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          1944,
+          1,
+          33,
+          48,
+          [
+            33,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "adaptive": 33,
+      "histogram": 33,
+      "booked": 33,
+      "upfront": 33,
+      "cheap": 9,
+      "fixedCheap": 9,
+      "policy": [
+        "R",
+        "173458264",
+        0
+      ],
+      "fees": 34,
+      "facts": 33,
+      "unpruned": 227,
+      "telemetry": [
+        227,
+        227,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 1841,
+      "m": 4,
+      "ct": 1,
+      "nat": [
+        [
+          3040,
+          1,
+          43,
+          54,
+          [
+            43,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "adaptive": 43,
+      "histogram": 43,
+      "booked": 43,
+      "upfront": 43,
+      "cheap": 22,
+      "fixedCheap": 22,
+      "policy": [
+        "R",
+        "123456767",
+        0
+      ],
+      "fees": 4,
+      "facts": 3,
+      "unpruned": 1919,
+      "telemetry": [
+        1919,
+        1919,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 1898,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          3151,
+          1,
+          39,
+          63,
+          [
+            39,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "adaptive": 39,
+      "histogram": 39,
+      "booked": 39,
+      "upfront": 39,
+      "cheap": 23,
+      "fixedCheap": 23,
+      "policy": [
+        "R",
+        "012845601",
+        0
+      ],
+      "fees": 15,
+      "facts": 14,
+      "unpruned": 562,
+      "telemetry": [
+        562,
+        562,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 1976,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          3319,
+          1,
+          31,
+          55,
+          [
+            33,
+            23,
+            0,
+            11
+          ]
+        ]
+      ],
+      "adaptive": 33,
+      "histogram": 33,
+      "booked": 33,
+      "upfront": 33,
+      "cheap": 16,
+      "fixedCheap": 16,
+      "policy": [
+        "R",
+        "345601567",
+        0
+      ],
+      "fees": 35,
+      "facts": 34,
+      "unpruned": 270,
+      "telemetry": [
+        270,
+        270,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 5277,
+      "m": 5,
+      "ct": 1,
+      "nat": [
+        [
+          10247,
+          1,
+          104,
+          170,
+          [
+            104,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "adaptive": 104,
+      "histogram": 104,
+      "booked": 100,
+      "upfront": 100,
+      "cheap": 86,
+      "fixedCheap": 80,
+      "policy": [
+        "G",
+        "05236",
+        3
+      ],
+      "fees": 10,
+      "facts": 9,
+      "unpruned": 11326,
+      "telemetry": [
+        11326,
+        11326,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 5689,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          10887,
+          1,
+          70,
+          91,
+          [
+            70,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "adaptive": 70,
+      "histogram": 70,
+      "booked": 63,
+      "upfront": 63,
+      "cheap": 56,
+      "fixedCheap": 55,
+      "policy": [
+        "L",
+        "267",
+        0
+      ],
+      "fees": 10,
+      "facts": 5,
+      "unpruned": 661,
+      "telemetry": [
+        661,
+        661,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 5969,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          11307,
+          1,
+          30,
+          44,
+          [
+            31,
+            31,
+            0,
+            3
+          ]
+        ]
+      ],
+      "adaptive": 31,
+      "histogram": 31,
+      "booked": 31,
+      "upfront": 30,
+      "cheap": 10,
+      "fixedCheap": 10,
+      "policy": [
+        "L",
+        "254",
+        0
+      ],
+      "fees": 72,
+      "facts": 71,
+      "unpruned": 297,
+      "telemetry": [
+        297,
+        297,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 5976,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          11319,
+          1,
+          35,
+          53,
+          [
+            37,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "adaptive": 37,
+      "histogram": 37,
+      "booked": 36,
+      "upfront": 36,
+      "cheap": 20,
+      "fixedCheap": 20,
+      "policy": [
+        "G",
+        "027",
+        1
+      ],
+      "fees": 15,
+      "facts": 14,
+      "unpruned": 411,
+      "telemetry": [
+        411,
+        408,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "j": 7010,
+      "m": 5,
+      "ct": 1,
+      "nat": [
+        [
+          12780,
+          1,
+          98,
+          144,
+          [
+            100,
+            33,
+            1,
+            0
+          ]
+        ]
+      ],
+      "adaptive": 100,
+      "histogram": 100,
+      "booked": 90,
+      "upfront": 90,
+      "cheap": 80,
+      "fixedCheap": 80,
+      "policy": [
+        "G",
+        "65142",
+        3
+      ],
+      "fees": 2,
+      "facts": 1,
+      "unpruned": 23495,
+      "telemetry": [
+        23495,
+        23345,
+        150,
+        0,
+        38
+      ]
+    },
+    {
+      "j": 7578,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          13699,
+          1,
+          66,
+          85,
+          [
+            66,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "adaptive": 66,
+      "histogram": 66,
+      "booked": 66,
+      "upfront": 56,
+      "cheap": 56,
+      "fixedCheap": 56,
+      "policy": [
+        "Y",
+        "224",
+        0
+      ],
+      "fees": 9,
+      "facts": 8,
+      "unpruned": 625,
+      "telemetry": [
+        625,
+        625,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 7617,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          13760,
+          1,
+          33,
+          44,
+          [
+            33,
+            26,
+            0,
+            8
+          ]
+        ]
+      ],
+      "adaptive": 33,
+      "histogram": 33,
+      "booked": 33,
+      "upfront": 33,
+      "cheap": 9,
+      "fixedCheap": 9,
+      "policy": [
+        "R",
+        "012347634",
+        0
+      ],
+      "fees": 30,
+      "facts": 29,
+      "unpruned": 277,
+      "telemetry": [
+        277,
+        277,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 7639,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          13790,
+          1,
+          71,
+          96,
+          [
+            71,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "adaptive": 71,
+      "histogram": 71,
+      "booked": 62,
+      "upfront": 58,
+      "cheap": 62,
+      "fixedCheap": 62,
+      "policy": [
+        "Y",
+        "001",
+        0
+      ],
+      "fees": 31,
+      "facts": 23,
+      "unpruned": 819,
+      "telemetry": [
+        819,
+        819,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 7754,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          13981,
+          1,
+          76,
+          103,
+          [
+            76,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "adaptive": 76,
+      "histogram": 76,
+      "booked": 75,
+      "upfront": 62,
+      "cheap": 75,
+      "fixedCheap": 75,
+      "policy": [
+        "Y",
+        "001",
+        0
+      ],
+      "fees": 12,
+      "facts": 0,
+      "unpruned": 813,
+      "telemetry": [
+        813,
+        812,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 8404,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          15035,
+          1,
+          90,
+          130,
+          [
+            90,
+            15,
+            0,
+            19
+          ]
+        ]
+      ],
+      "adaptive": 90,
+      "histogram": 90,
+      "booked": 84,
+      "upfront": 84,
+      "cheap": 74,
+      "fixedCheap": 74,
+      "policy": [
+        "Y",
+        "113",
+        0
+      ],
+      "fees": 148,
+      "facts": 85,
+      "unpruned": 584,
+      "telemetry": [
+        584,
+        584,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 8663,
+      "m": 4,
+      "ct": 1,
+      "nat": [
+        [
+          15446,
+          1,
+          72,
+          108,
+          [
+            76,
+            32,
+            0,
+            2
+          ]
+        ]
+      ],
+      "adaptive": 76,
+      "histogram": 76,
+      "booked": 76,
+      "upfront": 76,
+      "cheap": 32,
+      "fixedCheap": 32,
+      "policy": [
+        "G",
+        "036452600",
+        4
+      ],
+      "fees": 21,
+      "facts": 20,
+      "unpruned": 1798,
+      "telemetry": [
+        1798,
+        1798,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 9480,
+      "m": 6,
+      "ct": 6,
+      "nat": [
+        [
+          17016,
+          6,
+          43,
+          71,
+          [
+            44,
+            34,
+            0,
+            0
+          ]
+        ]
+      ],
+      "adaptive": 44,
+      "histogram": 44,
+      "booked": 42,
+      "upfront": 42,
+      "cheap": 28,
+      "fixedCheap": 28,
+      "policy": [
+        "R",
+        "123746",
+        0
+      ],
+      "fees": 36,
+      "facts": 35,
+      "unpruned": 95594,
+      "telemetry": [
+        95594,
+        95594,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 9909,
+      "m": 3,
+      "ct": 5,
+      "nat": [
+        [
+          18191,
+          5,
+          62,
+          88,
+          [
+            62,
+            23,
+            0,
+            11
+          ]
+        ]
+      ],
+      "adaptive": 62,
+      "histogram": 62,
+      "booked": 62,
+      "upfront": 62,
+      "cheap": 16,
+      "fixedCheap": 16,
+      "policy": [
+        "R",
+        "012345635",
+        0
+      ],
+      "fees": 100,
+      "facts": 0,
+      "unpruned": 181,
+      "telemetry": [
+        181,
+        181,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 9913,
+      "m": 3,
+      "ct": 5,
+      "nat": [
+        [
+          18195,
+          5,
+          76,
+          104,
+          [
+            76,
+            34,
+            0,
+            0
+          ]
+        ]
+      ],
+      "adaptive": 76,
+      "histogram": 76,
+      "booked": 74,
+      "upfront": 74,
+      "cheap": 42,
+      "fixedCheap": 40,
+      "policy": [
+        "G",
+        "012",
+        1
+      ],
+      "fees": 12,
+      "facts": 0,
+      "unpruned": 406,
+      "telemetry": [
+        406,
+        406,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 10070,
+      "m": 4,
+      "ct": 1,
+      "nat": [
+        [
+          18562,
+          1,
+          38,
+          54,
+          [
+            40,
+            31,
+            1,
+            2
+          ]
+        ]
+      ],
+      "adaptive": 40,
+      "histogram": 40,
+      "booked": 40,
+      "upfront": 40,
+      "cheap": 23,
+      "fixedCheap": 23,
+      "policy": [
+        "R",
+        "012345675",
+        0
+      ],
+      "fees": 22,
+      "facts": 21,
+      "unpruned": 1872,
+      "telemetry": [
+        1872,
+        1872,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 10114,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          18718,
+          1,
+          31,
+          56,
+          [
+            34,
+            28,
+            0,
+            6
+          ]
+        ]
+      ],
+      "adaptive": 34,
+      "histogram": 34,
+      "booked": 34,
+      "upfront": 34,
+      "cheap": 10,
+      "fixedCheap": 10,
+      "policy": [
+        "R",
+        "863458123",
+        0
+      ],
+      "fees": 7,
+      "facts": 6,
+      "unpruned": 266,
+      "telemetry": [
+        266,
+        266,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 10174,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          18927,
+          1,
+          38,
+          62,
+          [
+            38,
+            29,
+            0,
+            5
+          ]
+        ]
+      ],
+      "adaptive": 38,
+      "histogram": 38,
+      "booked": 37,
+      "upfront": 37,
+      "cheap": 24,
+      "fixedCheap": 24,
+      "policy": [
+        "L",
+        "874",
+        0
+      ],
+      "fees": 52,
+      "facts": 51,
+      "unpruned": 475,
+      "telemetry": [
+        475,
+        475,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "j": 10324,
+      "m": 3,
+      "ct": 1,
+      "nat": [
+        [
+          19537,
+          1,
+          31,
+          51,
+          [
+            31,
+            24,
+            0,
+            10
+          ]
+        ]
+      ],
+      "adaptive": 31,
+      "histogram": 31,
+      "booked": 31,
+      "upfront": 31,
+      "cheap": 10,
+      "fixedCheap": 10,
+      "policy": [
+        "R",
+        "012346767",
+        0
+      ],
+      "fees": 52,
+      "facts": 51,
+      "unpruned": 269,
+      "telemetry": [
+        269,
+        269,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

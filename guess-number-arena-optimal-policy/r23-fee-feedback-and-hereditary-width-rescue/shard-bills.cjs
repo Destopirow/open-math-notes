@@ -1,0 +1,1 @@
+function billShard(g,r,raw,k,t){let a=gather23(g,r,raw),ix=a.map((x,i)=>i).filter(i=>i%t===k),d=alternateBills(g,ix.map(i=>a[i]));return {j:g.j,lane:k,of:t,n:a.length,ix,rows:d}}

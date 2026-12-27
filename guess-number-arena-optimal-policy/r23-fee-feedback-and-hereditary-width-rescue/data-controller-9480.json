@@ -1,0 +1,1 @@
+{"j":9480,"initialMask":952,"oneSecond":[13,15],"onePaid":9,"twoByTag":[5,104,0],"twoStrictHistoryFlips":97,"postSixNonemptySubsets":"17179869183","rawFreshFirsts":8000440,"allTypedInitialWords":12098765440,"afterPaid":"b=2; any positive further measurement can be cheap","rule":"book paid iff fresh first width=6 and posterior count>=3; allow settlement; otherwise cheap"}
