@@ -1,0 +1,4 @@
+const {D,base,sur,snapshot}=R,{lib,small,XX,G20,TF}=D;
+function pack(g){let {c,t,fin,rows,reg}=snapshot(g),M=new Map(t.resp.map(r=>[r[0],r])),ds=[...reg.values()].map(d=>{let r=M.get(d.k),de=r?.[6].filter(x=>x!==null).at(-1),s=c.z.get(d.k),e=TF.get(d.key);let cap=r?r[4].map((x,i)=>Math.min(x,de==null?x:r[5]*Math.floor((t.P[i]+de)/(2*r[5])))):s.caps;
+cap=cap.map((x,i)=>Math.min(x,d.u,e?.u[i]??x));return [d.k,d.key,d.pi,d.mask,d.v,d.u,d.q,cap]});let fix=rows.map(({q,c0,K,cap,l,u,ref})=>[q,l-ref.reduce((s,k)=>s+reg.get(k).v,0),cap,ref,l,u]);return {j:g.j,C:g.C,m:g.m,P:t.P,pay:XX.get(g.j)?.B,fin:[fin.v,fin.fu],nat:fin.nat.map(a=>a.slice(0,9)),rows:fix,ds}}
+let packs=new Map;for(let g of small.filter(g=>sur.has(g.j)).sort((a,b)=>b.ct-a.ct||a.j-b.j))packs.set(g.j,pack(g));console.log("PACKED",packs.size);return {...R,packs,pack};

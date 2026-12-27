@@ -1,0 +1,1 @@
+const rank=g=>[g.j===9685?0:1,g.nat.reduce((s,r)=>s+(r[5]<r[6]?r[2]:0),0)>1?0:1,g.C.length<=26?0:1,-(g.fin[1]-g.fin[0]),g.j];let seq=[...R.packs.values()].filter(g=>!R.ledger.has(g.j)).sort((a,b)=>{let x=rank(a),y=rank(b);for(let i=0;i<x.length;i++)if(x[i]!==y[i])return x[i]-y[i];return 0});return {...R,seq}

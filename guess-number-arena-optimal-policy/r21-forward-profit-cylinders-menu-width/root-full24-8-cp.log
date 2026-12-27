@@ -1,0 +1,2 @@
+PACKED 145
+{"pass":true,"lane":[8,24],"checkpoint":true,"counts":{"traces":2596,"raw":167,"real":2429,"regen":108,"word":346,"canonical":2595},"global":[15464227,21318993],"fixed":[1200697,1264461],"delta":[12,857,170,9,169],"left":[1402,63764,758]}

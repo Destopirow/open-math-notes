@@ -1,0 +1,1 @@
+function portable(p,proofs){let I=new Map([...proofs.keys()].map((key,i)=>[key,i]));return [...p.values()].map(g=>{let K=new Map(g.ds.map((d,i)=>[d[0],i]));return [g.j,{j:g.j,m:g.m,C:g.C,fin:g.fin,nat:g.nat,ds:g.ds.map(d=>[d[0],d[3],d[4],d[5],I.get(d[1])??-1,d[2],d[7]]),rows:g.rows.map(r=>[r[0],r[1],r[2],r[3].map(k=>K.get(k)),r[4],r[5]])}]})}
