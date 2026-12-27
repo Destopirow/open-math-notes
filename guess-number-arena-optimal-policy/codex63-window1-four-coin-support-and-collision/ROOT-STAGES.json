@@ -1,0 +1,51 @@
+{
+  "byte_exact": [
+    {
+      "original": "s02-j930-native/native.json",
+      "replay": "s02-j930-native/native.new",
+      "sha256": "d60274d469e340ec8bfbc97001dbf6b49c787b31da0a9352c6177ee0f4b82703",
+      "bytes": 2827
+    },
+    {
+      "original": "s03-weighted-paid/limits.txt",
+      "replay": "s03-weighted-paid/limits.new",
+      "sha256": "83476c5900cd02b43251cc517281c9ca998550fe4785f95708a96fb653471645",
+      "bytes": 492
+    },
+    {
+      "original": "s03-weighted-paid/green.txt",
+      "replay": "s03-weighted-paid/green.new",
+      "sha256": "63dc56e16ed6720fe5036888755063de9b99890c7f3b8a590b3371cdf77425b9",
+      "bytes": 888
+    },
+    {
+      "original": "s04-red-blocks/red.txt",
+      "replay": "s04-red-blocks/red.new",
+      "sha256": "b90fb2893eba1b5d75de9133493b989c8570251885cb7b24942298f5b33b7b34",
+      "bytes": 1060
+    },
+    {
+      "original": "s04-red-blocks/witnesses.json",
+      "replay": "s04-red-blocks/witnesses.new",
+      "sha256": "e5479b23c6dcad23cfcf0b85c2be22532230d2cd72c7a91b9ca706c094120f48",
+      "bytes": 20698
+    },
+    {
+      "original": "s05-fresh-collision/front.txt",
+      "replay": "s05-fresh-collision/front.new",
+      "sha256": "256a1daeb8d1d1df3f0f1af32de1d7eb774f38d2580aa838df90bb32566fe594",
+      "bytes": 4695
+    },
+    {
+      "original": "s06-two-closures/bounds.txt",
+      "replay": "s06-two-closures/bounds.new",
+      "sha256": "6543f2eed9cc2162f4ee859dbca7da4f73219b1a4d22db3039ef75b93deabe3b",
+      "bytes": 377
+    }
+  ],
+  "embedded_exact": [
+    "s01/front.new",
+    "s01/red.new",
+    "s07/bounds.new"
+  ]
+}
