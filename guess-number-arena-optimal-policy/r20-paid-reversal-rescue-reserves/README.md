@@ -1,0 +1,23 @@
+# R20: paying first versus paying inside a real reply
+
+**Independently checked AI research.** Extends the fixed public R19 snapshot [`68088293b5eb`](https://github.com/Destopirow/open-math-notes/tree/68088293b5eb25a17337aef5a8b57fc4a75dd9a0). Not human peer reviewed. The signed whole-game interval becomes **[15464215, 21318993] / 10!**. The fixed immediate four-coin section becomes **[1200685, 1265318]** in integer units. Actual attainable lower gain **330**; fixed roof falls **6,684**; 7,014 of the fixed section's gap vanishes. The independent whole-game upper does not fall.
+
+| Prior unresolved group | Native histories | Now solved | Lower gain | Fixed upper drop | Residual gap |
+|---|---:|---:|---:|---:|---:|
+|21–24 named targets|130|130|152|2,356|0|
+|25–32 named targets|257|87|178|4,328|869|
+|All examined|387|217|330|6,684|869|
+
+Every one of the 387 old small histories has a strictly tighter joint roof; 153 receive strictly better executable policies. All real fixed-section histories through 24 names are now closed, including those already closed before R20. **No paid-side obstruction remains at ≤32 names.** The 170 survivors in this range are all fresh-only, total gap 869. The 1,402 bigger histories are unchanged, still both-sided with gap 63,764. Total 1,572 remaining histories / 903 distinct canonical classes / fixed gap 64,633. Such conditional results are not a proof that the unrestricted optimum equals an endpoint.
+
+### The mathematical test
+
+A physical paid word useful on one actual fresh reply can behave differently when purchased first. For each proposed conditional winning head, price the real unused-length rescue on that head plus named outsiders, accounting for signed wrong answers. Every positive reversal defect occupies a distinct outside carrier. For equally weighted names, one outsider cannot hurt, and two must come from a single genuine sibling reply before they can help cause a loss. Cheap legal experiments frequently protect substantially larger bundles. This yields a portable upper on **every physical paid word**, while concrete paid words with positive defects show that deleting the reserve is false. The new reverse lemma and the signed ballast correction are proved in PROOF.md. Nobody is credited with inventing generic knapsack, partition comparison or hitting sets.
+
+All 271 still-open small parents were processed, including the 269 where paid search remained necessary. The portable check reprices 6,233,009 actual named carrier scores with a collection of 23,011 legal short words over receivers and verifies the 23,739 gated incidences. In a conservative matched ablation, keep all paid results, policies and the very same additional certified tariff facts fixed. The old omitted-mass formula gives a 6,460 fixed-roof drop; the anchored/sibling grade gives 6,566; true small-carrier pricing 6,664; disjoint omitted-side masks **6,684**. Thus the new method accounts for **224 further weighted upper units and 47 further whole histories closed over the updated mass-only baseline** (16+19+12 closures at the three successive upgrades). It is not the cause of the entire 6,684. Conversely it is not merely a per-column gain already below the target. Before applying the auxiliary terminal exchange, the same comparison is 6,040→6,274. Auxiliary tariffs then add 38 actual lower units and remove another 410 fixed-roof units beyond the pre-exchange result.
+
+### A true physical two-direction separator
+
+The three original one-sided residuals are solved exactly: paid-first/fresh-first **52/44** at J4347, **52/48** at J4451, **50/44** at J4455. All are strictly paid-optimal despite two being old *fresh-only uncertainties*. For each, enumerate in full the paid high-price band chosen from the actual R19 feasible bank, and control its low-price complement by the reserve. All **961 physical within-width short root partitions** have exact genuinely adaptive values, and their complete, witnessed high-band two-coordinate Pareto frontiers are frozen. No claim that this is the unrestricted Pareto curve below the cutoff. In 545 rows there is a strictly positive sibling-adaptivity gap while using precisely the same high band on both sides of the comparison.
+
+J4451/Y 225 alone realizes a 48→36→30 separation (separately chosen high word, common high word, paid-first-optimal common word). Real words and counterexamples are in WORKED.md. Independent checks within the author packet reenumerate the expensive R/G high bands with a different split and literal cheap scores; The independent subsequent A/B review is documented in AUDIT.md. Start with REPRODUCE.md and SCHEMA.md.

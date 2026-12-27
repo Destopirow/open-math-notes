@@ -1,0 +1,277 @@
+{
+  "logs": [
+    [
+      "root-stage-face-0.log",
+      "c0234b87227839d1e0af3c2bd54215f1773d8c3d71b2a7d6b0ff603b2d68ec01",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 1,
+        "initial": 1,
+        "final": 1
+      }
+    ],
+    [
+      "root-stage-face-1.log",
+      "841f3912f497d036c15fa1fe31ab406821ab349f3143902a160ee282994aaa33",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 1,
+        "initial": 1,
+        "final": 1
+      }
+    ],
+    [
+      "root-stage-face-2.log",
+      "8ed1b053aaf0ab603f5952b70b01c82c677dc61262ea07738fc73a5e718e123c",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 1,
+        "initial": 1,
+        "final": 1
+      }
+    ],
+    [
+      "root-stage-pocket-0.log",
+      "ab07269e6c6a1480b251f1e333fcd2d30ad4bc27bbc607b884677ef16a3e92ed",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 91,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-pocket-1.log",
+      "19376f1eff8c72a692f0b6937976cdff98ea4f91663114a7379777d1295fa795",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 90,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-pocket-2.log",
+      "f15f886fb495565669fa76976d52f8379d421d39d28fe1f2a7e7f7dae7b1c3ea",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 90,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-joint-0.log",
+      "7e9ef59adeb4bfa96469645a57d3ff4ac20b0fe7705212ed6257fdf64d326ac8",
+      {
+        "paid": 0,
+        "joint": 91,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-joint-1.log",
+      "7ddcc662345f5f8d6133350c45d6f02c22dbc65251c4f17b2c32828f1fff0bf6",
+      {
+        "paid": 0,
+        "joint": 90,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-joint-2.log",
+      "936bad97c850783bf987478a149fb2321d9733f0ceea8c02c98111393e8f37cf",
+      {
+        "paid": 0,
+        "joint": 90,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-0.log",
+      "c27bc56390cb761c13fdf1f1c191e3d89ab645c2259899762a9eb47bbe2cfa36",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 151,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-1.log",
+      "52fcd9c7dd0765752ea9ebe7d4468ecfa9cd950038ad0548d1ce2cb095f3d5cf",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 151,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-2.log",
+      "e583afc19c9d3d322326e67dc7252d470a708b8dc3ae79cd3cfe38c04c4724f4",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 148,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-3.log",
+      "3580939d99d20a1902483037a5e6abdc442f04829c1c3c727c05b46dfd701937",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 146,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-4.log",
+      "a4282e2ccbd5d60bd4b900b8dc4070c1149dd6d0c6ea23f4d148d2a9cdda73e2",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 146,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-fees6-5.log",
+      "c4308a8ea7de528acf83988a96c5d16752d7b4f6cc465868d466373bd386d8de",
+      {
+        "paid": 0,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 146,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-0.log",
+      "56a5b865354262b7b1b6097c4a6d8ab2bcc0c7d5314e3d376ffe1adcb7370f38",
+      {
+        "paid": 45,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-1.log",
+      "6cef21bcd31ac9024eb9adac07d6b1da4065d318da89e3bcc43e652dc0b5092d",
+      {
+        "paid": 45,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-2.log",
+      "c8925dfc97e896e3d0b51b5aacc18adc712e7f38b179a0e0bae6b44265d19bec",
+      {
+        "paid": 45,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-3.log",
+      "4245e07232d42a61fc7140d109a0a01dc78e04d4f50cfd3670c13eb11e422621",
+      {
+        "paid": 45,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-4.log",
+      "5622502472e88f32aae10af16eec522649602851303bc923b7ecf74eca6a5964",
+      {
+        "paid": 45,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ],
+    [
+      "root-stage-paid6-5.log",
+      "7684d82f01690857c988564184ed741d597951a50a7ff7f29b8013c7ecf33448",
+      {
+        "paid": 44,
+        "joint": 0,
+        "pocket": 0,
+        "fees": 0,
+        "elite": 0,
+        "initial": 0,
+        "final": 0
+      }
+    ]
+  ]
+}

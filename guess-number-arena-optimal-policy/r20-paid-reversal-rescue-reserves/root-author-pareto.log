@@ -1,0 +1,3 @@
+{"j":4347,"exhaustiveShort":[8,55,324],"retained":[8,55,324],"strictRefinements":0,"paid":52,"root":[44,44,40,36,32,44],"pareto":[387,387,285,246,0,0,712,2]}
+{"j":4455,"exhaustiveShort":[4,49,260],"retained":[4,49,260],"strictRefinements":0,"paid":50,"root":[44,44,44,40,36,44],"pareto":[313,313,229,274,11,44,1170,4]}
+{"j":4451,"exhaustiveShort":[4,50,207],"retained":[4,50,207],"strictRefinements":0,"paid":52,"root":[48,48,48,36,34,48],"pareto":[261,261,187,208,8,48,1040,4]}
