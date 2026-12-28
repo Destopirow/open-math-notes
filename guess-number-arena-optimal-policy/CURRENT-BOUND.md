@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,465,440, 21,318,993] / 10!**, approximately [4.26186067, 5.87494296].
+**[15,465,479, 21,318,993] / 10!**, approximately [4.26187142, 5.87494296].
 
-[R32 observable mixed roots and literal paid-prefix Hall covers](r32-observable-conjugation-and-paid-prefix-hall/README.md): Certified **[15,465,440,21,318,993]/10!**, +226 on 18 physical seven-credit branches (8,867 names). Real 276/132-name mixed posteriors score 1069/578; thirteen exact conditional games, paid-first ≤161 on a 47-name parent (feasible 156), sibling shared-first exact 78 vs 81, shared-paid exact 75. Global upper and fixed b4 unchanged. Independent literal replay, proof review and full original certificate-kernel rerun; not human peer review.
+[R33 exact forty-seven and midpoint response covers](r33-midpoint-response-cover-and-exact-fortyseven/README.md): Certified **[15,465,479,21,318,993]/10!**, +39 on eight actual seven-credit branches (3,355 names). Exact six-credit 47-name value 158, unique fresh R25346; best paid 148, unique R462534615 (old coordinates). Directed deletion-diameter biclique and midpoint half-vector covers. Fixed b4 and global upper unchanged. Independent literal Python/C++ checks, proof review and full original upper-kernel replay, not human peer review.
+
+Prior stage: [R32 observable mixed roots and literal paid-prefix Hall covers](r32-observable-conjugation-and-paid-prefix-hall/README.md): Certified **[15,465,440,21,318,993]/10!**, +226 on 18 physical seven-credit branches (8,867 names). Real 276/132-name mixed posteriors score 1069/578; thirteen exact conditional games, paid-first ≤161 on a 47-name parent (feasible 156), sibling shared-first exact 78 vs 81, shared-paid exact 75. Global upper and fixed b4 unchanged. Independent literal replay, proof review and full original certificate-kernel rerun; not human peer review.
 
 Prior stage: [R31 exact named subgames and physical paid-rank transfer](r31-named-paid-rank-transfer-and-physical-policy-repair/README.md): Certified **[15,465,214,21,318,993]/10!**; +72 from 14 real branch replacements. Exact conditional 133/25/40-name values 596/68/92, respectively; width-seven R0861543 unique, three width-six possible ties. Universal named rank ceiling 20 on the 133 set. Global upper and fixed b4 unchanged. Independent AI literal replay, rank-cover check and full upper-kernel rerun, not human peer review.
 

@@ -1,0 +1,10 @@
+Physical 986410 targets, 10! weight, 4 parents + 4 B2, signed +39. Old/new 47 mapped by digit exchange.
+Small all-word literal cross-check and sampled physical kernels pass.
+Full paid optimum: unique R462534615 = 148. Three limiting classes: [ [ '534620753', 147 ], [ '462534615', 148 ], [ '253461253', 147 ] ]
+20 named physical tariffs, all fresh roots/widths, unique literal R25346 = 158.
+1507 [ 5663, 1504, 0, 3 ] complete
+817 [ 3702, 817, 0, 0 ] complete
+865 [ 3673, 865, 0, 0 ] complete
+7329 [ 21774, 7294, 5, 30 ] complete
+Complete nonconjugate/conditional alternatives and literal mixing checked.
+ALL-PASS
