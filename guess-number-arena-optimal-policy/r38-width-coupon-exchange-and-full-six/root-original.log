@@ -1,0 +1,27 @@
+=== verify ===
+manifest, predecessor and packed evidence pass 494
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+exit=0
+=== sites ===
+manifest, predecessor and packed evidence pass 494
+429 b5 cases, original/pruned 151 matching exact gates, separate width-six case pass
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+exit=0
+=== family ===
+manifest, predecessor and packed evidence pass 494
+16 million six-wide physical queries, caps, witnesses and 12 residual exact returns pass
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+exit=0
+=== aliases ===
+manifest, predecessor and packed evidence pass 494
+799 common two-stock comparisons and complete 817-label recourse pass
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+exit=0
+=== topology ===
+manifest, predecessor and packed evidence pass 494
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+exit=0
+
+=== Worked example ===
+G02 conditional two-word palette: 817/817 names, 844/844 mass; all branch counts verified
+exit=0

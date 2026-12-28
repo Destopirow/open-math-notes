@@ -1,0 +1,15 @@
+Author numerical replay on the Dot Cloud Linux CPU, 2026-12-28. GNU C++ 14.2.0, Node v24.24.0, Python 3.12.16. Fresh temporary build/workspace. The two public-reference filenames remapped under up/ were compared at their original R37 paths; all 15 fixed public blob IDs matched. No independent parent sign-off is inferred.
+
+Full numeric command real exit: 0
+manifest, predecessor and packed evidence pass 494
+429 b5 cases, original/pruned 151 matching exact gates, separate width-six case pass
+16 million six-wide physical queries, caps, witnesses and 12 residual exact returns pass
+799 common paid-stock comparisons and complete 817-label recourse pass
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+
+Standalone packed replay real exit: 0
+manifest, predecessor and packed evidence pass 494
+full-world ledger, 5,355 literal child witnesses, all 3 topology envelopes and comparison checks pass; R38 +25
+G02 conditional two-word palette: 817/817 names, 844/844 mass; all branch counts verified
+
+The old console wording “paid-stock comparisons” refers to the 799 price comparisons after consuming one unused-width coupon, not to a two-credit first move. Both displayed first widths are fresh.

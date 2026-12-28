@@ -1,0 +1,161 @@
+{
+ "original": [
+  {
+   "n": 1507,
+   "baseline": [
+    5669,
+    1504,
+    0,
+    3
+   ],
+   "attained": [
+    5669,
+    1504,
+    0,
+    3
+   ],
+   "upper": 5669,
+   "unknownOnBest": []
+  },
+  {
+   "n": 817,
+   "baseline": [
+    3702,
+    817,
+    0,
+    0
+   ],
+   "attained": [
+    3702,
+    817,
+    0,
+    0
+   ],
+   "upper": 3702,
+   "unknownOnBest": []
+  },
+  {
+   "n": 865,
+   "baseline": [
+    3690,
+    865,
+    0,
+    0
+   ],
+   "attained": [
+    3690,
+    865,
+    0,
+    0
+   ],
+   "upper": 3690,
+   "unknownOnBest": []
+  }
+ ],
+ "patched": [
+  {
+   "n": 1507,
+   "baseline": [
+    5689,
+    1507,
+    0,
+    0
+   ],
+   "attained": [
+    5689,
+    1507,
+    0,
+    0
+   ],
+   "upper": 5689,
+   "unknownOnBest": []
+  },
+  {
+   "n": 817,
+   "baseline": [
+    3702,
+    817,
+    0,
+    0
+   ],
+   "attained": [
+    3702,
+    817,
+    0,
+    0
+   ],
+   "upper": 3702,
+   "unknownOnBest": []
+  },
+  {
+   "n": 865,
+   "baseline": [
+    3691,
+    865,
+    0,
+    0
+   ],
+   "attained": [
+    3691,
+    865,
+    0,
+    0
+   ],
+   "upper": 3691,
+   "unknownOnBest": []
+  }
+ ],
+ "final": [
+  {
+   "n": 1507,
+   "baseline": [
+    5689,
+    1507,
+    0,
+    0
+   ],
+   "attained": [
+    5689,
+    1507,
+    0,
+    0
+   ],
+   "upper": 5689,
+   "unknownOnBest": []
+  },
+  {
+   "n": 817,
+   "baseline": [
+    3706,
+    817,
+    0,
+    0
+   ],
+   "attained": [
+    3706,
+    817,
+    0,
+    0
+   ],
+   "upper": 3706,
+   "unknownOnBest": []
+  },
+  {
+   "n": 865,
+   "baseline": [
+    3691,
+    865,
+    0,
+    0
+   ],
+   "attained": [
+    3691,
+    865,
+    0,
+    0
+   ],
+   "upper": 3691,
+   "unknownOnBest": []
+  }
+ ]
+}

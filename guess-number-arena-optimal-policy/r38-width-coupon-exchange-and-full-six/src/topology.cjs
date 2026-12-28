@@ -1,0 +1,7 @@
+const {basis,E,D,U}=require('./census.cjs'),fs=require('fs'),A=require('assert/strict');let prices=JSON.parse(fs.readFileSync(D+'/work/prices-pre.json'));let id=0,rows=[],ng=[];
+function walk(n,S,b,M,p,rt){let rec=prices.find(a=>a.parent===n&&a.rt.join('_')===rt.join('_'));if(rec?.p&&!process.env.ORIGINAL&&!process.env.FINAL)p=rec.p;if(!p||S.length===1)return [null,p||null];
+let [k,q,ch]=p,g=E.parts(S,k,q),cmap=new Map(ch.map(([t,c])=>[E.obs(k,q,t),c]));if(g.size<2){console.error("constant",n,rt);throw Error("unexpected constant");}
+let a={id:id++,n,rt,k,q,N:S.length,b,M,C:S,Y:S.map(t=>E.obs(k,q,t)),children:[]};rows.push(a);let plan=[k,q,[]];
+for(let [y,C]of g){let z=cmap.get(y)||null,[kid,pl]=walk(n,C,b-1-(M>>q.length&1),M|1<<q.length,z,rt.concat(y));a.children.push([y,kid]);if(pl)plan[2].push([C[0],pl]);}return[a.id,plan];}
+for(let n of [1507,817,865]){let S=basis('names-'+n),[index,p]=walk(n,S,8,768,process.env.FINAL?JSON.parse(fs.readFileSync(D+"/work/installed-"+n+".json")):basis(n),[]);let score=E.signed(S,8,768,p);fs.writeFileSync(D+'/work/b5-'+n+'.json',JSON.stringify(p)+'\n');ng.push({n,index,score});}
+fs.writeFileSync(D+'/work/nodes.json',JSON.stringify(rows));fs.writeFileSync(D+'/work/roots.json',JSON.stringify(ng));fs.writeFileSync(D+'/work/nodes.in',rows.map(a=>[a.id,a.N,a.k,a.q,...a.C.flatMap((t,i)=>[t,a.Y[i]])].join(' ')).join('\n')+'\n');console.log('roots',ng,'nonleaf',rows.length);
