@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,465,142, 21,318,993] / 10!**, approximately [4.26177855, 5.87494296].
+**[15,465,214, 21,318,993] / 10!**, approximately [4.26179839, 5.87494296].
 
-[R30 observable half-cut grafts and consumable widths](r30-physical-half-cuts-and-consumable-widths/README.md): Certified **[15,465,142,21,318,993]/10!**; 23 actual whole branches, 9,063 distinct names, signed gain +170 including the seed advantage debit. The 133-name conditional upper falls to 603; 25/40-name actual five-credit brackets [68,75]/[90,104]. Fixed b4 and global upper unchanged. Independent AI replay and complete original upper-kernel rerun, not human peer review.
+[R31 exact named subgames and physical paid-rank transfer](r31-named-paid-rank-transfer-and-physical-policy-repair/README.md): Certified **[15,465,214,21,318,993]/10!**; +72 from 14 real branch replacements. Exact conditional 133/25/40-name values 596/68/92, respectively; width-seven R0861543 unique, three width-six possible ties. Universal named rank ceiling 20 on the 133 set. Global upper and fixed b4 unchanged. Independent AI literal replay, rank-cover check and full upper-kernel rerun, not human peer review.
+
+Prior stage: [R30 observable half-cut grafts and consumable widths](r30-physical-half-cuts-and-consumable-widths/README.md): Certified **[15,465,142,21,318,993]/10!**; 23 actual whole branches, 9,063 distinct names, signed gain +170 including the seed advantage debit. The 133-name conditional upper falls to 603; 25/40-name actual five-credit brackets [68,75]/[90,104]. Fixed b4 and global upper unchanged. Independent AI replay and complete original upper-kernel rerun, not human peer review.
 
 Prior B2 stage: Four actual four-credit replacements on 146 distinct names (mass 177), 189→198, net +9, disjoint from R29's four physical ancestors. Fixed b4 **[1,200,826,1,260,467]**, gap 59,641; retain the previous 1,253 histories/673 classes pending upper audit. Unrestricted upper unchanged. [Latest independently checked lower-bound edition](codex63-window2-physical-policy-lower/README.md). No new exact closures or optimal risk/dictionary claims.
 

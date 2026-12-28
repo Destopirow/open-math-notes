@@ -1,0 +1,3 @@
+'use strict';const {census}=require('./red.cjs'),{green}=require('./green.cjs');
+function certify(C,k){let R=census(C,k,0,false,20),G=green(C,k,0,20);return {k,R:{chosen:R.chosen,words:R.words,cost:R.cost,excess:R.excess},G:{cuts:G.cuts,excess:G.excess},cap:Math.max(20,...R.excess.map(x=>x[1]),...G.excess.map(x=>x[2]))}}
+module.exports={certify};if(require.main===module){let {site,rd}=require('./read.cjs'),assert=require('node:assert/strict');for(let w of [8,9]){let a=certify(site().C,w);assert.deepEqual(a,rd('records/paid-133-w'+w+'.json'));assert.equal(a.cap,20);console.log('global 133 named physical rank <=20 for width',w,'red covered words',a.R.words)}}

@@ -1,0 +1,4 @@
+'use strict';const E=require('./native.cjs'),{repair}=require('./beam.cjs');
+function project(S,b,M,p){let h=E.hold(S,b);if(!p||S.length===1||b<=1)return [h,null];let [k,q,ch]=p,b1=b-1-(M>>q.length&1);if(b1<=0)return [h,null];let m=new Map(ch.map(([t,u])=>[E.obs(k,q,t),u])),st=0,cc=[];for(let [y,A]of E.parts(S,k,q)){let [u,v]=project(A,b1,M|1<<q.length,m.get(y));st+=u;if(v)cc.push([A[0],v])}return st>h?[st,[k,q,cc]]:[h,null]}
+function fixed(C,old,k,q){let M=800|1<<q.length,T=[],cc=[],sum=0;for(let [y,S]of E.parts(C,k,q)){let [floor,p]=project(S,6,M,old),z=S.length>1?repair(S,6,M,p,{depth:3,rootBeam:32,tries:1200}):{best:floor,plan:p,signed:E.signed(S,6,M,p)};sum+=z.best;if(z.plan)cc.push([S[0],z.plan]);T.push([y,S.length,S.reduce((v,t)=>v+E.weight(t),0),floor,z.best,z.signed])}let plan=[k,q,cc],sig=E.signed(C,7,800,plan);if(sig[0]!==sum)throw Error('held signed');return {k,q,cells:T,sum,signed:sig,plan}}
+module.exports={project,fixed};

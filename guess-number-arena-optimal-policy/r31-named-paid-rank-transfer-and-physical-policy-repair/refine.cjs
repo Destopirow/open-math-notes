@@ -1,0 +1,3 @@
+'use strict';const {prepare,lane}=require('./deep.cjs'),{obs,weight}=require('./native.cjs');
+function sub(C,k,md,q,c,y,prior,goal,rank,cutoff=1,depth=5,log=()=>{}){let tag=md==='R'?139:md==='L'?138:128+c,A=C.filter(t=>obs(tag,q,t)===y),P=prepare(A,k,()=>{},cutoff);P.paidRank=rank;let s=A.map((_,i)=>i),R={sets:[{k,S:s}],rows:[{k,q,c,old:prior,cells:[[0,y,A.length,A.filter(t=>weight(t)===2).length,prior]]}]},r=lane(A,R,k,depth,()=>{},null,goal,P);return {k,md,q,c,y,prior,goal,rank,cutoff,depth,n:A.length,mass:A.reduce((a,t)=>a+weight(t),0),cap:r.rows[0].total,asks:r.asks,stats:r.stats,catalog:r.catalog}}
+module.exports={sub};
