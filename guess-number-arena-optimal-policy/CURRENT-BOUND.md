@@ -1,8 +1,10 @@
 # Current certified offline interval
 
-**[15,464,972, 21,318,993] / 10!**, approximately [4.26173170, 5.87494296].
+**[15,465,142, 21,318,993] / 10!**, approximately [4.26177855, 5.87494296].
 
-Four actual four-credit replacements on 146 distinct names (mass 177), 189→198, net +9, disjoint from R29's four physical ancestors. Fixed b4 **[1,200,826,1,260,467]**, gap 59,641; retain the previous 1,253 histories/673 classes pending upper audit. Unrestricted upper unchanged. [Latest independently checked lower-bound edition](codex63-window2-physical-policy-lower/README.md). No new exact closures or optimal risk/dictionary claims.
+[R30 observable half-cut grafts and consumable widths](r30-physical-half-cuts-and-consumable-widths/README.md): Certified **[15,465,142,21,318,993]/10!**; 23 actual whole branches, 9,063 distinct names, signed gain +170 including the seed advantage debit. The 133-name conditional upper falls to 603; 25/40-name actual five-credit brackets [68,75]/[90,104]. Fixed b4 and global upper unchanged. Independent AI replay and complete original upper-kernel rerun, not human peer review.
+
+Prior B2 stage: Four actual four-credit replacements on 146 distinct names (mass 177), 189→198, net +9, disjoint from R29's four physical ancestors. Fixed b4 **[1,200,826,1,260,467]**, gap 59,641; retain the previous 1,253 histories/673 classes pending upper audit. Unrestricted upper unchanged. [Latest independently checked lower-bound edition](codex63-window2-physical-policy-lower/README.md). No new exact closures or optimal risk/dictionary claims.
 
 Previously, five genuine seven-credit replacements on 1,242 disjoint names, 4,324→4,374, net +50. Four actual eight-credit parents 5,605/3,687/3,640/21,373. The 133-name local interval **[595,624]**, width-four fresh L/R/G cap 595/595/594; all 76 million wide physical R/G actions and 473/2590 conditional classes (plus full L6 million) reproduced. Fixed b4 remains [1,200,817,1,260,467], 1,253 histories/673 classes (gap 59,650). Unrestricted upper unchanged. [Previous construction](r29-physical-ancestor-grafts-and-width-coupons/README.md), [independent audit](r29-physical-ancestor-grafts-and-width-coupons/INDEPENDENT-AUDIT.md). Independent AI lower implementation, upper proof review and complete original-kernel reproduction, not human peer review.
 

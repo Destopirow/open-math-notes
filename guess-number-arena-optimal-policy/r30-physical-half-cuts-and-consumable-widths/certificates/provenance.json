@@ -1,0 +1,87 @@
+{
+  "officialRuleBlob": "84ffbee61bad0d8c9970220b3186cbc3a9366dae",
+  "public": {
+    "R26": "bf655f15ecbf95b24f78a044894e4e2cfa883352",
+    "R28": "8a903aa5a9d0e2c357420b1c9eb76f40ea031e8b",
+    "R29": "1496426b00c1c0b31e343e78a7a7bc10647e7ec3",
+    "B2lower": "8a4a0bec04706282542361e4621dd3eadfd2c4ee"
+  },
+  "R28sourceItems": [
+    [
+      "records/joint.json",
+      5958,
+      "ea05c1109db07557c75f436aaf64e32ab267dcc5",
+      "8f46345ae6b4a881960a73511a3c37e2394e9c9be7ec861f85799590cbe33c41"
+    ],
+    [
+      "records/new-seven.json",
+      41277,
+      "4e0e950611ca90c713ce5de06a605f7fb1874e4c",
+      "b8cb36de9d3b687f03118d3ac308ae9a9fdee47cf3d81323c92fb670c596745a"
+    ],
+    [
+      "records/recode-1507.txt",
+      15567,
+      "22244df4df5a3b46a320d12c2eac2546b9f5cfea",
+      "b6c73b0f0e4463cd2157a928247e9308cad983d54e5ba18575348ec8f33cf35c"
+    ],
+    [
+      "records/recode-7329.txt",
+      73753,
+      "d0c3810e55328c8a7537c147f3b04b3b8d3964b3",
+      "4a8f2576c757b0e1122666487601d09ba6aa9668574d9889375f6fedae7248cc"
+    ],
+    [
+      "records/recode-817.txt",
+      7609,
+      "0b5442c04edb289ea997089c2e47e320998af5a3",
+      "c8b1c872b1cf9eac3be480214ece857f2069bd5b22558a6490fd1a1f38d8616f"
+    ],
+    [
+      "records/recode-865.txt",
+      9407,
+      "5b80dfc55869ca2afa64fa77bbfbcac01fa3a11f",
+      "72ee14f9751a5ff6f15502439fc019faabb139a980d0b8bccd377b9ad5353837"
+    ]
+  ],
+  "R26sourceItems": [
+    [
+      "records/active-four.json",
+      10570,
+      "d1cc711e661e821b79cddf0fb7ac7f2fdd81fe5e",
+      "4bcbcd1da42795c8407581bf310380356a3cb0a7075ae9f541f1daad77055ee1"
+    ],
+    [
+      "records/agenda-5284.json",
+      20986,
+      "3abccdfdd94669db6d06687e5e2d70aefa902a7f",
+      "d93c499d507fef5da4a689d40a67c2df6b8d7df29f943827140a459fd8b49c87"
+    ]
+  ],
+  "oldGlobal": [
+    15464972,
+    21318993
+  ],
+  "proposal": [
+    15465142,
+    21318993
+  ],
+  "fixedInherited": [
+    1200826,
+    1260467
+  ],
+  "eightBefore": [
+    5605,
+    3687,
+    3640,
+    21373
+  ],
+  "eightAfter": [
+    5635,
+    3692,
+    3651,
+    21497
+  ],
+  "section": "fixed-width stock prices never alter the global upper",
+  "sourceScope": "R29 and public B2 physical policies only; no double counting; 22 exact B2 closures not claimed"
+}

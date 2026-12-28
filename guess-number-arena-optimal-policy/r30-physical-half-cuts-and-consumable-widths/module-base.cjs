@@ -1,0 +1,1 @@
+'use strict';const fs=require('node:fs'),path=require('node:path');const rd=f=>JSON.parse(fs.readFileSync(path.join(__dirname,f),'utf8'));const parents=[1507,817,865,7329],seeds=()=>parents.flatMap(n=>rd('inputs/shell-'+n+'.json')),reports=()=>parents.flatMap(n=>rd('certificates/shell-'+n+'.json'));module.exports={rd,parents,seeds,reports};

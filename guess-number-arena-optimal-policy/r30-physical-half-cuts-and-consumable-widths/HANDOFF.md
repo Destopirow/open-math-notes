@@ -1,0 +1,7 @@
+# Scope and further mathematical work
+
+The global lower 15,465,142/10! includes the already published B2 +9 and R29, followed by +170 from 23 full physical replacements. No additional increment is attributed to 147 internal cuts. The four-credit ledger remains [1,200,826,1,260,467]; B2's separate upper candidates are out of scope. J5284 is an old exact result.
+
+The 133-name local bound is [595,603], not exact. The 600 threshold retained 4 width-six and 14 width-seven classes above 600, **not** all open alternatives above 595. The hard questions include G080114/c2 and G1208503/c5, G1208540/c5, G2801540/c5 (cap 603). Reprice their genuine named continuations including paid/short/low-rank and explicit-wide moves, or derive better playable constructions. The three old no-fourgram red roots are excluded from strict improvement; moving below 600 requires a new strict screen.
+
+The constrained earlier-first scan did not improve the four eight-credit ancestors. More opportunities may exist in larger near-refinements or earlier physical costs; a different root cannot cherry-pick old outcomes. For the 25/40-name five-credit subgames, the feasible values 68/90 and paid-first upper 69/99 are not exact whole-state values. Preserve actual weights and available widths. No contestant program or timed performance claim.
