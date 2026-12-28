@@ -1,0 +1,85 @@
+{
+  "mode": "Private candidate; A/B root review pending",
+  "predecessor": "ba0d5967b337e5c4e66864e1e2ba6e06e65f00de",
+  "r28": "8a903aa5a9d0e2c357420b1c9eb76f40ea031e8b",
+  "wholeWorlds": 986410,
+  "wholeMass": 3628800,
+  "priorGlobal": [
+    15464913,
+    21318993
+  ],
+  "globalCandidate": [
+    15464963,
+    21318993
+  ],
+  "fixedB4Prior": [
+    1200817,
+    1260467
+  ],
+  "fixedPending": [
+    1253,
+    673,
+    59650
+  ],
+  "incidence": {
+    "tested": 162,
+    "won": 33,
+    "rawIncrement": 52,
+    "grafts": 32,
+    "graftedNames": 308,
+    "graftedWeight": 317,
+    "pairedCutSigned": [
+      [
+        1084,
+        306,
+        0,
+        2
+      ],
+      [
+        1134,
+        308,
+        0,
+        0
+      ]
+    ],
+    "sevenBranches": 5,
+    "sevenNames": 1242,
+    "pairedSevenSigned": [
+      [
+        4324,
+        1240,
+        0,
+        2
+      ],
+      [
+        4374,
+        1242,
+        0,
+        0
+      ]
+    ]
+  },
+  "eightParents": [
+    [
+      1507,
+      5593,
+      5605
+    ],
+    [
+      817,
+      3684,
+      3687
+    ],
+    [
+      865,
+      3634,
+      3640
+    ],
+    [
+      7329,
+      21344,
+      21373
+    ]
+  ],
+  "B1OverlapNames": 0
+}
