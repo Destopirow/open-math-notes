@@ -1,0 +1,11 @@
+suffix 0 cut profiles 4 physical 262144
+suffix 1 cut profiles 10 physical 3538944
+suffix 2 cut profiles 20 physical 21233664
+suffix 3 cut profiles 35 physical 74317824
+suffix 4 cut profiles 56 physical 167215104
+suffix 5 cut profiles 84 physical 250822656
+suffix 6 cut profiles 120 physical 250822656
+suffix 7 cut profiles 45 physical 161243136
+suffix 8 cut profiles 10 physical 60466176
+suffix 9 cut profiles 1 physical 10077696
+padded9 L canonical 45803800 exact physical 1000000000 raw vectors 180343 partitions 94452

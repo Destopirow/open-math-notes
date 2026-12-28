@@ -1,0 +1,3 @@
+R44 relay23, single author seat, Dot Cloud Linux.
+Actual work start: 2026-12-28 16:00:56 UTC.
+The actual private freeze and natural stop are to be determined by the fixed-ref transport receipt and the root's independent receipt clock, not by a fabricated end time in this pre-freeze file.

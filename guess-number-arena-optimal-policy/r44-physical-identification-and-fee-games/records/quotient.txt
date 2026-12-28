@@ -1,0 +1,51 @@
+family 0 rank quotient 8 / 12 occurrences 4 witness 251134 greedy 5370 optimum 251102 lower at universe 9 upper 12 visits 5763640
+ranks 0 1 1 18
+ranks 0 2 2 153
+ranks 0 3 3 816
+ranks 0 4 4 3060
+ranks 0 5 5 8568
+ranks 0 6 6 18564
+ranks 0 7 7 31824
+ranks 0 8 8 44346
+ranks 0 8 9 1265
+ranks 0 8 10 865
+ranks 0 8 11 148
+ranks 0 8 12 4
+ranks 0 9 9 63506
+ranks 0 9 10 30782
+ranks 0 9 11 14843
+ranks 0 9 12 1964
+ranks 0 10 10 32561
+ranks 0 10 11 2082
+ranks 0 10 12 221
+ranks 0 11 11 6063
+ranks 0 11 12 8
+ranks 0 12 12 482
+family 1 rank quotient 1 / 1 occurrences 262143 witness 0 greedy 0 optimum 0 lower at universe 1 upper 1 visits 2359297
+ranks 1 1 1 262143
+family 2 rank quotient 1 / 1 occurrences 262143 witness 0 greedy 0 optimum 0 lower at universe 2 upper 2 visits 10027027
+ranks 2 1 1 18
+ranks 2 2 2 262125
+family 3 rank quotient 2 / 3 occurrences 4 witness 792 greedy 264 optimum 784 lower at universe 3 upper 3 visits 26476744
+ranks 3 1 1 18
+ranks 3 2 2 161
+ranks 3 2 3 4
+ranks 3 3 3 261960
+family 4 rank quotient 3 / 5 occurrences 184 witness 16775 greedy 7 optimum 16774 lower at universe 4 upper 5 visits 41841274
+ranks 4 1 1 18
+ranks 4 2 2 153
+ranks 4 3 3 1021
+ranks 4 3 4 681
+ranks 4 3 5 184
+ranks 4 4 4 152684
+ranks 4 4 5 107090
+ranks 4 5 5 312
+family 5 rank quotient 3 / 5 occurrences 184 witness 16775 greedy 7 optimum 16774 lower at universe 4 upper 5 visits 41841274
+ranks 5 1 1 18
+ranks 5 2 2 153
+ranks 5 3 3 1021
+ranks 5 3 4 681
+ranks 5 3 5 184
+ranks 5 4 4 152684
+ranks 5 4 5 107090
+ranks 5 5 5 312

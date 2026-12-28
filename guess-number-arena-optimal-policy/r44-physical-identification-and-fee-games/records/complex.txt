@@ -1,0 +1,109 @@
+literal file 1 rows 1923441
+literal file 2 rows 94452
+paid union 2005071 transversal reps 360510918
+paid singleton rows 0 438040
+paid singleton rows 1 668418
+paid singleton rows 2 525287
+paid singleton rows 3 263436
+paid singleton rows 4 90178
+paid singleton rows 5 24664
+paid singleton rows 6 6327
+paid singleton rows 7 1312
+paid singleton rows 8 217
+paid singleton rows 9 12
+paid singleton rows 10 2
+complex 0 k 0 feasible 1 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 1 feasible 18 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 2 feasible 153 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 3 feasible 816 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 4 feasible 3060 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 5 feasible 8568 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 6 feasible 18564 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 7 feasible 31824 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 8 feasible 43758 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 9 feasible 48032 maximal 1132 circuit 588 firstMax 5367 firstCircuit 5374
+complex 0 k 10 feasible 28380 maximal 6856 circuit 11652 firstMax 3711 firstCircuit 3831
+complex 0 k 11 feasible 5944 maximal 2252 circuit 1522 firstMax 2047 firstCircuit 7039
+complex 0 k 12 feasible 482 maximal 482 circuit 40 firstMax 247229 firstCircuit 117726
+complex 0 k 13 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 14 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 15 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 16 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 17 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 0 k 18 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 0 feasible 1 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 1 feasible 18 maximal 18 circuit 0 firstMax 1 firstCircuit -1
+complex 1 k 2 feasible 0 maximal 0 circuit 153 firstMax -1 firstCircuit 3
+complex 1 k 3 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 4 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 5 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 6 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 7 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 8 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 9 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 10 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 11 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 12 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 13 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 14 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 15 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 16 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 17 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 1 k 18 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 0 feasible 1 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 1 feasible 18 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 2 feasible 153 maximal 153 circuit 0 firstMax 3 firstCircuit -1
+complex 2 k 3 feasible 0 maximal 0 circuit 816 firstMax -1 firstCircuit 7
+complex 2 k 4 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 5 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 6 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 7 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 8 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 9 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 10 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 11 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 12 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 13 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 14 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 15 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 16 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 17 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 2 k 18 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 0 feasible 1 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 1 feasible 18 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 2 feasible 153 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 3 feasible 808 maximal 808 circuit 8 firstMax 7 firstCircuit 280
+complex 3 k 4 feasible 0 maximal 0 circuit 2944 firstMax -1 firstCircuit 15
+complex 3 k 5 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 6 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 7 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 8 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 9 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 10 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 11 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 12 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 13 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 14 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 15 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 16 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 17 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 3 k 18 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 0 feasible 1 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 1 feasible 18 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 2 feasible 153 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 3 feasible 816 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 4 feasible 2855 maximal 2196 circuit 205 firstMax 23 firstCircuit 15
+complex 4 k 5 feasible 312 maximal 312 circuit 6008 firstMax 16773 firstCircuit 55
+complex 4 k 6 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 7 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 8 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 9 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 10 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 11 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 12 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 13 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 14 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 15 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 16 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 17 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1
+complex 4 k 18 feasible 0 maximal 0 circuit 0 firstMax -1 firstCircuit -1

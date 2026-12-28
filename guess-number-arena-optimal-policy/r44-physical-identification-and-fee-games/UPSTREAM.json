@@ -1,0 +1,117 @@
+{
+  "commit": "31beb30726ef21b35e15cb69c7a1196e3b3746fc",
+  "pins": {
+    "inputs/bounds.json": {
+      "blob": "f9e44ae611ab03ab1985b618737e965c72f7ac21",
+      "path": "inputs/bounds.json",
+      "sha256": "0434265e959ecdb82f8782bf4fdca835f00a518555a7ebcc21d67905839e418d"
+    },
+    "inputs/installed-1507.json": {
+      "blob": "e8be7bdce03e802c63b2e0266eafd0ac6624f2f0",
+      "path": "plans/installed-1507.json",
+      "sha256": "cd43cead8cedbf86f61a7ba10643b6a5ce1382102766dadc9956c87f95e98095"
+    },
+    "inputs/names-1507.json": {
+      "blob": "892a2331b17b86ef2461f2c9a156be474f4d8b1d",
+      "path": "inputs/names-1507.json",
+      "sha256": "41d9c43c8d7925e40c2b187160689bdedc057b4e3f108eef5e3a5795eb6f22e6"
+    },
+    "inputs/native.cjs": {
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8",
+      "path": "inputs/native.cjs",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec"
+    },
+    "inputs/physical.json": {
+      "blob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8",
+      "path": "inputs/physical.json",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de"
+    },
+    "inputs/r43-checks.json": {
+      "blob": "9b46d2a322997a39e4993a1949edabd85996b060",
+      "path": "records/checks.json",
+      "sha256": "cdfd57ef177834876f0ca05bb5ce2505c67635b6b6d59c9f5ad97f0bec65967f"
+    },
+    "inputs/r43-ledger.json": {
+      "blob": "5a9c2fa889adb293e3d2f7ee97aed9ae19da9995",
+      "path": "records/ledger.json",
+      "sha256": "73569b38511dd4f3369844a1e32ba70b440988def59c3341f07c78dd07f7e88e"
+    },
+    "src/boot.hpp": {
+      "blob": "587c3beeadba1c8571ce434444ec8747b936933b",
+      "path": "src/boot.hpp",
+      "sha256": "2f8aab938f8ba53004fe42b7aae9b0bd12f08acc3f9f4d5ac6c9ab9269a028c5"
+    },
+    "src/gatedall.cpp": {
+      "blob": "dec8dd3d1f794264660a5c32b0e53eb7e633724e",
+      "path": "src/gatedall.cpp",
+      "sha256": "ca4e9b12f2d0b058ae41808a67f4810a10381dfa4e26704fe4085cffadacfeeb"
+    },
+    "src/highgreen.cpp": {
+      "blob": "277fc495fbfd82fc989595c2ae6fded861d631b2",
+      "path": "src/highgreen.cpp",
+      "sha256": "9ee7387dd6b064ce9eb5fc7fc5f0c12bd56a0a359c940ae37fbf75961789ed2a"
+    },
+    "src/join.cpp": {
+      "blob": "cc96f95efd7fce953a074c5848b7c4b67b0302eb",
+      "path": "src/join.cpp",
+      "sha256": "1a345ed439a1fb71f9edbb17e0241d0cdf2da20bbf7ebc1e36225dd5b76a0bc7"
+    },
+    "src/local.cpp": {
+      "blob": "c087cef637964f4a9037f4714ce59d15fd48697d",
+      "path": "src/local.cpp",
+      "sha256": "4b5e9939657acb03ec1e1b18a5e1a2ed677296deb8767963735eca8ee9c3a2a2"
+    },
+    "src/local0.cpp": {
+      "blob": "936578cf97c98596b16faad60c936ac040b0b5eb",
+      "path": "src/local0.cpp",
+      "sha256": "fc711776f3b145c05d4f52f8fcc861733878a501bdf94c987041292550177b7a"
+    },
+    "src/localbank.cpp": {
+      "blob": "fe6da08acdd46d6af6979df79445b7baf0704e8e",
+      "path": "src/localbank.cpp",
+      "sha256": "1e74c3a12c162fe426765050f69d36819eccd1eabdf2875162aa26092301544e"
+    },
+    "src/ranks.cpp": {
+      "blob": "c6ebc5895043b10beaaf23eb9f20d731428914dd",
+      "path": "src/ranks.cpp",
+      "sha256": "5fb26a418dc5185eb01b35123f95131c33df61e9d4e11494ee88304b76cab346"
+    },
+    "src/short6.cpp": {
+      "blob": "26cc1f6242a32f1e3b3d54ab080f906e5cd20ca7",
+      "path": "src/short6.cpp",
+      "sha256": "806dae23154b196a5f68dfc24dd84575cb9bd3d880df9180e22cd4a229b6d35c"
+    },
+    "src/tightfresh.cpp": {
+      "blob": "44d89bf0eb10913681acf35c59bb6991be4d7772",
+      "path": "src/tightfresh.cpp",
+      "sha256": "b65293de161a7c9c9b29c4ba8e9aecc6de536cb05e7a991c9776100e37ac4444"
+    },
+    "src/tightmulti.cpp": {
+      "blob": "e00a128ac1387141bcb03d23216401b3f874bb92",
+      "path": "src/tightmulti.cpp",
+      "sha256": "b3d2bf2bfb91fd7365f40a8aff5db7526ce9ca8634c007fd05a40dc5cf25b94b"
+    },
+    "up/bank.hpp": {
+      "blob": "665683867158de66a3200f007411e265704f65b5",
+      "path": "up/bank.hpp",
+      "sha256": "5f0a1e49288f564fc6321814a99f5d5465341209e77b67c53e838aedcf381bdb"
+    },
+    "up/kernel.hpp": {
+      "blob": "defff5f58b7cdc7778a28adaa23313d736b14edc",
+      "path": "up/kernel.hpp",
+      "sha256": "00e97ca4d12a47f8bbc244814618df210c2dfcfad75fce6b90077b9c98eb7775"
+    },
+    "up/rank.hpp": {
+      "blob": "089de6a1fbca68a2245a59dfb1e14e71c079bbc0",
+      "path": "up/rank.hpp",
+      "sha256": "3848e6bfb59a54dd6717975c0768266b58a7c1b9c57eeb4d1f51a98ff370b14a"
+    },
+    "up/widths.cpp": {
+      "blob": "d90d04480d1eaa4835ad44b3a8fac5f6daae8bd5",
+      "path": "up/widths.cpp",
+      "sha256": "330bced52c5fcc8e1a9831ef45400a3c144d683de18a5b6e3bfd64251c89de90"
+    }
+  },
+  "prefix": "guess-number-arena-optimal-policy/r43-weighted-gates-and-prior-reversal/",
+  "repository": "Destopirow/open-math-notes"
+}

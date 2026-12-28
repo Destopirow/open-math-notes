@@ -1,0 +1,6 @@
+width 5 red 100000 retained 3596
+width 6 red 1000000 retained 18398
+width 7 red 10000000 retained 90524
+width 8 red 100000000 retained 426904
+width 9 red 1000000000 retained 1923441
+omitted Y 1 L 5 cut 1 highphys 1111100000 8765400000 classes 1923441
