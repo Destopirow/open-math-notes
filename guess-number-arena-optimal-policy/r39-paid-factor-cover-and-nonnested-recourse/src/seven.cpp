@@ -1,0 +1,5 @@
+#include "solver.hpp"
+struct HQ {int code,n,u,cnt;vector<U> gs;};
+int main(int argc,char**argv){setup();assert(H<10&&N<63);int floor=stoi(argv[1]);for(int w:{1,2,3,4,6})build(w);auto &tab=rt(6,94);unordered_map<U,vector<int>> hm;vector<HQ> cs;long long counts[9]{};int d[7]{},yy[64];U bins[128]{},ar[64];int dgt=0;for(int z=0;z<10000000;z++){observe(7,d,9);for(int k=0;k<9;k++){int n=0;for(int i=0;i<N;i++){int y=repl[k][i];if(!bins[y])yy[n++]=y;bins[y]|=U(1)<<i;}int u=0;U h=0x84222325cbf29ce4ULL;for(int j=0;j<n;j++){U g=bins[yy[j]];bins[yy[j]]=0;ar[j]=g;u+=val(tab,g);h=(h^g)*1099511628211ULL;}if(u<floor)continue;counts[k]++;auto &v=hm[h];int id=-1;for(int x:v)if(cs[x].n==n&&equal(ar,ar+n,cs[x].gs.begin())){id=x;break;}if(id<0){v.push_back(cs.size());cs.push_back({z*10+k,n,u,1,vector<U>(ar,ar+n)});}else cs[id].cnt++;}
+for(int j=6;j>=0;j--){if(++d[j]<10)break;d[j]=0;}}
+cerr<<"n "<<N<<" threshold "<<floor<<" physical";for(long long n:counts)cerr<<" "<<n;cerr<<" classes "<<cs.size()<<endl;for(auto&e:cs){cout<<e.code<<" "<<e.u<<" "<<e.cnt;for(auto g:e.gs)cout<<" "<<g;cout<<"\n";}}

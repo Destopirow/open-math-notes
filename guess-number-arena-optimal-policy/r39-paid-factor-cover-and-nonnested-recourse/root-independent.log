@@ -1,0 +1,8 @@
+world 986410 3628800 [1507, 817, 865, 7329, 37, 37, 36, 36]
+39 six-credit states; weighted mass 448; all replayed gains [[[1, 12], 20, 82, 83], [[1, 22], 17, 79, 82], [[1, 20], 24, 96, 97]]
+seven 3 379 16776 196 197
+seven 21 319 1730 192 193
+seven 10 91 7733 218 218
+menu 48 witnesses 6 all subset prices 31 [164, 171, 171, 171, 171] [171, 171, 171, 171]
+menu 49 witnesses 14 all subset prices 63 [161, 172, 177, 177, 177, 177] [168, 173, 177, 177, 177]
+PASS root independent literal, disjoint installed ledger and physical menu reoptimization

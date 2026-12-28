@@ -1,0 +1,4 @@
+const fs=require('fs'),E=require('../up/native.cjs'),D=__dirname+'/..',read=x=>JSON.parse(fs.readFileSync(D+'/'+x+'.json')),o=(p,x)=>fs.writeFileSync(D+'/work/'+p,x);
+let out=[];for(let n of [1507,817,865,7329]){let C=read('up/basis/names-'+n),P=read(n===7329?'up/r37-7329':'up/installed-'+n);
+function visit(C,p,b,M,path){if(C.length<2||b<6)return;if(n===817&&b===7)o('B7-'+path[0]+'.in',C.map(t=>t+' '+E.weight(t)).join('\n')+'\n');if(b===6){out.push([n,path,C.length,C.reduce((s,t)=>s+E.weight(t),0),M,E.score(C,b,M,p),p?p.slice(0,2):null]);if(C.length<=64)o('S'+n+'-'+path.join('_')+'.in',C.map(t=>t+' '+E.weight(t)).join('\n')+'\n');return;}if(!p)return;let[k,q,N]=p;for(let [r,g]of E.parts(C,k,q)){let pp=N.find(([x])=>E.obs(k,q,x)===r)?.[1];visit(g,pp,b-1-((M>>q.length)&1),M|1<<q.length,path.concat(r));}}visit(C,P,8,768,[]);}
+o('states.json',JSON.stringify(out)+'\n');console.log('True eight-credit parents and six-credit site lists regenerated.');
