@@ -1,0 +1,28 @@
+'use strict';
+// Conditional five-credit games after all wide stocks have been used.
+// Paid is bounded by an omniscient identification unless the caller supplies a stronger cut.
+function oracle(C,E,P0,named,options={}){
+let N=C.length;if(N>30)throw Error('bit mask max 30');let ALL=(2**N-1)>>>0,W=C.map(E.weight);
+let B=named.shortBank(C),paid=named.paidMenu(C),short=B.flat(),rows=short.concat(paid),bit=i=>2**i,pc=x=>{let n=0;for(;x;x&=x-1)n++;return n},groups=(m,r)=>{let out=[];for(let F of r.fibres){let t=m&F;if(t)out.push(t)}return out},exact=new Map(),ranks=B.map(a=>Math.max(1,...a.map(r=>new Set(r.l).size)));
+function make(r){let a=[];for(let i=0;i<N;i++)a[r.l[i]]=(a[r.l[i]]||0)|bit(i);r.fibres=a.filter(x=>x);return r}
+for(let r of rows)make(r);rows.sort((a,b)=>b.fibres.length-a.fibres.length);
+let H=W.filter(x=>x===2).length,K=H+1,at=(n,s)=>n*K+s-n,capMemo=new Map(),popMemo=new Map();if(W.some(w=>w!==1&&w!==2))throw Error('stock weights');function conv(X,Y){let Z=new Int16Array((N+1)*K);for(let n=1;n<=N;n++)for(let h=0;h<=Math.min(n,H);h++){let top=Math.max(X[n*K+h],Y[n*K+h]);for(let i=1;i<n;i++)for(let j=Math.max(0,h-n+i);j<=Math.min(i,h);j++)top=Math.max(top,X[i*K+j]+Y[(n-i)*K+h-j]);Z[n*K+h]=top}return Z}
+function alloc(T,r){if(r===1)return T;let map=popMemo.get(T);if(!map)popMemo.set(T,map=new Map());if(!map.has(r)){let j=r>>1;map.set(r,conv(alloc(T,j),alloc(T,r-j)))}return map.get(r)}
+function tab(b,F){let id=b+'/'+F;if(capMemo.has(id))return capMemo.get(id);let Z=new Int16Array((N+1)*K);for(let n=1;n<=N;n++)for(let h=0;h<=Math.min(n,H);h++)Z[n*K+h]=Math.max(0,(b+1)*(1+ +(h>0))-n-h,(b-2)*(n+h));if(b>=2)for(let w=1;w<=4;w++)if(F&bit(w)){let T=alloc(tab(b-1,F^bit(w)),ranks[w-1]);for(let i=0;i<Z.length;i++)Z[i]=Math.max(Z[i],T[i])}capMemo.set(id,Z);return Z} let sm=new Map([[0,[0,0,0]]]);function info(m){if(sm.has(m))return sm.get(m);let x=m,weight=0,h=0,n=0;for(;x;x&=x-1){let i=31-Math.clz32(x&-x);weight+=W[i];h=Math.max(h,W[i]);n++}let o=[n,weight,h];sm.set(m,o);return o}
+function stop(m,b){let [n,s,h]=info(m);return Math.max(0,(b+1)*h-s)}
+let orig=new Map();function pre(m,b,F,p){if(!p)return;let A=C.filter((_,i)=>m&bit(i)),v=E.score(A,b,1022^F,p);orig.set([m,b,F].join('/'),[v,p]);let [k,q,ch]=p,cm=new Map(ch.map(([t,v])=>[E.obs(k,q,t),v])),groups=new Map();for(let i=0;i<N;i++)if(m&bit(i)){let y=E.obs(k,q,C[i]);groups.set(y,(groups.get(y)||0)|bit(i))}let w=q.length,b1=b-1- +!(F&bit(w));for(let [y,t]of groups)pre(t,b1,F&~bit(w),cm.get(y))}pre(ALL,5,30,P0);for(let z of options.seeds||[]){let [m,b,F]=z.key.split('/').map(Number);let S=C.filter((t,i)=>m&bit(i)),v=E.signed(S,b,1022^F,z.plan)[0];if(v!==z.v)throw Error('bad funded residual');if(!orig.has(z.key)||orig.get(z.key)[0]<v)orig.set(z.key,[v,z.plan])}
+let order=B.map(a=>a.slice().sort((a,b)=>b.fibres.length-a.fibres.length)),inject=(m,r)=>{for(let t of r.fibres){let u=t&m;if(u&(u-1))return false}return true};let memo=new Map(),stats={states:0,seen:0,repriced:0,paidExact:0},debt=new Map();
+function work(m,b,F){let ky=[m,b,F].join('/'),stored=memo.get(ky);if(stored)return stored;stats.states++;let [n,ms,h]=info(m),v=stop(m,b),hi=v,win=null,hiPolicy='hold',ideal=tab(b,F)[at(n,ms)];if(orig.has(ky)&&orig.get(ky)[0]>v){v=hi=orig.get(ky)[0];win={native:orig.get(ky)[1]}} if(n>1&&b>1&&v<ideal){
+for(let w=1;w<=4;w++)if(F&bit(w))for(let r of order[w-1]){if(r.fibres.length<n)break;if(inject(m,r)){let o={lo:ideal,hi:ideal,win:{r,g:[],fee:1,stop:true},hiPolicy:'proved',m,b,F};memo.set(ky,o);return o}}
+if(b>=3){let cap=(b-2)*ms,ck=options.caps?.[ky];if(ck!==undefined)cap=Math.min(cap,ck);let found=false;
+if(v<cap)for(let r of rows){if(r.fibres.length<n)break;if(F&bit(r.w))continue;if(inject(m,r)){if((b-2)*ms>cap)throw Error('invalid paid cap');v=(b-2)*ms;win={r,g:[],fee:2,stop:true};found=true;break}}
+if(cap>hi){hi=cap;hiPolicy= 'paid'}if(found)stats.paidExact++}
+let cand=[],used=new Set();
+for(let w=1;w<=4;w++)if(F&bit(w)){let limtab=tab(b-1,F^bit(w));for(let r of B[w-1]){stats.seen++;let g=groups(m,r);if(g.length<=1)continue;let u=0,z=0;for(let t of g){let [n,s,h]=info(t),v0=stop(t,b-1);z+=v0;u+=limtab[at(n,s)]}if(z>v){v=z;win={r,g,fee:1,stop:true}}if(z>hi){hi=z;hiPolicy='fresh'}if(u<=v)continue;let id=w+':'+g.sort((a,b)=>a-b).join('.');if(used.has(id))continue;used.add(id);cand.push({r,g,u})}}
+cand.sort((a,b)=>b.u-a.u||b.g.length-a.g.length);for(let {r,g,u}of cand){if(u<=v)break;let f=0,c=0;for(let t of g){let z=work(t,b-1,F^bit(r.w));f+=z.lo;c+=z.hi}stats.repriced++;if(c>hi){hi=c;hiPolicy={r,g}}if(f>v){v=f;win={r,g,fee:1}}}if(v>hi)throw Error('upper');}
+let o={lo:v,hi,win,hiPolicy,m,b,F};memo.set(ky,o);return o}
+function plan(o){if(!o.win)return null;if(o.win.native)return o.win.native;let {r,g,fee,stop}=o.win,c=[];if(!stop)for(let t of g){let p=plan(work(t,o.b-fee,o.F^bit(r.w)));if(p)c.push([C[31-Math.clz32(t&-t)],p])}return [r.k,r.q,c]}
+if(options.engine)return {work,plan,stats,B,ALL,info,tab};let root=work(ALL,5,30),p=plan(root),sig=E.signed(C,5,992,p),prior=E.signed(C,5,992,P0);if(sig[0]!==root.lo)throw Error('physical');let owe=[];
+function trace(o){if(o.lo===o.hi)return;if(o.hiPolicy==='paid'){owe.push({m:o.m,b:o.b,F:o.F,n:info(o.m)[0],lo:o.lo,hi:o.hi,ids:C.filter((t,i)=>o.m&bit(i))});return}if(typeof o.hiPolicy==='object')for(let t of o.hiPolicy.g)trace(work(t,o.b-1,o.F^bit(o.hiPolicy.r.w)))}trace(root);
+return {n:N,ranks,bank:B.map(a=>a.length),paidMenu:paid.length,stats,upper:root.hi,lo:Math.max(prior[0],sig[0]),signed:sig[0]>prior[0]?sig:prior,plan:sig[0]>prior[0]?p:P0,unfunded:owe}}
+module.exports={oracle};

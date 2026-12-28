@@ -1,0 +1,5 @@
+'use strict';
+const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),{rd,basic,parents}=require('./base.cjs');
+const dir=path.resolve(process.argv[2]||'../r31-named-paid-rank-transfer-and-physical-policy-repair'),{I,R}=require(path.join(dir,'read.cjs')),L=require(path.join(dir,'ledger.cjs')),E=require(path.join(dir,'native.cjs')),j=p=>JSON.parse(fs.readFileSync(path.join(dir,p)));
+for(let n of parents){let a=I(n),r=R(n),z=L.combine(a,r,j('records/patches-'+n+'.json').concat(n===817?[j('records/physical133-graft.json')]:[])),q=a[0].transcript[2],plan=[128+q[2],q[1],a.map((v,i)=>[v.C[0],z.wins.find(x=>x.y===v.y)?.plan||r[i].plan||v.plan])],s=basic(n);assert.deepEqual(a.flatMap(x=>x.C),s.C);assert.deepEqual(plan,s.P);assert.deepEqual(a[0].transcript.slice(0,2),s.entry.prefix);assert.equal(E.score(s.C,8,768,plan),s.entry.floor);assert.equal(z.total,s.entry.floor)}
+assert.deepEqual(j('predecessor/inputs/B2-four.json'),rd('basis/B2.json'));console.log('Four installed signed R31 parents and B2 disjointness inputs verified.');

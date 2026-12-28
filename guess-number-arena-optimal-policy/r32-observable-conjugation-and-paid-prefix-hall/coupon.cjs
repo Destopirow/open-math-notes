@@ -1,0 +1,11 @@
+'use strict';
+// Each surviving word is measured on its labelled cells, with stock spent first and "right now" priced separately.
+function coupon(C,E,p0,cover,named,goal,opts={}){let N=C.length,W=C.map(E.weight),m=W.reduce((a,b)=>a+b,0),log=[],bank=named.shortBank(C),paidMenu=null,plans=new Map(),rated=[],best=-1,win=null,bound=3*m-(N-Math.min(goal,N-2)),mass=S=>S.reduce((a,i)=>a+W[i],0),A=C.map((_,i)=>i);
+let key=(S,b,F)=>[b,F,S.join('.')].join('/'),stop=(S,b)=>Math.max(0,(b+1)*Math.max(...S.map(i=>W[i]))-mass(S));
+function split(S,r){let G=new Map();for(let i of S){let y=r.l[i];if(!G.has(y))G.set(y,[]);G.get(y).push(i)}return [...G.values()]}
+function bestSmall(S,b,F){let hold=stop(S,b),v=hold,p=null,ideal=Math.max(v,(b-1)*mass(S)),ky=key(S,b,F);if(plans.has(ky))return plans.get(ky);if(S.length>1&&v<ideal&&b>=2){outer:for(let w=1;w<=4;w++)if(F&(1<<w))for(let r of bank[w-1]){let gg=split(S,r);if(gg.length===S.length){v=(b-1)*mass(S);p=[r.k,r.q,[]];break outer}}
+if(v<ideal){for(let w=1;w<=4;w++)if(F&(1<<w))for(let r of bank[w-1]){let gg=split(S,r);if(gg.length===1)continue;let f=0,ch=[];for(let T of gg){let z=b===2?[stop(T,1),null]:bestSmall(T,b-1,F^(1<<w));f+=z[0];if(z[1])ch.push([C[T[0]],z[1]])}if(f>v){v=f;p=[r.k,r.q,ch]}}if(b>=3&&v<(b-2)*mass(S)){if(!paidMenu)paidMenu=named.paidMenu(C).concat(bank.flat());for(let r of paidMenu)if(!(F&1<<r.w)&&split(S,r).length===S.length){v=(b-2)*mass(S);p=[r.k,r.q,[]];break}}}}
+let z=[v,p];plans.set(ky,z);return z}
+for(let w=5;w<=9;w++)for(let k of ['red','green','lcs','yellow']){let z=cover(C,E,w,goal,k);log.push(z);for(let [k,q,s,rank]of z.survivors){let r={l:C.map(t=>E.obs(k,q,t))},G=split(A,r),v=0,u=0,ch=[];for(let T of G){let [f,p]=bestSmall(T,3,30);v+=f;u+=Math.max(stop(T,3),2*mass(T));if(p)ch.push([C[T[0]],p])}rated.push([k,q,s,rank,v,u]);bound=Math.max(bound,u);if(v>best){best=v;win=[k,q,ch]}}}
+let earned=win?E.signed(C,5,992,win):null;if(earned&&earned[0]!==best)throw Error('paid physical');return {n:N,m,goal,tail:3*m-(N-Math.min(goal,N-2)),bound,best,earned,win,rated,log}}
+module.exports={coupon};

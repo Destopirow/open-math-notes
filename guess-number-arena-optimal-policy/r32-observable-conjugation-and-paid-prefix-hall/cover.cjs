@@ -1,0 +1,27 @@
+'use strict';
+// Prove the list of all mode/width partition classes with more than g singleton NAMES.
+// Red uses simultaneous prefix domains and a necessary transversal; LCS uses literal subsequence witnesses.
+function cover(C,E,w,g,which,settings={}){let N=C.length,need=g+1,minRank=need+(N>need?1:0),pc=x=>{let a=0;for(;x;x&=x-1)a++;return a},out=new Map(),stats={nodes:0,domainPrune:0,hallPrune:0,merged:0,evaluated:0,above:0},literalWords=[],greenBoxes=[],activeBox=null,digits=new Uint8Array(w),marks=new Uint16Array(N),cnt=new Uint8Array(82),P=C.map(t=>Uint8Array.from({length:10},(_,d)=>t.indexOf(String(d))+1)),aL=Array(N).fill(0),hist={};
+function record(k,q,L){stats.evaluated++;let map=new Map(),ss=0;for(let y of L)map.set(y,(map.get(y)||0)+1);for(let v of map.values())if(v===1)ss++;hist[ss]=(hist[ss]||0)+1;if(ss<need||settings.must?.some(i=>map.get(L[i])!==1))return;stats.above++;if(settings.boxes)greenBoxes.push([k,q,ss,map.size,activeBox.map(s=>s.join(''))]);if(settings.raw)literalWords.push([k,q,ss,map.size]);let trans=new Map(),key=String.fromCharCode(...Array.from(L,y=>{if(!trans.has(y))trans.set(y,trans.size);return trans.get(y)}));if(!out.has(key))out.set(key,[k,q,ss,map.size])}
+if(settings.boxes&&which!=='green')throw Error('boxes green only');if(settings.raw&&which!=='red')throw Error('raw collector is red only');if(which==='red'){
+let sig=new Map(),lab=Uint8Array.from({length:1<<(w-1)},(_,m)=>{let r=0,z=0;for(let i=0;i<w;i++){if(m>>i&1)r++;else if(r){z+=10**(r-1);r=0}}if(!sig.has(z))sig.set(z,sig.size);return sig.get(z)});
+let poss=Array.from({length:w},(_,p)=>Uint32Array.from({length:1<<p},(_,a)=>{let u=0;for(let m=a;m<lab.length;m+=1<<p)u|=1<<lab[m];return u})),succ=C.map(t=>Uint8Array.from({length:10},(_,a)=>{let p=t.indexOf(String(a));return p<0||p===t.length-1?10:Number(t[p+1])})),repr=Array.from({length:10},(_,d)=>succ.map(v=>v[d]).join('.')),cache=Array.from({length:w+1},()=>new Set()),rows=new Uint32Array(N);
+function viable(j,last){let p=j-1,U=0,forces=new Uint8Array(30),fixed=0;for(let i=0;i<N;i++){let x=succ[i][last]===10?poss[p+1][marks[i]]:poss[p][marks[i]];rows[i]=x;U|=x;if((x&(x-1))===0){let a=31-Math.clz32(x);if(++forces[a]===2)fixed+=2;else if(forces[a]>2)fixed++}}
+if(N-fixed<need||pc(U)<minRank){stats.domainPrune++;return false}
+if(settings.noHall)return true;
+let match=new Int16Array(30);match.fill(-1);let seen=0;function aug(i){let x=rows[i]&~seen;while(x){let bit=x&-x,k=31-Math.clz32(bit);x^=bit;if(seen&bit)continue;seen|=bit;if(match[k]<0||aug(match[k])){match[k]=i;return true}}return false}
+let n=0;for(let i=0;i<N;i++){seen=0;if(aug(i)&&++n>=minRank)return true;if(n+N-i-1<minRank)break}stats.hallPrune++;return false}
+function rec(j,last){if(settings.limit&&out.size>=settings.limit)return;stats.nodes++;if(j===w){record(139,digits.join(''),marks.map(a=>lab[a]));return}
+if(j>0&&!viable(j,last))return;if(!settings.raw&&j>0&&j<=Math.min(w-1,6)){let key=repr[last]+'/'+String.fromCharCode(...marks);if(cache[j].has(key)){stats.merged++;return}cache[j].add(key)}
+for(let d=0;d<10;d++){digits[j]=d;if(j){let bit=1<<(j-1);for(let i=0;i<N;i++)if(succ[i][last]===d)marks[i]|=bit;rec(j+1,d);for(let i=0;i<N;i++)marks[i]&=bit-1}else rec(1,d)}}if(sig.size>=minRank)rec(0,10)
+}else if(which==='green'){
+for(let c=1;c<w;c++){if((c+1)*(w-c+1)<minRank)continue;
+let cols=Array.from({length:w},(_,j)=>{let out=new Map();for(let d=0;d<10;d++){let l=P.map(p=>+(p[d]===j+1)),key=l.every(v=>v===l[0])?'constant':l.join('');if(!out.has(key))out.set(key,[d,l,[]]);out.get(key)[2].push(d)}return [...out.values()]});
+activeBox=new Array(w);function rec(j){if(settings.limit&&out.size>=settings.limit)return;stats.nodes++;if(j===w){record(128+c,digits.join(''),aL);return}
+let lVar=cols.slice(j,c).reduce((s,a)=>s+ +(a.length>1),0),rVar=cols.slice(Math.max(j,c)).reduce((s,a)=>s+ +(a.length>1),0),u=new Set();for(let y of aL)for(let a=0;a<=lVar;a++)for(let b=0;b<=rVar;b++)u.add(y+10*a+b);if(u.size<minRank){stats.domainPrune++;return}
+for(let [d,l,values]of cols[j]){digits[j]=d;activeBox[j]=values;let z=j<c?10:1;for(let i=0;i<N;i++)aL[i]+=z*l[i];rec(j+1);for(let i=0;i<N;i++)aL[i]-=z*l[i]}}rec(0)}
+}else if(which==='lcs'){
+if(w+1>=minRank){let inventories=new Set(C.map(t=>[...t].sort().join(''))),same=inventories.size===1,positive=same||(settings.refinedLCS&&minRank-1>Math.max(...C.map(t=>10-t.length))),k=minRank-1+ +!!positive;if(k<=w){let seen=new Set(),ss=new Set();function sub(t,j,s){if(s.length===k){ss.add(s);return}for(let i=j;i+k-s.length<=t.length;i++)sub(t,i+1,s+t[i])}for(let t of C)sub(t,0,'');for(let z of ss){function fill(j,i){if(j===w){let q=digits.join('');if(seen.has(q))return;seen.add(q);record(138,q,C.map(t=>E.obs(138,q,t)));return}if(i<k){digits[j]=+z[i];fill(j+1,i+1)}if(w-j>k-i){for(let d=0;d<10;d++){digits[j]=d;fill(j+1,i)}}}fill(0,0)}}}
+}else if(which==='yellow'){let inventories=new Set(C.map(t=>[...t].sort().join('')));if(Math.min(w+1,inventories.size)>=minRank){function fill(j,d){if(j===w){let q=digits.join('');record(137,q,C.map(t=>E.obs(137,q,t)));return}for(let a=d;a<10;a++){digits[j]=a;fill(j+1,a)}}fill(0,0)}}
+else throw Error('mode');return {w,which,n:N,goal:g,minRank,stats,hist,...(settings.raw?{literalWords}:{}),...(settings.boxes?{greenBoxes}:{}),survivors:[...out.values()]}}
+module.exports={cover};
