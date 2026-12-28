@@ -1,0 +1,7 @@
+const E=require(process.cwd()+'/inputs/native.cjs'),fs=require('fs'),A=require('node:assert/strict'),get=p=>JSON.parse(fs.readFileSync(p));
+const C=get('inputs/names-1507.json'),pre=get('plans/installed-1507.json'),post=JSON.parse(JSON.stringify(pre)),path=[11,20],old=get('records/ledger.json'),ph=get('inputs/physical.json').find(x=>x.n===1507);
+let c=C,b=8,M=768,p=post;
+for(let i=0;i<path.length;i++){const [k,q,ch]=p,y=path[i];b-=1+(M>>q.length&1);M|=1<<q.length;const g=E.parts(c,k,q),row=ch.find(([t])=>E.obs(k,q,t)===y);p=row[1];c=g.get(y);if(i===1)row[1]=get('output/7-6345125-2.plan')}
+const sig0=E.signed(c,b,M,p), sig1=E.signed(c,b,M,get('output/7-6345125-2.plan')), alt=E.signed(c,b,M,get('output/7-7345134-2.plan')),a=E.signed(C,8,768,pre),z=E.signed(C,8,768,post);
+A.deepEqual([c.length,b,M,sig0,sig1,alt,a,z],[105,6,864,[308,105,0,0],[311,105,0,0],[310,105,0,0],[5719,1507,0,0],[5722,1507,0,0]]);
+const route=E.route([{id:1507,C,b:8,M:768,transcript:ph.prefix}]);const bounds=get('records/ranges.json'),fresh=[1,2,3,4,7].map(w=>bounds['20-'+w][3]);A.deepEqual(fresh,[305,309,311,311,311]);A.deepEqual(old.candidate,[15465710,21318993]);let out={route,b,M,path,old:sig0,new:sig1,alternative:alt,oldsign:a,post:z,delta:z[0]-a[0],oldGlobal:old.candidate,candidate:[old.candidate[0]+3,old.candidate[1]],fixed4:old.fixed4,paidFirstUpper:304,fresh,closed:54,total:54};fs.writeFileSync('output/installed-r45.json',JSON.stringify(post)+'\n');fs.writeFileSync('output/native45.json',JSON.stringify(out)+'\n');console.log(JSON.stringify(out));
