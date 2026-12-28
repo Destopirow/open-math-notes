@@ -1,0 +1,5 @@
+names 105 width 1 physical 10 10 10 10 ranks 2 2 1 1 unique gate 0/0
+names 105 width 2 physical 100 100 100 100 ranks 3 3 2 1 unique gate 30/30
+names 105 width 3 physical 1000 1000 1000 2000 ranks 4 4 3 1 unique gate 242/242
+names 105 width 4 physical 10000 10000 10000 30000 ranks 4 4 5 2 unique gate 1247/1247
+names 105 width 7 physical 10000000 10000000 10000000 60000000 ranks 4 5 14 8 unique gate 716/716

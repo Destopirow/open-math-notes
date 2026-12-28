@@ -1,0 +1,67 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "commit": "f808db462418cf40e4a86b50fe57f0c60c415193",
+  "prefix": "guess-number-arena-optimal-policy/r42-pivot-join-and-contingent-fees/",
+  "pins": {
+    "inputs/bounds.json": {
+      "path": "inputs/bounds.json",
+      "sha256": "0434265e959ecdb82f8782bf4fdca835f00a518555a7ebcc21d67905839e418d",
+      "blob": "f9e44ae611ab03ab1985b618737e965c72f7ac21"
+    },
+    "inputs/installed-1507.json": {
+      "path": "inputs/installed-1507.json",
+      "sha256": "c6072538642ea363de237a0efbb68fd296272bde85823cec5b4972f4e83bbd0b",
+      "blob": "61cc7afab803b74067c26851cd065593c6ee834a"
+    },
+    "inputs/ledger.json": {
+      "path": "inputs/ledger.json",
+      "sha256": "b198a7d86a8ec458b2c0ea7e7565e33ac5c9c1194a4f403a662f2fc6c7372505",
+      "blob": "b7e620d877543ea807d5234f1e57f743f24ba4ff"
+    },
+    "inputs/names-1507.json": {
+      "path": "inputs/names-1507.json",
+      "sha256": "41d9c43c8d7925e40c2b187160689bdedc057b4e3f108eef5e3a5795eb6f22e6",
+      "blob": "892a2331b17b86ef2461f2c9a156be474f4d8b1d"
+    },
+    "inputs/native.cjs": {
+      "path": "inputs/native.cjs",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8"
+    },
+    "inputs/physical.json": {
+      "path": "inputs/physical.json",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de",
+      "blob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8"
+    },
+    "inputs/r42-price-ledger.json": {
+      "path": "records/price-ledger.json",
+      "sha256": "ce726b9dc65f6ab8d68338d80167d89603bddc30ffaed54dc0dacfe7ab50a421",
+      "blob": "f4b6ecd955cb7e4a1975cc8643b032b8c0d715a4"
+    },
+    "up/bank.hpp": {
+      "path": "up/factor/bank.hpp",
+      "sha256": "5f0a1e49288f564fc6321814a99f5d5465341209e77b67c53e838aedcf381bdb",
+      "blob": "665683867158de66a3200f007411e265704f65b5"
+    },
+    "up/kernel.hpp": {
+      "path": "up/kernel.hpp",
+      "sha256": "00e97ca4d12a47f8bbc244814618df210c2dfcfad75fce6b90077b9c98eb7775",
+      "blob": "defff5f58b7cdc7778a28adaa23313d736b14edc"
+    },
+    "up/multi.cpp": {
+      "path": "up/multi.cpp",
+      "sha256": "72b967439f2cb506ca793f323e21490a5ecf836f4d46ef99c5acd31f8ce5aa17",
+      "blob": "1c87b642dd95f0568da039aff12891dfca22be7c"
+    },
+    "up/rank.hpp": {
+      "path": "up/factor/rank.hpp",
+      "sha256": "3848e6bfb59a54dd6717975c0768266b58a7c1b9c57eeb4d1f51a98ff370b14a",
+      "blob": "089de6a1fbca68a2245a59dfb1e14e71c079bbc0"
+    },
+    "up/widths.cpp": {
+      "path": "up/widths.cpp",
+      "sha256": "330bced52c5fcc8e1a9831ef45400a3c144d683de18a5b6e3bfd64251c89de90",
+      "blob": "d90d04480d1eaa4835ad44b3a8fac5f6daae8bd5"
+    }
+  }
+}

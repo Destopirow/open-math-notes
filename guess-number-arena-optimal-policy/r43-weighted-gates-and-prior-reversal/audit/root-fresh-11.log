@@ -1,0 +1,5 @@
+names 134 width 1 physical 10 10 10 10 ranks 2 2 1 2 unique gate 1/1
+names 134 width 2 physical 100 100 100 100 ranks 3 3 2 2 unique gate 15/15
+names 134 width 3 physical 1000 1000 1000 2000 ranks 4 4 3 2 unique gate 161/161
+names 134 width 4 physical 10000 10000 10000 30000 ranks 4 4 5 2 unique gate 739/739
+names 134 width 7 physical 10000000 10000000 10000000 60000000 ranks 4 6 12 9 unique gate 432/432
