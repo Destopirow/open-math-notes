@@ -1,0 +1,47 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "files": [
+    [
+      "inputs/installed.json",
+      "a5045707726bd6b52a5923e55e57858cee12ba2e",
+      "guess-number-arena-optimal-policy/r37-paid-star-and-mixed-inventory/plans/installed.json",
+      "94deb14ce9e209d49a943b4a058549333a1ad754",
+      "76d22e0da40ff85c090a1cad6af1b22f82e1e96e8a1a32acdcf9a35bbbd730fb"
+    ],
+    [
+      "inputs/names.json",
+      "a5045707726bd6b52a5923e55e57858cee12ba2e",
+      "guess-number-arena-optimal-policy/r37-paid-star-and-mixed-inventory/up/basis/names-7329.json",
+      "059c86494cdf6f2cdb2784388b6a62b0e9428646",
+      "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079"
+    ],
+    [
+      "inputs/physical.json",
+      "a5045707726bd6b52a5923e55e57858cee12ba2e",
+      "guess-number-arena-optimal-policy/r37-paid-star-and-mixed-inventory/up/basis/physical.json",
+      "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8",
+      "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de"
+    ],
+    [
+      "inputs/carry.json",
+      "fe24a02d5617c79757ce102f8212f4213dcd5b46",
+      "guess-number-arena-optimal-policy/r45-exact-last-six-and-feedback-codes/records/ledger.json",
+      "9e5629ee325699f7016459911505c4a8f45cf1a9",
+      "40e3638fa5832ecb26b8ebc8a9fe37f68d14c886869fc4d77d5dcff8941e998b"
+    ],
+    [
+      "inputs/r45.json",
+      "fe24a02d5617c79757ce102f8212f4213dcd5b46",
+      "guess-number-arena-optimal-policy/r45-exact-last-six-and-feedback-codes/cert/native45.json",
+      "2db9b9d15e61691b5aa28b6aeaa1a4cf660e5958",
+      "c174419a4f0812c0e7d083aa4d887e04fabb09e8e6293dae3eb4829788bf3a72"
+    ],
+    [
+      "inputs/native.cjs",
+      "fe24a02d5617c79757ce102f8212f4213dcd5b46",
+      "guess-number-arena-optimal-policy/r45-exact-last-six-and-feedback-codes/inputs/native.cjs",
+      "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8",
+      "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec"
+    ]
+  ]
+}
