@@ -1,0 +1,7 @@
+// Differential audit with a literal two-dimensional DP, including absent
+// digit 9, all short reduced words, and every stored long extremal word.
+#include "../up/kernel/game.hpp"
+int cap[48][8];map<pair<int,int>,long long>hist;
+int price(string q){U g[10]{};for(int i=0;i<N;i++){int dp[11][11]{},s=0;for(int j=0;j<q.size();j++){int d=q[j]-48,pat=pos[i][d]?1<<(pos[i][d]-1):0,x=s|pat;s=x&~(x-2*s-1);for(int h=0;h<T[i].size();h++)dp[j+1][h+1]=max({dp[j+1][h],dp[j][h+1],dp[j][h]+(q[j]==T[i][h])});}int a=dp[q.size()][T[i].size()];assert(a==pc(s));g[a]|=U(1)<<i;}int v=0;for(auto m:g)v+=cap[pc(m)][pc(m&heavy)];return v;}
+void walk(string q){if(q.size())hist[{q.size(),price(q)}]++;if(q.size()==4)return;for(char c='0';c<='9';c++)if(q.empty()||q.back()!=c)walk(q+c);}
+int main(int argc,char**argv){string t;int w,c;while(cin>>t>>w>>c){T.push_back(t);W.push_back(w);col.push_back(c);H+=w==2;}N=T.size();init();for(int n=0;n<=N;n++)for(int h=0;h<=min(n,H);h++)cap[n][h]=rt(3,30)[n][h];walk("");ifstream f(argv[1]);string l;int cnt=0;while(getline(f,l)){istringstream ss(l);char k;int m,j;ss>>k>>m>>j;if(m!=138)continue;if(k=='H'&&j<=4){int v;long long n;ss>>v>>n;assert((hist[{j,v}]==n));hist.erase({j,v});}if(k=='C'){long long n;int v;ss>>n>>v>>t;assert(t.size()==j&&price(t)==v);cnt++;}}assert(hist.empty()&&cnt==9);cout<<"Literal DP / rise profile agree on 8,200 short words, all 46 targets; 9 long/short maxima separately checked.\n";}

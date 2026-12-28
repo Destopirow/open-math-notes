@@ -1,0 +1,2 @@
+#include "../up/kernel/exact.hpp"
+int main(int argc,char**argv){string s;int w,c;while(cin>>s>>w>>c){T.push_back(s);W.push_back(w);col.push_back(c);H+=w==2;}N=T.size();assert(N==46&&H==6);init();initcolor();int g=stoi(argv[1]);auto&z=ex[5][30][all];ifstream f(argv[2]);string r;getline(f,r);size_t p=r.find('[');assert(p!=string::npos);z.lb=92;z.p=r.substr(p);z.ub=101;paidRootCap=92;int u=solve(all,5,30,g,true);cout<<z.lb<<" "<<u<<" "<<states<<" "<<pricecalls<<" "<<leaves<<" "<<z.p<<endl;}

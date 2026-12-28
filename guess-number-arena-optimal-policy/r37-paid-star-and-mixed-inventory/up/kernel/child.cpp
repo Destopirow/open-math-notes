@@ -1,0 +1,2 @@
+#include "exact.hpp"
+int main(int argc,char**argv){string s;int w,c;while(cin>>s>>w>>c){T.push_back(s);W.push_back(w);col.push_back(c);H+=w==2;}N=T.size();init();initcolor();int F=stoi(argv[1]),floor=stoi(argv[2]),b=stoi(argv[3]);auto&z=ex[b][F][all];int g=val(rt(b,F),all)-2,it=0;while(max(floor,z.lb)!=z.ub){int u=solve(all,b,F,g,true);g=(max(floor,z.lb)+u+1)/2;if(++it>30)abort();}cout<<z.lb<<" "<<z.ub<<" "<<states<<" "<<pricecalls<<" "<<leaves<<" "<<z.p<<endl;}
