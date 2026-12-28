@@ -1,0 +1,22 @@
+# Reproduction (Node ≥18, C++17)
+
+All research inputs are included. No network or contestant program is needed. Run commands **from this directory**. Power users may run the numerical lanes separately; do not interpret validation of the stored physical witnesses as an independent proof of their matching upper bounds.
+
+```sh
+node reproduce.cjs verify       # literal policies, all 986410-name routes, origins, lattice/chain enumeration and ledger
+node reproduce.cjs coarse       # 4 × 127 union subgames
+node reproduce.cjs spectrum     # complete fresh/paid spectrum at 4 and 5, wide LCS census and all winning words at 5
+node reproduce.cjs sites        # 334 exact + the open 46/m52 upper certificate, not an exact value
+node reproduce.cjs shells       # prescribed head on 129 cells + finite 11-head witness-only menu
+# or: node reproduce.cjs all
+```
+
+Each numerical lane compiles in a temporary directory and checks regenerated values. The SIMD LCS implementation has a scalar fallback; set PORTABLE=1 to omit -march=native. A scalar full 172,565,650-word census can be substantially slower. The source uses no GPU, external optimizer or learned model. Width-5 literal short banks, wide quotient counts, and the paid multi-colour census distinguish *records* from distinct legal spellings. Only the latter claim about the unique unconditional b5 winner is a literal classification. The optional R36_MEMORY_BOUND macro trades precision-neutral duplicate caching for capped tables; by default historical records use the unmodified duplicate elimination. Goal/threshold upper outputs alone are not lower policies.
+
+**Outputs.** records/coarse{3,4,5,6}.tsv: mask of old labels, name count, balance, exact value, cumulative stats, observable JSON policy. Mask bit index corresponds to 00,01,02,10,11,20,21 in that order. records/fresh[4].tsv stores only attainable E among fresh first words. cross[4].tsv rows GR contain E, fresh lower or −1, exact combined winner, rank cap from examined paid non-LCS partitions/seeds, representative record count, and optional strictly improving paid policy. lcs[4].tsv is a separate all-reduced-word **upper** certificate, not a list of optimal plans. Empty suffix = b5. Use spectrum.cjs to assemble the full per-error table. Uniform overhorizon laws are proven by physical clean witnesses, not extrapolation. See lattice.cjs and progressive.cjs for exact disclosure and chain enumeration.
+
+records/sites.tsv lists the previous best actual score across occurrences, number of names, physical M, new materialized lower, upper, counters, and returned physical policy. When the threshold old+1 is unattainable the stored returned lower can be below old; the actual old witness remains valid and closes the interval if old equals upper. IDs are assigned by sites.cjs and only **p329** among the 335 candidates lacks equality. Its records/p329-upper.tsv uses goal 102 and certifies ≤101; rank cap 156 is not the reported tight bound. The fallback lower menu was not an upgrade to the existing 90. plans/kept.json is the optimized continuation **without switching parent heads**; plans/installed.json is the actual stronger composite. The two complete seven-credit alternatives are separate. records/ledger.json includes the physical signed replay, individual grafts, alternative choice and predecessor totals, not point estimates from chart proxies.
+
+records/shell129.json contains the exact price *after its specified first question* and each priced b3 child. records/screen129.tsv ranks legal fresh questions with all child cardinalities ≤47 by mass dispersion, low/high old-colour error and largest bucket; it is not a complete first-action value search. The eleven nonredundant (mode,word) heads have independently materialized lower policies and general rank upper sides in records/menu129.json. Their compact beam evaluator can miss even the best continuation of a single such word. None beats the 177 confirmed for the original paid head in this stored witness menu; this does NOT preclude a better fresh strategy.
+
+basis/pins.json identifies all unchanged upstream items; pin.cjs checks both their Git blobs and SHA-256. To rebuild data from the observable prefixes: node targets.cjs. To reconstruct the exact installed packet from verified lower policies: node ledger.cjs --write; then node verify.cjs. MANIFEST.json uses [relative path, UTF-8 byte count, Git blob SHA-1, SHA-256] for each packet file except itself. Its own hashes belong in the freeze receipt. Author checks are not independent review.

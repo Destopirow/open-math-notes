@@ -1,0 +1,83 @@
+Independent literal 5,266 reduced scoring words and their seven-label error histogram: PASS.
+{
+ "n": 335,
+ "changes": 94,
+ "charts": [
+  [
+   "kept",
+   [
+    21782,
+    7295,
+    6,
+    28
+   ],
+   [
+    21898,
+    7296,
+    5,
+    28
+   ]
+  ],
+  [
+   "a1132",
+   [
+    3189,
+    1127,
+    3,
+    2
+   ],
+   [
+    3229,
+    1127,
+    3,
+    2
+   ]
+  ],
+  [
+   "a1259",
+   [
+    3330,
+    1227,
+    7,
+    25
+   ],
+   [
+    3378,
+    1241,
+    4,
+    14
+   ]
+  ]
+ ],
+ "choices": [
+  {
+   "y": 1,
+   "n": 1132,
+   "kept": 3265,
+   "alternate": 3229,
+   "installed": "kept"
+  },
+  {
+   "y": 11,
+   "n": 1259,
+   "kept": 3373,
+   "alternate": 3378,
+   "installed": "alternate"
+  }
+ ],
+ "final": [
+  21903,
+  7304,
+  7,
+  18
+ ],
+ "candidate": [
+  15465631,
+  21318993
+ ]
+}
+Verified literal subgame witnesses, 508 physical union certificates, 877 advice partitions, 56,700 chains, 68 funded error levels, real 129 controls, full installed ancestor/route and inherited pins.
+coarse: 508 exact values and regenerated witnesses PASS
+rankL 8 LY upper 48 blind E 33
+rankL 8 LY upper 95 blind E 33
+spectrum: both fresh menus, funded red/green, LCS words, literal b5 winners PASS

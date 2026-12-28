@@ -1,0 +1,7 @@
+'use strict';
+const {H,E,step}=require('./targets.cjs'),fs=require('fs'),cp=require('node:child_process'),A=require('node:assert/strict'),bin=process.argv[2];
+let plans=process.argv[3]?JSON.parse(process.argv[3]):[H.p.slice(0,2)],ac=[],lower=process.argv.includes("--lower");
+for(let[k,q]of plans){let g=E.parts(H.C,k,q),b=H.b-1-(H.M>>q.length&1),M=H.M|1<<q.length,look=new Map((k===H.p[0]&&q===H.p[1]?H.p[2]:[]).map(([t,p])=>[E.obs(k,q,t),p])),plan=[k,q,[]],rows=[],e=0,source=H.source;
+for(let [y,S]of g){let col={};for(let t of S){let c=E.obs(...source,t);col[c]=(col[c]||0)+E.weight(t);}e+=S.reduce((a,t)=>a+E.weight(t),0)-Math.max(...Object.values(col));let old=look.get(y)||null,v0=E.score(S,b,M,old),z,v,lo,hi,p;if(S.length>47)throw Error('child too big');if(S.length===1)v=lo=hi=v0,p=null;else{let t=cp.execFileSync(bin,[1022^M,v0,b],{input:S.map(t=>[t,E.weight(t),0].join(' ')).join('\n')+'\n',encoding:'utf8'}).trim().split(' ');[lo,hi]=t.slice(0,2).map(Number);p=JSON.parse(t.slice(5).join(' '));A.equal(E.signed(S,b,M,p)[0],lo);if(!lower)A.equal(hi,Math.max(lo,v0));else A(hi>=Math.max(lo,v0));v=Math.max(lo,v0);if(lo<v)p=old;}if(p)plan[2].push([S[0],p]);rows.push(lower?[y,S.length,v0,v,hi]:[y,S.length,v0,v]);}
+let signed=E.signed(H.C,5,H.M,plan);A.equal(signed[0],rows.reduce((s,a)=>s+a[3],0));ac.push(lower?{k,q,e,b,M,rows,signed,plan,kind:"lower-only",upper:rows.reduce((a,z)=>a+z[4],0)}:{k,q,e,b,M,rows,signed,plan});console.log([k,q,e,b,M,...signed].join(' '));}
+fs.writeFileSync(process.argv[4]||'records/shell129.json',JSON.stringify(ac)+'\n');
