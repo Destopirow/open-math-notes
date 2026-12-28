@@ -1,0 +1,5 @@
+const fs=require('fs'), E=require('../up/native.cjs'), D=__dirname+'/..', f=x=>JSON.parse(fs.readFileSync(D+'/up/'+x+'.json')), W=D+'/work/';fs.mkdirSync(W,{recursive:true});
+function ref(C,P,path,b=8,M=768){if(!path.length)return{C,P,b,M};let[k,q,ch]=P,r=path[0],ps=E.parts(C,k,q);return ref(ps.get(r),ch.find(([x,p])=>E.obs(k,q,x)==r)?.[1]??null,path.slice(1),b-1-!!(M>>q.length&1),M|1<<q.length)}
+for(let y of [11,21,20]){let{C,P,b,M}=ref(f('basis/names-1507'),f('installed-1507'),[11,y]);let gs=[];for(let[r,g]of E.parts(C,...P.slice(0,2))){let pp=P[2].find(([x,p])=>E.obs(P[0],P[1],x)==r)?.[1]??null;gs.push([r,g.length,g.reduce((a,x)=>a+E.weight(x),0),E.score(g,b-1-!!(M>>P[1].length&1),M|1<<P[1].length,pp),pp?.slice(0,2)]);}
+console.log(JSON.stringify({y,n:C.length,weight:C.reduce((a,x)=>a+E.weight(x),0),M,b,old:E.score(C,b,M,P),root:P.slice(0,2),gs}));
+fs.writeFileSync(W+'s'+y+'.in',C.map(x=>x+' '+E.weight(x)).join('\n')+'\n');fs.writeFileSync(W+'s'+y+'.json',JSON.stringify({C,P,b,M})+'\n');}

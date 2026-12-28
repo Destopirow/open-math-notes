@@ -1,0 +1,10 @@
+Actual independent author environment: Dot Cloud Linux x86_64 (not a root A/B).
+2026-12-28T13:55:55.361144+00:00 .. 2026-12-28T13:57:26.554592+00:00; 91.19s; maxrss 1164240 KiB; return 0
+Fresh directory, no work/ initially. JOBS=3; g++ 14.2.0, Node v24.24.0, Python 3.12.16.
+17 predecessor pins, 35 lossless receipts verified
+built 8 programs
+15 exhaustive fresh-price censuses complete
+deep and paid bounds complete
+16-name exact frontier complete
+all outputs match, literal spot checks [[11, 2904, 389136], [20, 2904, 304920], [21, 2904, 197472]]
+physical local intervals [(11, 356, 435), (20, 305, 363), (21, 221, 231)] signed four parents [[5713, 1507, 0, 0], [3725, 817, 0, 0], [3691, 865, 0, 0], [21908, 7301, 7, 21]] global [15465704, 21318993] fixed b4 [1200826, 1260467]

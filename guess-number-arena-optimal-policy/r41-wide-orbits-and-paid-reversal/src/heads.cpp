@@ -1,0 +1,3 @@
+#define R41_EMBED
+#include "multi.cpp"
+int main(int argc,char**argv){init();safeRanks();loadrank(argv[1]);int y=stoi(argv[2]),F=158;lowR=stoi(argv[3]);makeSmall();makeLarge();string word=y==21?"8075643":y==20?"8063475":"3065184";int k=y==20?134:139,w=word.size(),q=stoi(word),m=mode(k,w);auto gs=partition(w,q,m);int tot=0,f=F^(1<<w);vector<tuple<int,int,int,int>>rows;for(auto g:gs){int v=multi(g,5,f);rows.emplace_back(g.head(),g.count(),W(g),v);tot+=v;}sort(rows.begin(),rows.end());for(auto [i,n,W,v]:rows)cout<<"branch "<<T[i]<<" "<<n<<" "<<W<<" "<<v<<"\n";cout<<"head "<<k<<" "<<word<<" "<<tot<<"\n";}

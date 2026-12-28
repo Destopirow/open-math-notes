@@ -1,0 +1,7 @@
+17 predecessor pins, 35 lossless receipts verified
+built 8 programs
+15 exhaustive fresh-price censuses complete
+deep and paid bounds complete
+16-name exact frontier complete
+all outputs match, literal spot checks [[11, 2904, 389136], [20, 2904, 304920], [21, 2904, 197472]]
+physical local intervals [(11, 356, 435), (20, 305, 363), (21, 221, 231)] signed four parents [[5713, 1507, 0, 0], [3725, 817, 0, 0], [3691, 865, 0, 0], [21908, 7301, 7, 21]] global [15465704, 21318993] fixed b4 [1200826, 1260467]

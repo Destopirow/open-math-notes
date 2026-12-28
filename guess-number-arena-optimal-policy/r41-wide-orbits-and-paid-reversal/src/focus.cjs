@@ -1,0 +1,1 @@
+const f=require('fs'),E=require('../up/native.cjs'),A=require('assert/strict'),C=JSON.parse(f.readFileSync('work/s21.json')).C,P=[139,'8075643'],m=E.parts(C,...P),r=E.obs(...P,'801526743'),C0=m.get(r);A.equal(C0.length,16);f.writeFileSync('work/focus.in',C0.map(x=>x+' '+E.weight(x)).join('\n')+'\n');console.log(r,E.literal(...P,C0[0]),C0.length);

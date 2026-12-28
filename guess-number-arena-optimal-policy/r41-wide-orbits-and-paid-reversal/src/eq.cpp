@@ -1,0 +1,4 @@
+#include "kernel.hpp"
+int main(){init();safeRanks();vector<int>fix;for(int i=0;i<N;i++)if(T[i].find_first_of("12")==string::npos)fix.push_back(i);cerr<<"fixed";for(int i:fix)cerr<<" "<<T[i]<<":"<<weights[i];cerr<<endl;
+if(fix.empty()){cout<<"optimal 0 no-fixed-target\n";return 0;}int best=0,qbest=0,mb=0,wb=0;int F=158,target=0;for(int i:fix)target+=5*weights[i];
+for(int w:{1,2,3,4,7}){int dmax=p10(w);for(int q=0;q<dmax;q++){auto str=digits(w,q);if(str.find_first_of("12")!=string::npos)continue;for(int m=0;m<max(4,w+2);m++){auto gs=partition(w,q,m);int z=0;for(auto g:gs){int maxF=0;for(int i:fix)if(g.has(i))maxF=max(maxF,weights[i]);z+=max(0,6*maxF-W(g));}if(z>best){best=z;qbest=q;mb=m;wb=w;if(best==target)goto end;}}}}end:cout<<"one "<<best<<" upper "<<target<<" "<<wb<<" "<<digits(wb,qbest)<<" "<<K(mb,wb)<<"\n";}

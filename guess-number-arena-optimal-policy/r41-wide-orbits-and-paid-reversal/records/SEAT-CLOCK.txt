@@ -1,0 +1,3 @@
+2026-12-28 21:36:50 Beijing (13:36:50 UTC) — actual research start / Linux environment receipt to root.
+2026-12-28 21:55:55.361144…21:57:26.554592 Beijing — author cold numeric replay.
+2026-12-28 21:59:00 Beijing (13:59:00 UTC) — substantive work and local verification stopped; all result-bearing code and records fixed. Only private freeze transport, read-back, and stop receipt remain. The real rest clock starts from that later seat-stop receipt sent to root, not from numeric completion.

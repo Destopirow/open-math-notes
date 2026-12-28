@@ -1,0 +1,9 @@
+world 986410 3628800 [1507, 817, 865, 7329, 37, 37, 36, 36]
+actual 11 134 140 355 356 fixed 4 separation [0, 74, 2, 44, 12, 4, 0]
+actual 20 105 114 305 305 fixed 6 separation [0, 0, 34, 48, 26, 0, 0]
+actual 21 68 68 211 221 fixed 0 separation [0, 0, 50, 18, 0, 0, 0]
+PASS independent whole universe, graft isolation, exact signed head lower, symmetry and pair split
+paid cylinders independent edge-class matrix 11 {5: (100000, 0), 6: (1000000, 0), 8: (100000000, 4721983), 9: (1000000000, 96879332)}
+paid cylinders independent edge-class matrix 20 {5: (100000, 0), 6: (1000000, 0), 8: (100000000, 1249781), 9: (1000000000, 36437483)}
+paid cylinders independent edge-class matrix 21 {5: (100000, 0), 6: (1000000, 0), 8: (100000000, 815372), 9: (1000000000, 23680285)}
+PASS independent cylinder coverage
