@@ -1,0 +1,50 @@
+width 6 words 1000000 high 0
+rank 1 1260000
+rank 2 2428000
+rank 3 787000
+rank 4 417000
+rank 5 66000
+rank 6 42000
+all high green partitions identical 0
+width 7 words 10000000 high 0
+rank 1 7560000
+rank 2 24173000
+rank 3 15260000
+rank 4 8371000
+rank 5 2296000
+rank 6 1950000
+rank 7 264000
+rank 8 108000
+rank 9 18000
+all high green partitions identical 0
+width 8 words 100000000 high 36
+rank 1 44100000
+rank 2 214737000
+rank 3 201000000
+rank 4 136349000
+rank 5 38814000
+rank 6 47105000
+rank 7 8135000
+rank 8 6756000
+rank 9 2452000
+rank 10 184000
+rank 11 332000
+rank 12 36000
+all high green partitions identical 36
+width 9 words 1000000000 high 1961
+rank 1 211974000
+rank 2 1771852000
+rank 3 2296213000
+rank 4 1859789000
+rank 5 666064000
+rank 6 772782000
+rank 7 171339000
+rank 8 160293000
+rank 9 63749000
+rank 10 8953000
+rank 11 13091000
+rank 12 3143000
+rank 13 368000
+rank 14 238000
+rank 15 152000
+all high green partitions identical 1961

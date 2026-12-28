@@ -1,0 +1,6 @@
+12 fixed predecessor pins; 46 lossless expected receipts
+nine executables built
+all shared-pivot red and green banks complete
+physical openers 221: R8075643; 220: R0156743/R0256743. Fee precommit: 219. Signed delta 0.
+exit 0 wall 125.85s
+Fresh Dot Cloud Linux directory; generated work files initially absent. JOBS=3, native GNU C++17, Python 3, Node; rebuilt all 9 executables, matched all 46 frozen receipts. Fixed predecessor API SHA verified separately for all 12 pins. Native signed results recomputed. No live game or contestant code. Subsequent additions to the readable discussion do not alter any program or input.

@@ -1,0 +1,45 @@
+width 6 split 3+4 pairs 131889 words 1000000 high 0
+rank 1 134092
+rank 2 448337
+rank 3 250451
+rank 4 107086
+rank 5 45912
+rank 6 11210
+rank 7 2342
+rank 8 470
+rank 9 70
+rank 10 30
+all high partition multiplicities identical 0
+width 7 split 3+5 pairs 906571 words 10000000 high 54
+rank 1 913783
+rank 2 3889466
+rank 3 2803343
+rank 4 1381606
+rank 5 700953
+rank 6 224166
+rank 7 63874
+rank 8 17500
+rank 9 3875
+rank 10 1156
+rank 11 224
+rank 12 40
+rank 13 14
+all high partition multiplicities identical 54
+width 8 split 3+6 pairs 6139397 words 100000000 high 2604
+rank 1 6226818
+rank 2 32818348
+rank 3 29589412
+rank 4 16448375
+rank 5 9372627
+rank 6 3698071
+rank 7 1268689
+rank 8 415026
+rank 9 113392
+rank 10 36430
+rank 11 9394
+rank 12 2536
+rank 13 706
+rank 14 138
+rank 15 30
+rank 16 8
+all high partition multiplicities identical 2604

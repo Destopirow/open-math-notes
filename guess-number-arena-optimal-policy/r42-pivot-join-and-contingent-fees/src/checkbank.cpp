@@ -1,0 +1,6 @@
+// Independent literal substring / two-positional-count re-observer. No solver or shared game header.
+#include <bits/stdc++.h>
+using namespace std;int main(){vector<string>T;string s;int wgt;while(cin>>s>>wgt){assert(wgt==1);T.push_back(s);}assert(T.size()==68);long long cells=0,nrows=0;for(int w=6;w<=9;w++)for(auto fam:{"b","green"}){bool red=string(fam)=="b";ifstream f("work/"+string(fam)+to_string(w)+".bin",ios::binary);assert(f.good());uint8_t labels[68];int h[2];long long mult=0,n=0;
+while(f.read((char*)h,8)){f.read((char*)labels,68);assert(f);string q=to_string(h[0]);q=string(w-q.size(),'0')+q;map<int,int>seen;int id=0;for(int i=0;i<68;i++){auto&t=T[i];int o=0;if(red){for(int k=w;k>=2;k--){int a=0;for(int j=0;j+k<=w;j++)a+=t.find(q.substr(j,k))!=string::npos;o=10*o+a;}}else{assert(3<=h[1]&&h[1]<w+2);for(int j=0;j<w;j++)if(q[j]==t[j])o+=j<h[1]-2?10:1;}auto [it,added]=seen.emplace(o,id);if(added)id++;assert(it->second==labels[i]);cells++;}assert(id>=12);mult+=red?h[1]:0;n++;}
+if(red){ifstream r("work/half"+to_string(w)+".out");string line;long long req=0;while(getline(r,line)){istringstream is(line);string tag;int k;long long v;if(is>>tag>>k>>v&&tag=="rank"&&k>=12)req+=v;}assert(mult==req);}
+cout<<fam<<" "<<w<<" "<<n<<" "<<mult<<"\n";nrows+=n;}assert(nrows==68766);cout<<"rows "<<nrows<<" literal target comparisons "<<cells<<"\n";}

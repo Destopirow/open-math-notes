@@ -1,0 +1,6 @@
+// Packed whole-parent physical partitions for large ranks. Low ranks use only the
+// admissible shape bound. We may safely relax the paid family to all widths.
+struct Bits{uint64_t a,b;};struct Row42{uint8_t n;Bits g[24];};vector<Row42> hirow;int rootK=12;map<tuple<Mask,int,int>,int> paidMemo;
+void load42(){for(int w=6;w<=9;w++)for(string family:{"b","green"}){string filename="work/"+family+to_string(w)+".bin";ifstream f(filename,ios::binary);assert(f.good());int head[2];vector<uint8_t>v(N);while(f.read((char*)head,8)){f.read((char*)v.data(),N);assert(f);Row42 x{};for(int i=0;i<N;i++){int k=v[i];assert(k<int(sizeof(x.g)/sizeof(*x.g)));x.n=max<int>(k+1,x.n);if(i<64)x.g[k].a|=1ull<<i;else x.g[k].b|=1ull<<(i-64);}assert(x.n>=rootK);hirow.push_back(x);}}cerr<<"high rows "<<hirow.size()<<endl;}
+int pay42(Mask m,int b,int F){int n=m.count();auto key=make_tuple(m,b,F);if(auto it=paidMemo.find(key);it!=paidMemo.end())return it->second;assert(H==0&&b>=3);
+int ceiling=split(b-2,F,30)[n][0],v=split(b-2,F,rootK-1)[n][0];if(v>=ceiling)return v;auto&t=rt(b-2,F);int table[192];for(int i=0;i<=n;i++)table[i]=t[i][0];for(auto &row:hirow){int u=0;for(int j=0;j<row.n;j++){auto z=row.g[j];int h=__builtin_popcountll(z.a&m.a[0])+__builtin_popcountll(z.b&m.a[1]);u+=table[h];}v=max(v,u);if(v==ceiling)break;}assert(v<=ceiling);return paidMemo[key]=v;}

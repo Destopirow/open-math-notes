@@ -1,0 +1,12 @@
+width 1 independent bins 1 gate 0 expected 0
+independent complete fresh bank 1 rows 1
+width 2 independent bins 7 gate 0 expected 0
+independent complete fresh bank 2 rows 46
+width 3 independent bins 22 gate 64 expected 64
+independent complete fresh bank 3 rows 298
+width 4 independent bins 50 gate 191 expected 191
+independent complete fresh bank 4 rows 2122
+width 7 independent bins 74 gate 6749 expected 6749
+independent complete fresh bank 7 rows 46814
+target 0 0 0 1 0
+target 1 0 0 2 0
