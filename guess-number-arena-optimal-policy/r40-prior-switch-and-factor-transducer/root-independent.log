@@ -1,0 +1,8 @@
+world 986410 3628800 [1507, 817, 865, 7329, 37, 37, 36, 36]
+54 true M864 sites, 12 disjoint gains, 459 paid witnesses: Counter({(817, 'budget cap', True): 24, (817, 'fresh+paid rank', True): 13, (1507, 'fresh+paid rank', True): 5, (1507, 'budget cap', True): 5, (1507, 'paid automaton', True): 4, (1507, 'outside small-mask census', False): 3})
+seven 3 196 197 197
+seven 21 191 193 193
+seven 10 218 218 218
+prior 48 thresholds 576 word witnesses 19 exact rational support and forced hull validated
+prior 49 thresholds 1760 word witnesses 39 exact rational support and forced hull validated
+PASS independent literal and affine prior envelope

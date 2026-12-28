@@ -1,0 +1,8 @@
+#include "solver.hpp"
+int main(int argc,char**argv){setup();assert(H<10);int F=222,b=7,goal=stoi(argv[1]);for(int w:{1,2,3,4,6,7})build(w);for(int w:{5,8})build(w,true);sortRows();
+struct Cnd {int u,w,id;}; vector<Cnd> pool;
+for(int w:{1,2,3,4,6}){auto&t=rt(b-1,F^(1<<w));int mx=0,n=0;for(int i=0;i<(int)B[w].q.size();i++){int u=0;for(U g:cells(ALL,w,i))u+=val(t,g);mx=max(mx,u);if(u>=goal)pool.push_back({u,w,i}),n++;}cerr<<"sieve w "<<w<<" cap "<<mx<<" candidates "<<n<<endl;}sort(pool.begin(),pool.end(),[](auto a,auto c){return make_tuple(-a.u,a.w,a.id)<make_tuple(-c.u,c.w,c.id);});cerr<<"all first sieve "<<pool.size()<<endl;
+int top=goal-1,roof=top;vector<Cnd> second;for(auto e:pool){int f=F^(1<<e.w),u=0;for(U g:cells(ALL,e.w,e.id))u+=cap1(g,b-1,f);if(u>=goal)second.push_back({u,e.w,e.id});cout<<"gate "<<e.w<<" "<<B[e.w].q[e.id].code<<" "<<e.u<<" "<<u<<" "<<B[e.w].mult[e.id]<<"\n";}sort(second.begin(),second.end(),[](auto a,auto c){return make_tuple(-a.u,a.w,a.id)<make_tuple(-c.u,c.w,c.id);});cerr<<"second sieve "<<second.size()<<endl;
+for(auto e:second){if(e.u<top)break;int w=e.w,f=F^(1<<w),l=0,h=0,z=B[w].q[e.id].code;auto gs=cells(ALL,w,e.id);for(U g:gs){auto a=solve(g,b-1,f);l+=a.l;h+=a.h;}cout<<"price "<<w<<" "<<z<<" "<<e.u<<" "<<l<<" "<<h<<" "<<B[w].mult[e.id]<<endl;roof=max(roof,h);if(l>=top){top=l;string s;bool first=true;for(U g:gs){auto p=plan(g,b-1,f);if(p!="null"){if(!first)s+=",";first=false;s+="[\""+T[ix(g)]+"\","+p+"]";}}cout<<"witness "<<w<<" "<<z<<" ["<<K(z%10,w)<<",\""<<word(w,z)<<"\",["<<s<<"]]"<<endl;}}
+cout<<"top "<<top<<" upper "<<roof<<" paid-cap "<<(b-2)*wt(ALL)<<"\n";cerr<<"END states "<<prices.size()<<" conditioned "<<capa.size()<<endl;
+}

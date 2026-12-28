@@ -1,0 +1,5 @@
+Author-side original numerical reconstruction, Dot Cloud Linux x86_64.
+Clean directory with no work outputs and no archived raw expectations. Lanes seven, mixed, paid, tight and drift compiled and ran from zero. JOBS=3; GCC 14.2, Python 3.12.16, Node 24.24. Exit status 0; final line PASS all.
+Compared after completion: every one of 78 canonical stdout/stderr files byte-exact to the archived raw record, plus the two installed policies, ledger and tilt table byte-exact. Numerical and replay src/ files byte-checked. Supplemental labelled-allocation enumeration: 90 exact forced/unrestricted checks passed on these cold results. The packaged driver additionally clears the optional inherited cut environment and invokes this supplemental check at the end.
+Native routing: 986410 names / 3628800 mass. Twelve actual grafts: +13 and +12. Result [15465693,21318993]/10!; fixed4 [1200826,1260467]. Paid lower policies replayed: 459.
+This is an author reconstruction, not independent root A/B verification.

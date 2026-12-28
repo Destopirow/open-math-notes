@@ -1,0 +1,81 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "commit": "269f978830c568cb216dff4fff17c3765f4d9f43",
+  "pins": {
+    "up/installed-817.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/plans/installed-817.json",
+      "sha256": "83aaf78d6a9d8e791864ec46cb1ac0bcf7969fdc60d95113972a0bdeacefcea9",
+      "blob": "5e8987beb531bda0425ccad953a2720bc9e2a7db"
+    },
+    "up/native.cjs": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/native.cjs",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8"
+    },
+    "up/installed-865.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/installed-865.json",
+      "sha256": "b68e191b6ca1a2be0d7dfab7f86e4756a470f34baa66b039dce9f5e928ae04ae",
+      "blob": "bde6ff83277240166e067fee21ba88901d800607"
+    },
+    "up/installed-1507.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/installed-1507.json",
+      "sha256": "07df3569b78d764cc229eeba7d41f0c522e5680f6ec77a0bb8b09a3e62ed4b90",
+      "blob": "6b51b874fa596843f3476f1a7c7613d2f238710a"
+    },
+    "up/r37-7329.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/r37-7329.json",
+      "sha256": "76d22e0da40ff85c090a1cad6af1b22f82e1e96e8a1a32acdcf9a35bbbd730fb",
+      "blob": "94deb14ce9e209d49a943b4a058549333a1ad754"
+    },
+    "up/r39-ledger.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/records/ledger.json",
+      "sha256": "6b02bb1c585ee6be9bc7e4fcd10b6a4f46711c2fb343b0bc64ad7989a27d6a94",
+      "blob": "b940f2b149b2c137ba31573212d6ef883cf0ded2"
+    },
+    "up/basis/865.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/865.json",
+      "sha256": "83deaa078650bdd23061392fc71428b2e05fca74a588c4567978f1f9e7d14cae",
+      "blob": "bf618fa3c725cbff7a1c1738ddc02eb33ef41174"
+    },
+    "up/basis/names-1507.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/names-1507.json",
+      "sha256": "41d9c43c8d7925e40c2b187160689bdedc057b4e3f108eef5e3a5795eb6f22e6",
+      "blob": "892a2331b17b86ef2461f2c9a156be474f4d8b1d"
+    },
+    "up/basis/names-7329.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/names-7329.json",
+      "sha256": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079",
+      "blob": "059c86494cdf6f2cdb2784388b6a62b0e9428646"
+    },
+    "up/basis/names-865.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/names-865.json",
+      "sha256": "32eaf6101321dcdea8caae7ca765f4a2acd2d9ed6581c6eb8ba5c89a6f7e7fe9",
+      "blob": "8ba76b28908be459a41dba716a3a72fb6fc7b217"
+    },
+    "up/basis/1507.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/1507.json",
+      "sha256": "97a0e94f700f003bafd1e9807eca9f3d98f3421a55588f7097087cb7f6b84a1f",
+      "blob": "b9f90c19307e4f75a794e12ed629f76a5103655a"
+    },
+    "up/basis/B2.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/B2.json",
+      "sha256": "70584b040e2b9cae6ec93bf553a428cda05bfa78c780428e2a52c1e28bdd70b4",
+      "blob": "27326eb12952c42ced33e88eeb4d587b310bd986"
+    },
+    "up/basis/817.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/817.json",
+      "sha256": "eb067b5a16642487d38f36bf9d890e3ae4d67990ab295d601c5ac53ead52124d",
+      "blob": "364e17a01d00c0501da5e25eac677be2b8613361"
+    },
+    "up/basis/physical.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/physical.json",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de",
+      "blob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8"
+    },
+    "up/basis/names-817.json": {
+      "path": "guess-number-arena-optimal-policy/r39-paid-factor-cover-and-nonnested-recourse/up/basis/names-817.json",
+      "sha256": "69fcd9ab8dca3c1ceef0f4c8c1a5c98881b79c365b3fbdd937c4e119078aef5d",
+      "blob": "92c80edc6ae9790368c36f9b32951edd3ab64662"
+    }
+  }
+}
