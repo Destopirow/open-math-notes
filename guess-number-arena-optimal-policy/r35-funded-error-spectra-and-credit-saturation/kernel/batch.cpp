@@ -1,0 +1,2 @@
+#include "exact.hpp"
+int main(int argc,char**argv){string t;int w,z;while(cin>>t>>w>>z){T.push_back(t);W.push_back(w);col.push_back(z);H+=w==2;}N=T.size();init();ifstream f(argv[1]);int b,e,cap,goal;while(f>>b>>e>>cap>>goal){ex[b][62].erase(all);pmask=all;pb=b;pF=62;rootE=e;paidRootCap=cap;int u=solve(all,b,62,goal,true);auto&a=ex[b][62][all];if(a.lb!=a.ub){u=solve(all,b,62,a.lb+1,true);}if(a.lb!=u){cerr<<"gap "<<a.lb<<" "<<u<<endl;return 3;}cout<<b<<" "<<e<<" "<<cap<<" "<<goal<<" "<<a.lb<<" "<<a.ub<<" "<<states<<" "<<pricecalls<<" "<<leaves<<" "<<a.p<<endl;}return 0;}

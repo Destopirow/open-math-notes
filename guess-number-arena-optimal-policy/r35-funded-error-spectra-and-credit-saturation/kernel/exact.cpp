@@ -1,0 +1,2 @@
+#include "exact.hpp"
+int main(int argc,char**argv){string t;int w,z;while(cin>>t>>w>>z){T.push_back(t);W.push_back(w);col.push_back(z);H+=w==2;}N=T.size();init();pmask=all;int cc=stoi(argv[1]);if(cc==1)pmask=blue;if(cc==0)pmask=all^blue;pb=stoi(argv[2]);pF=argc>6?stoi(argv[6]):62;rootE=stoi(argv[3]);paidRootCap=stoi(argv[4]);int goal=stoi(argv[5]);logpay=argc>7;int u=solve(pmask,pb,pF,goal,true);auto &a=ex[pb][pF][pmask];cout<<cc<<" "<<pb<<" "<<rootE<<" "<<goal<<" "<<a.lb<<" "<<u<<" "<<states<<" "<<pricecalls<<" "<<leaves<<" "<<a.p<<endl;}

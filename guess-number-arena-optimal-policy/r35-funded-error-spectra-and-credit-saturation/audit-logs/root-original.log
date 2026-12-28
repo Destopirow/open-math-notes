@@ -1,0 +1,10 @@
+Actual 39/41 cells, 34 per-error witnesses, oracle/replay and finite horizons; 986410 names, 43 site certificates, both complete 865 charts, net +5: PASS.
+Independent tiny-game checks: credit slopes 7920 clean saturations 3879 charged residual defects 37395
+Actual 39/41 cells, 34 per-error witnesses, oracle/replay and finite horizons; 986410 names, 43 site certificates, both complete 865 charts, net +5: PASS.
+Independent tiny-game checks: credit slopes 7920 clean saturations 3879 charged residual defects 37395
+All-width paid envelopes PASS 39
+All-width paid envelopes PASS 41
+Unrestricted, complete disclosure and four old-label/repeat values PASS 39
+Unrestricted, complete disclosure and four old-label/repeat values PASS 41
+Remaining-credit or held-out-error curves PASS 39 fresh/high/low
+Remaining-credit or held-out-error curves PASS 41 fresh/high/low
