@@ -1,0 +1,3 @@
+'use strict';const E=require('./native.cjs');
+function spell(C,k0,q0,w){let J=C.map(t=>E.obs(k0,q0,t)),rows=[];let ids=new Map;J=J.map(n=>{if(!ids.has(n))ids.set(n,ids.size);return ids.get(n)});let K=Math.max(...J)+1,sc=[0,0,0,0],count=0;for(let x=0;x<10**w;x++){let q=String(x).padStart(w,'0');for(let k of [137,138,139,...(w===1?[128]:Array.from({length:w-1},(_,i)=>129+i))]){let a=new Map(),b=new Map(),ok=true;count++;for(let i=0;i<C.length;i++){let y=E.obs(k,q,C[i]),j=J[i];if(a.has(y)&&a.get(y)!==j||b.has(j)&&b.get(j)!==y){ok=false;break}a.set(y,j);b.set(j,y)}if(ok){rows.push([k,q]);sc[k<137?3:k-137]++}}}return {w,count,rank:K,byMode:sc,rows}}
+module.exports={spell};

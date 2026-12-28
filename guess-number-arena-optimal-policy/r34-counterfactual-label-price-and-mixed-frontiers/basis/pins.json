@@ -1,0 +1,93 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "directory": "guess-number-arena-optimal-policy/r33-midpoint-response-cover-and-exact-fortyseven",
+  "ref": "749df2f1814ed8de6b78419f7ee0e48004ffcf32",
+  "manifest": "b94f52435d270e54a1db2f70d5e9505192515209",
+  "files": [
+    {
+      "source": "policies/1507.json",
+      "local": "predecessor/1507.json",
+      "blob": "8b5335c714f761476d18ddf5d3abefc080da64f8"
+    },
+    {
+      "source": "basis/names-1507.json",
+      "local": "basis/names-1507.json",
+      "blob": "892a2331b17b86ef2461f2c9a156be474f4d8b1d"
+    },
+    {
+      "source": "policies/817.json",
+      "local": "predecessor/817.json",
+      "blob": "364e17a01d00c0501da5e25eac677be2b8613361"
+    },
+    {
+      "source": "basis/names-817.json",
+      "local": "basis/names-817.json",
+      "blob": "92c80edc6ae9790368c36f9b32951edd3ab64662"
+    },
+    {
+      "source": "policies/865.json",
+      "local": "predecessor/865.json",
+      "blob": "c9d5f92d9b7ccfe6f6ff0bd562a008328b34bc3d"
+    },
+    {
+      "source": "basis/names-865.json",
+      "local": "basis/names-865.json",
+      "blob": "8ba76b28908be459a41dba716a3a72fb6fc7b217"
+    },
+    {
+      "source": "policies/7329.json",
+      "local": "predecessor/7329.json",
+      "blob": "1b75ddf611d8d5763a8ff0b34db527c945c3bb0f"
+    },
+    {
+      "source": "basis/names-7329.json",
+      "local": "basis/names-7329.json",
+      "blob": "059c86494cdf6f2cdb2784388b6a62b0e9428646"
+    },
+    {
+      "source": "native.cjs",
+      "local": "native.cjs",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8"
+    },
+    {
+      "source": "market.cjs",
+      "local": "market.cjs",
+      "blob": "de356c0da4aaf41bb215a2b54e0a48e19b72a3f1"
+    },
+    {
+      "source": "cover-ranked.cjs",
+      "local": "cover-ranked.cjs",
+      "blob": "29d0debff8dfbc329e67cd867b639a2652af05d6"
+    },
+    {
+      "source": "inherit.cjs",
+      "local": "inherit.cjs",
+      "blob": "0aae90383a1f635edc74a623ec7555b258cdc0a5"
+    },
+    {
+      "source": "basis/physical.json",
+      "local": "basis/physical.json",
+      "blob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8"
+    },
+    {
+      "source": "basis/B2.json",
+      "local": "basis/B2.json",
+      "blob": "27326eb12952c42ced33e88eeb4d587b310bd986"
+    },
+    {
+      "source": "charts/witness-865-4765413.json",
+      "local": "basis/witness-865-4765413.json",
+      "blob": "0366d2e6547fb46820699ccc30fc7734c709884b"
+    },
+    {
+      "source": "charts/witness-1259-825264.json",
+      "local": "basis/witness-1259-825264.json",
+      "blob": "245ceab63d433a2ce39ed9a81ff50a04e80a6737"
+    },
+    {
+      "source": "charts/witness-1132-280584.json",
+      "local": "basis/witness-1132-280584.json",
+      "blob": "77bf39e62dbe7860ea2569e3f866328d203f2422"
+    }
+  ]
+}
