@@ -1,0 +1,677 @@
+{
+  "ga": "80655431",
+  "limit": 30,
+  "original_signed": [
+    21752,
+    7258,
+    48,
+    23
+  ],
+  "compiled_signed": [
+    21865,
+    7289,
+    17,
+    23
+  ],
+  "trials": 10680908,
+  "valid": 4954544,
+  "uniq": 487520,
+  "dedup": 4467024,
+  "potential": 43,
+  "substitutions": [
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "5018643",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 10,
+      "first": "046857321",
+      "b": 3,
+      "M": 976,
+      "from": [
+        139,
+        "03271",
+        6
+      ],
+      "to": [
+        137,
+        "112",
+        4
+      ],
+      "best_without": 16,
+      "value": 17,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "1864503",
+      "b": 2,
+      "M": 984,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 2,
+      "value": 4,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 9,
+      "first": "416750382",
+      "b": 3,
+      "M": 976,
+      "from": [
+        139,
+        "76850",
+        5
+      ],
+      "to": [
+        138,
+        "172",
+        4
+      ],
+      "best_without": 14,
+      "value": 15,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 5,
+      "first": "1460583",
+      "b": 3,
+      "M": 988,
+      "from": [
+        139,
+        "58371",
+        4
+      ],
+      "to": [
+        139,
+        "58324",
+        4
+      ],
+      "best_without": 10,
+      "value": 11,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "8510643",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 10,
+      "first": "605124378",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        139,
+        "385718432",
+        9
+      ],
+      "to": [
+        138,
+        "172",
+        4
+      ],
+      "best_without": 21,
+      "value": 22,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "6058143",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "2",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "8651043",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 5,
+      "value": 6,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "8150643",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 3,
+      "C": 5,
+      "first": "845260317",
+      "b": 5,
+      "M": 992,
+      "from": [
+        138,
+        "172",
+        3
+      ],
+      "to": [
+        131,
+        "0740",
+        4
+      ],
+      "best_without": 21,
+      "value": 22,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "1863540",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "786154023",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        138,
+        "21",
+        2
+      ],
+      "to": [
+        139,
+        "021",
+        3
+      ],
+      "best_without": 8,
+      "value": 10,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "3168540",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "2",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 4,
+      "C": 3,
+      "first": "3861540",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        138,
+        "72",
+        3
+      ],
+      "best_without": 5,
+      "value": 15,
+      "delta_over_descendants": 10
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "0561843",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "0185643",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        139,
+        "3218",
+        3
+      ],
+      "to": [
+        138,
+        "72",
+        3
+      ],
+      "best_without": 12,
+      "value": 13,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "516084327",
+      "b": 3,
+      "M": 1012,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "7",
+        2
+      ],
+      "best_without": 2,
+      "value": 4,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "276085314",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 3,
+      "value": 6,
+      "delta_over_descendants": 3
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "1568043",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "1605843",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "6185043",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        139,
+        "3218",
+        3
+      ],
+      "to": [
+        138,
+        "72",
+        3
+      ],
+      "best_without": 12,
+      "value": 13,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "3086541",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        139,
+        "123",
+        3
+      ],
+      "to": [
+        138,
+        "72",
+        3
+      ],
+      "best_without": 12,
+      "value": 13,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "8306542",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 3,
+      "C": 5,
+      "first": "1046583",
+      "b": 5,
+      "M": 976,
+      "from": [
+        139,
+        "83710",
+        4
+      ],
+      "to": [
+        137,
+        "112",
+        4
+      ],
+      "best_without": 28,
+      "value": 30,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "4016583",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 7,
+      "value": 9,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 3,
+      "C": 2,
+      "first": "4086513",
+      "b": 5,
+      "M": 976,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 9,
+      "value": 12,
+      "delta_over_descendants": 3
+    },
+    {
+      "depth": 3,
+      "C": 5,
+      "first": "8146503",
+      "b": 5,
+      "M": 976,
+      "from": [
+        139,
+        "03714",
+        4
+      ],
+      "to": [
+        137,
+        "112",
+        4
+      ],
+      "best_without": 28,
+      "value": 30,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "1056843",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 6,
+      "value": 12,
+      "delta_over_descendants": 6
+    },
+    {
+      "depth": 4,
+      "C": 2,
+      "first": "1048563",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        128,
+        "2",
+        2
+      ],
+      "best_without": 6,
+      "value": 12,
+      "delta_over_descendants": 6
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "6041583",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "1",
+        2
+      ],
+      "best_without": 4,
+      "value": 8,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "1084563",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 5,
+      "value": 6,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 3,
+      "C": 6,
+      "first": "5086143",
+      "b": 5,
+      "M": 992,
+      "from": [
+        138,
+        "127",
+        4
+      ],
+      "to": [
+        137,
+        "2111",
+        4
+      ],
+      "best_without": 30,
+      "value": 31,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "8604513",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "7",
+        2
+      ],
+      "best_without": 5,
+      "value": 6,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 5,
+      "C": 2,
+      "first": "6013548",
+      "b": 2,
+      "M": 1008,
+      "from": [
+        "hold"
+      ],
+      "to": [
+        137,
+        "1",
+        2
+      ],
+      "best_without": 2,
+      "value": 4,
+      "delta_over_descendants": 2
+    }
+  ]
+}

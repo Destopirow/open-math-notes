@@ -1,0 +1,5 @@
+25-cell factor pairs 17 possible refiners 0
+reference 03455687 distinct factor-pairs 32699
+3 reps 692871 spellings 100000000 survivors 0 spelled 0 ordered 0
+4 reps 692871 spellings 100000000 survivors 24 spelled 25920 ordered 24
+5 reps 692871 spellings 100000000 survivors 0 spelled 0 ordered 0

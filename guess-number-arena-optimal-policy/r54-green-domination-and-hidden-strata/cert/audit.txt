@@ -1,0 +1,1 @@
+Exact independent signed profile counts verified: 90 pair witnesses, 46 complete failed equal-color matchings, 73 width-specific reply decks.

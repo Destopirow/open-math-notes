@@ -1,0 +1,283 @@
+{
+  "ga": "80655431",
+  "limit": 30,
+  "original_signed": [
+    21709,
+    7250,
+    56,
+    23
+  ],
+  "compiled_signed": [
+    21752,
+    7258,
+    48,
+    23
+  ],
+  "trials": 9377627,
+  "valid": 4505,
+  "uniq": 1010,
+  "dedup": 3495,
+  "potential": 13,
+  "substitutions": [
+    {
+      "depth": 4,
+      "C": 6,
+      "first": "0864513",
+      "b": 3,
+      "M": 976,
+      "from": [
+        138,
+        "27612",
+        3
+      ],
+      "to": [
+        138,
+        "28017",
+        4
+      ],
+      "best_without": 10,
+      "value": 11,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 3,
+      "first": "4861503",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        137,
+        "1",
+        2
+      ],
+      "to": [
+        138,
+        "17",
+        3
+      ],
+      "best_without": 11,
+      "value": 15,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 5,
+      "C": 3,
+      "first": "0361548",
+      "b": 3,
+      "M": 1016,
+      "from": [
+        137,
+        "2",
+        2
+      ],
+      "to": [
+        138,
+        "71",
+        3
+      ],
+      "best_without": 7,
+      "value": 10,
+      "delta_over_descendants": 3
+    },
+    {
+      "depth": 3,
+      "C": 4,
+      "first": "036754128",
+      "b": 5,
+      "M": 976,
+      "from": [
+        139,
+        "82821",
+        3
+      ],
+      "to": [
+        139,
+        "28541",
+        4
+      ],
+      "best_without": 14,
+      "value": 16,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 2,
+      "C": 4,
+      "first": "386754021",
+      "b": 6,
+      "M": 960,
+      "from": [
+        139,
+        "5402",
+        3
+      ],
+      "to": [
+        139,
+        "54120",
+        4
+      ],
+      "best_without": 18,
+      "value": 20,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 5,
+      "first": "0615843",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        139,
+        "327",
+        3
+      ],
+      "to": [
+        136,
+        "272222222",
+        5
+      ],
+      "best_without": 11,
+      "value": 12,
+      "delta_over_descendants": 1
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "056274381",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        138,
+        "4381",
+        3
+      ],
+      "to": [
+        138,
+        "2371",
+        4
+      ],
+      "best_without": 10,
+      "value": 18,
+      "delta_over_descendants": 8
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "210584367",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        138,
+        "2127",
+        3
+      ],
+      "to": [
+        138,
+        "2467",
+        4
+      ],
+      "best_without": 13,
+      "value": 15,
+      "delta_over_descendants": 2
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "6815043",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        138,
+        "12",
+        3
+      ],
+      "to": [
+        138,
+        "172",
+        4
+      ],
+      "best_without": 14,
+      "value": 18,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 4,
+      "C": 3,
+      "first": "5016843",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        139,
+        "32",
+        2
+      ],
+      "to": [
+        138,
+        "72",
+        3
+      ],
+      "best_without": 8,
+      "value": 12,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 2,
+      "C": 6,
+      "first": "6084513",
+      "b": 6,
+      "M": 928,
+      "from": [
+        139,
+        "513273",
+        4
+      ],
+      "to": [
+        139,
+        "375132",
+        5
+      ],
+      "best_without": 32,
+      "value": 38,
+      "delta_over_descendants": 6
+    },
+    {
+      "depth": 4,
+      "C": 5,
+      "first": "8641503",
+      "b": 4,
+      "M": 1000,
+      "from": [
+        139,
+        "3150",
+        3
+      ],
+      "to": [
+        138,
+        "2371",
+        4
+      ],
+      "best_without": 15,
+      "value": 19,
+      "delta_over_descendants": 4
+    },
+    {
+      "depth": 4,
+      "C": 4,
+      "first": "6083542",
+      "b": 4,
+      "M": 1008,
+      "from": [
+        137,
+        "112",
+        3
+      ],
+      "to": [
+        138,
+        "721",
+        4
+      ],
+      "best_without": 16,
+      "value": 18,
+      "delta_over_descendants": 2
+    }
+  ]
+}

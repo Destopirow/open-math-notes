@@ -1,0 +1,22 @@
+{
+  "ga": "80655437",
+  "limit": 30,
+  "original_signed": [
+    21989,
+    7301,
+    7,
+    21
+  ],
+  "compiled_signed": [
+    21989,
+    7301,
+    7,
+    21
+  ],
+  "trials": 8128232,
+  "valid": 3381,
+  "uniq": 867,
+  "dedup": 2514,
+  "potential": 0,
+  "substitutions": []
+}

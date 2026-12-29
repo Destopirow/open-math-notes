@@ -1,0 +1,82 @@
+{
+  "g": "80655431",
+  "public_first_then_template": [
+    0,
+    2388,
+    20019
+  ],
+  "paid_first_then_template": [
+    [
+      1,
+      1782,
+      12938
+    ],
+    [
+      2,
+      1728,
+      12090
+    ],
+    [
+      3,
+      1458,
+      9880
+    ],
+    [
+      4,
+      1442,
+      7525
+    ],
+    [
+      5,
+      1346,
+      6501
+    ],
+    [
+      6,
+      1212,
+      6416
+    ],
+    [
+      7,
+      1182,
+      6361
+    ],
+    [
+      8,
+      1182,
+      6361
+    ],
+    [
+      9,
+      1182,
+      6361
+    ]
+  ],
+  "native_delayed": {
+    "val": 21865,
+    "lit": [
+      21865,
+      7289,
+      17,
+      23
+    ],
+    "changes": []
+  },
+  "free_delayed": {
+    "val": 22407,
+    "changes": [
+      {
+        "dep": 0,
+        "first": "012564378",
+        "b": 8,
+        "M": 768,
+        "short": 303,
+        "long": 7026,
+        "prior_best": 21993,
+        "after": 22407,
+        "reveal": 0
+      }
+    ]
+  },
+  "scope": "only declared template choices; free mixed-stratum label is counterfactual"
+}
