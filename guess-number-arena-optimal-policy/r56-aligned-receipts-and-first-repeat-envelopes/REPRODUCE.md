@@ -1,0 +1,12 @@
+# Cold reproduction
+
+Prerequisites: Linux or similar with Python 3, C++17 plus the GNU standard-library headers and Node. Offline; no dependencies downloaded. From this directory:
+
+    sha256sum -c MANIFEST.sha256
+    sh replay.sh
+
+The replay compiles in a fresh temporary directory, obtains all 986,410 names and all real opening posteriors by the rules, regenerates every published cert/ file from the frozen inputs, and compares the bytes. No browser, local user environment, model, or competitor software is involved. A second C++ implementation independently prices the all-fresh/first-repeat upper from decimal words; Python signs every Y9 target and a separate JS interpreter checks the old/new C12 signed tuples, including actual zero-cost-at-the-end identification for each safe C12 terminal and two full-root route checks. The two independent upper codes share the *mathematical* relaxation; for late repeated-color profiles the explicit upper caps are proved in PROOF.md and computed from the full physical word joins, not divined by the second code. This is not a claim of two independently written complete large-RED search engines.
+
+cert/*all.front lists each nontrivial frontier by address, observed second reply, b, paid-width bit mask, old score, n and actual names. cert/*all.out: address, reply, n, b, mask, old score, constructed score, rigorous upper, original Bellman memo-state/edge counters, and a physical candidate plan. When constructed score is lower than old, retain the old. Supplied counts of memo states apply to the first solver, not every later test. For full actual receipt totals see *.envelope.json and signed.json. *.plan.json is cutoff policy; *.best.json is final actual retrained policy. *.red/*.sep list standalone separator tests at initially unclosed gates, not whole policies. *.late gives the last two bounded-repeat addresses on each side. *.mix.json includes all 14 actual second receipts and candidate count. coupling.json contains all twelve digitwise couplings, separate free-assignment ranges, and the sorted-pair ranges conditional on alignment.
+
+Optional diagnostic (not used in the proof): run python3 src/prepare.py /tmp/YOUR-EMPTY-DIR; compile src/train.cpp with c++ -O3 -std=c++17, run TRAIN /tmp/YOUR-EMPTY-DIR/B11.txt OUT 120 3 for an exploratory bank; its output is heuristic and sensitive to bank size. All certs are produced by replay.sh irrespective of this optional diagnostic.

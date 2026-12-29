@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,794, 21,318,993] / 10!**, approximately [4.26195822, 5.87494296].
+**[15,465,821, 21,318,993] / 10!**, approximately [4.26196566, 5.87494296].
+
+[Aligned receipts and first-repeat envelopes (R56, +27)](r56-aligned-receipts-and-first-repeat-envelopes/README.md), [independent audit](r56-aligned-receipts-and-first-repeat-envelopes/INDEPENDENT-AUDIT.md): The installed A C12 subtree improves 21,989→22,016, so canonical **[15,465,821,21,318,993]/10!**. Actual B C12 21,926→21,950 is not added; fixing original branches until first ≤12 names, A/B true (1,1) exact optima 3,409/3,390. Exact crossing-substring RED joins and first-repeat ambiguity envelopes; no new global upper. Fixed-four unchanged. Independent AI audit, not human peer review.
 
 [B3 four-credit sectional upper and common-word menus](codex63-window3-four-credit-upper-and-common-menu/README.md), [independent audit](codex63-window3-four-credit-upper-and-common-menu/INDEPENDENT-AUDIT.md): Current fixed-four **[1,200,826,1,254,310]**, gap 53,484; upper decreases 6,157 across 389 improved classes and at least 470 histories, with unknown multiplicities conservatively counted once. No new exact closure, keep 1,253 histories/673 classes. Restricted common/cut-specific/independent menu values 2,734/2,834/2,933 and exactly ten equality-shape words for the specified cover. Unrestricted interval and native policy unchanged. Independent AI audit, not human peer review.
 
