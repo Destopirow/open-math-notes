@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,821, 21,318,993] / 10!**, approximately [4.26196566, 5.87494296].
+**[15,465,833, 21,318,993] / 10!**, approximately [4.26196897, 5.87494296].
+
+[Three-address replacement ceiling and conditional RED joins (R57, +12)](r57-three-address-ceiling-and-crossing-red/README.md), [independent audit](r57-three-address-ceiling-and-crossing-red/INDEPENDENT-AUDIT.md): A C12 22,016→22,028, canonical **[15,465,833,21,318,993]/10!**. B=21,972; three disjoint actual 51/55/54-name cells jointly gain at most 43 with ancestors fixed, cannot beat A; exact middle paid-first 99. Fixed-four unchanged; no new global upper. Independent AI audit, not human peer review.
 
 [Aligned receipts and first-repeat envelopes (R56, +27)](r56-aligned-receipts-and-first-repeat-envelopes/README.md), [independent audit](r56-aligned-receipts-and-first-repeat-envelopes/INDEPENDENT-AUDIT.md): The installed A C12 subtree improves 21,989→22,016, so canonical **[15,465,821,21,318,993]/10!**. Actual B C12 21,926→21,950 is not added; fixing original branches until first ≤12 names, A/B true (1,1) exact optima 3,409/3,390. Exact crossing-substring RED joins and first-repeat ambiguity envelopes; no new global upper. Fixed-four unchanged. Independent AI audit, not human peer review.
 

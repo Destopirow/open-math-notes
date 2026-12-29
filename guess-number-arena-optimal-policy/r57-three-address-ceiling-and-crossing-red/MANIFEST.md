@@ -1,0 +1,3 @@
+# Contents
+
+MANIFEST.sha256 hashes all other files (including this index). README, PROOF, NATIVE, WORKED-EXAMPLE, SOURCES, HANDOFF, AUTHOR-CHECK and REPRODUCE describe the claims, source and independent audit path. Inputs are our pinned earlier game policies, original terminal implementation, sibling tables and finite physical training proposals. cert contains both complete resulting trees, both hull diagnostic files, signed full-prior receipts, the literal paid witnesses, unrestricted ceilings and all raw-computation commitments. src and replay.sh are the stand-alone source and replay entry point.
