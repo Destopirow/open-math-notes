@@ -1,0 +1,68 @@
+fresh 1 40 6
+fresh 2 400 96
+fresh 3 5000 685
+fresh 5 700000 41777
+U3(77) 55
+cell 1 n 19 stock 14 threshold 26 best explicitly priced 26 G/R 0/427 R joins 29527713
+cell 2 n 15 stock 14 threshold 24 best explicitly priced 22 G/R 0/2 R joins 38714383
+cell 3 n 13 stock 14 threshold 24 best explicitly priced 0 G/R 0/0 R joins 32236874
+cell 4 n 19 stock 38 threshold 32 best explicitly priced 0 G/R 0/0 R joins 29527713
+cell 5 n 20 stock 38 threshold 35 best explicitly priced 0 G/R 0/0 R joins 42183193
+cell 6 n 12 stock 38 threshold 23 best explicitly priced 0 G/R 0/0 R joins 16610143
+cell 7 n 13 stock 14 threshold 24 best explicitly priced 0 G/R 0/0 R joins 26718054
+cell 8 n 21 stock 38 threshold 35 best explicitly priced 0 G/R 0/0 R joins 41916779
+cell 9 n 20 stock 14 threshold 30 best explicitly priced 27 G/R 2/2 R joins 52438322
+cell 10 n 18 stock 14 threshold 28 best explicitly priced 27 G/R 0/2 R joins 63076697
+cell 11 n 19 stock 14 threshold 28 best explicitly priced 25 G/R 0/20 R joins 27101754
+cell 12 n 21 stock 14 threshold 31 best explicitly priced 30 G/R 0/7 R joins 72811260
+cell 13 n 20 stock 14 threshold 31 best explicitly priced 30 G/R 0/1 R joins 65259816
+cell 14 n 21 stock 14 threshold 29 best explicitly priced 29 G/R 3/185 R joins 65825805
+cell 15 n 20 stock 14 threshold 28 best explicitly priced 28 G/R 21/131 R joins 72296336
+cell 16 n 17 stock 14 threshold 29 best explicitly priced 0 G/R 0/0 R joins 56985771
+cell 17 n 19 stock 14 threshold 30 best explicitly priced 0 G/R 0/0 R joins 58311133
+cell 18 n 20 stock 14 threshold 29 best explicitly priced 28 G/R 8/10 R joins 71934850
+cell 19 n 19 stock 14 threshold 26 best explicitly priced 26 G/R 232/1692 R joins 68458711
+cell 20 n 19 stock 14 threshold 26 best explicitly priced 25 G/R 231/1682 R joins 75654060
+cell 21 n 21 stock 14 threshold 29 best explicitly priced 29 G/R 66/165 R joins 59882022
+cell 22 n 20 stock 14 threshold 29 best explicitly priced 28 G/R 9/12 R joins 72208906
+cell 23 n 19 stock 14 threshold 25 best explicitly priced 25 G/R 914/9143 R joins 68366955
+cell 24 n 21 stock 14 threshold 29 best explicitly priced 29 G/R 68/169 R joins 65436883
+cell 25 n 18 stock 14 threshold 27 best explicitly priced 27 G/R 25/21 R joins 44782793
+cell 26 n 20 stock 14 threshold 29 best explicitly priced 29 G/R 1/20 R joins 73087422
+cell 27 n 20 stock 14 threshold 28 best explicitly priced 28 G/R 0/189 R joins 41446949
+cell 28 n 21 stock 14 threshold 30 best explicitly priced 29 G/R 6/24 R joins 59398683
+cell 29 n 21 stock 14 threshold 29 best explicitly priced 29 G/R 31/129 R joins 78907396
+cell 30 n 21 stock 14 threshold 28 best explicitly priced 28 G/R 0/211 R joins 23687029
+cell 31 n 16 stock 14 threshold 24 best explicitly priced 24 G/R 0/105 R joins 22501130
+cell 32 n 19 stock 14 threshold 26 best explicitly priced 26 G/R 231/1559 R joins 67608864
+cell 33 n 20 stock 14 threshold 31 best explicitly priced 0 G/R 0/0 R joins 28747973
+cell 34 n 18 stock 14 threshold 28 best explicitly priced 27 G/R 0/11 R joins 36901300
+cell 35 n 20 stock 14 threshold 31 best explicitly priced 30 G/R 0/2 R joins 29222086
+cell 36 n 18 stock 14 threshold 28 best explicitly priced 26 G/R 0/12 R joins 37081321
+cell 37 n 21 stock 14 threshold 30 best explicitly priced 30 G/R 31/57 R joins 64417598
+cell 38 n 21 stock 14 threshold 30 best explicitly priced 30 G/R 23/44 R joins 63876305
+cell 39 n 32 stock 38 threshold 49 best explicitly priced 0 G/R 0/0 R joins 115842216
+cell 40 n 19 stock 14 threshold 29 best explicitly priced 0 G/R 0/0 R joins 73212328
+cell 41 n 23 stock 14 threshold 32 best explicitly priced 31 G/R 32/54 R joins 73254561
+cell 42 n 23 stock 14 threshold 32 best explicitly priced 30 G/R 20/55 R joins 80888838
+cell 43 n 23 stock 14 threshold 32 best explicitly priced 31 G/R 19/22 R joins 64794802
+cell 44 n 23 stock 14 threshold 32 best explicitly priced 31 G/R 13/12 R joins 64349142
+cell 45 n 26 stock 14 threshold 36 best explicitly priced 32 G/R 1/0 R joins 88324180
+cell 46 n 22 stock 14 threshold 32 best explicitly priced 32 G/R 20/0 R joins 50467019
+cell 47 n 21 stock 14 threshold 32 best explicitly priced 32 G/R 12/0 R joins 52991781
+cell 48 n 20 stock 14 threshold 28 best explicitly priced 27 G/R 87/342 R joins 59726918
+cell 49 n 20 stock 14 threshold 29 best explicitly priced 28 G/R 31/53 R joins 64738937
+cell 50 n 20 stock 14 threshold 29 best explicitly priced 28 G/R 32/75 R joins 66098020
+cell 51 n 22 stock 14 threshold 32 best explicitly priced 31 G/R 0/3 R joins 59090372
+cell 52 n 22 stock 14 threshold 32 best explicitly priced 27 G/R 0/1 R joins 59090372
+cell 53 n 22 stock 14 threshold 31 best explicitly priced 26 G/R 0/2 R joins 31217210
+cell 54 n 20 stock 14 threshold 30 best explicitly priced 29 G/R 2/3 R joins 66257644
+cell 55 n 21 stock 14 threshold 28 best explicitly priced 28 G/R 43/650 R joins 65419315
+cell 56 n 20 stock 14 threshold 29 best explicitly priced 28 G/R 2/7 R joins 73117252
+cell 57 n 29 stock 38 threshold 41 best explicitly priced 0 G/R 0/0 R joins 43788428
+cell 58 n 26 stock 14 threshold 34 best explicitly priced 33 G/R 38/177 R joins 88448077
+cell 59 n 22 stock 14 threshold 29 best explicitly priced 29 G/R 13/894 R joins 46831890
+cell 60 n 21 stock 14 threshold 31 best explicitly priced 0 G/R 0/0 R joins 45708748
+cell 61 n 24 stock 14 threshold 32 best explicitly priced 28 G/R 0/54 R joins 30620799
+cell 62 n 21 stock 14 threshold 29 best explicitly priced 28 G/R 3/89 R joins 65419315
+PASS all focus/frontier paid GREEN/RED target bounds; cell checks 62 trivial 30 joins 3474849146 priced 20797

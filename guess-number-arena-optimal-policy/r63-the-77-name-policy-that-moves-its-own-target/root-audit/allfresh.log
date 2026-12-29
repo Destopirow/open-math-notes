@@ -1,0 +1,1285 @@
+fresh 1 40 6
+fresh 2 400 96
+fresh 3 5000 685
+fresh 5 700000 41777
+U3(77) 55
+cell 1 2 fresh 6 revised 6
+cell 2 2 fresh 6 revised 6
+cell 3 1 fresh 4 revised 4
+cell 4 3 fresh 9 revised 9
+cell 5 2 fresh 6 revised 6
+cell 6 2 fresh 6 revised 6
+cell 7 2 fresh 6 revised 6
+cell 8 4 fresh 10 revised 10
+cell 9 4 fresh 12 revised 12
+cell 10 2 fresh 6 revised 6
+cell 11 4 fresh 10 revised 10
+cell 12 4 fresh 10 revised 10
+cell 13 2 fresh 6 revised 6
+cell 14 4 fresh 10 revised 10
+cell 15 4 fresh 10 revised 10
+cell 16 4 fresh 12 revised 12
+cell 17 8 fresh 20 revised 20
+cell 18 2 fresh 6 revised 6
+cell 19 4 fresh 10 revised 10
+cell 20 4 fresh 10 revised 10
+cell 21 4 fresh 10 revised 10
+cell 22 6 fresh 12 revised 12
+cell 23 2 fresh 6 revised 6
+cell 24 4 fresh 10 revised 10
+cell 25 4 fresh 10 revised 10
+cell 26 6 fresh 12 revised 12
+cell 27 4 fresh 10 revised 10
+cell 28 4 fresh 10 revised 10
+cell 29 4 fresh 12 revised 12
+cell 30 8 fresh 20 revised 20
+cell 31 6 fresh 12 revised 12
+cell 32 8 fresh 20 revised 20
+cell 33 2 fresh 6 revised 6
+cell 34 1 fresh 4 revised 4
+cell 35 3 fresh 9 revised 9
+cell 36 3 fresh 9 revised 9
+cell 37 2 fresh 6 revised 6
+cell 38 1 fresh 4 revised 4
+cell 39 3 fresh 9 revised 9
+cell 40 3 fresh 9 revised 9
+cell 41 5 fresh 11 revised 11
+cell 42 6 fresh 16 revised 16
+cell 43 2 fresh 6 revised 6
+cell 44 1 fresh 4 revised 4
+cell 45 3 fresh 9 revised 9
+cell 46 6 fresh 12 revised 12
+cell 47 3 fresh 9 revised 9
+cell 48 1 fresh 4 revised 4
+cell 49 6 fresh 12 revised 12
+cell 50 4 fresh 10 revised 10
+cell 51 7 fresh 11 revised 14
+cell 52 1 fresh 4 revised 4
+cell 53 3 fresh 9 revised 9
+cell 54 9 fresh 15 revised 18
+cell 55 10 fresh 14 revised 20
+cell 56 9 fresh 15 revised 18
+cell 57 2 fresh 6 revised 6
+cell 58 4 fresh 10 revised 10
+cell 59 5 fresh 11 revised 11
+cell 60 5 fresh 15 revised 15
+cell 61 9 fresh 21 revised 21
+cell 62 11 fresh 21 revised 22
+cell 63 2 fresh 6 revised 6
+cell 64 1 fresh 4 revised 4
+cell 65 3 fresh 9 revised 9
+cell 66 6 fresh 14 revised 14
+cell 67 9 fresh 15 revised 18
+cell 68 12 fresh 16 revised 24
+cell 69 12 fresh 16 revised 24
+cell 70 13 fresh 19 revised 26
+cell 71 3 fresh 9 revised 9
+cell 72 5 fresh 11 revised 11
+cell 73 6 fresh 12 revised 12
+cell 74 7 fresh 11 revised 14
+cell 75 6 fresh 12 revised 12
+cell 76 7 fresh 11 revised 14
+cell 77 10 fresh 14 revised 20
+cell 78 1 fresh 4 revised 4
+cell 79 3 fresh 9 revised 9
+cell 80 9 fresh 15 revised 18
+cell 81 6 fresh 12 revised 12
+cell 82 8 fresh 16 revised 16
+cell 83 4 fresh 10 revised 10
+cell 84 7 fresh 11 revised 14
+cell 85 1 fresh 4 revised 4
+cell 86 3 fresh 9 revised 9
+cell 87 9 fresh 15 revised 18
+cell 88 7 fresh 11 revised 14
+cell 89 6 fresh 14 revised 14
+cell 90 9 fresh 15 revised 18
+cell 91 9 fresh 15 revised 18
+cell 92 2 fresh 6 revised 6
+cell 93 4 fresh 10 revised 10
+cell 94 7 fresh 11 revised 14
+cell 95 5 fresh 11 revised 11
+cell 96 9 fresh 15 revised 18
+cell 97 6 fresh 12 revised 12
+cell 98 12 fresh 16 revised 24
+cell 99 13 fresh 19 revised 26
+cell 100 9 fresh 13 revised 18
+cell 101 5 fresh 11 revised 11
+cell 102 5 fresh 15 revised 15
+cell 103 10 fresh 14 revised 20
+cell 104 11 fresh 21 revised 22
+cell 105 9 fresh 13 revised 18
+cell 106 10 fresh 22 revised 22
+cell 107 2 fresh 6 revised 6
+cell 108 4 fresh 10 revised 10
+cell 109 8 fresh 12 revised 16
+cell 110 8 fresh 12 revised 16
+cell 111 3 fresh 9 revised 9
+cell 112 7 fresh 12 revised 14
+cell 113 5 fresh 11 revised 11
+cell 114 1 fresh 4 revised 4
+cell 115 3 fresh 9 revised 9
+cell 116 2 fresh 6 revised 6
+cell 117 4 fresh 10 revised 10
+cell 118 4 fresh 10 revised 10
+cell 119 4 fresh 10 revised 10
+cell 120 4 fresh 10 revised 10
+cell 121 8 fresh 12 revised 16
+cell 122 3 fresh 9 revised 9
+cell 123 8 fresh 12 revised 16
+cell 124 10 fresh 14 revised 20
+cell 125 9 fresh 13 revised 18
+cell 126 7 fresh 12 revised 14
+cell 127 12 fresh 16 revised 24
+cell 128 2 fresh 6 revised 6
+cell 129 3 fresh 9 revised 9
+cell 130 4 fresh 10 revised 10
+cell 131 3 fresh 9 revised 9
+cell 132 5 fresh 11 revised 11
+cell 133 1 fresh 4 revised 4
+cell 134 3 fresh 9 revised 9
+cell 135 4 fresh 10 revised 10
+cell 136 3 fresh 9 revised 9
+cell 137 2 fresh 6 revised 6
+cell 138 3 fresh 9 revised 9
+cell 139 5 fresh 11 revised 11
+cell 140 6 fresh 12 revised 12
+cell 141 6 fresh 16 revised 16
+cell 142 2 fresh 6 revised 6
+cell 143 4 fresh 10 revised 10
+cell 144 8 fresh 12 revised 16
+cell 145 8 fresh 12 revised 16
+cell 146 6 fresh 12 revised 12
+cell 147 7 fresh 12 revised 14
+cell 148 5 fresh 11 revised 11
+cell 149 6 fresh 14 revised 14
+cell 150 5 fresh 11 revised 11
+cell 151 9 fresh 13 revised 18
+cell 152 1 fresh 4 revised 4
+cell 153 3 fresh 9 revised 9
+cell 154 4 fresh 10 revised 10
+cell 155 4 fresh 10 revised 10
+cell 156 2 fresh 6 revised 6
+cell 157 4 fresh 10 revised 10
+cell 158 4 fresh 10 revised 10
+cell 159 7 fresh 12 revised 14
+cell 160 5 fresh 11 revised 11
+cell 161 6 fresh 14 revised 14
+cell 162 7 fresh 12 revised 14
+cell 163 4 fresh 12 revised 12
+cell 164 8 fresh 12 revised 16
+cell 165 5 fresh 11 revised 11
+cell 166 3 fresh 9 revised 9
+cell 167 9 fresh 13 revised 18
+cell 168 12 fresh 16 revised 24
+cell 169 6 fresh 12 revised 12
+cell 170 10 fresh 14 revised 20
+cell 171 9 fresh 13 revised 18
+cell 172 7 fresh 12 revised 14
+cell 173 1 fresh 4 revised 4
+cell 174 7 fresh 12 revised 14
+cell 175 5 fresh 11 revised 11
+cell 176 3 fresh 9 revised 9
+cell 177 10 fresh 14 revised 20
+cell 178 8 fresh 14 revised 16
+cell 179 4 fresh 10 revised 10
+cell 180 7 fresh 12 revised 14
+cell 181 13 fresh 17 revised 26
+cell 182 3 fresh 9 revised 9
+cell 183 2 fresh 6 revised 6
+cell 184 10 fresh 14 revised 20
+cell 185 4 fresh 10 revised 10
+cell 186 12 fresh 16 revised 24
+cell 187 12 fresh 16 revised 24
+cell 188 16 fresh 20 revised 32
+cell 189 7 fresh 11 revised 14
+cell 190 1 fresh 4 revised 4
+cell 191 3 fresh 9 revised 9
+cell 192 2 fresh 6 revised 6
+cell 193 4 fresh 10 revised 10
+cell 194 7 fresh 12 revised 14
+cell 195 4 fresh 10 revised 10
+cell 196 4 fresh 10 revised 10
+cell 197 5 fresh 11 revised 11
+cell 198 8 fresh 14 revised 16
+cell 199 5 fresh 11 revised 11
+cell 200 3 fresh 9 revised 9
+cell 201 6 fresh 12 revised 12
+cell 202 9 fresh 16 revised 18
+cell 203 3 fresh 9 revised 9
+cell 204 5 fresh 11 revised 11
+cell 205 2 fresh 6 revised 6
+cell 206 3 fresh 9 revised 9
+cell 207 6 fresh 12 revised 12
+cell 208 9 fresh 16 revised 18
+cell 209 2 fresh 6 revised 6
+cell 210 9 fresh 13 revised 18
+cell 211 6 fresh 12 revised 12
+cell 212 8 fresh 12 revised 16
+cell 213 11 fresh 15 revised 22
+cell 214 12 fresh 18 revised 24
+cell 215 13 fresh 17 revised 26
+cell 216 16 fresh 20 revised 32
+cell 217 7 fresh 12 revised 14
+cell 218 7 fresh 11 revised 14
+cell 219 11 fresh 15 revised 22
+cell 220 16 fresh 22 revised 32
+cell 221 11 fresh 15 revised 22
+cell 222 13 fresh 19 revised 26
+cell 223 4 fresh 10 revised 10
+cell 224 12 fresh 16 revised 24
+cell 225 12 fresh 16 revised 24
+cell 226 16 fresh 20 revised 32
+cell 227 9 fresh 15 revised 18
+cell 228 22 fresh 26 revised 31
+cell 229 6 fresh 12 revised 12
+cell 230 5 fresh 11 revised 11
+cell 231 5 fresh 15 revised 15
+cell 232 9 fresh 21 revised 21
+cell 233 10 fresh 22 revised 22
+cell 234 11 fresh 21 revised 22
+cell 235 2 fresh 6 revised 6
+cell 236 4 fresh 10 revised 10
+cell 237 4 fresh 10 revised 10
+cell 238 5 fresh 11 revised 11
+cell 239 9 fresh 13 revised 18
+cell 240 8 fresh 12 revised 16
+cell 241 4 fresh 10 revised 10
+cell 242 8 fresh 12 revised 16
+cell 243 6 fresh 12 revised 12
+cell 244 7 fresh 12 revised 14
+cell 245 5 fresh 11 revised 11
+cell 246 4 fresh 10 revised 10
+cell 247 9 fresh 13 revised 18
+cell 248 1 fresh 4 revised 4
+cell 249 3 fresh 9 revised 9
+cell 250 4 fresh 10 revised 10
+cell 251 4 fresh 10 revised 10
+cell 252 5 fresh 11 revised 11
+cell 253 7 fresh 12 revised 14
+cell 254 6 fresh 12 revised 12
+cell 255 2 fresh 6 revised 6
+cell 256 8 fresh 12 revised 16
+cell 257 7 fresh 11 revised 14
+cell 258 5 fresh 11 revised 11
+cell 259 3 fresh 9 revised 9
+cell 260 6 fresh 12 revised 12
+cell 261 9 fresh 16 revised 18
+cell 262 6 fresh 12 revised 12
+cell 263 8 fresh 12 revised 16
+cell 264 7 fresh 12 revised 14
+cell 265 6 fresh 12 revised 12
+cell 266 3 fresh 9 revised 9
+cell 267 9 fresh 13 revised 18
+cell 268 6 fresh 12 revised 12
+cell 269 7 fresh 12 revised 14
+cell 270 12 fresh 16 revised 24
+cell 271 12 fresh 16 revised 24
+cell 272 8 fresh 12 revised 16
+cell 273 9 fresh 13 revised 18
+cell 274 7 fresh 11 revised 14
+cell 275 7 fresh 12 revised 14
+cell 276 6 fresh 12 revised 12
+cell 277 7 fresh 11 revised 14
+cell 278 10 fresh 14 revised 20
+cell 279 1 fresh 4 revised 4
+cell 280 3 fresh 9 revised 9
+cell 281 5 fresh 11 revised 11
+cell 282 7 fresh 12 revised 14
+cell 283 3 fresh 9 revised 9
+cell 284 6 fresh 12 revised 12
+cell 285 7 fresh 12 revised 14
+cell 286 8 fresh 14 revised 16
+cell 287 5 fresh 11 revised 11
+cell 288 4 fresh 10 revised 10
+cell 289 9 fresh 13 revised 18
+cell 290 4 fresh 10 revised 10
+cell 291 7 fresh 12 revised 14
+cell 292 4 fresh 12 revised 12
+cell 293 3 fresh 9 revised 9
+cell 294 11 fresh 15 revised 22
+cell 295 8 fresh 14 revised 16
+cell 296 7 fresh 11 revised 14
+cell 297 11 fresh 15 revised 22
+cell 298 7 fresh 11 revised 14
+cell 299 2 fresh 6 revised 6
+cell 300 10 fresh 14 revised 20
+cell 301 4 fresh 10 revised 10
+cell 302 7 fresh 11 revised 14
+cell 303 4 fresh 10 revised 10
+cell 304 7 fresh 11 revised 14
+cell 305 12 fresh 16 revised 24
+cell 306 16 fresh 20 revised 32
+cell 307 12 fresh 16 revised 24
+cell 308 13 fresh 17 revised 26
+cell 309 8 fresh 12 revised 16
+cell 310 20 fresh 24 revised 40
+cell 311 1 fresh 4 revised 4
+cell 312 3 fresh 9 revised 9
+cell 313 7 fresh 12 revised 14
+cell 314 4 fresh 10 revised 10
+cell 315 4 fresh 10 revised 10
+cell 316 2 fresh 6 revised 6
+cell 317 5 fresh 11 revised 11
+cell 318 3 fresh 9 revised 9
+cell 319 6 fresh 12 revised 12
+cell 320 9 fresh 16 revised 18
+cell 321 5 fresh 11 revised 11
+cell 322 5 fresh 11 revised 11
+cell 323 8 fresh 16 revised 16
+cell 324 7 fresh 11 revised 14
+cell 325 4 fresh 10 revised 10
+cell 326 4 fresh 12 revised 12
+cell 327 7 fresh 11 revised 14
+cell 328 2 fresh 6 revised 6
+cell 329 8 fresh 12 revised 16
+cell 330 3 fresh 9 revised 9
+cell 331 5 fresh 11 revised 11
+cell 332 9 fresh 13 revised 18
+cell 333 9 fresh 13 revised 18
+cell 334 7 fresh 11 revised 14
+cell 335 2 fresh 6 revised 6
+cell 336 3 fresh 9 revised 9
+cell 337 6 fresh 12 revised 12
+cell 338 9 fresh 16 revised 18
+cell 339 3 fresh 9 revised 9
+cell 340 6 fresh 12 revised 12
+cell 341 9 fresh 16 revised 18
+cell 342 2 fresh 6 revised 6
+cell 343 7 fresh 12 revised 14
+cell 344 11 fresh 15 revised 22
+cell 345 9 fresh 13 revised 18
+cell 346 6 fresh 12 revised 12
+cell 347 8 fresh 12 revised 16
+cell 348 6 fresh 12 revised 12
+cell 349 6 fresh 12 revised 12
+cell 350 7 fresh 12 revised 14
+cell 351 16 fresh 20 revised 32
+cell 352 8 fresh 16 revised 16
+cell 353 6 fresh 14 revised 14
+cell 354 9 fresh 13 revised 18
+cell 355 11 fresh 15 revised 22
+cell 356 7 fresh 12 revised 14
+cell 357 7 fresh 11 revised 14
+cell 358 11 fresh 15 revised 22
+cell 359 13 fresh 19 revised 26
+cell 360 12 fresh 18 revised 24
+cell 361 10 fresh 14 revised 20
+cell 362 7 fresh 15 revised 15
+cell 363 5 fresh 11 revised 11
+cell 364 6 fresh 14 revised 14
+cell 365 9 fresh 15 revised 18
+cell 366 6 fresh 12 revised 12
+cell 367 16 fresh 22 revised 32
+cell 368 6 fresh 12 revised 12
+cell 369 8 fresh 12 revised 16
+cell 370 8 fresh 16 revised 16
+cell 371 8 fresh 16 revised 16
+cell 372 9 fresh 13 revised 18
+cell 373 9 fresh 13 revised 18
+cell 374 16 fresh 20 revised 32
+cell 375 20 fresh 24 revised 40
+cell 376 4 fresh 10 revised 10
+cell 377 12 fresh 16 revised 24
+cell 378 18 fresh 22 revised 36
+cell 379 7 fresh 11 revised 14
+cell 380 12 fresh 16 revised 24
+cell 381 16 fresh 20 revised 32
+cell 382 8 fresh 12 revised 16
+cell 383 9 fresh 13 revised 18
+cell 384 5 fresh 11 revised 11
+cell 385 5 fresh 15 revised 15
+cell 386 10 fresh 14 revised 20
+cell 387 16 fresh 20 revised 32
+cell 388 11 fresh 21 revised 22
+cell 389 13 fresh 17 revised 26
+cell 390 9 fresh 13 revised 18
+cell 391 10 fresh 22 revised 22
+cell 392 16 fresh 28 revised 32
+cell 393 2 fresh 6 revised 6
+cell 394 2 fresh 6 revised 6
+cell 395 3 fresh 9 revised 9
+cell 396 5 fresh 12 revised 12
+cell 397 5 fresh 12 revised 12
+cell 398 10 fresh 18 revised 20
+cell 399 5 fresh 12 revised 12
+cell 400 9 fresh 19 revised 19
+cell 401 14 fresh 20 revised 28
+cell 402 14 fresh 20 revised 28
+cell 403 9 fresh 13 revised 18
+cell 404 9 fresh 13 revised 18
+cell 405 4 fresh 10 revised 10
+cell 406 6 fresh 12 revised 12
+cell 407 5 fresh 11 revised 11
+cell 408 10 fresh 18 revised 20
+cell 409 9 fresh 13 revised 18
+cell 410 5 fresh 11 revised 11
+cell 411 10 fresh 18 revised 20
+cell 412 8 fresh 14 revised 16
+cell 413 6 fresh 12 revised 12
+cell 414 8 fresh 12 revised 16
+cell 415 11 fresh 16 revised 22
+cell 416 13 fresh 17 revised 26
+cell 417 6 fresh 12 revised 12
+cell 418 13 fresh 18 revised 26
+cell 419 11 fresh 16 revised 22
+cell 420 2 fresh 6 revised 6
+cell 421 3 fresh 9 revised 9
+cell 422 3 fresh 9 revised 9
+cell 423 4 fresh 10 revised 10
+cell 424 4 fresh 10 revised 10
+cell 425 3 fresh 9 revised 9
+cell 426 4 fresh 10 revised 10
+cell 427 5 fresh 11 revised 11
+cell 428 9 fresh 15 revised 18
+cell 429 9 fresh 15 revised 18
+cell 430 4 fresh 10 revised 10
+cell 431 5 fresh 11 revised 11
+cell 432 11 fresh 20 revised 22
+cell 433 5 fresh 11 revised 11
+cell 434 11 fresh 20 revised 22
+cell 435 9 fresh 15 revised 18
+cell 436 7 fresh 12 revised 14
+cell 437 6 fresh 12 revised 12
+cell 438 6 fresh 16 revised 16
+cell 439 7 fresh 12 revised 14
+cell 440 9 fresh 13 revised 18
+cell 441 7 fresh 11 revised 14
+cell 442 7 fresh 11 revised 14
+cell 443 7 fresh 11 revised 14
+cell 444 11 fresh 18 revised 22
+cell 445 8 fresh 12 revised 16
+cell 446 7 fresh 11 revised 14
+cell 447 11 fresh 18 revised 22
+cell 448 9 fresh 15 revised 18
+cell 449 1 fresh 4 revised 4
+cell 450 2 fresh 6 revised 6
+cell 451 4 fresh 10 revised 10
+cell 452 6 fresh 13 revised 13
+cell 453 5 fresh 12 revised 12
+cell 454 10 fresh 18 revised 20
+cell 455 8 fresh 14 revised 16
+cell 456 6 fresh 14 revised 14
+cell 457 5 fresh 12 revised 12
+cell 458 6 fresh 14 revised 14
+cell 459 9 fresh 13 revised 18
+cell 460 9 fresh 13 revised 18
+cell 461 9 fresh 13 revised 18
+cell 462 9 fresh 13 revised 18
+cell 463 3 fresh 9 revised 9
+cell 464 5 fresh 11 revised 11
+cell 465 4 fresh 10 revised 10
+cell 466 9 fresh 19 revised 19
+cell 467 9 fresh 19 revised 19
+cell 468 4 fresh 10 revised 10
+cell 469 9 fresh 19 revised 19
+cell 470 9 fresh 13 revised 18
+cell 471 9 fresh 13 revised 18
+cell 472 7 fresh 11 revised 14
+cell 473 10 fresh 17 revised 20
+cell 474 10 fresh 17 revised 20
+cell 475 15 fresh 23 revised 24
+cell 476 11 fresh 17 revised 22
+cell 477 11 fresh 17 revised 22
+cell 478 19 fresh 27 revised 38
+cell 479 1 fresh 4 revised 4
+cell 480 2 fresh 6 revised 6
+cell 481 6 fresh 12 revised 12
+cell 482 6 fresh 12 revised 12
+cell 483 3 fresh 9 revised 9
+cell 484 6 fresh 14 revised 14
+cell 485 6 fresh 14 revised 14
+cell 486 8 fresh 16 revised 16
+cell 487 6 fresh 14 revised 14
+cell 488 8 fresh 16 revised 16
+cell 489 9 fresh 16 revised 18
+cell 490 10 fresh 18 revised 20
+cell 491 11 fresh 17 revised 22
+cell 492 10 fresh 14 revised 20
+cell 493 10 fresh 14 revised 20
+cell 494 2 fresh 6 revised 6
+cell 495 3 fresh 9 revised 9
+cell 496 3 fresh 9 revised 9
+cell 497 13 fresh 21 revised 26
+cell 498 8 fresh 12 revised 16
+cell 499 18 fresh 22 revised 27
+cell 500 11 fresh 17 revised 22
+cell 501 11 fresh 17 revised 22
+cell 502 21 fresh 29 revised 31
+cell 503 3 fresh 9 revised 9
+cell 504 4 fresh 10 revised 10
+cell 505 5 fresh 11 revised 11
+cell 506 5 fresh 11 revised 11
+cell 507 8 fresh 12 revised 16
+cell 508 11 fresh 16 revised 22
+cell 509 18 fresh 22 revised 36
+cell 510 11 fresh 16 revised 22
+cell 511 16 fresh 24 revised 32
+cell 512 12 fresh 18 revised 24
+cell 513 12 fresh 18 revised 24
+cell 514 10 fresh 14 revised 20
+cell 515 10 fresh 20 revised 20
+cell 516 10 fresh 22 revised 22
+cell 517 21 fresh 28 revised 42
+cell 518 16 fresh 24 revised 32
+cell 519 19 fresh 25 revised 38
+cell 520 19 fresh 25 revised 25
+cell 521 16 fresh 24 revised 32
+cell 522 19 fresh 25 revised 26
+cell 523 19 fresh 25 revised 38
+cell 524 16 fresh 24 revised 32
+cell 525 19 fresh 25 revised 26
+cell 526 19 fresh 25 revised 26
+cell 527 2 fresh 6 revised 6
+cell 528 4 fresh 10 revised 10
+cell 529 12 fresh 23 revised 24
+cell 530 5 fresh 11 revised 11
+cell 531 7 fresh 12 revised 14
+cell 532 7 fresh 12 revised 14
+cell 533 10 fresh 14 revised 20
+cell 534 10 fresh 16 revised 20
+cell 535 18 fresh 22 revised 36
+cell 536 9 fresh 15 revised 18
+cell 537 16 fresh 22 revised 32
+cell 538 15 fresh 19 revised 30
+cell 539 17 fresh 21 revised 34
+cell 540 18 fresh 22 revised 36
+cell 541 21 fresh 35 revised 42
+cell 542 13 fresh 19 revised 26
+cell 543 11 fresh 17 revised 22
+cell 544 7 fresh 12 revised 14
+cell 545 8 fresh 12 revised 16
+cell 546 10 fresh 16 revised 20
+cell 547 13 fresh 19 revised 26
+cell 548 15 fresh 19 revised 30
+cell 549 11 fresh 17 revised 22
+cell 550 13 fresh 19 revised 26
+cell 551 14 fresh 18 revised 28
+cell 552 17 fresh 21 revised 34
+cell 553 17 fresh 21 revised 34
+cell 554 9 fresh 13 revised 18
+cell 555 10 fresh 14 revised 20
+cell 556 12 fresh 16 revised 24
+cell 557 12 fresh 16 revised 24
+cell 558 10 fresh 14 revised 20
+cell 559 11 fresh 15 revised 22
+cell 560 14 fresh 18 revised 28
+cell 561 14 fresh 18 revised 28
+cell 562 9 fresh 13 revised 18
+cell 563 16 fresh 20 revised 32
+cell 564 18 fresh 22 revised 36
+cell 565 13 fresh 17 revised 26
+cell 566 18 fresh 22 revised 36
+cell 567 12 fresh 23 revised 24
+cell 568 14 fresh 24 revised 28
+cell 569 16 fresh 20 revised 32
+cell 570 16 fresh 20 revised 32
+cell 571 14 fresh 18 revised 28
+cell 572 12 fresh 18 revised 24
+cell 573 14 fresh 18 revised 28
+cell 574 19 fresh 23 revised 38
+cell 575 5 fresh 11 revised 11
+cell 576 7 fresh 12 revised 14
+cell 577 11 fresh 15 revised 22
+cell 578 8 fresh 12 revised 16
+cell 579 13 fresh 17 revised 26
+cell 580 18 fresh 22 revised 36
+cell 581 11 fresh 15 revised 22
+cell 582 9 fresh 13 revised 18
+cell 583 13 fresh 19 revised 26
+cell 584 16 fresh 20 revised 32
+cell 585 13 fresh 19 revised 26
+cell 586 16 fresh 20 revised 32
+cell 587 13 fresh 17 revised 26
+cell 588 16 fresh 20 revised 32
+cell 589 15 fresh 19 revised 30
+cell 590 20 fresh 24 revised 40
+cell 591 21 fresh 35 revised 42
+cell 592 24 fresh 36 revised 48
+cell 593 10 fresh 16 revised 20
+cell 594 15 fresh 21 revised 30
+cell 595 7 fresh 12 revised 14
+cell 596 14 fresh 18 revised 28
+cell 597 15 fresh 19 revised 30
+cell 598 14 fresh 18 revised 28
+cell 599 18 fresh 22 revised 36
+cell 600 15 fresh 19 revised 30
+cell 601 13 fresh 17 revised 26
+cell 602 8 fresh 15 revised 16
+cell 603 11 fresh 15 revised 22
+cell 604 10 fresh 14 revised 20
+cell 605 19 fresh 23 revised 38
+cell 606 20 fresh 24 revised 40
+cell 607 10 fresh 16 revised 20
+cell 608 15 fresh 19 revised 30
+cell 609 9 fresh 13 revised 18
+cell 610 13 fresh 17 revised 26
+cell 611 18 fresh 22 revised 36
+cell 612 16 fresh 20 revised 32
+cell 613 13 fresh 19 revised 26
+cell 614 16 fresh 20 revised 32
+cell 615 14 fresh 18 revised 28
+cell 616 14 fresh 18 revised 28
+cell 617 13 fresh 17 revised 26
+cell 618 13 fresh 17 revised 26
+cell 619 17 fresh 21 revised 34
+cell 620 20 fresh 24 revised 40
+cell 621 16 fresh 20 revised 32
+cell 622 18 fresh 22 revised 36
+cell 623 16 fresh 20 revised 32
+cell 624 16 fresh 20 revised 32
+cell 625 18 fresh 22 revised 28
+cell 626 22 fresh 26 revised 29
+cell 627 10 fresh 20 revised 20
+cell 628 9 fresh 19 revised 19
+cell 629 10 fresh 16 revised 20
+cell 630 12 fresh 20 revised 24
+cell 631 17 fresh 23 revised 34
+cell 632 20 fresh 26 revised 29
+cell 633 20 fresh 25 revised 28
+cell 634 20 fresh 26 revised 29
+cell 635 20 fresh 25 revised 40
+cell 636 17 fresh 23 revised 34
+cell 637 21 fresh 26 revised 29
+cell 638 21 fresh 26 revised 29
+cell 639 21 fresh 26 revised 28
+cell 640 21 fresh 27 revised 29
+cell 641 21 fresh 26 revised 42
+cell 642 20 fresh 26 revised 40
+cell 643 21 fresh 27 revised 42
+cell 644 31 fresh 45 revised 62
+cell 645 2 fresh 6 revised 6
+cell 646 4 fresh 10 revised 10
+cell 647 6 fresh 12 revised 12
+cell 648 12 fresh 18 revised 24
+cell 649 7 fresh 12 revised 14
+cell 650 8 fresh 16 revised 16
+cell 651 12 fresh 18 revised 24
+cell 652 15 fresh 19 revised 30
+cell 653 14 fresh 18 revised 28
+cell 654 7 fresh 12 revised 14
+cell 655 10 fresh 14 revised 20
+cell 656 7 fresh 12 revised 14
+cell 657 13 fresh 19 revised 26
+cell 658 10 fresh 14 revised 20
+cell 659 13 fresh 19 revised 26
+cell 660 18 fresh 22 revised 36
+cell 661 14 fresh 18 revised 28
+cell 662 9 fresh 13 revised 18
+cell 663 10 fresh 14 revised 20
+cell 664 13 fresh 19 revised 26
+cell 665 16 fresh 22 revised 32
+cell 666 18 fresh 22 revised 36
+cell 667 17 fresh 21 revised 34
+cell 668 11 fresh 23 revised 23
+cell 669 15 fresh 19 revised 30
+cell 670 17 fresh 21 revised 34
+cell 671 20 fresh 24 revised 40
+cell 672 20 fresh 35 revised 40
+cell 673 18 fresh 22 revised 36
+cell 674 6 fresh 12 revised 12
+cell 675 10 fresh 14 revised 20
+cell 676 14 fresh 18 revised 28
+cell 677 14 fresh 18 revised 28
+cell 678 8 fresh 12 revised 16
+cell 679 11 fresh 17 revised 22
+cell 680 13 fresh 17 revised 26
+cell 681 14 fresh 18 revised 28
+cell 682 19 fresh 23 revised 38
+cell 683 18 fresh 22 revised 28
+cell 684 11 fresh 15 revised 22
+cell 685 14 fresh 18 revised 28
+cell 686 16 fresh 20 revised 32
+cell 687 20 fresh 24 revised 28
+cell 688 16 fresh 20 revised 32
+cell 689 18 fresh 22 revised 36
+cell 690 9 fresh 13 revised 18
+cell 691 10 fresh 14 revised 20
+cell 692 14 fresh 18 revised 28
+cell 693 14 fresh 18 revised 28
+cell 694 10 fresh 14 revised 20
+cell 695 12 fresh 16 revised 24
+cell 696 10 fresh 14 revised 20
+cell 697 11 fresh 15 revised 22
+cell 698 16 fresh 20 revised 32
+cell 699 16 fresh 20 revised 32
+cell 700 10 fresh 16 revised 20
+cell 701 10 fresh 14 revised 20
+cell 702 19 fresh 23 revised 38
+cell 703 9 fresh 13 revised 18
+cell 704 12 fresh 16 revised 24
+cell 705 18 fresh 22 revised 36
+cell 706 18 fresh 22 revised 36
+cell 707 12 fresh 18 revised 24
+cell 708 14 fresh 18 revised 28
+cell 709 10 fresh 14 revised 20
+cell 710 14 fresh 18 revised 28
+cell 711 15 fresh 19 revised 30
+cell 712 13 fresh 17 revised 26
+cell 713 16 fresh 20 revised 32
+cell 714 15 fresh 19 revised 30
+cell 715 16 fresh 20 revised 32
+cell 716 18 fresh 24 revised 36
+cell 717 14 fresh 18 revised 28
+cell 718 14 fresh 18 revised 28
+cell 719 13 fresh 17 revised 26
+cell 720 16 fresh 20 revised 32
+cell 721 10 fresh 15 revised 20
+cell 722 15 fresh 19 revised 30
+cell 723 7 fresh 12 revised 14
+cell 724 11 fresh 15 revised 22
+cell 725 14 fresh 18 revised 28
+cell 726 18 fresh 22 revised 36
+cell 727 13 fresh 17 revised 26
+cell 728 13 fresh 17 revised 26
+cell 729 16 fresh 20 revised 32
+cell 730 15 fresh 21 revised 30
+cell 731 18 fresh 24 revised 36
+cell 732 11 fresh 15 revised 22
+cell 733 9 fresh 13 revised 18
+cell 734 13 fresh 17 revised 26
+cell 735 11 fresh 23 revised 23
+cell 736 20 fresh 24 revised 40
+cell 737 12 fresh 22 revised 24
+cell 738 16 fresh 20 revised 32
+cell 739 13 fresh 17 revised 26
+cell 740 16 fresh 20 revised 32
+cell 741 13 fresh 17 revised 26
+cell 742 16 fresh 20 revised 32
+cell 743 20 fresh 24 revised 40
+cell 744 17 fresh 21 revised 34
+cell 745 20 fresh 24 revised 40
+cell 746 20 fresh 35 revised 40
+cell 747 22 fresh 36 revised 44
+cell 748 9 fresh 19 revised 19
+cell 749 11 fresh 19 revised 22
+cell 750 17 fresh 23 revised 34
+cell 751 20 fresh 25 revised 31
+cell 752 20 fresh 25 revised 29
+cell 753 20 fresh 25 revised 30
+cell 754 13 fresh 19 revised 26
+cell 755 12 fresh 18 revised 24
+cell 756 17 fresh 23 revised 34
+cell 757 21 fresh 25 revised 31
+cell 758 21 fresh 26 revised 29
+cell 759 21 fresh 26 revised 29
+cell 760 20 fresh 26 revised 40
+cell 761 21 fresh 26 revised 42
+cell 762 21 fresh 26 revised 42
+cell 763 21 fresh 26 revised 30
+cell 764 30 fresh 45 revised 60
+cell 765 20 fresh 24 revised 40
+cell 766 20 fresh 24 revised 40
+cell 767 20 fresh 24 revised 31
+cell 768 14 fresh 18 revised 28
+cell 769 17 fresh 21 revised 34
+cell 770 17 fresh 21 revised 34
+cell 771 20 fresh 24 revised 31
+cell 772 23 fresh 35 revised 46
+cell 773 32 fresh 46 revised 64
+cell 774 14 fresh 18 revised 28
+cell 775 16 fresh 20 revised 32
+cell 776 20 fresh 24 revised 40
+cell 777 20 fresh 24 revised 40
+cell 778 20 fresh 24 revised 40
+cell 779 23 fresh 35 revised 46
+cell 780 26 fresh 37 revised 52
+cell 781 18 fresh 26 revised 36
+cell 782 18 fresh 24 revised 36
+cell 783 21 fresh 25 revised 32
+cell 784 22 fresh 26 revised 32
+cell 785 5 fresh 11 revised 11
+cell 786 16 fresh 23 revised 32
+cell 787 8 fresh 12 revised 16
+cell 788 10 fresh 16 revised 20
+cell 789 12 fresh 20 revised 24
+cell 790 12 fresh 20 revised 24
+cell 791 12 fresh 20 revised 24
+cell 792 7 fresh 15 revised 15
+cell 793 11 fresh 21 revised 22
+cell 794 11 fresh 21 revised 22
+cell 795 9 fresh 16 revised 18
+cell 796 13 fresh 19 revised 26
+cell 797 18 fresh 25 revised 36
+cell 798 12 fresh 18 revised 24
+cell 799 19 fresh 24 revised 38
+cell 800 13 fresh 19 revised 26
+cell 801 14 fresh 19 revised 28
+cell 802 14 fresh 20 revised 28
+cell 803 18 fresh 25 revised 36
+cell 804 12 fresh 18 revised 24
+cell 805 19 fresh 26 revised 38
+cell 806 16 fresh 23 revised 32
+cell 807 16 fresh 23 revised 32
+cell 808 15 fresh 22 revised 30
+cell 809 21 fresh 29 revised 42
+cell 810 19 fresh 27 revised 38
+cell 811 21 fresh 27 revised 42
+cell 812 20 fresh 26 revised 40
+cell 813 26 fresh 33 revised 34
+cell 814 19 fresh 27 revised 38
+cell 815 26 fresh 33 revised 36
+cell 816 4 fresh 10 revised 10
+cell 817 3 fresh 9 revised 9
+cell 818 10 fresh 16 revised 20
+cell 819 6 fresh 12 revised 12
+cell 820 14 fresh 20 revised 28
+cell 821 5 fresh 12 revised 12
+cell 822 6 fresh 14 revised 14
+cell 823 6 fresh 14 revised 14
+cell 824 11 fresh 18 revised 22
+cell 825 13 fresh 20 revised 26
+cell 826 11 fresh 17 revised 22
+cell 827 12 fresh 20 revised 24
+cell 828 11 fresh 17 revised 22
+cell 829 8 fresh 16 revised 16
+cell 830 12 fresh 18 revised 24
+cell 831 13 fresh 22 revised 26
+cell 832 15 fresh 23 revised 30
+cell 833 19 fresh 27 revised 38
+cell 834 19 fresh 27 revised 38
+cell 835 15 fresh 23 revised 30
+cell 836 17 fresh 24 revised 34
+cell 837 4 fresh 10 revised 10
+cell 838 6 fresh 12 revised 12
+cell 839 12 fresh 21 revised 24
+cell 840 12 fresh 21 revised 24
+cell 841 19 fresh 25 revised 38
+cell 842 10 fresh 15 revised 20
+cell 843 17 fresh 22 revised 34
+cell 844 17 fresh 22 revised 34
+cell 845 12 fresh 18 revised 24
+cell 846 20 fresh 28 revised 40
+cell 847 20 fresh 28 revised 40
+cell 848 10 fresh 15 revised 20
+cell 849 14 fresh 20 revised 28
+cell 850 15 fresh 20 revised 30
+cell 851 15 fresh 20 revised 30
+cell 852 18 fresh 25 revised 36
+cell 853 17 fresh 22 revised 34
+cell 854 23 fresh 35 revised 46
+cell 855 14 fresh 20 revised 28
+cell 856 12 fresh 18 revised 24
+cell 857 20 fresh 25 revised 40
+cell 858 15 fresh 20 revised 30
+cell 859 18 fresh 25 revised 36
+cell 860 15 fresh 20 revised 30
+cell 861 15 fresh 20 revised 30
+cell 862 18 fresh 25 revised 36
+cell 863 15 fresh 20 revised 30
+cell 864 18 fresh 25 revised 36
+cell 865 17 fresh 22 revised 34
+cell 866 22 fresh 34 revised 44
+cell 867 3 fresh 9 revised 9
+cell 868 2 fresh 6 revised 6
+cell 869 4 fresh 10 revised 10
+cell 870 6 fresh 13 revised 13
+cell 871 9 fresh 15 revised 18
+cell 872 11 fresh 19 revised 22
+cell 873 9 fresh 15 revised 18
+cell 874 11 fresh 19 revised 22
+cell 875 8 fresh 17 revised 17
+cell 876 19 fresh 27 revised 38
+cell 877 21 fresh 29 revised 42
+cell 878 21 fresh 29 revised 42
+cell 879 19 fresh 27 revised 38
+cell 880 3 fresh 9 revised 9
+cell 881 6 fresh 12 revised 12
+cell 882 11 fresh 22 revised 22
+cell 883 11 fresh 22 revised 22
+cell 884 14 fresh 22 revised 28
+cell 885 17 fresh 25 revised 34
+cell 886 17 fresh 25 revised 34
+cell 887 16 fresh 24 revised 32
+cell 888 10 fresh 18 revised 20
+cell 889 10 fresh 18 revised 20
+cell 890 10 fresh 18 revised 20
+cell 891 18 fresh 26 revised 28
+cell 892 17 fresh 25 revised 29
+cell 893 17 fresh 25 revised 34
+cell 894 21 fresh 29 revised 42
+cell 895 20 fresh 28 revised 40
+cell 896 14 fresh 23 revised 28
+cell 897 14 fresh 23 revised 28
+cell 898 13 fresh 24 revised 26
+cell 899 17 fresh 25 revised 34
+cell 900 19 fresh 27 revised 38
+cell 901 13 fresh 19 revised 26
+cell 902 20 fresh 26 revised 40
+cell 903 20 fresh 26 revised 40
+cell 904 20 fresh 28 revised 40
+cell 905 21 fresh 29 revised 42
+cell 906 21 fresh 29 revised 30
+cell 907 20 fresh 28 revised 40
+cell 908 19 fresh 27 revised 38
+cell 909 20 fresh 28 revised 40
+cell 910 21 fresh 29 revised 30
+cell 911 20 fresh 28 revised 40
+cell 912 22 fresh 30 revised 44
+cell 913 12 fresh 21 revised 24
+cell 914 13 fresh 22 revised 26
+cell 915 15 fresh 23 revised 30
+cell 916 13 fresh 22 revised 26
+cell 917 15 fresh 23 revised 30
+cell 918 16 fresh 24 revised 32
+cell 919 19 fresh 27 revised 38
+cell 920 19 fresh 27 revised 38
+cell 921 20 fresh 28 revised 40
+cell 922 20 fresh 28 revised 30
+cell 923 19 fresh 27 revised 30
+cell 924 19 fresh 27 revised 38
+cell 925 20 fresh 28 revised 40
+cell 926 17 fresh 25 revised 34
+cell 927 17 fresh 25 revised 34
+cell 928 16 fresh 24 revised 32
+cell 929 19 fresh 27 revised 28
+cell 930 23 fresh 31 revised 32
+cell 931 23 fresh 31 revised 32
+cell 932 1 fresh 4 revised 4
+cell 933 2 fresh 6 revised 6
+cell 934 3 fresh 9 revised 9
+cell 935 6 fresh 15 revised 15
+cell 936 8 fresh 17 revised 17
+cell 937 6 fresh 15 revised 15
+cell 938 9 fresh 18 revised 18
+cell 939 7 fresh 15 revised 15
+cell 940 10 fresh 16 revised 20
+cell 941 9 fresh 15 revised 18
+cell 942 9 fresh 16 revised 18
+cell 943 8 fresh 16 revised 16
+cell 944 4 fresh 12 revised 12
+cell 945 8 fresh 17 revised 17
+cell 946 10 fresh 18 revised 20
+cell 947 9 fresh 17 revised 18
+cell 948 5 fresh 12 revised 12
+cell 949 11 fresh 17 revised 22
+cell 950 11 fresh 17 revised 22
+cell 951 17 fresh 25 revised 34
+cell 952 13 fresh 22 revised 26
+cell 953 12 fresh 20 revised 24
+cell 954 17 fresh 25 revised 34
+cell 955 13 fresh 22 revised 26
+cell 956 10 fresh 19 revised 20
+cell 957 10 fresh 19 revised 20
+cell 958 6 fresh 14 revised 14
+cell 959 7 fresh 16 revised 16
+cell 960 9 fresh 18 revised 18
+cell 961 9 fresh 18 revised 18
+cell 962 13 fresh 21 revised 26
+cell 963 12 fresh 20 revised 24
+cell 964 11 fresh 19 revised 22
+cell 965 8 fresh 16 revised 16
+cell 966 12 fresh 18 revised 24
+cell 967 10 fresh 19 revised 20
+cell 968 20 fresh 30 revised 40
+cell 969 20 fresh 30 revised 40
+cell 970 16 fresh 26 revised 32
+cell 971 20 fresh 30 revised 40
+cell 972 20 fresh 30 revised 40
+cell 973 2 fresh 6 revised 6
+cell 974 11 fresh 19 revised 22
+cell 975 8 fresh 15 revised 16
+cell 976 15 fresh 21 revised 30
+cell 977 15 fresh 21 revised 30
+cell 978 8 fresh 15 revised 16
+cell 979 12 fresh 17 revised 24
+cell 980 18 fresh 26 revised 36
+cell 981 18 fresh 26 revised 36
+cell 982 13 fresh 20 revised 26
+cell 983 15 fresh 21 revised 30
+cell 984 15 fresh 21 revised 30
+cell 985 18 fresh 26 revised 36
+cell 986 22 fresh 28 revised 32
+cell 987 22 fresh 28 revised 32
+cell 988 21 fresh 28 revised 28
+cell 989 13 fresh 20 revised 26
+cell 990 13 fresh 23 revised 26
+cell 991 20 fresh 26 revised 40
+cell 992 20 fresh 26 revised 29
+cell 993 13 fresh 23 revised 26
+cell 994 16 fresh 24 revised 32
+cell 995 17 fresh 25 revised 34
+cell 996 20 fresh 26 revised 28
+cell 997 20 fresh 26 revised 40
+cell 998 20 fresh 26 revised 29
+cell 999 20 fresh 26 revised 40
+cell 1000 19 fresh 26 revised 29
+cell 1001 20 fresh 27 revised 29
+cell 1002 15 fresh 21 revised 30
+cell 1003 19 fresh 25 revised 38
+cell 1004 19 fresh 25 revised 38
+cell 1005 23 fresh 30 revised 32
+cell 1006 32 fresh 49 revised 49
+cell 1007 23 fresh 30 revised 32
+cell 1008 31 fresh 46 revised 62
+cell 1009 16 fresh 23 revised 24
+cell 1010 19 fresh 26 revised 26
+cell 1011 19 fresh 32 revised 38
+cell 1012 19 fresh 32 revised 38
+cell 1013 16 fresh 22 revised 32
+cell 1014 19 fresh 26 revised 38
+cell 1015 16 fresh 22 revised 32
+cell 1016 19 fresh 26 revised 38
+cell 1017 19 fresh 27 revised 38
+cell 1018 20 fresh 25 revised 40
+cell 1019 20 fresh 26 revised 40
+cell 1020 24 fresh 32 revised 32
+cell 1021 29 fresh 41 revised 41
+root 129 60 156
+root 129 204 145
+root 129 207 147
+root 129 208 145
+root 129 504 143
+root 129 507 145
+root 129 508 143
+root 129 604 160
+root 130 604 160
+root 129 607 162
+root 129 608 160
+root 130 608 160
+root 130 644 162
+root 130 648 149
+root 132 20048 152
+root 132 20088 152
+root 130 20408 150
+root 131 20408 152
+root 131 20448 154
+root 131 20474 153
+root 130 20478 152
+root 131 20478 152
+root 132 20478 152
+root 131 20484 153
+root 132 20488 152
+root 130 20748 152
+root 131 20748 150
+root 132 20748 152
+root 131 20774 151
+root 130 20778 154
+root 131 20778 154
+root 132 20778 152
+root 130 20788 150
+root 132 20788 152
+root 131 20808 152
+root 130 20848 150
+root 131 20848 154
+root 132 20848 152
+root 130 20878 152
+root 131 20878 154
+root 132 20878 152
+root 131 24248 159
+root 131 24458 162
+root 131 26248 160
+root 131 26458 160
+root 131 27248 161
+root 131 27458 161
+root 130 50048 149
+root 132 50048 152
+root 130 50078 150
+root 132 50078 153
+root 130 50408 149
+root 131 50408 152
+root 131 50448 152
+root 131 50474 154
+root 132 50474 151
+root 130 50478 153
+root 131 50478 156
+root 132 50478 156
+root 131 50484 154
+root 132 50487 152
+root 132 50488 154
+root 130 50708 150
+root 131 50708 153
+root 132 50744 151
+root 130 50748 153
+root 131 50748 153
+root 132 50748 156
+root 131 50774 150
+root 131 50778 153
+root 130 50784 150
+root 131 50784 152
+root 132 50784 153
+root 132 50788 153
+root 132 50847 152
+root 131 50848 155
+root 132 50848 154
+root 130 50874 150
+root 131 50874 152
+root 132 50874 153
+root 131 50878 155
+root 132 50878 153
+root 131 50884 150
+root 131 54248 159
+root 131 54278 159
+root 131 54448 162
+root 131 54458 161
+root 131 54758 162
+root 131 54858 159
+root 131 56448 162
+root 131 56458 159
+root 131 56478 149
+root 131 56754 162
+root 131 56758 160
+root 131 56854 162
+root 131 56878 146
+root 131 57458 160
+root 131 57758 161
+root 130 60247 153
+root 131 60442 148
+root 131 60447 157
+root 131 60448 158
+root 130 60457 153
+root 131 60457 156
+root 131 60458 156
+root 129 60472 151
+root 130 60472 139
+root 131 60472 142
+root 132 60472 136
+root 131 60474 157
+root 132 60474 153
+root 132 60477 158
+root 129 60478 163
+root 130 60478 156
+root 131 60478 158
+root 132 60478 158
+root 129 60482 151
+root 130 60482 139
+root 131 60482 140
+root 132 60482 135
+root 131 60484 155
+root 132 60484 151
+root 129 60487 155
+root 130 60487 146
+root 131 60487 148
+root 132 60487 148
+root 132 60488 155
+root 129 60742 151
+root 130 60742 151
+root 131 60742 152
+root 132 60742 148
+root 132 60744 150
+root 131 60747 160
+root 132 60747 158
+root 129 60748 163
+root 130 60748 154
+root 131 60748 154
+root 132 60748 156
+root 131 60754 154
+root 131 60758 156
+root 131 60772 153
+root 131 60774 152
+root 131 60778 155
+root 129 60782 150
+root 130 60782 138
+root 131 60782 142
+root 132 60782 136
+root 129 60784 163
+root 130 60784 151
+root 131 60784 153
+root 132 60784 153
+root 131 60787 160
+root 132 60787 157
+root 132 60788 153
+root 129 60842 151
+root 130 60842 151
+root 131 60842 150
+root 132 60842 147
+root 132 60844 151
+root 129 60847 155
+root 130 60847 145
+root 131 60847 145
+root 132 60847 147
+root 131 60848 155
+root 132 60848 154
+root 131 60854 155
+root 131 60857 157
+root 129 60872 150
+root 130 60872 137
+root 131 60872 141
+root 132 60872 135
+root 129 60874 163
+root 130 60874 151
+root 131 60874 153
+root 132 60874 153
+root 132 60877 157
+root 131 60878 154
+root 132 60878 152
+root 131 60882 151
+root 130 60884 150
+root 131 60884 155
+root 130 60887 153
+root 131 60887 158
+root 131 61448 162
+root 131 61457 162
+root 131 61458 154
+root 131 61758 154
+root 131 61857 163
+root 131 64247 156
+root 129 64248 158
+root 130 64248 163
+root 131 64248 161
+root 131 64274 161
+root 130 64278 163
+root 131 64278 158
+root 131 64284 161
+root 131 64287 154
+root 131 64448 162
+root 131 64454 157
+root 131 64457 162
+root 129 64458 158
+root 130 64458 163
+root 131 64458 155
+root 130 64472 148
+root 131 64472 152
+root 130 64478 155
+root 130 64482 160
+root 131 64482 162
+root 130 64487 153
+root 130 64742 160
+root 130 64748 155
+root 131 64748 149
+root 131 64757 163
+root 130 64758 154
+root 131 64758 155
+root 131 64772 163
+root 131 64778 162
+root 130 64782 148
+root 131 64782 153
+root 130 64784 163
+root 130 64842 160
+root 130 64847 153
+root 131 64848 161
+root 131 64857 163
+root 131 64858 152
+root 130 64872 148
+root 131 64872 153
+root 130 64874 163
+root 131 66278 161
+root 131 66287 162
+root 131 66457 162
+root 130 66478 163
+root 130 66748 163
+root 131 66857 163
+root 131 67248 159
+root 131 67272 162
+root 131 67274 153
+root 130 67278 161
+root 131 67278 157
+root 131 67284 153
+root 131 67288 162
+root 131 67450 149
+root 131 67454 162
+root 131 67457 161
+root 131 67458 156
+root 130 67478 154
+root 130 67748 154
+root 131 67754 156
+root 131 67757 162
+root 130 67758 152
+root 131 67758 156
+root 131 67854 157
+root 131 67857 162
+root 131 67858 153
+root 132 70842 160
+root 131 74454 161
+root 131 76454 153
+root 131 76858 154
+PASS all 1021 independent physical fresh continuation bounds + priced or anonymous repeat cap, 258 roots, max 163

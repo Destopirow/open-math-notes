@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,465,847 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197283, 5.87494296]**.
+**15,465,856 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197531, 5.87494296]**.
+
+- [A 77-name policy that moves its own target (R63, +9)](r63-the-77-name-policy-that-moves-its-own-target/README.md), [independent audit](r63-the-77-name-policy-that-moves-its-own-target/INDEPENDENT-AUDIT.md): A C12 22,042→22,051, canonical **[15,465,856,21,318,993]/10!**; B=22,005 not added. The true 77-name unrestricted value is [156,163], G60448/c3 conditionally exact 156. Fixed G4861/c2 parent [742,826] cannot strictly beat the improved A with the other 21,225 B points fixed; tie remains open. Fixed-four remains B5 [1,200,950,1,248,682]; no new global upper. Independent AI audit, not human peer review.
 
 - [Cost-clock cuts and the 77-name bottleneck (R62, +4)](r62-cost-clock-cuts-and-the-77-name-bottleneck/README.md), [independent audit](r62-cost-clock-cuts-and-the-77-name-bottleneck/INDEPENDENT-AUDIT.md): A C12 22,038→22,042, canonical **[15,465,847,21,318,993]/10!**; B=21,998 not added. Fixed real G4861/c2 parent [735,835]; with 77-name reply fixed at 149 the other eight arbitrary continuations give ≤812. Winning against new A requires that row ≥155, necessary not sufficient. Four small exact rows, complete rare high-arity cover. Fixed-four unchanged, no new global upper. Independent AI audit, not human peer review.
 

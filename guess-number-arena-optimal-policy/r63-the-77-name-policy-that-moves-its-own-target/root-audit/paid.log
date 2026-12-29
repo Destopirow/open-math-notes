@@ -1,0 +1,24 @@
+fresh 1 40 6
+fresh 2 400 96
+fresh 3 5000 685
+fresh 5 700000 41777
+U3(77) 55
+G 1 6 32086 152 228 refined 135
+G 2 30 6887 151 439 refined 136
+G 3 143 1440 157 2517 refined 140
+G 4 661 288 156 2397 refined 142
+G 5 4011 48 156 714 refined 140
+G 6 24153 8 147 4 refined 129
+G 7 24153 8 147 4 refined 129
+G 8 24153 8 147 4 refined 129
+H 0 4252 3876 total 16480752 detail 2189983 pass 6 upper 152 refined 142
+H 1 3117 4132 total 29360196 detail 4510468 pass 32 upper 152 refined 142
+H 2 3867 3810 total 44093466 detail 6706308 pass 65 upper 152 refined 142
+H 3 3722 3061 total 55486508 detail 9054644 pass 84 upper 152 refined 142
+H 4 4037 3988 total 71586064 detail 11357739 pass 96 upper 152 refined 142
+H 5 3903 3871 total 86694577 detail 13521051 pass 135 upper 152 refined 142
+H 6 4031 3912 total 102463849 detail 15243058 pass 150 upper 153 refined 142
+H 7 4252 4299 total 120743197 detail 17305795 pass 161 upper 153 refined 142
+H 8 4067 4299 total 138227230 detail 19477863 pass 169 upper 154 refined 142
+H 9 2957 2957 total 146971079 detail 20066689 pass 169 upper 154 refined 142
+PASS independently joined all GREEN and RED; priced 29732 distinct fibers, upper 142

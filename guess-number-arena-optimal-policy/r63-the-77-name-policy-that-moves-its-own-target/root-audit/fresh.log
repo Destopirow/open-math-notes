@@ -1,0 +1,44 @@
+fresh 1 40 6
+fresh 2 400 96
+fresh 3 5000 685
+fresh 5 700000 41777
+U3(77) 55
+focus fresh 19 14 26 <= 26
+focus fresh 9 14 15 <= 18
+focus fresh 13 14 19 <= 24
+focus fresh 6 14 12 <= 12
+focus fresh 4 14 10 <= 10
+focus fresh 10 14 14 <= 20
+focus fresh 3 14 9 <= 9
+focus fresh 7 14 11 <= 14
+focus fresh 4 14 10 <= 10
+focus fresh 2 14 6 <= 6
+focus fresh 12 14 21 <= 24
+focus fresh 7 14 16 <= 16
+focus fresh 15 14 23 <= 23
+focus fresh 12 14 18 <= 22
+focus fresh 3 14 9 <= 9
+focus fresh 13 14 17 <= 21
+focus fresh 8 14 12 <= 16
+focus fresh 1 14 4 <= 4
+focus fresh 5 14 11 <= 11
+focus fresh 1 14 4 <= 4
+focus fresh 19 38 32 <= 32
+focus fresh 20 38 35 <= 35
+focus fresh 12 38 23 <= 23
+focus fresh 10 38 20 <= 20
+focus fresh 10 38 22 <= 22
+focus fresh 6 38 16 <= 16
+focus fresh 9 14 15 <= 18
+focus fresh 13 14 19 <= 24
+focus fresh 8 14 16 <= 16
+focus fresh 2 14 6 <= 6
+focus fresh 3 14 9 <= 9
+focus fresh 7 14 11 <= 14
+focus fresh 4 14 10 <= 10
+focus fresh 2 14 6 <= 6
+focus fresh 21 38 35 <= 35
+focus fresh 11 38 23 <= 23
+focus fresh 11 38 21 <= 21
+focus fresh 5 38 15 <= 15
+PASS independently rebuilt all fresh physical catalogs and bounded focus fresh-first continuations, V2 cached 2014 V3 2357

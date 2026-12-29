@@ -1,0 +1,13 @@
+literal A.deploy 7329 [22042, 7317, 3, 9] [22051, 7319, 3, 7]
+literal A.77 77 [147, 75, 0, 2] [156, 77, 0, 0]
+literal B.deploy 7329 [21998, 7316, 4, 9] [22005, 7316, 4, 9]
+literal B.77 77 [149, 77, 0, 0] [156, 77, 0, 0]
+literal split 375 [735, 359, 0, 16] [742, 359, 0, 16]
+focus 129 60482 151
+focus 131 60448 156
+focus 129 604 148
+focus 129 60742 149
+focus 129 608 147
+PASS physical histories, signed outcomes, five physical witnesses, padded partitions and literal RED 174636
+checked exchanges 28
+PASS all 28 cross-physical whole continuation choices after target repricing

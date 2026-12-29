@@ -1,0 +1,6 @@
+A old [147, [[133, '8016513', (1, 1), 8, 1], [131, '815164', (0, 0), 7, 1], [130, '4860', (0, 0), 6, 1]], [129, '60481']]
+A new [156, [[133, '8016513', (1, 1), 8, 1], [131, '815164', (0, 0), 7, 1], [130, '4860', (0, 0), 6, 1]], [131, '60448']]
+B old [149, [[133, '8026523', (1, 1), 8, 1], [131, '825264', (0, 0), 7, 1], [130, '4860', (0, 0), 6, 1]], [129, '60482']]
+B new [156, [[133, '8026523', (1, 1), 8, 1], [131, '825264', (0, 0), 7, 1], [130, '4860', (0, 0), 6, 1]], [131, '60448']]
+Anchor: original known-target 10; first width9→9 (post-opening d=0); fresh width8→8; immediately repeating opening width9 from 9→7; G7→7 then G6→6 then G4→5 then G5→4; fresh width3→3 or repeated width9→2 from 4.
+Literal replay of all four signed 7,329-name ledgers, both 375 trees, actual 77, native credit anchor, LCS diameter, and RED/run and pad-9 tests: PASS.
