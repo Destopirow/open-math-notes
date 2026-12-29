@@ -1,0 +1,4 @@
+#define HEREDITY_LIB
+#include "caps/heredity.cpp"
+#undef main
+int main(int ac,char**av){ifstream f(av[1]),caps(av[2]);E e;string ad,old,t;int k,inc;f>>ad>>e.b>>e.M>>inc>>k>>old>>e.n;for(int i=0;i<e.n;i++){f>>t;e.X.emplace_back(t);e.W+=e.X.back().w;e.heavy+=e.X.back().w==2;}string line;while(getline(caps,line)){stringstream z(line);string a,b;int w;z>>a>>b>>w;if(b=="profile"&&a==ad)for(int i=1;i<=e.n;i++)z>>e.H[w][i];}int best=0,mode=0;string arg;for(int j=0;j<100000;j++){string q=to_string(j);q=string(5-q.size(),'0')+q;for(int k:{129,130,131,132,137,138,139}){int ns[64]{},hs[64]{},ar=0,rep[64];map<int,int>L;Q a(k,q);for(auto &x:e.X){int i=L.emplace(obs(a,x),L.size()).first->second;ns[i]++;hs[i]+=x.w==2;}int v=0;for(int i=0;i<int(L.size());i++)v+=e.ub(ns[i],hs[i],3,0);if(v>best){best=v;arg=q;mode=k;}}}cout<<best<<" "<<mode<<" "<<arg<<endl;}

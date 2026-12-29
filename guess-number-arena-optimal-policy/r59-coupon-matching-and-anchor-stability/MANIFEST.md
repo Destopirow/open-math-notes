@@ -1,0 +1,3 @@
+# Contents
+
+MANIFEST.sha256 commits to every other file in the packet. inputs includes the actual state-generating prior policies and source valuation/spectrum commitments, not an external benchmark executable. cert includes the two signed native price tables, compact physical witnesses, exact/upper rows, complete surviving cheap spelling census, approved reference data, repair/cover outputs, three paid-parent heredity tables, and SHA-256 commitments for the complete computational traces. src plus replay.sh are the trusted, inspectable reproduction implementation (Python 3/C++17). The packet installs no software and makes no public changes.
