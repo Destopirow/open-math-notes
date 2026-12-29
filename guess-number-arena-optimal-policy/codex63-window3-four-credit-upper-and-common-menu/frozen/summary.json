@@ -1,0 +1,37 @@
+{
+  "checked_classes": 406,
+  "roles": 416,
+  "included_classes": 404,
+  "improved_classes": 389,
+  "improved_roles": 401,
+  "min_histories": 485,
+  "min_improved_histories": 470,
+  "drop": 6157,
+  "lower": 1200826,
+  "upper": 1254310,
+  "gap": 53484,
+  "drop_by_site": {
+    "raw": 1747,
+    "F": 3358,
+    "sorter": 894,
+    "atlas": 158
+  },
+  "min_changes_by_site": {
+    "raw": 128,
+    "F": 246,
+    "sorter": 83,
+    "atlas": 13
+  },
+  "limiting_roles": {
+    "F": 200,
+    "FR": 22,
+    "R": 156,
+    "G": 35,
+    "RG": 2,
+    "FG": 1
+  },
+  "red_projections": 612401010,
+  "literal_completions": 45427740,
+  "green_leaves": 210470981,
+  "coarse_G": 26
+}

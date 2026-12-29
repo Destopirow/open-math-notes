@@ -1,0 +1,29 @@
+{
+ "d": "upstream-four-coin-price-exchange-15458743/",
+ "names": [
+  [
+   "ledger-00.jsonl",
+   "0366110064658166627f672789b00a80b2ed1b04",
+   6117,
+   true
+  ],
+  [
+   "ledger-01.jsonl",
+   "99d1bdd831dc58a50f2e23cee1fed662677386f7",
+   5684,
+   true
+  ],
+  [
+   "ledger-02.jsonl",
+   "712132af02fb5cb8c57cee7fd084f0b67c5cf473",
+   5181,
+   true
+  ],
+  [
+   "ledger-03.jsonl",
+   "1f78b5831abfbf982bf815b1943a13c0b6febf31",
+   3482,
+   true
+  ]
+ ]
+}

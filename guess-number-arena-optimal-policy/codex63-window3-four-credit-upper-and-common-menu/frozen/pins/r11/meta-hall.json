@@ -1,0 +1,29 @@
+{
+ "d": "actual-four-coin-response-risk-frontier-15459223/",
+ "names": [
+  [
+   "hall-00.jsonl",
+   "043a7361e0d220477b0fdde51ca3d0a932568fbd",
+   700,
+   true
+  ],
+  [
+   "hall-01.jsonl",
+   "2507c95aad1d48df6d48066f2a1fd5e705cd2eec",
+   698,
+   true
+  ],
+  [
+   "hall-02.jsonl",
+   "549f8452c7c15bb295c89cb3878649f15d7c6656",
+   686,
+   true
+  ],
+  [
+   "hall-03.jsonl",
+   "38e43b27b7fba4e686d1abba16079da5516b4ab7",
+   500,
+   true
+  ]
+ ]
+}
