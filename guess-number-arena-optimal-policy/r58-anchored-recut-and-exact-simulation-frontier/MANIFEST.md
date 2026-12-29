@@ -1,0 +1,3 @@
+# Files
+
+MANIFEST.sha256 binds every other file in the immutable archive. README, ANCHORS, FRONTIER, NATIVE, WORKED-EXAMPLE, SOURCES, REPRODUCE and HANDOFF specify the claims and scope. inputs contains our public R57 policies/independent sibling choices and the genuinely executed R58 witnesses. cert contains actual native trees and signed receipts, two raw GREEN enumerations, directed-edge and LCS pairs/witnesses, all paid refinement bounds, anchor and tightening results, the combined conditional ceiling and raw commitments. r57src contains inherited auditable calculation primitives. src plus replay.sh reproduce the computations; no external project or new account needed. AUTHOR-CHECK is the author's record, distinct from independent review.

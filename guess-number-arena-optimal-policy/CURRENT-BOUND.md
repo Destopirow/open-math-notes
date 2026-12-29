@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,833, 21,318,993] / 10!**, approximately [4.26196897, 5.87494296].
+**[15,465,835, 21,318,993] / 10!**, approximately [4.26196952, 5.87494296].
+
+[Anchored recut and exact simulation frontier (R58, +2)](r58-anchored-recut-and-exact-simulation-frontier/README.md), [independent audit](r58-anchored-recut-and-exact-simulation-frontier/INDEPENDENT-AUDIT.md): A C12 22,028→22,030, canonical **[15,465,835,21,318,993]/10!**; B=21,976, exact same-stock three-anchor tail optima 196/198, whole restricted class B≤22,019. No strict fresh refinement of the old two six-coin splitters; reconstruction costs differ from score. Fixed-four unchanged. Independent AI audit, not human peer review.
 
 [Three-address replacement ceiling and conditional RED joins (R57, +12)](r57-three-address-ceiling-and-crossing-red/README.md), [independent audit](r57-three-address-ceiling-and-crossing-red/INDEPENDENT-AUDIT.md): A C12 22,016→22,028, canonical **[15,465,833,21,318,993]/10!**. B=21,972; three disjoint actual 51/55/54-name cells jointly gain at most 43 with ancestors fixed, cannot beat A; exact middle paid-first 99. Fixed-four unchanged; no new global upper. Independent AI audit, not human peer review.
 
