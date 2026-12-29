@@ -1,0 +1,42 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "ref": "76581c49441dad15e127d5963003d88dfc33fbd3",
+  "private_predecessor": "6a6b4e6bcc0cb903ce4471d18b6daf0dbf2f0264",
+  "files": [
+    {
+      "local": "inputs/names.json",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/inputs/names.json",
+      "blob": "059c86494cdf6f2cdb2784388b6a62b0e9428646"
+    },
+    {
+      "local": "inputs/native.cjs",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/inputs/native.cjs",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8"
+    },
+    {
+      "local": "inputs/r51-native.json",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/cert/native0.json",
+      "blob": "63147bed9bbc1aff7ea3abb4e77af1369be20589"
+    },
+    {
+      "local": "inputs/r51-candidates.json",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/cert/candidates.json",
+      "blob": "51afc7174e0006f62c0af711f18cf9201172de14"
+    },
+    {
+      "local": "src/lcs4.cpp",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/src/lcs4.cpp",
+      "blob": "33c7435840d7898a9c5b6a239ffd596b46491137"
+    },
+    {
+      "local": "src/r50base.py",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/src/r50base.py",
+      "blob": "6c4c771fcd213db3c3e18afe2008215fe4428a66"
+    },
+    {
+      "local": "src/prepare.py",
+      "path": "guess-number-arena-optimal-policy/r51-four-support-prices-and-crossing-receivers/src/prepare.py",
+      "blob": "0877eae8f2a10984a745861d6ab18092c8da143d"
+    }
+  ]
+}
