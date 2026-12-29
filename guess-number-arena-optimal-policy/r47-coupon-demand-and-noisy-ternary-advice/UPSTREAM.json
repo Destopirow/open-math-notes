@@ -1,0 +1,60 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "commit": "fb3b4da273c3788fa23fc086924c3d1326cc3e03",
+  "files": [
+    {
+      "path": "src/bank.cpp",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/src/bank.cpp",
+      "sha256": "714906298fec267b829b2cfddabbf7d1d5500944eb3a065fc592d7d593a3ca17",
+      "gitBlob": "97e47a8093b33b4b93c7dbce94c610e1873f2651"
+    },
+    {
+      "path": "src/gate.cpp",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/src/gate.cpp",
+      "sha256": "c84988b2d54ee11a6ebd59f46f56ea1f0819119abde34c70adf4846f474e448d",
+      "gitBlob": "e8a3b9aced7ecc5226ce01f95b9e23fdb41d2701"
+    },
+    {
+      "path": "src/seed.cpp",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/src/seed.cpp",
+      "sha256": "140b7d7cd611a69f6430b3d225c799bdc21e4e45fcdfd6a94852c8e9fa15351b",
+      "gitBlob": "e44cb2edb8f90cb4dd54cb9c2664c8e09d9979e3"
+    },
+    {
+      "path": "inputs/native.cjs",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/inputs/native.cjs",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec",
+      "gitBlob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8"
+    },
+    {
+      "path": "inputs/names.json",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/inputs/names.json",
+      "sha256": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079",
+      "gitBlob": "059c86494cdf6f2cdb2784388b6a62b0e9428646"
+    },
+    {
+      "path": "inputs/physical.json",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/inputs/physical.json",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de",
+      "gitBlob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8"
+    },
+    {
+      "path": "inputs/old.json",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/cert/installed-new.json",
+      "sha256": "4cbffe5380bc21eb7a2c7694f245ed04e05b598307ca2a25ac524f86f7c61dce",
+      "gitBlob": "4eddf2521dbd94c983ca878c0aa652e9eb993800"
+    },
+    {
+      "path": "inputs/r46ranges.json",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/cert/ranges.json",
+      "sha256": "370d6f3064b50d4e42e168c57f232d67b2ef2a8f27d22d8aa3beea8a04ef19f3",
+      "gitBlob": "972d4c8051cb838591caa42aa1506028b5ff4d5c"
+    },
+    {
+      "path": "inputs/old-ledger.json",
+      "upstreamPath": "guess-number-arena-optimal-policy/r46-coupled-heads-and-delayed-disclosure/cert/ledger.json",
+      "sha256": "b2cbe225146361033c2402745c62f65c3461053fd689507f246d3acaefa581d3",
+      "gitBlob": "ed8d0d414923866ac8ae880e6501f3ecf6a09176"
+    }
+  ]
+}

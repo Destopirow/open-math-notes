@@ -1,0 +1,10 @@
+# Reproduction
+
+Linux, little-endian 64-bit, Python 3.10+, Node 18+, GCC with C++17. All inputs are shipped. Begin with an empty or absent work/ directory. No third-party packages are required. The C++ action-class files in work/ are derived, not downloads.
+
+    python3 reproduce.py verify  # fixed inputs/manifest and literal witnesses, demand table, upper-envelope arithmetic
+    python3 reproduce.py all     # cold builds, complete native and advice lanes, literal checks, joint upper-box proof, SHA checks
+
+Individual lanes in order: build, native, advice, check. The large transient bank/index and literal joint tables live only under work/. Two parallel workers are used for independent numerical cells. PORTABLE=1 omits -march=native. A different library may pick different equally good witnesses. If a checksum differs, do not declare success blindly; inspect literal inference, inequalities, endpoints, tied choices and report the divergence. The second run on the author's clean workspace used GCC and this entire pipeline; author replay is separate from root independent audit.
+
+File guide: .local and .swap contain lower/upper fresh prices, #classes, #live rows tested, max weighted singleton mass at the short spent width, JSON witness. .seed is the complete red seeded/complement long-width upper receipt. .cube has b, stock mask, lower, upper, plan. e22/e12 list equal-partition physical widths, internal mode and literal zero-padded word. advice/quarter-oracles/curve-oracles contain actual joint width, marginal indices, representative word/mode, conditional values and explicit branches. An action ID −1 is a constant projection, not a missing physical word. Price traces hold [width, marginal ID, threshold, lower, upper]; when cut short a zero lower is merely a trivial bound, not necessarily an optimal terminal. The strong singletons file is regenerated, not shipped. boxes.json gives the reduced joint upper set after replaying all query traces; recomputing it uses all physical alternatives. In all files “[x,y] / 10!” is an interval, not an attained exact global value.
