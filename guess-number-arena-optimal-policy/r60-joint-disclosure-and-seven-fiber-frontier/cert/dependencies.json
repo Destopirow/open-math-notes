@@ -1,0 +1,23 @@
+{
+  "nodes": {
+    "rules": ["c017a0d7f6a4fbc340f41c781b0493842b762b58", "pinned game definition"],
+    "r57": ["7f140fff47c33f1f0eda5559e8bbfad6bcc39b74", "previously independently AI-reviewed"],
+    "r58": ["dd027387f8cdfdf529a53821fb7c71d1ef31f148", "previously independently AI-reviewed"],
+    "r59": ["e7cbfd800b6a05d0ecfcdeabe4493f67a943c881", "previously independently AI-reviewed"],
+    "split": ["Hirschberg 1975, theorem 1; Allison–Dix 1986", "published; split identity also proved here"],
+    "route": ["375 names and 33-name real mixture", "author-verified"],
+    "joint": ["all native first modes on 33; G062/c1, 75 and alternatives", "author-verified"],
+    "cover": ["physical all-width paid profiles and named core projection", "author-verified"],
+    "frontier": ["seven preserved fibers, all widths, two remaining contenders", "author-verified"],
+    "scores": ["three full B parent receipts; no canonical update", "author-verified"]
+  },
+  "requires": {
+    "route": ["rules","r59"],
+    "joint": ["route","r57","r59","split"],
+    "cover": ["route","r57"],
+    "frontier": ["route","joint","cover","r58"],
+    "scores": ["route","joint","r59"]
+  },
+  "unresolved": ["optimal sum on the common seven cells at either stock", "unrestricted six-coin B375", "full-game optimum"],
+  "independent_review_of_r60": false
+}
