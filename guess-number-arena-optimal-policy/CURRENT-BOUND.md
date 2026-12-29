@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,835, 21,318,993] / 10!**, approximately [4.26196952, 5.87494296].
+**[15,465,843, 21,318,993] / 10!**, approximately [4.26197173, 5.87494296].
+
+[Two-coin rigidity and conditional menus (R61, +8)](r61-two-coin-rigidity-and-conditional-menus/README.md), [independent audit](r61-two-coin-rigidity-and-conditional-menus/INDEPENDENT-AUDIT.md): A C12 22,030→22,038, canonical **[15,465,843,21,318,993]/10!**; B=21,988 not added. Three earlier cells force unique two-coin firsts for the old transcript, minimum contingent menus 14/14/11; B375 impossible in two coins. Exact projected native last-three operator, all six alternate frozen skeletons closed; B375 actual split-129 candidate 726, distinct candidate 732, neither beats 763. Fixed-four unchanged; no new global upper. Independent AI audit, not human peer review.
 
 [Joint disclosure and the seven-fiber frontier (R60, structural)](r60-joint-disclosure-and-seven-fiber-frontier/README.md), [independent audit](r60-joint-disclosure-and-seven-fiber-frontier/INDEPENDENT-AUDIT.md): Actual 33-name mixture exact 75 with unique G062/c1, nonrevealing optimum 74, compelled literal gate 41 and free-bit oracle 82. Seven-fiber-preserving width-five optimum by at least four; paid widths ≤686. Full B375 witness 732 is below 761, no splice installed; global and fixed-four bounds unchanged. Independent AI audit, not human peer review.
 

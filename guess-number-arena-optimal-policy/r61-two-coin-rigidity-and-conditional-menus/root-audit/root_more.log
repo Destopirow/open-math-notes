@@ -1,0 +1,38 @@
+signed A 7329 22030 22038
+signed B 7329 21976 21988
+signed B375_129_48615 375 761 670
+signed B375_130_4861 375 761 726
+signed B375_131_4860 375 761 732
+signed B4_131_895264 1259 3401 3171
+signed B6_131_603257 1108 3002 2860
+signed B7_130_60845 888 2714 2687
+panel B4 1259 106
+panel B6 1108 88
+panel B7 888 101
+panel B375 375 74
+33 literal obstruction rows and exact capacity substring negatives
+positive menu B4 15 14
+positive menu B6 14 14
+positive menu B7 11 11
+PASS independent signed ledger, frozen >3 skeletons and physical transcript proofs
+paid capacity and literal low widths A4:0.1.6 22 3 7
+paid witness A4:1.1.0.1 038472861 7 9
+paid capacity and literal low widths A4:1.1.0.1 9 1 6
+paid capacity and literal low widths B375_129_48615:2.1 30 4 7
+paid capacity and literal low widths B375_129_48615:2.2 16 1 7
+paid capacity and literal low widths B375_129_48615:2.6 16 2 7
+paid capacity and literal low widths B375_130_4861:1.1 18 1 6
+paid capacity and literal low widths B375_130_4861:1.4 18 1 6
+paid capacity and literal low widths B375_130_4861:1.5 21 4 7
+paid capacity and literal low widths B375_131_4860:1.9 23 3 7
+paid capacity and literal low widths B4:0.1.1 20 3 7
+paid capacity and literal low widths B4:0.1.6 22 3 7
+paid witness B4:1.1.0.0 716015834 10 11
+paid capacity and literal low widths B4:1.1.0.0 11 1 4
+paid capacity and literal low widths B4_131_895264:0.1.1 30 3 7
+paid capacity and literal low widths B4_131_895264:0.1.2 18 1 7
+paid capacity and literal low widths B4_131_895264:0.1.6 29 3 7
+paid capacity and literal low widths B4_131_895264:0.1.7 19 1 7
+paid witness B4_131_895264:1.1.0.1 164037462 7 8
+paid capacity and literal low widths B4_131_895264:1.1.0.1 10 1 6
+PASS 17 paid-role capacity, 3 literal new witnesses and RED cross-edge identities
