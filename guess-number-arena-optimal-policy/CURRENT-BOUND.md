@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,843, 21,318,993] / 10!**, approximately [4.26197173, 5.87494296].
+**[15,465,847, 21,318,993] / 10!**, approximately [4.26197283, 5.87494296].
+
+[Cost-clock cuts and the 77-name bottleneck (R62, +4)](r62-cost-clock-cuts-and-the-77-name-bottleneck/README.md), [independent audit](r62-cost-clock-cuts-and-the-77-name-bottleneck/INDEPENDENT-AUDIT.md): A C12 22,038→22,042, canonical **[15,465,847,21,318,993]/10!**; B=21,998 not added. Fixed real G4861/c2 parent [735,835]; with 77-name reply fixed at 149 the other eight arbitrary continuations give ≤812. Winning against new A requires that row ≥155, necessary not sufficient. Four small exact rows, complete rare high-arity cover. Fixed-four unchanged, no new global upper. Independent AI audit, not human peer review.
 
 [Two-coin rigidity and conditional menus (R61, +8)](r61-two-coin-rigidity-and-conditional-menus/README.md), [independent audit](r61-two-coin-rigidity-and-conditional-menus/INDEPENDENT-AUDIT.md): A C12 22,030→22,038, canonical **[15,465,843,21,318,993]/10!**; B=21,988 not added. Three earlier cells force unique two-coin firsts for the old transcript, minimum contingent menus 14/14/11; B375 impossible in two coins. Exact projected native last-three operator, all six alternate frozen skeletons closed; B375 actual split-129 candidate 726, distinct candidate 732, neither beats 763. Fixed-four unchanged; no new global upper. Independent AI audit, not human peer review.
 

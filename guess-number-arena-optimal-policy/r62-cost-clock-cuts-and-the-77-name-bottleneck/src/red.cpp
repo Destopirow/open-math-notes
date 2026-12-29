@@ -1,0 +1,13 @@
+#include "green.cpp"
+// Generate high-edge spellings from exact contiguous runs in a named injective target. Dedup both across anchor masks and targets.
+struct Red:X{using X::X; int w=0,sc[256]{},types=0,maxval=0;array<int,256> idx{};vector<unsigned char> E[100];vector<uint64_t>bits;long long count=0, generated=0;int mxK,mxA,maxlow;string arg;map<int,long long>hh;
+void make(string& s,int j,int code,vector<pair<int,int>>const&r,string const&t){if(j==w){generated++;auto& g=bits[code>>6];auto bit=1ULL<<(code&63);if(!(g&bit)){g|=bit;++count;}return;}for(auto [k,l]:r)if(k==j){for(int i=0;i+l<=t.size();i++){int x=code;for(int a=0;a<l;a++)x=x*10+t[i+a]-48;make(s,j+l,x,r,t);}return;}for(int i=0;i<10;i++)make(s,j+1,code*10+i,r,t);}
+void prep(int W){w=W;int lim=1;for(int j=0;j<w;j++)lim*=10;bits.assign((lim+63)/64,0);vector<string>Ks;map<V,int>key;set<int>cheap;for(int i=0;i<1<<(w-1);i++){V runs;int rr=0;for(int p=0;p<w;p++){if(i>>p&1)rr++;else if(rr){runs.push_back(rr);rr=0;}}sort(runs.begin(),runs.end());auto[it,_]=key.emplace(runs,key.size());idx[i]=it->second;if(__builtin_popcount((unsigned)i)<5)cheap.insert(it->second);}types=key.size();maxlow=cheap.size();
+for(int i=0;i<100;i++){E[i].assign(n,0);for(int j=0;j<n;j++){int p=T[j].p[i/10],q=T[j].p[i%10];E[i][j]=p>=0&&q==p+1;}}
+if(types<=12)return;for(int mask=0;mask<1<<(w-1);mask++)if(__builtin_popcount((unsigned)mask)==5){vector<pair<int,int>>r;for(int i=0;i<w-1;){if(!(mask>>i&1)){i++;continue;}int j=i;while(mask>>j&1)++j;r.push_back({i,j-i+1});i=j;}string dum;for(auto&t:T)make(dum,0,0,r,t.t);}
+}
+void price(int code){int d[9];int x=code;for(int i=w;i--;){d[i]=x%10;x/=10;}alignas(32) unsigned char A[192]{};for(int j=0;j<w-1;j++){auto e=E[d[j]*10+d[j+1]].data();for(int i=0;i<n;i++)A[i]|=e[i]<<j;}int ns[40]{},hs[40]{},dc=0;for(int i=0;i<n;i++){int y=idx[A[i]];if(!ns[y])dc++;ns[y]++;hs[y]+=T[i].w-1;}int v=0;for(int j=0;j<types;j++)if(ns[j]){int l=ns[j],h=hs[j],W=l+h;v+=max((4*(1+!!h)-W),W+cap[l]+min(h,cap[l]));}if(v>maxval){maxval=v;arg=to_string(code);arg=string(w-arg.size(),'0')+arg;}mxK=max(mxK,dc);hh[v]++;}
+void calc(){profile();int pi=*max_element(cap,cap+n+1);for(int W=1;W<=9;W++)if(m>>W&1){maxval=mxK=0;arg="-";count=generated=0;hh.clear();prep(W);for(int i=0;i<bits.size();i++){auto z=bits[i];while(z){int j=__builtin_ctzll(z);price(i*64+j);z&=z-1;}}
+int ubiquitous=wt(full)+H.sz()+pi*(types<=12?types:maxlow);cout<<"P "<<w<<" "<<types<<" "<<maxlow<<" "<<generated<<" "<<count<<" "<<mxK<<" "<<maxval<<" "<<arg<<" "<<ubiquitous<<"\n";for(auto&[v,num]:hh)cout<<"D "<<w<<" "<<v<<" "<<num<<"\n";cerr<<"width "<<w<<" candidate "<<count<<" max "<<maxval<<" other bound "<<ubiquitous<<endl;}}
+};
+int main(int ac,char**av){Red r(av[1]);r.fresh();r.calc();}

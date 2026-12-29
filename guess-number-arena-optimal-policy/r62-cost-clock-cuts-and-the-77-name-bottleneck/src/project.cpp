@@ -1,0 +1,11 @@
+#include "catalog.cpp"
+#include "weighted.h"
+struct Pr:S{using S::S; using Key=pair<Z,int>;map<Key,int>cache2,cache3;map<Z,array<int,3>>cache4;vector<V>budget[31];int lowK;std::vector<V>opts;int mask;
+int E2(Z z,int m){int W=wt(z),best=hold(z,2);if(best>=W)return best;Key v{z,m};if(cache2.count(v))return cache2[v];for(int w=1;w<=3;w++)if(m>>w&1)for(auto&a:AQ[w]){int s=0;for(Z x:a.g){Z y=x&z;if(y.sz())s+=hold(y,1);}best=max(best,s);if(best==W)return cache2[v]=best;}return cache2[v]=best;}
+int U3(Z z,int m){int W=wt(z),best=max(hold(z,3),W);if(best>=2*W)return best;Key v{z,m};if(cache3.count(v))return cache3[v];for(int w=1;w<=3;w++)if(m>>w&1)for(auto&a:AQ[w]){int s=0,u=0;for(Z x:a.g){Z y=x&z;if(y.sz())u+=max(hold(y,2),wt(y));}if(u<=best)continue;for(Z x:a.g){Z y=x&z;if(y.sz())s+=E2(y,m&~(1<<w));}best=max(best,s);if(best==2*W)return cache3[v]=best;}return cache3[v]=best;}
+array<int,3> U4(Z z){if(auto it=cache4.find(z);it!=cache4.end())return it->second;int best=hold(z,4),W=wt(z);for(int w=1;w<=3;w++)for(auto&a:AQ[w]){int s=0;for(Z g:a.g){Z y=g&z;if(y.sz())s+=U3(y,mask&~(1<<w));}best=max(best,s);}
+array<int,3>out;int n=z.sz(),h=(z&H).sz();for(int i=0;i<3;i++){int k=(i==0?8:i==1?12:20);out[i]=max(best,budget[k][n][h]);}return cache4[z]=out;}
+void run(string tag){fresh();WE env(*this);mask=14;auto&u2=env.dp(2,mask);for(int k:{8,12,20})budget[k]=env.pack(u2,V(k,n));ifstream f("cert/"+tag+".wlook");ofstream o("cert/"+tag+".project");map<pair<int,string>,A*>lookup;for(auto&a:AQ[5])lookup[{a.k,a.s}]=&a;string str;vector<tuple<int,int,string,A*>>jobs;while(getline(f,str)){istringstream in(str);char typ;int w,u,v,k;string s;in>>typ>>w>>u>>v>>k>>s;if(typ=='C'&&w==5&&v>=235)jobs.emplace_back(-v,k,s,lookup.at({k,s}));}sort(jobs.begin(),jobs.end());int i=0;for(auto[k0,k,s,q]:jobs){int v[3]{};for(Z z:q->g){auto a=U4(z);for(int i=0;i<3;i++)v[i]+=a[i];}o<<k<<" "<<s<<" "<<-k0;for(int x:v)o<<" "<<x;o<<endl;if(cache2.size()>2000000)cache2.clear();if(cache3.size()>230000)cache3.clear();if(++i%20==0)cerr<<i<<" memo2 "<<cache2.size()<<" memo3 "<<cache3.size()<<" memo4 "<<cache4.size()<<endl;}
+ofstream os("work/"+tag+".cells");for(auto&[z,vs]:cache4){for(int i=0;i<3;i++)os<<z.a[i]<<" ";for(int i:vs)os<<i<<" ";os<<"\n";}}
+};
+int pr_main(int ac,char**av){Pr x(av[1]);x.run(av[2]);return 0;}
