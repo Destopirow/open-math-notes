@@ -1,0 +1,21 @@
+width 1 survivors 10 cutCandidates 10 hits 0
+width 2 survivors 100 cutCandidates 100 hits 0
+width 3 survivors 1000 cutCandidates 2000 hits 0
+width 4 survivors 0 cutCandidates 0 hits 0
+width 5 survivors 0 cutCandidates 0 hits 0
+width 6 survivors 0 cutCandidates 0 hits 0
+width 7 survivors 10 cutCandidates 60 hits 14
+hit 7 0 5 8026523 14
+hit 7 610 6 8026523 10
+hit 7 616 5 8026553 14
+hit 7 616 5 8026573 14
+hit 7 616 5 8026593 13
+hit 7 634 6 8026593 10
+hit 7 772 5 8026503 15
+hit 7 772 5 8026563 14
+hit 7 772 5 8026583 15
+hit 7 804 6 8026573 11
+hit 7 808 5 8026513 15
+hit 7 826 6 8026533 11
+hit 7 850 5 8026533 10
+hit 7 850 6 8026553 10

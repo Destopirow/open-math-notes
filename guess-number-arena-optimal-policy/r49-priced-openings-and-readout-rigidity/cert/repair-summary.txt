@@ -1,0 +1,23 @@
+regime 0 cost 7632 firstCuts 64 first 3217
+regime 1 cost 7632 firstCuts 2 first 7021
+regime 2 cost 10334 firstCuts 1 first 7019
+regime 3 cost 12040 firstCuts 1 first 4683
+regime 4 cost 14116 firstCuts 1 first 8971
+regime 5 cost 14116 firstCuts 1 first 8971
+upgrade 0 1 regret 0 attaining 2
+upgrade 0 2 regret 1072 attaining 1
+upgrade 0 3 regret 3224 attaining 12
+upgrade 0 4 regret 1148 attaining 4
+upgrade 0 5 regret 1148 attaining 4
+upgrade 1 2 regret 1072 attaining 1
+upgrade 1 3 regret 3224 attaining 2
+upgrade 1 4 regret 1148 attaining 2
+upgrade 1 5 regret 1148 attaining 2
+upgrade 2 3 regret 3224 attaining 1
+upgrade 2 4 regret 1148 attaining 1
+upgrade 2 5 regret 1148 attaining 1
+upgrade 3 4 regret 2544 attaining 1
+upgrade 3 5 regret 2544 attaining 1
+upgrade 4 5 regret 0 attaining 1
+minimax 3012 count 1 rep 4683 costs 10644 10644 12040 12040 16660 16660
+minsum 6592 count 1 rep 7021 costs 7632 7632 11406 15264 15264 15264

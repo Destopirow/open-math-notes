@@ -1,0 +1,7 @@
+# Replay
+
+Run `python3 reproduce.py all` from an unpacked directory with Python 3, Node and g++ (C++17). It uses only local immutable fixture files, writes to work/, needs no network, and does not rerun heuristic policy search. The optional “discover” branch in random_repair.py needs SciPy only if explicitly invoked; the default proof uses exact fractions and no third-party packages.
+
+`verify` checks hashes, four upstream blobs, the full true universe, the signed old/new/conjugate/nonconjugate policies independently in JS and Python, the packing, LCS/label bounds and the short-inventory witness. `all` adds green physical-family exclusion at the two budgets, exact prefix-ball census, all 68,800 binary-support red and LCS paid cases, coloring and prefix-cost tables, 8,191 first cuts and the exact randomized primal/dual certificate. Two independent prefix enumerators are used for the repair cost (Python in hints.py, C++ in repair.cpp). Candidate green counts in the logs count words surviving the genies, not all physical words. Mask bits in repair tables follow sorted numeric old label; a first cut is recorded with the lowest label on its positive side.
+
+For native coding caps, the stated numerical maxima are *upper* bounds, not witnessed values; the attainable score is established only by replaying a tree. `cert/red-pair-packing.json` indexes the pinned names.json in zero-based order and uses integer thousandths. Prefix redirection of the mixed witness or of conjugation must include representative names, not just internal query strings.

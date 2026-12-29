@@ -1,0 +1,56 @@
+{
+  "release": "R49",
+  "base": "R48 public 5ca511d1e3ef07e238a191ebca0ce7dd17a5d678",
+  "canonical_before": [
+    15465775,
+    21318993
+  ],
+  "author_candidate": [
+    15465785,
+    21318993
+  ],
+  "fixed4": [
+    1200826,
+    1260467
+  ],
+  "sha256": {
+    "AUTHOR-CHECK.md": "66f3120dd5501dcbb6fbdd1f5c57288231225a1f1d889311c89cbe28c2ab9729",
+    "HANDOFF.md": "1cc9b538685bbad3b936de9cd6ce92740a24d6feeb4407b3b6733fab9751991f",
+    "PROOF.md": "a3fd8fa4b7cb77cdeffc7f5cd98387bf8ec8bc65f6de21931482604fdc5f79cb",
+    "README.md": "4f196502869117e904f8347c1639dcac7084bac1fb0848ab2e32798a8b8e4de0",
+    "REPRODUCE.md": "5ed637f4d5c9f9be9b540efc69e189183fd8fe0bd132a90d1ec95c30c05ab6a4",
+    "SOURCES.md": "97739af27d6fa2ad74d9d0c283fe26a31d3fe231132a40a15191994a66c5221e",
+    "UPSTREAM.json": "98c2a30c26af84d023b5a3f2cfdc6efe18ec5a5ce434933ab815e29e45da71bb",
+    "WORKED-EXAMPLE.md": "4cf7c579525e3539a0b57917c7b52d7a361d0e7b6dba68ef3845a2da2985ca8e",
+    "cert/green860.txt": "117c7bd785f47eb01a9e49a1d4d0881ed5ff799338526af8b37ca1bbd70d564a",
+    "cert/hints.json": "7411e13c5b25d3a32d3f30adf156fb0e951c4d28be12ca63fcaaec914ed5e826",
+    "cert/ledger.json": "633cbe166bf73870043901b2653915b580010b024d063b97cee650fe9cec192b",
+    "cert/mixed.json": "9ff965e46fbacf9b112d2ad14056070e0fd0c485d679d8e1832ffbcf0b16e475",
+    "cert/native-bound.json": "708cf1c924c55667f100b8b91d40bcb16ed58a9408f79fc07d8366d8c113a82d",
+    "cert/other.json": "572e58e9375b8fb38d9e6356c19166af0b6cdc659b8f5d36d2f6292087df501c",
+    "cert/random.json": "f365d68ff5d8d64dc48bfc0dde4fa8bf47ceff7367962fd778cad4c748b5bb66",
+    "cert/red-pair-packing.json": "699a30c9eda7ba9facd4ab27faba5a1160bb014ce6a7c477aaae43383fdbf8ab",
+    "cert/repair-summary.txt": "61b18c87a11d80313bdc4ca94bb2052a038c262271219e4d61301d746f853683",
+    "cert/rigid210.txt": "566624d503a26b9d111504eac52bd9478255b4eeef8e8105941163583b3ca61d",
+    "cert/shell.txt": "2bec27a9a771326e1378dd640625ad6efd1282fdf7f0e97d3ba740f5d7ef8cc6",
+    "cert/short.json": "6766d63f703c9bfd298274957eeea6921352a805bbb77264fa2b3e10a66f3fec",
+    "cert/winner.json": "fca81794ec1ccb5bc381eac7df8a28bea6a1294ad673e0d37800dd735bcd1d2a",
+    "inputs/installed-r48.json": "d501aa1ca840ca7547b78820e840913088828c7c5c2db0161d6e7ecd7625b9ba",
+    "inputs/names.json": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079",
+    "inputs/native.cjs": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec",
+    "inputs/physical.json": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de",
+    "reproduce.py": "4c6416a0ecc33f72b27e8730d484479c91c72d194b52f1b99982250c9cd4a124",
+    "src/green.cpp": "e616d35d99618ca930c4d8b6e9a1ec5c380ee39cca6b9cab20a8a2b1949e0b0e",
+    "src/hints.py": "c74072dc99eeaa9f170c9985952c2a41f4f030acf8e5aadabdf035f4ac2ccef6",
+    "src/ledger.cjs": "50d44da444f2f702d43ab462e6fcd452da8e7e8ccd61cc8eec12952cbed03bdf",
+    "src/literal.py": "a129017897975194eb6b7fdf6dbeb80e913f73f38634ecc4b41d15c2fe3f9b52",
+    "src/native_bound.py": "56d58fd53c6846907d7f33e4b2bf375e518685bf683b4b020289fa753ed5a3f7",
+    "src/other.py": "031d53449b1455a64b367b56da3841ab29d833e93308094b889d611ed61dd996",
+    "src/prepare.cjs": "225ec6bef438b47f08480d785feec79ffa8bdb3e328335f0e7cf6717f9de0180",
+    "src/random_repair.py": "43268ce7374f49aa21d6e7096e013a6dcc2f56f6b0cebbe1cc71f7c15d876ce8",
+    "src/repair.cpp": "f0e07b50dbc3319fd8c3b864a275341636279849909d3589d72ffd5a19495ae2",
+    "src/repair_input.py": "a9bf0243ab348b5aaac0233145f531ab9f537348de1c8848da9b6166b160c0a7",
+    "src/shell.cpp": "b2ec3b6c6d57951ab3fc242600e34560066e64a1cfd9b78e8c53113e8245d1fc",
+    "src/short.py": "cefae458eebbc22f696a8a75ad8330b9df0e839a96ae1a53fbec542b22866521"
+  }
+}

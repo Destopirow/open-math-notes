@@ -1,0 +1,3 @@
+# Author check
+
+The offline full replay passed, including 986410 names/3628800 mass, 7329 names/7632 mass after the exact prefix; separately coded weighted stop rewards and all named branch transitions in the four native witnesses; the all-mode readout lower bounds, the exact list of low-error green heads admitted by those thresholds, actual prefix balls, and all six repair regimes. The shadow-price bounds and randomized-cut certificate use exact integer/rational comparisons. Green families use safe oracle pruning, not a random sample. The fractional packing is a fixed feasible certificate and requires no optimality of the LP used to discover it. “Passed” is an author computation, not independent human peer review; root independent audit is requested before promotion.

@@ -1,0 +1,14 @@
+width 1 survivors 0 cutCandidates 0 hits 0
+width 2 survivors 0 cutCandidates 0 hits 0
+width 3 survivors 0 cutCandidates 0 hits 0
+width 4 survivors 0 cutCandidates 0 hits 0
+width 5 survivors 0 cutCandidates 0 hits 0
+width 6 survivors 0 cutCandidates 0 hits 0
+width 7 survivors 1 cutCandidates 6 hits 1
+hit 7 0 5 8026523 14
+width 8 survivors 10 cutCandidates 70 hits 2
+hit 8 0 5 80265239 14
+hit 8 160 5 80265234 18
+width 9 survivors 100 cutCandidates 800 hits 2
+hit 9 0 5 802652399 14
+hit 9 160 5 802652349 18
