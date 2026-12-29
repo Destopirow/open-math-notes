@@ -1,0 +1,1 @@
+PASS independent R17 names/roles/wide addresses and nonoverlap B3, 461 included classes/474 roles, 466 minimum histories. By width {3: 2102, 4: 498, 7: 27, 6: 205, 5: 556} stages [430, 812, 3388] wide known address count 12

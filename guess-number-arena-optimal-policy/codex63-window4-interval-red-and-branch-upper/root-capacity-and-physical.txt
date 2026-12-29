@@ -1,0 +1,4 @@
+capacity DP pass 78000
+independent physical reply sample pass 62696
+Root R10 exact role mapping all 58
+R18 F intersection wide set(), J intersection wide set()
