@@ -1,0 +1,30 @@
+{
+  "names": 986410,
+  "prior": 3628800,
+  "first_words": [
+    "01222999",
+    "01112999",
+    "01112999"
+  ],
+  "full_root_signed": [
+    [
+      3497760,
+      5,
+      5544,
+      980861
+    ],
+    [
+      3497760,
+      5,
+      5544,
+      980861
+    ],
+    [
+      3235680,
+      4,
+      6852,
+      979554
+    ]
+  ],
+  "scope": "attained policy scores, not globally competitive optimality bounds"
+}

@@ -1,0 +1,57 @@
+{
+  "widths": "2",
+  "bank": {
+    "2": {
+      "distinct": 264,
+      "maximal": 256,
+      "arities": {
+        "4": 81,
+        "3": 28,
+        "2": 147
+      }
+    }
+  },
+  "base": [
+    {
+      "pass": 1,
+      "name_colors": 3715,
+      "max_name_color": 2,
+      "name_sizes": {
+        "1": 101,
+        "2": 3614
+      },
+      "partition_colors": 156,
+      "cell_colors": 369
+    },
+    {
+      "pass": 2,
+      "name_colors": 3715,
+      "max_name_color": 2,
+      "name_sizes": {
+        "1": 101,
+        "2": 3614
+      },
+      "partition_colors": 207,
+      "cell_colors": 567
+    }
+  ],
+  "anchor": [
+    0,
+    "016253478",
+    33,
+    "026153478"
+  ],
+  "pointed": [
+    {
+      "pass": 1,
+      "name_colors": 7329,
+      "max_name_color": 1,
+      "name_sizes": {
+        "1": 7329
+      },
+      "partition_colors": 180,
+      "cell_colors": 448
+    }
+  ],
+  "fixed_tau": 101
+}

@@ -1,0 +1,313 @@
+[
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 10,
+    "multiplicity_vectors": 10,
+    "pairs": [],
+    "spellings": 10,
+    "unlabeled_root_partitions": 10,
+    "width": 1
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 55,
+    "multiplicity_vectors": 55,
+    "pairs": [],
+    "spellings": 100,
+    "unlabeled_root_partitions": 55,
+    "width": 2
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 175,
+    "multiplicity_vectors": 220,
+    "pairs": [],
+    "spellings": 1000,
+    "unlabeled_root_partitions": 175,
+    "width": 3
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 670,
+    "multiplicity_vectors": 715,
+    "pairs": [],
+    "spellings": 10000,
+    "unlabeled_root_partitions": 670,
+    "width": 4
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 1507,
+    "multiplicity_vectors": 2002,
+    "pairs": [],
+    "spellings": 100000,
+    "unlabeled_root_partitions": 1507,
+    "width": 5
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 4510,
+    "multiplicity_vectors": 5005,
+    "pairs": [],
+    "spellings": 1000000,
+    "unlabeled_root_partitions": 4510,
+    "width": 6
+  },
+  {
+    "ambiguous_buckets": {},
+    "histogram_signatures": 9055,
+    "multiplicity_vectors": 11440,
+    "pairs": [],
+    "spellings": 10000000,
+    "unlabeled_root_partitions": 9055,
+    "width": 7
+  },
+  {
+    "ambiguous_buckets": {
+      "2": 2
+    },
+    "histogram_signatures": 22133,
+    "multiplicity_vectors": 24310,
+    "pairs": [
+      {
+        "left": [
+          1,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          3
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        "separated": false
+      }
+    ],
+    "spellings": 100000000,
+    "unlabeled_root_partitions": 22135,
+    "width": 8
+  },
+  {
+    "ambiguous_buckets": {
+      "2": 6
+    },
+    "histogram_signatures": 39659,
+    "multiplicity_vectors": 48620,
+    "pairs": [
+      {
+        "left": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      },
+      {
+        "left": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        "obstruction": null,
+        "right": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "separated": false
+      }
+    ],
+    "spellings": 1000000000,
+    "unlabeled_root_partitions": 39665,
+    "width": 9
+  }
+]

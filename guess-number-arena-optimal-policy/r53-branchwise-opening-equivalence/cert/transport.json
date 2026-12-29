@@ -1,0 +1,140 @@
+{
+  "G12_stabilizer": 2,
+  "G_sample_size": 2055,
+  "all_root_partitions": 11760,
+  "classes": {
+    "0": {
+      "root_partitions": 56,
+      "spellings": 1905120,
+      "support_count": 1,
+      "top_names": 499680
+    },
+    "1": {
+      "root_partitions": 336,
+      "spellings": 11430720,
+      "support_count": 6,
+      "top_names": 498960
+    },
+    "2": {
+      "root_partitions": 336,
+      "spellings": 11430720,
+      "support_count": 6,
+      "top_names": 484560
+    },
+    "3": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 483840
+    },
+    "4": {
+      "root_partitions": 336,
+      "spellings": 11430720,
+      "support_count": 6,
+      "top_names": 378720
+    },
+    "5": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 378000
+    },
+    "6": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 363600
+    },
+    "7": {
+      "root_partitions": 1120,
+      "spellings": 38102400,
+      "support_count": 20,
+      "top_names": 362880
+    },
+    "8": {
+      "root_partitions": 336,
+      "spellings": 11430720,
+      "support_count": 6,
+      "top_names": 136800
+    },
+    "9": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 136080
+    },
+    "10": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 121680
+    },
+    "11": {
+      "root_partitions": 1120,
+      "spellings": 38102400,
+      "support_count": 20,
+      "top_names": 120960
+    },
+    "12": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 15840
+    },
+    "13": {
+      "root_partitions": 1120,
+      "spellings": 38102400,
+      "support_count": 20,
+      "top_names": 15120
+    },
+    "14": {
+      "root_partitions": 1120,
+      "spellings": 38102400,
+      "support_count": 20,
+      "top_names": 720
+    },
+    "15": {
+      "root_partitions": 840,
+      "spellings": 28576800,
+      "support_count": 15,
+      "top_names": 0
+    }
+  },
+  "different_root_partition_then_G_prefixes": 604800,
+  "different_source_type_W8": 10800,
+  "distinct_G_partitions_on_sample": 720,
+  "err_for_G_alt": [
+    {
+      "alternative": "8016523",
+      "back": 808,
+      "forward": 808,
+      "transport": "8016513"
+    },
+    {
+      "alternative": "8016523",
+      "back": 1658,
+      "forward": 1632,
+      "transport": "8026523"
+    }
+  ],
+  "real_root_support_masks": 512,
+  "source_class": 5,
+  "source_type_G_words": 720,
+  "word_orbits": {
+    "7": {
+      "G12": 6048576,
+      "Y9": 103751,
+      "root": 10000000
+    },
+    "8": {
+      "G12": 58388608,
+      "Y9": 692871,
+      "root": 100000000
+    },
+    "9": {
+      "G12": 567108864,
+      "Y9": 4845293,
+      "root": 1000000000
+    }
+  }
+}

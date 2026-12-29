@@ -1,0 +1,54 @@
+{
+  "source": [
+    "Y000344568=9",
+    "G80655437/c4=1,2",
+    [
+      133,
+      "8016513"
+    ]
+  ],
+  "translated": [
+    "Y000012368=9",
+    "G80622137/c4=1,2",
+    [
+      133,
+      "8046243"
+    ]
+  ],
+  "prefix_routes": [
+    {
+      "worlds": 986410,
+      "mass": 3628800,
+      "counts": [
+        [
+          "source",
+          7329
+        ]
+      ]
+    },
+    {
+      "worlds": 986410,
+      "mass": 3628800,
+      "counts": [
+        [
+          "translated",
+          7329
+        ]
+      ]
+    }
+  ],
+  "source_signed": [
+    21989,
+    7301,
+    7,
+    21
+  ],
+  "translated_signed": [
+    21989,
+    7301,
+    7,
+    21
+  ],
+  "translated_score": 21989,
+  "global_gain_claimed": 0
+}

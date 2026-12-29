@@ -1,0 +1,808 @@
+{
+  "8": [
+    {
+      "destination_independently_optimized": 3497760,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 2812320,
+          "translated": "hold"
+        },
+        {
+          "original": "Y2",
+          "r": 3,
+          "s": 1,
+          "signed_contribution": 403200,
+          "translated": "Y2"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 2,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "G0",
+          "r": 1,
+          "s": 3,
+          "signed_contribution": 267120,
+          "translated": "G9"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "G0",
+          "r": 2,
+          "s": 6,
+          "signed_contribution": 15120,
+          "translated": "G1"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3235680,
+      "source_total": 3497760,
+      "source_vector": [
+        1,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "transferred_total": 3497760
+    },
+    {
+      "destination_independently_optimized": 3522960,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 2862720,
+          "translated": "hold"
+        },
+        {
+          "original": "Y0",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 362880,
+          "translated": "Y0"
+        },
+        {
+          "original": "G1",
+          "r": 6,
+          "s": 2,
+          "signed_contribution": 10080,
+          "translated": "G0"
+        },
+        {
+          "original": "G9",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 272160,
+          "translated": "G8"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "G0",
+          "r": 2,
+          "s": 6,
+          "signed_contribution": 15120,
+          "translated": "G1"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3291120,
+      "source_total": 3522960,
+      "source_vector": [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "transferred_total": 3522960
+    }
+  ],
+  "9": [
+    {
+      "destination_independently_optimized": 3828960,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3094560,
+          "translated": "hold"
+        },
+        {
+          "original": "Y3",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 430560,
+          "translated": "Y3"
+        },
+        {
+          "original": "G5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 295920,
+          "translated": "G5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 7920,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3828960,
+      "source_total": 3828960,
+      "source_vector": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3828960
+    },
+    {
+      "destination_independently_optimized": 3837600,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3077280,
+          "translated": "hold"
+        },
+        {
+          "original": "Y2",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 453600,
+          "translated": "Y2"
+        },
+        {
+          "original": "G5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 295200,
+          "translated": "G5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 11520,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3837600,
+      "source_total": 3837600,
+      "source_vector": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3837600
+    },
+    {
+      "destination_independently_optimized": 3830400,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3067200,
+          "translated": "hold"
+        },
+        {
+          "original": "Y2",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 455040,
+          "translated": "Y2"
+        },
+        {
+          "original": "G5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 293040,
+          "translated": "G5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 15120,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3830400,
+      "source_total": 3830400,
+      "source_vector": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3830400
+    },
+    {
+      "destination_independently_optimized": 3858480,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3067200,
+          "translated": "hold"
+        },
+        {
+          "original": "Y4",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 483840,
+          "translated": "Y4"
+        },
+        {
+          "original": "Y5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 300960,
+          "translated": "Y5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 6480,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3858480,
+      "source_total": 3858480,
+      "source_vector": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3858480
+    },
+    {
+      "destination_independently_optimized": 3853440,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3057120,
+          "translated": "hold"
+        },
+        {
+          "original": "Y3",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 485280,
+          "translated": "Y3"
+        },
+        {
+          "original": "Y5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 300960,
+          "translated": "Y5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 10080,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3853440,
+      "source_total": 3853440,
+      "source_vector": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3853440
+    },
+    {
+      "destination_independently_optimized": 3870000,
+      "menu": [
+        {
+          "original": "hold",
+          "r": 0,
+          "s": 0,
+          "signed_contribution": 3039840,
+          "translated": "hold"
+        },
+        {
+          "original": "Y2",
+          "r": 1,
+          "s": 1,
+          "signed_contribution": 508320,
+          "translated": "Y2"
+        },
+        {
+          "original": "Y5",
+          "r": 2,
+          "s": 2,
+          "signed_contribution": 308160,
+          "translated": "Y5"
+        },
+        {
+          "original": "G5",
+          "r": 3,
+          "s": 3,
+          "signed_contribution": 13680,
+          "translated": "G5"
+        },
+        {
+          "original": "hold",
+          "r": 4,
+          "s": 4,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 5,
+          "s": 5,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 6,
+          "s": 6,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 7,
+          "s": 7,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 9,
+          "s": 8,
+          "signed_contribution": 0,
+          "translated": "hold"
+        },
+        {
+          "original": "hold",
+          "r": 8,
+          "s": 9,
+          "signed_contribution": 0,
+          "translated": "hold"
+        }
+      ],
+      "other_vector": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "same_numeric_reply_and_untouched_second_read": 3870000,
+      "source_total": 3870000,
+      "source_vector": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "transferred_total": 3870000
+    }
+  ]
+}

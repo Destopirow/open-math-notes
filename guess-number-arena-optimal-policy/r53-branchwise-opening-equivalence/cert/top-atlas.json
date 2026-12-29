@@ -1,0 +1,1154 @@
+{
+  "T00": {
+    "N": 499680,
+    "anchors": [
+      {
+        "class_before": 720,
+        "index": 0,
+        "name": "012345",
+        "pointed": {
+          "distinct": 272,
+          "hist": {
+            "1": 499680
+          },
+          "maximal": 271,
+          "passes": [
+            [
+              16091,
+              998
+            ],
+            [
+              499680,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 272,
+      "hist": {
+        "720": 694
+      },
+      "maximal": 271,
+      "passes": [
+        [
+          158,
+          17280
+        ],
+        [
+          694,
+          720
+        ],
+        [
+          694,
+          720
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 720,
+    "lower": 720,
+    "mass": 518400,
+    "support_count": 8,
+    "unused": []
+  },
+  "T01": {
+    "N": 498960,
+    "anchors": [
+      {
+        "class_before": 720,
+        "index": 0,
+        "name": "0123456",
+        "pointed": {
+          "distinct": 272,
+          "hist": {
+            "1": 498960
+          },
+          "maximal": 271,
+          "passes": [
+            [
+              41921,
+              888
+            ],
+            [
+              498960,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 272,
+      "hist": {
+        "720": 693
+      },
+      "maximal": 271,
+      "passes": [
+        [
+          157,
+          17280
+        ],
+        [
+          693,
+          720
+        ],
+        [
+          693,
+          720
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        5
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 720,
+    "lower": 720,
+    "mass": 514080,
+    "support_count": 7,
+    "unused": []
+  },
+  "T02": {
+    "N": 484560,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "01234567",
+        "pointed": {
+          "distinct": 272,
+          "hist": {
+            "1": 484560
+          },
+          "maximal": 267,
+          "passes": [
+            [
+              50971,
+              435
+            ],
+            [
+              484560,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 272,
+      "hist": {
+        "720": 1,
+        "1440": 324,
+        "2880": 6
+      },
+      "maximal": 267,
+      "passes": [
+        [
+          66,
+          51840
+        ],
+        [
+          331,
+          2880
+        ],
+        [
+          331,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 488160,
+    "support_count": 5,
+    "unused": []
+  },
+  "T03": {
+    "N": 483840,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "01234567",
+        "pointed": {
+          "distinct": 269,
+          "hist": {
+            "1": 483840
+          },
+          "maximal": 265,
+          "passes": [
+            [
+              46430,
+              603
+            ],
+            [
+              483840,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 269,
+      "hist": {
+        "1440": 324,
+        "2880": 6
+      },
+      "maximal": 265,
+      "passes": [
+        [
+          65,
+          51840
+        ],
+        [
+          330,
+          2880
+        ],
+        [
+          330,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 483840,
+    "support_count": 4,
+    "unused": []
+  },
+  "T04": {
+    "N": 378720,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "012345678",
+        "pointed": {
+          "distinct": 264,
+          "hist": {
+            "1": 378720
+          },
+          "maximal": 260,
+          "passes": [
+            [
+              77872,
+              147
+            ],
+            [
+              378720,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 264,
+      "hist": {
+        "720": 8,
+        "1440": 249,
+        "2880": 5
+      },
+      "maximal": 260,
+      "passes": [
+        [
+          42,
+          51840
+        ],
+        [
+          262,
+          2880
+        ],
+        [
+          262,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 397440,
+    "support_count": 5,
+    "unused": []
+  },
+  "T05": {
+    "N": 378000,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "012345678",
+        "pointed": {
+          "distinct": 264,
+          "hist": {
+            "1": 378000
+          },
+          "maximal": 256,
+          "passes": [
+            [
+              91749,
+              150
+            ],
+            [
+              378000,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 264,
+      "hist": {
+        "720": 7,
+        "1440": 249,
+        "2880": 5
+      },
+      "maximal": 256,
+      "passes": [
+        [
+          41,
+          51840
+        ],
+        [
+          261,
+          2880
+        ],
+        [
+          261,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7
+      ],
+      [
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 393120,
+    "support_count": 4,
+    "unused": []
+  },
+  "T06": {
+    "N": 363600,
+    "anchors": [
+      {
+        "class_before": 4320,
+        "index": 0,
+        "name": "012345678",
+        "pointed": {
+          "distinct": 227,
+          "hist": {
+            "1": 363600
+          },
+          "maximal": 207,
+          "passes": [
+            [
+              36408,
+              468
+            ],
+            [
+              363600,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 227,
+      "hist": {
+        "720": 1,
+        "4320": 58,
+        "8640": 13
+      },
+      "maximal": 207,
+      "passes": [
+        [
+          11,
+          95040
+        ],
+        [
+          72,
+          8640
+        ],
+        [
+          72,
+          8640
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "exact": true,
+    "full_upper": 4320,
+    "lower": 4320,
+    "mass": 367200,
+    "support_count": 2,
+    "unused": [
+      9
+    ]
+  },
+  "T07": {
+    "N": 362880,
+    "anchors": [
+      {
+        "class_before": 362880,
+        "index": 0,
+        "name": "012345678",
+        "pointed": {
+          "distinct": 208,
+          "hist": {
+            "1": 362880
+          },
+          "maximal": 189,
+          "passes": [
+            [
+              658,
+              8538
+            ],
+            [
+              362880,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 208,
+      "hist": {
+        "362880": 1
+      },
+      "maximal": 189,
+      "passes": [
+        [
+          1,
+          362880
+        ],
+        [
+          1,
+          362880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "exact": true,
+    "full_upper": 362880,
+    "lower": 362880,
+    "mass": 362880,
+    "support_count": 1,
+    "unused": [
+      9
+    ]
+  },
+  "T08": {
+    "N": 136800,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "01234569",
+        "pointed": {
+          "distinct": 264,
+          "hist": {
+            "1": 136800
+          },
+          "maximal": 263,
+          "passes": [
+            [
+              15409,
+              435
+            ],
+            [
+              136800,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 264,
+      "hist": {
+        "720": 8,
+        "1440": 89,
+        "2880": 1
+      },
+      "maximal": 263,
+      "passes": [
+        [
+          36,
+          17280
+        ],
+        [
+          98,
+          2880
+        ],
+        [
+          98,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 155520,
+    "support_count": 7,
+    "unused": []
+  },
+  "T09": {
+    "N": 136080,
+    "anchors": [
+      {
+        "class_before": 1440,
+        "index": 0,
+        "name": "01234569",
+        "pointed": {
+          "distinct": 264,
+          "hist": {
+            "1": 136080
+          },
+          "maximal": 262,
+          "passes": [
+            [
+              14284,
+              428
+            ],
+            [
+              136080,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 264,
+      "hist": {
+        "720": 7,
+        "1440": 89,
+        "2880": 1
+      },
+      "maximal": 262,
+      "passes": [
+        [
+          35,
+          17280
+        ],
+        [
+          97,
+          2880
+        ],
+        [
+          97,
+          2880
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "exact": true,
+    "full_upper": 1440,
+    "lower": 1440,
+    "mass": 151200,
+    "support_count": 6,
+    "unused": []
+  },
+  "T10": {
+    "N": 121680,
+    "anchors": [
+      {
+        "class_before": 4320,
+        "index": 0,
+        "name": "01234579",
+        "pointed": {
+          "distinct": 235,
+          "hist": {
+            "1": 121680
+          },
+          "maximal": 213,
+          "passes": [
+            [
+              11897,
+              550
+            ],
+            [
+              121680,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 235,
+      "hist": {
+        "720": 1,
+        "4320": 26,
+        "8640": 1
+      },
+      "maximal": 213,
+      "passes": [
+        [
+          10,
+          25920
+        ],
+        [
+          28,
+          8640
+        ],
+        [
+          28,
+          8640
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        7,
+        9
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "exact": true,
+    "full_upper": 4320,
+    "lower": 4320,
+    "mass": 125280,
+    "support_count": 4,
+    "unused": [
+      8
+    ]
+  },
+  "T11": {
+    "N": 120960,
+    "anchors": [
+      {
+        "class_before": 4320,
+        "index": 0,
+        "name": "01234679",
+        "pointed": {
+          "distinct": 232,
+          "hist": {
+            "1": 120960
+          },
+          "maximal": 213,
+          "passes": [
+            [
+              10705,
+              666
+            ],
+            [
+              120960,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 232,
+      "hist": {
+        "4320": 26,
+        "8640": 1
+      },
+      "maximal": 213,
+      "passes": [
+        [
+          9,
+          25920
+        ],
+        [
+          27,
+          8640
+        ],
+        [
+          27,
+          8640
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        6,
+        7,
+        9
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "exact": true,
+    "full_upper": 4320,
+    "lower": 4320,
+    "mass": 120960,
+    "support_count": 3,
+    "unused": [
+      8
+    ]
+  },
+  "T12": {
+    "N": 15840,
+    "anchors": [
+      {
+        "class_before": 2160,
+        "index": 0,
+        "name": "0123489",
+        "pointed": {
+          "distinct": 223,
+          "hist": {
+            "1": 5760,
+            "2": 5040
+          },
+          "maximal": 204,
+          "passes": [
+            [
+              1655,
+              254
+            ],
+            [
+              10800,
+              2
+            ],
+            [
+              10800,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "class_before": 2,
+        "index": 2,
+        "name": "0123589",
+        "pointed": {
+          "distinct": 223,
+          "hist": {
+            "1": 15840
+          },
+          "maximal": 204,
+          "passes": [
+            [
+              2757,
+              127
+            ],
+            [
+              15840,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 223,
+      "hist": {
+        "720": 1,
+        "2160": 7
+      },
+      "maximal": 204,
+      "passes": [
+        [
+          5,
+          8640
+        ],
+        [
+          8,
+          2160
+        ],
+        [
+          8,
+          2160
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "exact": true,
+    "full_upper": 4320,
+    "lower": 4320,
+    "mass": 34560,
+    "support_count": 4,
+    "unused": [
+      7
+    ]
+  },
+  "T13": {
+    "N": 15120,
+    "anchors": [
+      {
+        "class_before": 2160,
+        "index": 0,
+        "name": "0123689",
+        "pointed": {
+          "distinct": 220,
+          "hist": {
+            "1": 5040,
+            "2": 5040
+          },
+          "maximal": 201,
+          "passes": [
+            [
+              1494,
+              240
+            ],
+            [
+              10080,
+              2
+            ],
+            [
+              10080,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "class_before": 2,
+        "index": 6,
+        "name": "0124689",
+        "pointed": {
+          "distinct": 220,
+          "hist": {
+            "1": 15120
+          },
+          "maximal": 201,
+          "passes": [
+            [
+              2552,
+              120
+            ],
+            [
+              15120,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 220,
+      "hist": {
+        "2160": 7
+      },
+      "maximal": 201,
+      "passes": [
+        [
+          4,
+          8640
+        ],
+        [
+          7,
+          2160
+        ],
+        [
+          7,
+          2160
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "exact": true,
+    "full_upper": 4320,
+    "lower": 4320,
+    "mass": 30240,
+    "support_count": 3,
+    "unused": [
+      7
+    ]
+  },
+  "T14": {
+    "N": 720,
+    "anchors": [
+      {
+        "class_before": 720,
+        "index": 0,
+        "name": "012789",
+        "pointed": {
+          "distinct": 94,
+          "hist": {
+            "1": 720
+          },
+          "maximal": 81,
+          "passes": [
+            [
+              114,
+              22
+            ],
+            [
+              720,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "base": {
+      "distinct": 94,
+      "hist": {
+        "720": 1
+      },
+      "maximal": 81,
+      "passes": [
+        [
+          1,
+          720
+        ],
+        [
+          1,
+          720
+        ]
+      ]
+    },
+    "digit_classes": [
+      [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9
+      ]
+    ],
+    "exact": true,
+    "full_upper": 720,
+    "lower": 720,
+    "mass": 4320,
+    "support_count": 1,
+    "unused": [
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}
