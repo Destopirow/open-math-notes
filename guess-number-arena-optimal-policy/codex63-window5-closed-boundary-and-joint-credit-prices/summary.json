@@ -1,0 +1,194 @@
+{
+  "all": {
+    "total": {
+      "classes": 404,
+      "roles": 416,
+      "hist": 485,
+      "delta": 124,
+      "drop": 2240
+    },
+    "closed": {
+      "classes": 77,
+      "roles": 81,
+      "hist": 150,
+      "delta": 93,
+      "drop": 1287
+    },
+    "lower": {
+      "classes": 32,
+      "roles": 35,
+      "hist": 54,
+      "delta": 124,
+      "drop": 391
+    },
+    "upper": {
+      "classes": 215,
+      "roles": 223,
+      "hist": 288,
+      "delta": 74,
+      "drop": 2240
+    }
+  },
+  "known": {
+    "total": {
+      "classes": 152,
+      "roles": 155,
+      "hist": 224,
+      "delta": 84,
+      "drop": 1338
+    },
+    "closed": {
+      "classes": 58,
+      "roles": 59,
+      "hist": 128,
+      "delta": 78,
+      "drop": 1099
+    },
+    "lower": {
+      "classes": 16,
+      "roles": 17,
+      "hist": 36,
+      "delta": 84,
+      "drop": 244
+    },
+    "upper": {
+      "classes": 98,
+      "roles": 99,
+      "hist": 164,
+      "delta": 34,
+      "drop": 1338
+    }
+  },
+  "once": {
+    "total": {
+      "classes": 252,
+      "roles": 261,
+      "hist": 261,
+      "delta": 40,
+      "drop": 902
+    },
+    "closed": {
+      "classes": 19,
+      "roles": 22,
+      "hist": 22,
+      "delta": 15,
+      "drop": 188
+    },
+    "lower": {
+      "classes": 16,
+      "roles": 18,
+      "hist": 18,
+      "delta": 40,
+      "drop": 147
+    },
+    "upper": {
+      "classes": 117,
+      "roles": 124,
+      "hist": 124,
+      "delta": 40,
+      "drop": 902
+    }
+  },
+  "raw": {
+    "total": {
+      "classes": 126,
+      "roles": 128,
+      "hist": 128,
+      "delta": 14,
+      "drop": 558
+    },
+    "closed": {
+      "classes": 40,
+      "roles": 40,
+      "hist": 40,
+      "delta": 9,
+      "drop": 324
+    },
+    "lower": {
+      "classes": 11,
+      "roles": 11,
+      "hist": 11,
+      "delta": 14,
+      "drop": 84
+    },
+    "upper": {
+      "classes": 79,
+      "roles": 79,
+      "hist": 79,
+      "delta": 14,
+      "drop": 558
+    }
+  },
+  "atlas": {
+    "total": {
+      "classes": 13,
+      "roles": 13,
+      "hist": 13,
+      "delta": 2,
+      "drop": 48
+    },
+    "closed": {
+      "classes": 5,
+      "roles": 5,
+      "hist": 5,
+      "delta": 1,
+      "drop": 43
+    },
+    "lower": {
+      "classes": 2,
+      "roles": 2,
+      "hist": 2,
+      "delta": 2,
+      "drop": 16
+    },
+    "upper": {
+      "classes": 7,
+      "roles": 7,
+      "hist": 7,
+      "delta": 2,
+      "drop": 48
+    }
+  },
+  "sorter": {
+    "total": {
+      "classes": 13,
+      "roles": 14,
+      "hist": 83,
+      "delta": 68,
+      "drop": 732
+    },
+    "closed": {
+      "classes": 13,
+      "roles": 14,
+      "hist": 83,
+      "delta": 68,
+      "drop": 732
+    },
+    "lower": {
+      "classes": 3,
+      "roles": 4,
+      "hist": 23,
+      "delta": 68,
+      "drop": 144
+    },
+    "upper": {
+      "classes": 12,
+      "roles": 13,
+      "hist": 78,
+      "delta": 18,
+      "drop": 732
+    }
+  },
+  "conditional": [
+    1200950,
+    1248682,
+    47732
+  ],
+  "new_red_cases": {
+    "classes": 62,
+    "roles": 66,
+    "hist": 130,
+    "delta": 91,
+    "drop": 1146
+  }
+}

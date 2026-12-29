@@ -1,0 +1,4 @@
+['012', '021', '120', '210'] 021 000000012 [[6, 9]] seals 1 interval 0 3 old 4
+Counter({'checks': 78732, 'strict': 15856, 'example': 1})
+['0123', '1023', '2103', '2013', '0213', '1203'] 0213 000000012 [[6, 9]] seals 1 interval 0 3 old 4
+Counter({'checks': 118098, 'strict': 21582, 'example': 1})
