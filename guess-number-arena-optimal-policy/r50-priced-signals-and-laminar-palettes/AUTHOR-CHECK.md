@@ -1,0 +1,7 @@
+# Author-side checks, 2026-12-29 UTC
+
+* All work on the designated Dot Cloud Linux. A temporary disconnect recovered on the same cloud and persistent workspace. No contestant executable, user Codex, Windows, external message or extra research seat.
+* Native literal universe 986,410, mass 10!, selected 7,329 (mass 7,632). Five upstream Git blobs agree. Literal real policies 21,980/21,416/21,486; unchanged canonical interval.
+* Two full-domain price scans and three conditioned scans regenerated every stored green maximum and argmax; separate direct literal evaluation of all 110 winners and all ten smallest full grids agreed. All 4,945 alphabet/signature rows, 13 exceptional rows, and the final 058 joint cap rechecked. 2,907,920 physical paid LCS spellings excluded, with genuine continuation optimization allowed and no claim for larger supports.
+* The six-credit prescribed tree gives all 21 exact palette scores; each returned optimal assignment was separately replayed, and 67,546 exhaustive labeled assignments on 40 small synthetic weighted trees agreed. The two-tree 16-context assignment gave 22,019 by independent target-by-target interpretation. No portfolio optimality claim.
+* From a fresh directory the full upper/advice/physical-portfolio reproduction passed, including byte equality for all five positional tables, exclusions.json, palette.txt, results.json and the mixed tree. The additional direct NumPy argmax checker also passed. None of these author-side checks is a substitute for the root's independent audit.

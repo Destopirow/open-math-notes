@@ -1,0 +1,36 @@
+{
+  "repo": "Destopirow/open-math-notes",
+  "ref": "4261c47efb7c938601b6694db38e90e75fe37928",
+  "files": [
+    {
+      "local": "inputs/names.json",
+      "path": "guess-number-arena-optimal-policy/r49-priced-openings-and-readout-rigidity/inputs/names.json",
+      "blob": "059c86494cdf6f2cdb2784388b6a62b0e9428646",
+      "sha256": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079"
+    },
+    {
+      "local": "inputs/native.cjs",
+      "path": "guess-number-arena-optimal-policy/r49-priced-openings-and-readout-rigidity/inputs/native.cjs",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec"
+    },
+    {
+      "local": "inputs/physical.json",
+      "path": "guess-number-arena-optimal-policy/r49-priced-openings-and-readout-rigidity/inputs/physical.json",
+      "blob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de"
+    },
+    {
+      "local": "inputs/r49-policy.json",
+      "path": "guess-number-arena-optimal-policy/r49-priced-openings-and-readout-rigidity/cert/winner.json",
+      "blob": "2ff9bd11d98cce631e7d7a9b8cbbe7766e80e9b4",
+      "sha256": "fca81794ec1ccb5bc381eac7df8a28bea6a1294ad673e0d37800dd735bcd1d2a"
+    },
+    {
+      "local": "inputs/r49-mixed.json",
+      "path": "guess-number-arena-optimal-policy/r49-priced-openings-and-readout-rigidity/cert/mixed.json",
+      "blob": "aa0fdda4646f31edbbdb41836c092966af7d3914",
+      "sha256": "9ff965e46fbacf9b112d2ad14056070e0fd0c485d679d8e1832ffbcf0b16e475"
+    }
+  ]
+}
