@@ -1,0 +1,13 @@
+#include "eval.hpp"
+#include "literal.hpp"
+// Completeness is neither claimed nor needed here: scan a finite release set for an 11-word lower witness.
+// The unrestricted 11-word upper 510 is proven independently by joint.cpp and score integrality.
+struct Cell{int parent,cap,root_w;M s;};struct CT{vector<P> qs;vector<Tgt> names;M heavy;map<M,int> sep;};
+int main(int ac,char**av){vector<CT>B(3);vector<Cell>C;set<pair<int,string>>acts;int id=stoi(av[1]);
+ for(int b=0;b<3;b++){a.clear();names.clear();heavy=0;load("work/A"+to_string(b+11));CT h;h.heavy=heavy;for(auto&x:names)h.names.emplace_back(x);h.qs=a;auto&q=a[b?(b==1?85214:51447):id];for(auto t:q.g)if(pop(t)>1){int u=0;for(auto&z:a)if(q.w!=z.w)u=max(u,singles(z,t));C.push_back({b,u,q.w,t});}for(auto&z:a)acts.emplace(z.k,word(z));B[b]=move(h);}
+ auto sep=[&](CT&h,M s){if(h.sep.count(s))return h.sep[s];int m=0;for(auto&z:h.qs){if(m>>z.w&1)continue;bool good=true;for(M g:z.g){M t=g&s;if(t&(t-1)){good=false;break;}}if(good)m|=1<<z.w;}return h.sep[s]=m;};
+ map<pair<int,int>,pair<int,string>>pattern;for(auto &[k,ss]:acts){Q z(k,ss);int x=0,y=0;for(int b=0;b<3;b++){auto&h=B[b];if(b&&z.n==6)continue;int reply[96];map<int,int>rank;for(int i=0;i<h.names.size();i++)reply[i]=rank.emplace(obs(z,h.names[i]),rank.size()).first->second;
+ for(int c=0;c<C.size();c++){auto &j=C[c];if(j.parent!=b||z.n==j.root_w)continue;M gr[64]{};for(M t=j.s;t;t&=t-1){int i=__builtin_ctzll(t);gr[reply[i]]|=1ULL<<i;}int u=0;for(int l=0;l<rank.size();l++)if(pop(gr[l])==1)u+=1+!!(h.heavy&gr[l]);if(u<j.cap-1)continue;bool ok=true;for(int l=0;l<rank.size();l++)if(pop(gr[l])>1&&!(sep(h,gr[l])&(126^(1<<z.n)^(1<<j.root_w)))){ok=false;break;}if(ok){if(u==j.cap)x|=1<<c;else y|=1<<c;}}}if(x||y)pattern.emplace(make_pair(x,y),make_pair(k,ss));}
+ int n=C.size(),all=(1<<n)-1;
+ for(int d=0;d<n;d++){map<int,pair<int,string>>W;for(auto [v,q]:pattern){int m=v.first|(v.second&(1<<d));if(m)W.emplace(m,q);}vector<int>S,K;for(auto[v,q]:W)S.push_back(v);sort(S.begin(),S.end(),[](int x,int y){return pop(x)>pop(y);});for(int x:S){bool t=false;for(int y:K)if((x&y)==x){t=true;break;}if(!t)K.push_back(x);}vector<vector<int>>L(n);for(int x:K)for(int j=0;j<n;j++)if(x>>j&1)L[j].push_back(x);
+ vector<int>memo(1<<n,-1),via(1<<n);memo[0]=0;function<int(int)>dp=[&](int u){if(memo[u]>=0)return memo[u];int z=-1;for(int i=0;i<n;i++)if((u>>i&1)&&(z<0||L[i].size()<L[z].size()))z=i;int best=100;for(int x:L[z])if(int v=dp(u&~x)+1;v<best){best=v;via[u]=x;}return memo[u]=best;};if(dp(all)<=11){cout<<"D "<<id<<" "<<d<<" min-in-finite-pool "<<dp(all)<<"\n";for(int u=all;u;){int x=via[u];auto[k,q]=W[x];cout<<"Q "<<k<<" "<<q<<" "<<x<<"\n";u&=~x;}return 0;}}cout<<"NO lower witness in finite pool\n";}

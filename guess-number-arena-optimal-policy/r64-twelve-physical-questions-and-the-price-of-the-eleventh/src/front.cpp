@@ -1,0 +1,3 @@
+#include "eval.hpp"
+map<pair<M,int>,int> cache;int ms(M s,int F){auto z=make_pair(s,F);if(cache.count(z))return cache[z];int v=0,mx=min(mass(s),rankcap(s,F));for(auto&q:a)if(F>>q.w&1){v=max(v,singles(q,s));if(v>=mx)break;}return cache[z]=v;}
+int main(int ac,char**av){load(av[1]);ranks();int minv=atoi(av[2]),count=0,full=0;map<int,int>H;map<int,long long>raw;for(int i=0;i<(int)a.size();i++){auto&q=a[i];auto u=twoupper(q,universe(),7,126);count+=u>=minv;if(u>=minv){full++;u=0;for(M t:q.g)u+=(!(t&(t-1)))?6*mass(t):max(hold(t,6),4*mass(t)+ms(t,126^(1<<q.w)));if(u>=minv)cout<<"F "<<i<<" "<<q.k<<" "<<word(q)<<" "<<u<<" "<<q.c<<"\n";}H[u]++;raw[u]+=q.c;}for(auto[k,n]:H)cout<<"D "<<k<<" "<<n<<" "<<raw[k]<<"\n";cout<<"T "<<count<<" "<<full<<" "<<cache.size()<<"\n";}

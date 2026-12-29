@@ -1,0 +1,7 @@
+inputs/A.deploy.json 22051 [152, 228, 131] 18
+cert/A.deploy.json 22051 [152, 228, 131] 12
+cert/A.11words.json 22050 [152, 227, 131] 11
+inputs/B.deploy.json 22005 [152, 228, 131] 19
+cert/B.deploy.json 22005 [152, 228, 131] 12
+cert/B.11words.json 22004 [152, 227, 131] 11
+PASS independent six literal trees, actual fees, 986410 targets, physical menu count
