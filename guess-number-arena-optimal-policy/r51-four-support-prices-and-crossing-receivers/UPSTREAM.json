@@ -1,0 +1,73 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "ref": "e3d278fceafc169682955952ab1893947a67ef9e",
+  "private_predecessor": "a9a08be2f8b5aa7a153a1d372f367c598d653362",
+  "files": [
+    {
+      "local": "inputs/names.json",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/inputs/names.json",
+      "blob": "059c86494cdf6f2cdb2784388b6a62b0e9428646",
+      "sha256": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079"
+    },
+    {
+      "local": "inputs/native.cjs",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/inputs/native.cjs",
+      "blob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec"
+    },
+    {
+      "local": "inputs/r49-policy.json",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/inputs/r49-policy.json",
+      "blob": "2ff9bd11d98cce631e7d7a9b8cbbe7766e80e9b4",
+      "sha256": "fca81794ec1ccb5bc381eac7df8a28bea6a1294ad673e0d37800dd735bcd1d2a"
+    },
+    {
+      "local": "inputs/mixed-tree.json",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/cert/mixed-tree.json",
+      "blob": "956596f9cf812e86ae59dd3fafedcac8e74443e7",
+      "sha256": "9676f63a3e0dcfc47b567fa75ca4b2db92b1e010f917094f226fa3cb982ed4c9"
+    },
+    {
+      "local": "inputs/r50-exclusions.json",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/cert/exclusions.json",
+      "blob": "6b7d251bc050f2542fc2365993966db7e0dbc86f",
+      "sha256": "1293da47b517bb5775e09998208a63cd510681dd6797b1a0ed59b23ef3c03cf6"
+    },
+    {
+      "local": "inputs/r50-green-19.txt",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/cert/green-19.txt",
+      "blob": "d0eb57537800e50222cf28fcdb3d140f5b99edfe",
+      "sha256": "8e5879b6ddde4ef0daf5c2a941ae0d8ef840c4a9eaf4e2494d7070a8755b0992"
+    },
+    {
+      "local": "inputs/r50-green-25.txt",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/cert/green-25.txt",
+      "blob": "529ecc1109caafc8298776272a7e3e1d47eff9fe",
+      "sha256": "d7cf041c68efcf8dc73bfbf1d5a16a5990bd4408df5a56cc8fafb3f7f919c2e1"
+    },
+    {
+      "local": "src/r50base.py",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/src/base.py",
+      "blob": "6c4c771fcd213db3c3e18afe2008215fe4428a66",
+      "sha256": "9d77fdfc6fe9845085cb653b7d1de463cbab6e17f04e2482f381b9017b7ad014"
+    },
+    {
+      "local": "src/r50cond.cpp",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/src/cond.cpp",
+      "blob": "ae12a3ca9a9c3c7b77fa34876c8e9d993ac52877",
+      "sha256": "a04ebbb6bbb54c16669f9c1eef9cbac4a0b1b7bcbe16263b26cdf96afd28db28"
+    },
+    {
+      "local": "src/r50redprice.py",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/src/redprice.py",
+      "blob": "537be0e8da70654af1979ce65ce50264b851afba",
+      "sha256": "8d11882adb6d3860f91d1a40f45eb047d5ecd5315387a7491bcf23f058b854dd"
+    },
+    {
+      "local": "src/prepare_forms.py",
+      "path": "guess-number-arena-optimal-policy/r50-priced-signals-and-laminar-palettes/src/prices.py",
+      "blob": "8e283e26c4227e093a988468f929374fd5db44dc",
+      "sha256": "97b40f68a2299b429d41e909b9bbf359cb92564f0562347370f0f2bcd5c61789"
+    }
+  ]
+}
