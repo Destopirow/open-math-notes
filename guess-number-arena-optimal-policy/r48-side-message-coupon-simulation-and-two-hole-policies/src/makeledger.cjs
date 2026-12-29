@@ -1,0 +1,12 @@
+const fs=require('fs'),E=require('../inputs/native.cjs'),P=require('../inputs/old.json'),C=require('../inputs/names.json'),A=require('assert/strict'),D='work/';
+const ld=f=>JSON.parse(fs.readFileSync(D+f+'.json','utf8')),wr=(k,v)=>fs.writeFileSync(D+k+'.json',JSON.stringify(v)+'\n'),G=E.parts(C,...P.slice(0,2)),Q=structuredClone(P),sg=ld('siblings'),gr=ld('atlas-groups'),spec=require('../spec.json'),changed=[];
+let ph=require('../inputs/physical.json').find(x=>x.n===7329);A.deepEqual(E.route([{id:7329,C,M:768,b:8,transcript:ph.prefix}]).counts,[[7329,7329]]);
+const get=(T,y,P)=>P[2].find(([t])=>E.obs(...P.slice(0,2),t)===y),plan=id=>{let a=fs.readFileSync(D+id+'.local','utf8').trim().split(' ');return [+a[0],JSON.parse(a.slice(5).join(' '))];};
+for(let [y0,q]of Object.entries(spec.winners)){let y=+y0,S=G.get(y),source=get(C,y,Q),op=source[1],x=gr.find(r=>r.y===y&&r.q===q),newP=[x.k,x.q,[]],parts=E.parts(S,x.k,x.q);
+ let regs=[];for(let g of x.groups){let T=parts.get(g.r),v=6*g.m,Z=null;if(g.n>1)[v,Z]=plan(g.id);if(Z)newP[2].push([T[0],Z]);A.equal(E.score(T,6,928,Z),v);regs.push({reply:g.r,n:g.n,m:g.m,score:v});}
+ let a=E.score(S,7,896,op),b=E.score(S,7,896,newP),olds=[...E.parts(S,...op.slice(0,2)).values()].map(r=>[...r].sort().join(',')).sort().join(';'),news=[...parts.values()].map(r=>[...r].sort().join(',')).sort().join(';');A.notEqual(olds,news);
+ source[1]=newP;changed.push({type:'changed-head',y,oldQuestion:op.slice(0,2),newQuestion:newP.slice(0,2),old:a,new:b,regs});}
+for(let id of spec.siblings){let x=sg.find(r=>r.id===id),{y,r}=x;A.ok(!(y in spec.winners));let S=G.get(y),op=get(C,y,Q)[1],T=E.parts(S,...op.slice(0,2)).get(r),z=get(S,r,op),[v,p]=plan(id);
+ A.equal(E.score(T,6,x.M,z?.[1]||null),x.old);A.equal(E.score(T,6,x.M,p),v);A.ok(v>x.old);if(z)z[1]=p;else op[2].push([T[0],p]);changed.push({type:'existing-parent-new-child',id,y,r,n:x.n,m:x.w,old:x.old,new:v});}
+const old=E.signed(C,8,768,P),neu=E.signed(C,8,768,Q),delta=neu[0]-old[0],branches=[...G].map(([y,S])=>[y,E.score(S,7,896,get(C,y,P)?.[1]),E.score(S,7,896,get(C,y,Q)?.[1])]).sort((a,b)=>a[0]-b[0]);A.deepEqual(old,[21924,7301,7,21]);A.equal(delta,changed.reduce((s,r)=>s+r.new-r.old,0));A.equal(neu[0],E.score(C,8,768,Q));A.equal(delta,branches.reduce((s,r)=>s+r[2]-r[1],0));
+const ledger={old,new:neu,delta,prior:[15465729,21318993],candidate:[15465729+delta,21318993],fixed4:[1200826,1260467],changed,branches};wr('installed-new',Q);wr('ledger',ledger);console.log(JSON.stringify({old,new:neu,delta,candidate:ledger.candidate,improved:changed.length,branches}));

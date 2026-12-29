@@ -1,0 +1,10 @@
+# Author's cold reproduction record
+
+Research started **2026-12-29 02:30:38 UTC** on the designated Dot Cloud Linux computer. The final clean, separate-directory `python3 -u reproduce.py all` ran **2026-12-29T02:48:26Z → 2026-12-29T02:52:12Z**, exiting 0. Its generated work directory and scratch output are intentionally not part of the freeze.
+
+- Native bounds: 200 physical five-digit heads in two 100-head families, with 234 local Bellman rows (218 family, 16 sibling), 28 direct large-cell bounds and two explicit long-red scans. These categories overlap: the atlas has 244 distinct cell keys, not 264. All upper envelopes were taken against the full fresh and paid action sets according to the documented exclusion bounds.
+- Native witness: exact score on all 986,410 names independently replayed. The old and new restricted parent quadruples are [21924,7301,7,21] and [21970,7301,7,21]. Nine different first-response branches change; the +46 is counted only once. The new interval numerator is [15465775,21318993] over 10!. The four-credit interval does not change.
+- Auxiliary stock comparison: the real 17-name mixed-alphabet child, both sets of fresh widths, both paid caps, and the single-four-factor / two-disjoint-triples red exclusion were regenerated.
+- Auxiliary communication comparison: the physical width-three alphabet (5,000 queries), all 100 requested green width-two queries and the 14 possible old labels were included in the universal compatibility enumeration. Independent NumPy evaluation also checked all 16,384 truncated G01 subset values; 3,700 literal receiver constructions were checked independently.
+- The eleven numerical export digests and eight input source pins are listed in `cert/SHA256.json` and `UPSTREAM.json`. `MANIFEST.json` covers every frozen file except itself.
+- This is an **author check** of a private candidate, not independent root or human review. Auxiliary stock and communication results contribute no native score. Public release decisions are separate.

@@ -1,0 +1,54 @@
+{
+  "repository": "Destopirow/open-math-notes",
+  "commit": "10152dd6f0106abd858d9627d546d1389879642c",
+  "files": [
+    {
+      "path": "inputs/native.cjs",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/inputs/native.cjs",
+      "gitBlob": "6c4dd4bd6ae0cbaf865a675132ddeddfdf7f50b8",
+      "sha256": "491e3ccdf1877fda49a93349e7d1690ad92f3f0119c91b7889b89cfbc89f85ec"
+    },
+    {
+      "path": "inputs/names.json",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/inputs/names.json",
+      "gitBlob": "059c86494cdf6f2cdb2784388b6a62b0e9428646",
+      "sha256": "3858580855ba9bec4eb122799823f43059020effa80e70452dc4322d6e113079"
+    },
+    {
+      "path": "inputs/physical.json",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/inputs/physical.json",
+      "gitBlob": "6bc827b1893dbc69c0e5b151cefc5c3a5912f4c8",
+      "sha256": "e3059c22143998cd0ca283a80057c8856e0bdcd33d67b6f144734269ad4469de"
+    },
+    {
+      "path": "inputs/old.json",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/cert/installed-new.json",
+      "gitBlob": "5ebc2eff2e7824c0ca5101fad455c6c7a8a0462c",
+      "sha256": "67f0ebe086298f5d91caed3bc0f5be04dd21715259c7bd8d3c1012f898efc4bd"
+    },
+    {
+      "path": "src/bank.cpp",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/src/bank.cpp",
+      "gitBlob": "97e47a8093b33b4b93c7dbce94c610e1873f2651",
+      "sha256": "714906298fec267b829b2cfddabbf7d1d5500944eb3a065fc592d7d593a3ca17"
+    },
+    {
+      "path": "src/gate.cpp",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/src/gate.cpp",
+      "gitBlob": "e8a3b9aced7ecc5226ce01f95b9e23fdb41d2701",
+      "sha256": "c84988b2d54ee11a6ebd59f46f56ea1f0819119abde34c70adf4846f474e448d"
+    },
+    {
+      "path": "src/seed.cpp",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/src/seed.cpp",
+      "gitBlob": "e44cb2edb8f90cb4dd54cb9c2664c8e09d9979e3",
+      "sha256": "140b7d7cd611a69f6430b3d225c799bdc21e4e45fcdfd6a94852c8e9fa15351b"
+    },
+    {
+      "path": "src/local.cpp",
+      "source": "guess-number-arena-optimal-policy/r47-coupon-demand-and-noisy-ternary-advice/src/local.cpp",
+      "gitBlob": "d390316a61912756732b42c631a38c3d52c1467c",
+      "sha256": "e4d994282096ada4e4a80e1b8282240f55cc79547466133c4c35bd7083c591c5"
+    }
+  ]
+}

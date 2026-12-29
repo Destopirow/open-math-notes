@@ -1,0 +1,9 @@
+# Reproduce without network access
+
+Work in a clean **copy** of the packet. Requires Python 3 with NumPy, Node.js, and a C++17 compiler (tested with g++ on 64-bit Linux). No external APIs, no random seeds or trained models are needed for the certificate. Allow multiple minutes and a few hundred MB transient RAM per worker; use `R48_JOBS=2` to reduce parallelism. A work/ directory is created.
+
+- `python3 reproduce.py verify`: independent full literal policy replay from all 986,410 names, independent NumPy check of all 5,000 three-digit spellings for G01 (all 16,384 subset errors clipped at 11), 3,700 constructive receiver checks and all frozen export hashes.
+- `python3 reproduce.py all`: regenerate all selected exhaustive native search bounds and witnesses, all 200 two-hole word prices/bounds, entire new 7,329 tree, the two-coupon prices, the universal conditional simulation family, all 16,384 full G01 prices and optimal receiver signatures, sixteen universal binary-cut constructions and the entropy certificate. Compare exact machine outputs to frozen certificates. The full G01 table is distributed as a deterministic gzip file; comparison is on decompressed bytes.
+- Optional individual stages: `native`, `backing`, `channel`. The quick command does not rerun the full policy search; use `all` to check every computed envelope.
+
+The compact list in spec.json selects sufficient upper certificates for the two 100-word families, plus lower-tree grafts. Correctness does not rely on how these rows were selected: all 200 physical heads are regenerated; any omitted child must pass with the cheap rank cap alone. Equal action partitions are never merged across unequal stocks. Recovering an exact optimum for a displayed family is different from proving every *nonwinner* interval exact. cert/SHA256.json covers the numerical exports; MANIFEST.json covers the frozen packet other than itself.
