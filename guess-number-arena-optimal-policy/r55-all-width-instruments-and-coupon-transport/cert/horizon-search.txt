@@ -1,0 +1,1 @@
+595 nontrivial candidate roots; 44 improvements over original local continuations. 273309 non-terminal state evaluations; 116063 subset partition menus.

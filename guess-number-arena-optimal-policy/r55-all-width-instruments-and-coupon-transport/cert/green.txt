@@ -1,0 +1,39 @@
+reps 4845293 words 1000000000 cache 127575
+cut 2 4845293:1000000000 0:0 0:0 0:0
+cut 3 4818122:968209120 27171:31790880 0:0 0:0
+cut 4 4736981:900294400 108264:99653760 0:0 48:51840
+cut 5 4738841:902480320 106452:97519680 0:0 0:0
+cut 6 4818203:968377600 27090:31622400 0:0 0:0
+cut 7 4845293:1000000000 0:0 0:0 0:0
+status 0 keys 126326
+status 1 keys 1248
+status 3 keys 1
+independent position-mask checks 127575
+arity 2 keys 22
+arity 3 keys 521
+arity 4 keys 889
+arity 5 keys 4624
+arity 6 keys 6449
+arity 7 keys 6485
+arity 8 keys 12095
+arity 9 keys 17145
+arity 10 keys 4409
+arity 11 keys 17308
+arity 12 keys 12159
+arity 13 keys 6670
+arity 14 keys 10056
+arity 15 keys 9441
+arity 16 keys 1748
+arity 17 keys 6722
+arity 18 keys 1903
+arity 19 keys 3725
+arity 20 keys 1421
+arity 21 keys 1155
+arity 22 keys 673
+arity 23 keys 706
+arity 24 keys 677
+arity 25 keys 212
+arity 26 keys 41
+arity 27 keys 201
+arity 28 keys 33
+arity 29 keys 85

@@ -1,0 +1,14 @@
+{
+  "original": 21919,
+  "signed": [
+    21919,
+    7297,
+    9,
+    23
+  ],
+  "candidate_partitions": 5427,
+  "local_wins": 0,
+  "local_beacons": 0,
+  "kept": 0,
+  "mods": []
+}

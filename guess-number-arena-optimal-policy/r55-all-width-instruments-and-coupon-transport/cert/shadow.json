@@ -1,0 +1,16 @@
+{
+  "original": 21919,
+  "signed": [
+    21919,
+    7297,
+    9,
+    23
+  ],
+  "states": 7483,
+  "visited": 10617,
+  "hits": 1955,
+  "asked": 2150,
+  "qualifying_cross_spells": 37,
+  "improving_local_offers": 308,
+  "emitted": {}
+}

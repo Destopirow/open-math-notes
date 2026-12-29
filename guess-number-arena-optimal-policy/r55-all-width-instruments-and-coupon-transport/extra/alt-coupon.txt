@@ -1,0 +1,9 @@
+reply 4 names 64 mass 64 width-labelled partitions 14812 max-arity 10 no strict two-step witness
+reply 14 names 42 mass 42 width-labelled partitions 15499 max-arity 9 no strict two-step witness
+reply 24 names 12 mass 12 width-labelled partitions 4158 max-arity 7 one-read singleton mass 5 lower 77 padded upper 72 gap 5
+reply 33 names 29 mass 32 width-labelled partitions 22879 max-arity 10 no strict two-step witness
+reply 34 names 2 mass 2 width-labelled partitions 6 max-arity 2 one-read singleton mass 2 lower 14 padded upper 12 gap 2
+reply 40 names 73 mass 82 width-labelled partitions 4727 max-arity 11 no strict two-step witness
+reply 41 names 48 mass 54 width-labelled partitions 4418 max-arity 11 no strict two-step witness
+reply 42 names 15 mass 18 width-labelled partitions 2298 max-arity 7 one-read singleton mass 6 lower 114 padded upper 108 gap 6
+reply 43 names 2 mass 2 width-labelled partitions 6 max-arity 2 one-read singleton mass 2 lower 14 padded upper 12 gap 2

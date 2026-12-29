@@ -1,0 +1,10 @@
+const fs=require('fs'),A=require('../inputs/native.cjs'),P=require('../inputs/alt-glue.plan.json'),D='0123456789',arg=process.argv.slice(2);
+let U=[];function rec(L,t,s){if(t.length===L){if([...'034568'].every(d=>t.includes(d))&&A.obs(132,'80655431',t)===12)U.push(t);return}for(let d of s)rec(L,t+d,s.replace(d,''));}for(let l of [7,9])rec(l,'',D.replace(String(l),''));U.sort();if(U.length!==7329)throw Error();
+const scope=arg[0]==='list'?arg[2]:arg[3];if(!['all','mixed'].includes(scope))throw Error('scope');let i=0,sz=0,changed=0,rows=[],bestrows=[],pick=arg[0]==='emit'?Object.fromEntries(fs.readFileSync(arg[1],'utf8').trim().split('\n').filter(Boolean).map(s=>{let [i,v,t]=s.split('\t');return [i,[+v,JSON.parse(t)]]})):{};function visit(C,b,M,p,dep){
+ let id=i++,H=A.hold(C,b),g=p?A.parts(C,p[0],p[1]):new Map(),children=new Map(p?p[2].map(([t,a])=>[A.obs(p[0],p[1],t),a]):[]),chs=[],v=0,v0=0,mods=[];for(let [y,c] of g){let z=visit(c,b-1-((M>>p[1].length)&1),M|1<<p[1].length,children.get(y)||null,dep+1);v+=z.v;v0+=z.v0;if(z.p)chs.push([c[0],z.p]);mods.push(...z.mods)}if(!p){v=H;v0=H}
+ let plan=p?[p[0],p[1],chs]:null,w=C.reduce((z,t)=>z+A.weight(t),0),s=C.filter(t=>t.length===7).length;
+ if(C.length>=2&&C.length<=12&&(scope==='all'||s>0&&s<C.length)&&(b-1)*w>v0){rows.push([id,b,M,v0,...C].join(' '));sz++;}
+ if(Object.hasOwn(pick,id)){let [nv,np]=pick[id];if(nv!==A.score(C,b,M,np))throw Error('local');if(nv>v){mods=[[id,dep,C.length,s,b,M,C[0],v0,v,nv]];v=nv;plan=np;changed++;}}
+ return {v,v0,p:plan,mods};
+}
+let r=visit(U,8,768,P,0);if(r.v0!==21865)throw Error('baseline');if(arg[0]==='list'){fs.writeFileSync(arg[1],rows.join('\n')+'\n')}else{let sig=A.signed(U,8,768,r.p);if(sig[0]!==r.v||sig.slice(1).reduce((a,b)=>a+b)!==7329)throw Error('signed');fs.writeFileSync(arg[2]+'.plan.json',JSON.stringify(r.p)+'\n');fs.writeFileSync(arg[2]+'.json',JSON.stringify({nodes:i,scope,eligible:sz,local_wins:changed,kept:r.mods.length,signed:sig,original:r.v0,mods:r.mods},null,2)+'\n');console.log(r.v,sig,sz,changed,r.mods.length);}

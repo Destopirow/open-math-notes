@@ -1,0 +1,1 @@
+Literal substring counts, all 362880 long permutations, match all 13 large-arity orbits.
