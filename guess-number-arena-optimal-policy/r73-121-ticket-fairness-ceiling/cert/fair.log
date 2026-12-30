@@ -1,0 +1,11 @@
+maxmin 100/121 paidUB 93/121 tickets 17
+segment 3/4 50/63 252/11 72/11 paidUB 226/11 scores 18 124/7 tickets 5 11
+segment 50/63 27/34 71/3 15/2 paidUB 257/12 scores 124/7 3613/204 tickets 11 12
+segment 27/34 51/64 293/12 76/9 paidUB 89/4 scores 3613/204 283/16 tickets 12 12
+segment 51/64 143/179 563/23 196/23 paidUB 513/23 scores 283/16 3163/179 tickets 12 13
+segment 143/179 35/43 2883/116 1043/116 paidUB 2609/116 scores 3163/179 754/43 tickets 13 13
+segment 35/43 65/79 201/8 373/40 paidUB 907/40 scores 754/43 5515/316 tickets 13 14
+segment 65/79 108/131 30 61/4 paidUB 109/4 scores 5515/316 2283/131 tickets 14 14
+segment 108/131 146/177 177/5 109/5 paidUB 162/5 scores 2283/131 3083/177 tickets 14 16
+segment 146/177 100/121 50 79/2 paidUB 93/2 scores 3083/177 2100/121 tickets 16 16
+physical literal trees replayed 24 maximum floor 100/121

@@ -1,0 +1,12 @@
+129 literal gate [132, '246850381'] 129 5 fresh [1, 2, 3, 5] 17 other fixed conditional optima ([167, 110, 0, 0], '10d17cd7367e7e4e58932fa0630ede1774bd843799ada531cbb2f68c5d798aaa') fixed A outside ([22043, 7310, 0, 0], 'e1564fa193e21e9ee482ab87464bed7500732a84897c6f2a1c16c297874bcdeb')
+floor 3/4 19 18 129 unrestricted after fixed opener exact 185 A frozen outside witness 22061
+floor 50/63 19 124/7 129 unrestricted after fixed opener exact 1293/7 A frozen outside witness 154425/7
+floor 27/34 19 3613/204 129 unrestricted after fixed opener exact 37681/204 A frozen outside witness 4500385/204
+floor 51/64 19 283/16 129 unrestricted after fixed opener exact 2955/16 A frozen outside witness 352971/16
+floor 143/179 19 3163/179 129 unrestricted after fixed opener exact 33056/179 A frozen outside witness 3948860/179
+floor 35/43 19 754/43 129 unrestricted after fixed opener exact 7935/43 A frozen outside witness 948603/43
+floor 65/79 19 5515/316 129 unrestricted after fixed opener exact 58287/316 A frozen outside witness 6971103/316
+floor 108/131 19 2283/131 129 unrestricted after fixed opener exact 24160/131 A frozen outside witness 2889916/131
+floor 146/177 19 3083/177 129 unrestricted after fixed opener exact 32642/177 A frozen outside witness 3904694/177
+floor 100/121 19 2100/121 129 unrestricted after fixed opener exact 22307/121 A frozen outside witness 2669303/121
+max feasible floor fixed opener (arbitrary lotteries over after-opener trees): 100/121 no simultaneous strict win there

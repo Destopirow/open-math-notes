@@ -1,0 +1,5 @@
+width 4 green-arity 6 red-low-arity 5 exceptions 0 red-exc-arity 0 red-exc-singletons 0 paid-singletons-UB 9
+width 6 green-arity 8 red-low-arity 10 exceptions 56 red-exc-arity 8 red-exc-singletons 4 paid-singletons-UB 9
+width 7 green-arity 8 red-low-arity 11 exceptions 2938 red-exc-arity 11 red-exc-singletons 7 paid-singletons-UB 10
+width 8 green-arity 10 red-low-arity 12 exceptions 92441 red-exc-arity 12 red-exc-singletons 9 paid-singletons-UB 11
+width 9 green-arity 12 red-low-arity 12 exceptions 2221689 red-exc-arity 14 red-exc-singletons 12 paid-singletons-UB 12

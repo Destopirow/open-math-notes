@@ -1,0 +1,7 @@
+# Fixed provenance
+
+* R72 public commit: 749821db9289193904bff8cf35e79ea49509e0d5 in Destopirow/open-math-notes, guess-number-arena-optimal-policy/r72-guaranteed-rescue-and-fairness-kink.
+* R71 public commit: e130d6bdf191aa960e2440eca280dc24f921201e, with the R71 native and no-loss incumbents embedded unchanged in R72.
+* The following are exact raw R72-file SHA256 pins. inputs/A.native.json = 4a8af1fd19e1dfc333ef08c5ad196e301a227cf9d4fe5cf4634507d6f09166bf; inputs/A.rescue.json = 8501415a6e1542fb57ef9eaa7210f89b45654ff29587275c7162082e05b9cad7; inputs/names.txt = 7b79ead3e2a07df7b9d24e402cd1dcd3f6bc6e8ca596ff5e3f021229ba5fe27a; cert/A.all-positive.json = 2b65052885562f27db602524c7c7d85f0f58fefea1dd6fbbe58215ab1da18b88 (stored in inputs/ here); cert/swap.log = 26f5dbccd0e66e3710a9b1b5d236e336b6ffc076264b1298a0cf81baa86e932c (here inputs/r72-swap.log).
+* R73 uses the actual 129-name child of that old R71 tree separately from the 375-name replacement R72 guaranteed tree. Neither a counterfactual width stock nor a lottery is installed in the deterministic native tree. B6 fixed-four public b09bde1529ddd89d4ff32daaada56f0ad7e2443c is separate.
+* Canonical native A=22063, incumbent no-loss A=22062. R73's deterministic full A guarantee earns 21975 with 7329 positives, 0 negatives, 0 zeros. The public global native interval stays [15465868,21318993]/10! until a better literal signed tree or valid independent upper certificate is produced.

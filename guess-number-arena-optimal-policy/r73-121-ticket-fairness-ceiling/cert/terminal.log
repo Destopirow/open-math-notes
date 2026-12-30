@@ -1,0 +1,6 @@
+rank 19 free profiles [15, 20, 21, 22, 23] identically zero [11, 13]
+zero-set bases 42504 full-rank 5024 nonnegative bases 36 distinct vertices 24
+vertex support histogram [(16, 4), (17, 20)] minimum distinct physical profiles 16
+minimum-support counts by profile 1 [6, 0, 0, 9, 1, 10, 23, 13, 13, 1, 2, 0, 2, 0, 1, 0, 0, 2, 13, 0, 0, 20, 1, 4]
+least equally likely tickets 121 exhibited profile support 16 minimum-support vertex ticket denominator 121
+all terminal profiles physically replayed 24 minimum-support mixture certified 16

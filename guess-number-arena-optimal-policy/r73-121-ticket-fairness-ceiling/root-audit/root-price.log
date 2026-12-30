@@ -1,0 +1,15 @@
+width 1 shapes 6
+width 2 shapes 78
+width 3 shapes 466
+width 5 shapes 16023
+total 16573 cells 17148 tight roots 19 profiles 24
+0 100 expected 100
+1 252 expected 252
+2 284 expected 284
+3 879 expected 879
+4 563 expected 563
+5 2883 expected 2883
+6 1005 expected 1005
+7 120 expected 120
+8 177 expected 177
+9 100 expected 100
