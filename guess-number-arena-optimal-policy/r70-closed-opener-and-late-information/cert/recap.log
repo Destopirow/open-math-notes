@@ -1,0 +1,12 @@
+six-coin board 12 55 57 fresh 192 paid upper 189 exact 192
+six-coin board 14 17 20 fresh 85 paid upper 80 exact 85
+six-coin board 15 40 41 fresh 149 paid upper 148 exact 149
+six-coin board 16 44 45 fresh 161 paid upper 160 exact 161
+six-coin board 17 17 20 fresh 85 paid upper 80 exact 85
+six-coin board 18 15 16 fresh 69 paid upper 64 exact 69
+six-coin board 19 22 26 fresh 108 paid upper 104 exact 108
+any paid delayed read upper [74, 74] 148
+mixed delayed prices 4/7 3/10 with advance buy 4/7 1/2
+actual alternate stock 47 [189, 238, 83, 149, 160, 83, 67, 104] sumUpper 1073
+actual alternate stock 31 [189, 234, 80, 149, 160, 80, 65, 104] sumUpper 1061
+physical coarsenings (total/constant/strict nonconstant/equal): {4: [60000, 1695, 253, 1], 5: [700000, 9061, 1390, 4], 6: [8000000, 49915, 2081, 4]}

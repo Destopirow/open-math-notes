@@ -1,0 +1,6 @@
+width 4 identical answer prefix-extensions ['4046']
+ordinary tree retimed, affine-safe stop 4046 1086 [192, 237, 85, 149, 161, 85, 69, 108] [1086, 276, 0, 0]
+width 5 identical answer prefix-extensions ['40461', '40463', '40466', '40469']
+ordinary tree retimed, affine-safe stop 40461 811 [135, 166, 70, 108, 116, 70, 58, 88] [811, 276, 0, 0]
+width 6 identical answer prefix-extensions ['404613', '404633', '404663', '404693']
+ordinary tree retimed, affine-safe stop 404613 793 [135, 166, 65, 108, 119, 65, 53, 82] [793, 276, 0, 0]

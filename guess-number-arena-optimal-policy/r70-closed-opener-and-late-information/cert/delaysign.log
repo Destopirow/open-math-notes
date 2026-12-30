@@ -1,0 +1,7 @@
+17/20 by 17/20 involution; uniquely optimal RED partitions correspond. Width-one badge cannot be simulated by any of 40 physical A actions.
+access cap 0 score 149 action 139 83104 reads on actual mass 0 named row masks ()
+access cap 6 score 151 action 139 731046 reads on actual mass 6 named row masks (2147504800,)
+access cap 9 score 153 action 139 83104 reads on actual mass 9 named row masks (415247520,)
+access cap 14 score 157 action 138 23017 reads on actual mass 14 named row masks (809156886,)
+access cap 24 score 160 action 138 23017 reads on actual mass 24 named row masks (809156886, 2390765761)
+All 41 quotas independently replayed with positive payoffs for every target. Before=170; delayed=160; never=149.

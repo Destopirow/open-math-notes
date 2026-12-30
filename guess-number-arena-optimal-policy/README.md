@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,465,861 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197669, 5.87494296]**.
+**15,465,865 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197779, 5.87494296]**.
+
+- [Closed eight-answer opener and late information (R70, +4)](r70-closed-opener-and-late-information/README.md), [independent audit](r70-closed-opener-and-late-information/ROOT-AUDIT.md): real 4046/c2 parent exact 1086 (fixed first); A22056→22060; native **[15,465,865,21,318,993]/10!**, B6 fixed-four [1,201,104,1,244,489] unchanged. Same-answer width-five/six stock ceilings 1073/1061; twin-board advance/late/never 170/160/149; selective-access frontier 0/149, 6/151, 9/153, 14/157, 24/160 (separate counterfactual). Independent AI audit, not human peer review.
 
 - [B6 weighted supply and risk frontiers](codex63-window6-weighted-supply-and-risk-frontier/README.md), [independent audit](codex63-window6-weighted-supply-and-risk-frontier/INDEPENDENT-AUDIT.md): certified fixed-four **[1,201,104,1,244,489]**, lower +154/upper −4,193 from B5, 287 closed classes and all 96 identified-address roles exact; J5714=133, J4285=96; risk thresholds 0/3/18/36. Native R69 [15,465,861,21,318,993]/10! unchanged. AI audit, not human peer review.
 

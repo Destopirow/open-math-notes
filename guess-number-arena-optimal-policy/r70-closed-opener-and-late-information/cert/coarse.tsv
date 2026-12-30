@@ -1,0 +1,21 @@
+physical 4 129 notCoarse 9910 bins 8 38 19 19 3 3 0 0 example 0851 0051 0041 0046 4056 4046 - - aliases
+physical 4 130 notCoarse 9910 bins 16 36 14 14 5 4 0 1 example 0851 0051 0846 0041 4041 0046 - 4046 aliases 4046
+physical 4 131 notCoarse 9910 bins 16 40 22 7 2 3 0 0 example 0851 0051 0041 0056 0046 4046 - - aliases
+physical 4 137 notCoarse 8704 bins 1296 0 0 0 0 0 0 0 example 0000 - - - - - - - aliases
+physical 4 138 notCoarse 9833 bins 148 19 0 0 0 0 0 0 example 0000 0008 - - - - - - aliases
+physical 4 139 notCoarse 9784 bins 211 5 0 0 0 0 0 0 example 0000 1165 - - - - - - aliases
+physical 5 129 notCoarse 99610 bins 33 160 81 88 16 12 0 0 example 08165 00165 00115 00461 40115 40461 - - aliases
+physical 5 130 notCoarse 99610 bins 66 155 57 68 20 20 0 4 example 08165 00165 08461 00115 40411 00461 - 40461 aliases 40461 40463 40466 40469
+physical 5 131 notCoarse 99640 bins 64 160 88 28 8 12 0 0 example 08511 00511 00411 00561 00461 40461 - - aliases
+physical 5 132 notCoarse 99640 bins 64 160 116 20 0 0 0 0 example 08511 00511 00411 00461 - - - - aliases
+physical 5 137 notCoarse 92224 bins 7776 0 0 0 0 0 0 0 example 00000 - - - - - - - aliases
+physical 5 138 notCoarse 99457 bins 442 101 0 0 0 0 0 0 example 00000 00008 - - - - - - aliases
+physical 5 139 notCoarse 99364 bins 616 20 0 0 0 0 0 0 example 00000 11165 - - - - - - aliases
+physical 6 129 notCoarse 999610 bins 33 160 81 88 16 12 0 0 example 081653 001653 001153 004613 401153 404613 - - aliases
+physical 6 130 notCoarse 999610 bins 66 155 57 68 20 20 0 4 example 081653 001653 084613 001153 404113 004613 - 404613 aliases 404613 404633 404663 404693
+physical 6 131 notCoarse 999640 bins 64 160 88 28 8 12 0 0 example 085113 005113 004113 005613 004613 404613 - - aliases
+physical 6 132 notCoarse 999640 bins 64 160 116 20 0 0 0 0 example 085113 005113 004113 004613 - - - - aliases
+physical 6 133 notCoarse 999610 bins 66 171 129 24 0 0 0 0 example 081653 001653 001153 004613 - - - - aliases
+physical 6 137 notCoarse 953344 bins 46656 0 0 0 0 0 0 0 example 000000 - - - - - - - aliases
+physical 6 138 notCoarse 998400 bins 1181 419 0 0 0 0 0 0 example 000000 000008 - - - - - - aliases
+physical 6 139 notCoarse 998146 bins 1785 69 0 0 0 0 0 0 example 000000 111165 - - - - - - aliases

@@ -1,0 +1,14 @@
+Native literal replay PASS 986410 3628800 378000 7329 [1082, 1086, 22056, 22060]
+(0, 0) 55 57 189 192
+(0, 1) 66 71 237 237
+(0, 2) 17 20 85 85
+(1, 0) 40 41 149 149
+(1, 1) 44 45 160 161
+(1, 2) 17 20 85 85
+(2, 0) 15 16 69 69
+(2, 1) 22 26 108 108
+Literal same-stock alias label identity 40461
+Literal same-stock alias label identity 404613
+Twin involution, exact RED equality and all 40 width-one obstruction PASS
+All 41 hard-cap witnesses independently replayed PASS 41
+All literal physical policy checks PASS

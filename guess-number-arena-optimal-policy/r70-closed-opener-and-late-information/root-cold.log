@@ -1,0 +1,44 @@
+cold work: independent temporary workspace
+board 12 bank 55 129870
+board 13 bank 66 362778
+board 14 bank 17 25143
+board 15 bank 40 94842
+board 16 bank 44 284250
+board 17 bank 17 21802
+board 18 bank 15 14933
+board 19 bank 22 79296
+board 20 bank 34 93189
+true-arm [12, 55, 57, [189, 55, 0, 0], [192, 55, 0, 0], [(-2, 1), (-1, 13), (0, 24), (1, 16), (2, 1)]]
+true-arm [16, 44, 45, [160, 44, 0, 0], [161, 44, 0, 0], [(-2, 1), (-1, 8), (0, 23), (1, 12)]]
+otherA 7053 7336 [20974, 7043, 3, 7] [20974, 7043, 3, 7]
+parent 276 296 [1082, 276, 0, 0] [1086, 276, 0, 0]
+A 7329 7632 [22056, 7319, 3, 7] [22060, 7319, 3, 7]
+arm (0, 0) 55 57 [192, 55, 0, 0]
+arm (0, 1) 66 71 [237, 66, 0, 0]
+arm (0, 2) 17 20 [85, 17, 0, 0]
+arm (1, 0) 40 41 [149, 40, 0, 0]
+arm (1, 1) 44 45 [161, 44, 0, 0]
+arm (1, 2) 17 20 [85, 17, 0, 0]
+arm (2, 0) 15 16 [69, 15, 0, 0]
+arm (2, 1) 22 26 [108, 22, 0, 0]
+digests f148b9f0a6fd1d62c5594d85f28af975e1cd9e92b0adb52e134244e979732894 8661cb3018889e347a5fc0346b7ad87ef9c4a7fcfe42bea0c60f3e8fe17f4d2a
+six-coin board 12 55 57 fresh 192 paid upper 189 exact 192
+six-coin board 14 17 20 fresh 85 paid upper 80 exact 85
+six-coin board 15 40 41 fresh 149 paid upper 148 exact 149
+six-coin board 16 44 45 fresh 161 paid upper 160 exact 161
+six-coin board 17 17 20 fresh 85 paid upper 80 exact 85
+six-coin board 18 15 16 fresh 69 paid upper 64 exact 69
+six-coin board 19 22 26 fresh 108 paid upper 104 exact 108
+any paid delayed read upper [74, 74] 148
+mixed delayed prices 4/7 3/10 with advance buy 4/7 1/2
+actual alternate stock 47 [189, 238, 83, 149, 160, 83, 67, 104] sumUpper 1073
+actual alternate stock 31 [189, 234, 80, 149, 160, 80, 65, 104] sumUpper 1061
+physical coarsenings (total/constant/strict nonconstant/equal): {4: [60000, 1695, 253, 1], 5: [700000, 9061, 1390, 4], 6: [8000000, 49915, 2081, 4]}
+17/20 by 17/20 involution; uniquely optimal RED partitions correspond. Width-one badge cannot be simulated by any of 40 physical A actions.
+access cap 0 score 149 action 139 83104 reads on actual mass 0 named row masks ()
+access cap 6 score 151 action 139 731046 reads on actual mass 6 named row masks (2147504800,)
+access cap 9 score 153 action 139 83104 reads on actual mass 9 named row masks (415247520,)
+access cap 14 score 157 action 138 23017 reads on actual mass 14 named row masks (809156886,)
+access cap 24 score 160 action 138 23017 reads on actual mass 24 named row masks (809156886, 2390765761)
+All 41 quotas independently replayed with positive payoffs for every target. Before=170; delayed=160; never=149.
+PASS R70

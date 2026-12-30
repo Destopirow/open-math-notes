@@ -1,0 +1,9 @@
+# Independent audit / next genuine decision
+
+1. Validate the fixed R69 input, 7,329-name A signed vector, both disjoint replacements and original unchanged complement. Recheck all seven new local ceilings (board 12's 17-label limit for the paid correction is essential). Exact 1,086 is conditional on 4046/c2 at the genuine 276-name parent; no global parent optimum.
+
+2. Score the latent right-count=2 pair by ordinary letter answers. Check all 41 hard disclosure caps, especially the distinction between one common first read, per-row access selected only *after its response*, and choosing a word with side already known. Verify the ≤148 repeated-head cap, paid semantics, 34/40 total names/mass, identical seeded named partition but different raw word and nonisomorphic width-one badge. Price lower 160 attained without looking up the bit on mass 16/40. No synthetic cash reaches the native graft.
+
+3. Inventory-dependent simulation: a coarsening at the same width cannot beat the corresponding more informative physical alias. Check all 8.76 million candidates and alternate-stock upper sums (not equalities). No need to re-solve the eight children of 4046 merely to raise 1086.
+
+4. Next game target: a new real first read within the 276-name state **not** a coarsening of 4046 if its width is 4,5,6; need a fully deployable parent ≥1087/A≥22061. The distinct known G842452/c3 cannot exceed 1079, and G841457/c3 gives 1073. Alternatively move one level up to another genuine G8016513/c5 response and keep this exact 1086 arm whole. Check actual fees, siblings and named full-tree signed receipts. A transferable next information question is whether a policy can optimally postpone access through more than one natural observation; this is *not* answered by the one-opportunity experiment and should not merely rescan its 41 known caps.

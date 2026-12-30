@@ -1,0 +1,32 @@
+mode 1 0 raw 10 sameLiteral 5 classes 1 6 sameMode 1
+mode 1 1 raw 10 sameLiteral 10 classes 5 5 sameMode 5
+mode 1 2 raw 10 sameLiteral 10 classes 5 5 sameMode 5
+mode 1 3 raw 10 sameLiteral 10 classes 1 1 sameMode 1
+width 1 full 5 9 shared 5 firstNonshared - 128:7
+mode 2 0 raw 100 sameLiteral 30 classes 6 6 sameMode 6
+mode 2 1 raw 100 sameLiteral 100 classes 11 11 sameMode 11
+mode 2 2 raw 100 sameLiteral 82 classes 34 34 sameMode 34
+mode 2 3 raw 100 sameLiteral 75 classes 25 25 sameMode 25
+width 2 full 56 56 shared 56 firstNonshared - -
+mode 3 0 raw 2000 sameLiteral 600 classes 6 6 sameMode 6
+mode 3 1 raw 1000 sameLiteral 1000 classes 14 14 sameMode 14
+mode 3 2 raw 1000 sameLiteral 710 classes 172 168 sameMode 168
+mode 3 3 raw 1000 sameLiteral 576 classes 117 105 sameMode 105
+width 3 full 280 265 shared 265 firstNonshared 139:870 -
+mode 4 0 raw 30000 sameLiteral 9000 classes 6 6 sameMode 6
+mode 4 1 raw 10000 sameLiteral 10000 classes 15 15 sameMode 15
+mode 4 2 raw 10000 sameLiteral 5870 classes 779 740 sameMode 740
+mode 4 3 raw 10000 sameLiteral 4428 classes 582 537 sameMode 537
+width 4 full 1310 1231 shared 1231 firstNonshared 138:7283 -
+mode 5 0 raw 400000 sameLiteral 120000 classes 6 6 sameMode 6
+mode 5 1 raw 100000 sameLiteral 100000 classes 15 15 sameMode 15
+mode 5 2 raw 100000 sameLiteral 48810 classes 3379 3063 sameMode 3063
+mode 5 3 raw 100000 sameLiteral 34112 classes 2819 2501 sameMode 2501
+width 5 full 5975 5393 shared 5393 firstNonshared 138:72283 -
+mode 6 0 raw 5000000 sameLiteral 1186000 classes 48 30 sameMode 30
+mode 6 1 raw 1000000 sameLiteral 1000000 classes 15 15 sameMode 15
+mode 6 2 raw 1000000 sameLiteral 408136 classes 12964 11299 sameMode 11299
+mode 6 3 raw 1000000 sameLiteral 263217 classes 12857 10999 sameMode 10978
+width 6 full 25144 21803 shared 21782 firstNonshared 139:870894 139:704512
+optimalPhysics 0 1 139:503124
+optimalPhysics 1 1 139:583120
