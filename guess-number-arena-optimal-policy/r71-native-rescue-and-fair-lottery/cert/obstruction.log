@@ -1,0 +1,5 @@
+4 completeGREEN-bankMax 6 RED needEdges 4 lowArity 5 draws 0 exceptionWords 0 maxExceptionArity 0
+6 completeGREEN-bankMax 8 RED needEdges 6 lowArity 11 draws 0 exceptionWords 0 maxExceptionArity 0
+7 completeGREEN-bankMax 9 RED needEdges 7 lowArity 15 draws 0 exceptionWords 0 maxExceptionArity 0
+8 completeGREEN-bankMax 11 RED needEdges 6 lowArity 17 draws 4090 exceptionWords 3050 maxExceptionArity 11
+9 completeGREEN-bankMax 14 RED needEdges 5 lowArity 12 draws 3957952 exceptionWords 2221689 maxExceptionArity 14

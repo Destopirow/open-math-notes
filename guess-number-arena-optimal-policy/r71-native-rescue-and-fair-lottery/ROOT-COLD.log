@@ -1,0 +1,9 @@
+old [22060, 7319, 3, 7] 8661cb3018889e347a5fc0346b7ad87ef9c4a7fcfe42bea0c60f3e8fe17f4d2a
+native [22063, 7325, 1, 3] 1d68b46a641942f97f60f3da68af807e441a6f784c1b6a65b95a232b858d2cdc [[0, '-1', [22, 8, 0, 0]], [1, 'incumbent', [22, 7, 1, 0]], [2, '-1', [25, 16, 0, 0]], [3, '-1', [32, 15, 0, 0]], [4, 'incumbent', [19, 16, 0, 3]], [5, '1', [21, 13, 0, 0]]]
+rescue [22062, 7326, 0, 3] 5dd73b45c8d90f71e77cc1e349531462fd291ffdc8e60ff742baaf11602e637e [[0, '-1', [22, 8, 0, 0]], [1, '1', [21, 8, 0, 0]], [2, '-1', [25, 16, 0, 0]], [3, '-1', [32, 15, 0, 0]], [4, 'incumbent', [19, 16, 0, 3]], [5, '1', [21, 13, 0, 0]]]
+twin 0 actual 11 (min-collateral,max-score) [(5, 20), (4, 21), (3, 22), (1, 23)]
+twin 1 actual 7 (min-collateral,max-score) [(5, 20), (4, 21), (3, 22), (1, 23)]
+late charged arity <=17; fresh maximum=(16 covered,19 signed); native signed max 19
+two tickets [22062, 7326, 0, 3] [22061, 7326, 0, 3] uniform floor 1/2; local affine score 19-p and full fixed-exterior score 22062-p, 0<=p<=1/2
+R71 native numerator 15465868; upper 21318993; B6 fixed-four unchanged [1201104,1244489], never added.
+PASS R71: all regenerated certificate files byte-identical

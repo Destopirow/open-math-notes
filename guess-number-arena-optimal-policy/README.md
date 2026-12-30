@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,465,865 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197779, 5.87494296]**.
+**15,465,868 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197862, 5.87494296]**.
+
+- [Late rescue, winner vetoes and fair lottery (R71, +3)](r71-native-rescue-and-fair-lottery/README.md), [independent audit](r71-native-rescue-and-fair-lottery/ROOT-AUDIT.md): real 16-name GREEN 430002408/c6 improves 22→25; A22060→22063, native **[15,465,868,21,318,993]/10!**, B6 fixed-four [1,201,104,1,244,489] unchanged. Separate no-loss A22062; fixed late 19-name board maximum 16 positive, signed 19; twin collateral/score (5,20)/(4,21)/(3,22)/(1,23); distinct fair lottery exact 19−p for 0≤p≤1/2. Independent AI audit, not human peer review.
 
 - [Closed eight-answer opener and late information (R70, +4)](r70-closed-opener-and-late-information/README.md), [independent audit](r70-closed-opener-and-late-information/ROOT-AUDIT.md): real 4046/c2 parent exact 1086 (fixed first); A22056→22060; native **[15,465,865,21,318,993]/10!**, B6 fixed-four [1,201,104,1,244,489] unchanged. Same-answer width-five/six stock ceilings 1073/1061; twin-board advance/late/never 170/160/149; selective-access frontier 0/149, 6/151, 9/153, 14/157, 24/160 (separate counterfactual). Independent AI audit, not human peer review.
 

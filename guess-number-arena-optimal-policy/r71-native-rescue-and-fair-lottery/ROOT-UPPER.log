@@ -1,0 +1,26 @@
+WIDTH 1 6
+WIDTH 2 78
+WIDTH 3 466
+WIDTH 5 16023
+late cheap coverage 16 score 19
+late unrestricted cheap signed 19
+late cheap signed 19
+late bottleneck positive cheap signed 18
+late bottleneck payoff2 cheap signed 16
+WIDTH 1 4
+WIDTH 2 30
+WIDTH 3 81
+WIDTH 4 237
+twin 0 stock 3 ideal upper 5 20
+twin 0 stock 7 ideal upper 4 21
+twin 0 stock 11 ideal upper 3 22
+twin 0 stock 15 ideal upper 1 23
+WIDTH 1 4
+WIDTH 2 30
+WIDTH 3 81
+WIDTH 4 237
+twin 1 stock 3 ideal upper 5 20
+twin 1 stock 7 ideal upper 4 21
+twin 1 stock 11 ideal upper 3 22
+twin 1 stock 15 ideal upper 1 23
+PASS independent complete cheap partitions and ideal paid frontier
