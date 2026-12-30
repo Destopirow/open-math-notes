@@ -1,0 +1,8 @@
+inc 22051 1077
+alt-seed 22040 1066
+alt-fixed 22042 1068
+graft-00 22052 1078
+graft-11 22052 1078
+graft 22053 1079
+decoder-as-native 22031 1057
+independent complete 986410 names; 7 columns x 7329 signed rows; disjoint grafts +1,+1, all siblings unchanged

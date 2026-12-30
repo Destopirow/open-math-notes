@@ -1,0 +1,6 @@
+guards 1 deep 1
+width 1 classes 1 maximum 60 histogram 60:1
+width 2 classes 53 maximum 68 histogram 60:10 61:5 62:5 63:5 65:13 66:14 68:1
+width 3 classes 285 maximum 73 histogram 60:12 61:23 62:21 63:38 64:24 65:60 66:55 67:10 68:6 69:8 70:10 71:12 73:6
+width 4 classes 1621 maximum 74 histogram 58:13 59:34 61:100 62:145 63:55 64:136 65:442 66:103 67:144 68:240 69:36 70:77 71:65 72:8 73:22 74:1
+width 5 classes 8200 maximum 74 histogram 58:80 59:1651 60:457 61:1239 62:2219 63:429 64:843 65:641 66:230 67:162 68:142 69:55 70:33 71:13 72:2 73:2 74:2

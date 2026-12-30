@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,856, 21,318,993] / 10!**, approximately [4.26197531, 5.87494296].
+**[15,465,858, 21,318,993] / 10!**, approximately [4.26197586, 5.87494296].
+
+[Two real grafts and the price of learning two answers (R68, +2)](r68-two-grafts-and-the-cost-of-learning-two-answers/README.md), [independent audit](r68-two-grafts-and-the-cost-of-learning-two-answers/ROOT-AUDIT.md): two disjoint real G4046/c2 reply grafts give parent 1077→1079/A22051→22053; alternative G842452/c3 capped at 1079 (11 exact replies plus [234,245]). Native [15,465,858,21,318,993]/10!, fixed-four [1,200,950,1,248,682] unchanged. Separate two-answer diagnostic: exact 541/296, common-second 559/296, deletion thresholds 24 pre-announced versus 16 post-first. Independent AI audit, not human peer review.
 
 [Thirteen replies, thirteen different next questions (R67, structural)](r67-thirteen-replies-thirteen-different-next-questions/README.md), [independent audit](r67-thirteen-replies-thirteen-different-next-questions/ROOT-AUDIT.md): genuine GREEN841457/c3 has exact parent 1073/A22047, below installed 1077/A22051; all 13 reply optima require different literal next questions. Retained-head menu 6–13 exact 1054/1059/1063/1065/1067/1069/1071/1073; released-head 12 only [1071,1072]. Native and fixed-four unchanged. Independent AI audit, not human peer review.
 

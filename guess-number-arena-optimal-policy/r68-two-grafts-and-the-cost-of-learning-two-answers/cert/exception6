@@ -1,0 +1,8 @@
+6 6 0 algebraicArity 16 goal 99
+6 6 1 algebraicArity 11 goal 99
+6 7 0 algebraicArity 20 goal 99
+6 7 1 algebraicArity 15 goal 99
+6 8 0 thresholdColors 22 needHits 6 lowArity 19 draws 67900 words 38405 maxSingletonOnExceptions 6 arg 4 01760230 exceptionArity 10 paidUpper 97
+6 8 1 thresholdColors 22 needHits 7 lowArity 21 draws 48 words 48 maxSingletonOnExceptions 7 arg 0 61457320 exceptionArity 12 paidUpper 99
+6 9 0 thresholdColors 22 needHits 6 lowArity 20 draws 2023000 words 1165535 maxSingletonOnExceptions 8 arg 6 061400347 exceptionArity 12 paidUpper 98
+6 9 1 thresholdColors 22 needHits 6 lowArity 18 draws 227225 words 141823 maxSingletonOnExceptions 12 arg 0 876145032 exceptionArity 13 paidUpper 96

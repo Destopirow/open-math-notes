@@ -1,0 +1,3 @@
+all 1629 guard keys, masks and budgets structurally valid; 97 deep
+RED alphabet width 5/6: 7 11
+paid-clock b=3..6, 21..77 layer sizes, singleton and terminal edge cases verified
