@@ -1,0 +1,33 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+row 0 2:04 size 45 W 45 current 51 local 0 refinements 1
+row 1 2:04 size 39 W 42 current 46 local 3 refinements 3
+row 2 2:04 size 27 W 29 current 40 local 3 refinements 1
+row 3 2:04 size 18 W 22 current 37 local 3 refinements 1
+row 4 2:14 size 47 W 49 current 49 local 9 refinements 6
+row 5 2:14 size 42 W 48 current -999 local 14 refinements 4
+row 6 2:14 size 25 W 25 current 35 local 14 refinements 1
+row 7 2:14 size 15 W 16 current 32 local 14 refinements 1
+row 8 3:040 size 45 W 45 current 51 local 14 refinements 1
+row 9 3:040 size 39 W 42 current 46 local 14 refinements 1
+row 10 3:040 size 27 W 29 current 40 local 14 refinements 1
+row 11 3:040 size 18 W 22 current 33 local 15 refinements 2
+row 12 3:140 size 47 W 49 current 49 local 15 refinements 6
+row 13 3:140 size 42 W 48 current -999 local 15 refinements 4
+row 14 3:140 size 25 W 25 current 35 local 15 refinements 1
+row 15 3:140 size 15 W 16 current 26 local 15 refinements 1
+row 16 3:051 size 48 W 54 current 61 local 15 refinements 1
+row 17 3:051 size 42 W 45 current -999 local 22 refinements 5
+row 18 3:051 size 39 W 39 current 41 local 22 refinements 1
+row 19 3:251 size 55 W 55 current 57 local 22 refinements 1
+row 20 3:251 size 48 W 51 current -999 local 27 refinements 3
+row 21 3:251 size 26 W 32 current 45 local 27 refinements 1
+row 22 3:261 size 53 W 55 current 58 local 27 refinements 1
+row 23 3:261 size 41 W 41 current 51 local 27 refinements 1
+row 24 3:261 size 35 W 42 current 51 local 27 refinements 1
+row 25 3:462 size 44 W 46 current 51 local 27 refinements 1
+row 26 3:462 size 43 W 48 current 51 local 30 refinements 3
+row 27 3:462 size 42 W 44 current -999 local 35 refinements 4
+local unknown 0

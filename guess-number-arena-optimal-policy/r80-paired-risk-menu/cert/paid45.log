@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+mode 0 viable 15 raw normalized vectors 8 Pareto 4
+mode 1 viable 92 raw normalized vectors 414 Pareto 183
+mode 2 viable 92 raw normalized vectors 330 Pareto 147
+all paid 45 middle upper-cap filtered partitions 11367, final-state cache 8374

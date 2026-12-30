@@ -1,0 +1,1 @@
+Offline replay verified in a new directory. Outputs matching EXPECTED.sha256: high/low complete banks; four local exact checks; graph and 334 menu entries; both dual/lottery intervals; former/new prices and actual G04 support. See cert/audit.log for literal results.

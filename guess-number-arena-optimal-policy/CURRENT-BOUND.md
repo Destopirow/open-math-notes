@@ -2,6 +2,8 @@
 
 **[15,465,894, 21,318,993] / 10!**, approximately [4.26198578, 5.87494296].
 
+[Exact four-reply prices and a sharp two-zero graph (R80)](r80-paired-risk-menu/README.md), [independent audit](r80-paired-risk-menu/ROOT-AUDIT.md): expected-floor-one all-opening Z [3037/17,6109/34], S [5547/31,9181/51], both lower and upper endpoints tightened (left attained, right only upper). Exact joint support for G04 at four explicit prices; complete local paid-middle menu 4/183/147. Fixed G04020 hard reply nine-edge graph, sharp expected floors Z 3/4 and S 7/9. Native and B8 fixed-four unchanged. Independent AI audit, not human peer review.
+
 [The price of guaranteeing each name one coin in expectation (R79)](r79-fairness-price-oracle/README.md), [independent audit](r79-fairness-price-oracle/ROOT-AUDIT.md): all-opening expected-floor-one Z [1249/7,1259/7], S [3041/17,721/4] (attained lower, upper only). Paid-first exact polygons: Z maximum floor 35/36, S floor 1 with exact score 703/4. First all-opening faces 182−2r and 908/5−r on [1/2,10/11] and [3/5,13/15]. Native and B8 fixed-four unchanged. Independent AI audit, not human peer review.
 
 [One exception reverses the price of the first observation (R78)](r78-first-price-frontier/README.md), [independent audit](r78-first-price-frontier/ROOT-AUDIT.md): all 12,098,765,440 legal firsts; cheap two-zero / single-nonpositive maxima 174 / 175 (101 / 1 physical), paid and overall both 181 (200 physical). Fixed G04020 9 possible losing identities, uniform lottery min success 8/9, expected 7/9; expected-floor-one upper 542/3 and 723/4, not attained optima. Native [15,465,894,21,318,993]/10! unchanged; B8 fixed-four separate [1,201,232,1,243,062]. Independent AI audit, not human peer review.

@@ -1,0 +1,32 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+0 21 45 45 in 51 required-arity 13 out 51 newaction -1: redjoins 0 lcs-evals 0
+1 21 39 42 in 46 required-arity 9 out 46 newaction -1: redjoins 113395963 lcs-evals 36
+2 21 27 29 in 40 required-arity 13 out 40 newaction -1: redjoins 0 lcs-evals 0
+3 21 18 22 in 37 required-arity 13 out 37 newaction -1: redjoins 0 lcs-evals 0
+4 21 47 49 in 49 required-arity 8 out 50 newaction 129:020408381 redjoins 118885045 lcs-evals 32310
+5 21 42 48 in -999 required-arity 6 out 48 newaction 139:315046858 redjoins 88100390 lcs-evals 3690000
+6 21 25 25 in 35 required-arity 13 out 35 newaction -1: redjoins 0 lcs-evals 0
+7 21 15 16 in 32 required-arity 999 out 32 newaction -1: redjoins 0 lcs-evals 0
+8 19 45 45 in 51 required-arity 13 out 51 newaction -1: redjoins 0 lcs-evals 0
+9 19 39 42 in 46 required-arity 9 out 46 newaction -1: redjoins 113395963 lcs-evals 36
+10 19 27 29 in 40 required-arity 13 out 40 newaction -1: redjoins 0 lcs-evals 0
+11 19 18 22 in 33 required-arity 10 out 33 newaction -1: redjoins 25691456 lcs-evals 0
+12 19 47 49 in 49 required-arity 8 out 50 newaction 129:020408381 redjoins 118885045 lcs-evals 32310
+13 19 42 48 in -999 required-arity 6 out 48 newaction 139:315046858 redjoins 88100390 lcs-evals 3690000
+14 19 25 25 in 35 required-arity 13 out 35 newaction -1: redjoins 0 lcs-evals 0
+15 19 15 16 in 26 required-arity 11 out 26 newaction -1: redjoins 14315778 lcs-evals 0
+16 19 48 54 in 61 required-arity 11 out 61 newaction -1: redjoins 206903656 lcs-evals 0
+17 19 42 45 in -999 required-arity 6 out -999 newaction -1: redjoins 85349534 lcs-evals 484275611
+18 19 39 39 in 41 required-arity 9 out 41 newaction -1: redjoins 72275836 lcs-evals 39
+19 19 55 55 in 57 required-arity 11 out 57 newaction -1: redjoins 104066845 lcs-evals 0
+20 19 48 51 in -999 required-arity 7 out -999 newaction -1: redjoins 197648367 lcs-evals 4582800
+21 19 26 32 in 45 required-arity 11 out 45 newaction -1: redjoins 65811813 lcs-evals 0
+22 19 53 55 in 58 required-arity 10 out 58 newaction -1: redjoins 197648367 lcs-evals 0
+23 19 41 41 in 51 required-arity 16 out 51 newaction -1: redjoins 0 lcs-evals 0
+24 19 35 42 in 51 required-arity 10 out 51 newaction -1: redjoins 106259530 lcs-evals 0
+25 19 44 46 in 51 required-arity 10 out 51 newaction -1: redjoins 142339508 lcs-evals 0
+26 19 43 48 in 51 required-arity 8 out 51 newaction -1: redjoins 324555243 lcs-evals 28260
+27 19 42 44 in -999 required-arity 6 out -999 newaction -1: redjoins 104495201 lcs-evals 172565650
