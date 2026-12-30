@@ -2,6 +2,10 @@
 
 **[15,465,894, 21,318,993] / 10!**, approximately [4.26198578, 5.87494296].
 
+[R82 two fairness contracts](r82-fairness-kink/README.md), [independent audit](r82-fairness-kink/ROOT-AUDIT.md): exact G14/c1 F(r)=170−r through Z 3/4 and S 4/5; strict beyond. All-opening expected-floor-one Z [10375/58,1636151/9112], S [19191/107,1978/11] (left attained, right upper only). Native unchanged; separate B9 fixed-four below.
+
+[B9 exact conditional final role](codex63-window9-fixed-four-final-role/README.md), [independent audit](codex63-window9-fixed-four-final-role/INDEPENDENT-AUDIT.md): fixed-four **[1,201,234,1,243,047]** (+2/−15 from B8), J1778/F2954 (86 names) exact 106; 1,260 optimal score vectors and four error-free; six fixed zero names, remaining 80 exact common floor 1/3 at score 106. All-name 3/7 at 738/7 attained, not an exact frontier. Conservative multiplicity one; native/R82 unchanged. Independent AI audit, not human peer review.
+
 [A mixed-length joint price and two incompatible hard replies (R81)](r81-mixed-reply-ledger/README.md), [independent audit](r81-mixed-reply-ledger/ROOT-AUDIT.md): all-opening expected-floor-one Z [10375/58,13289/74], S [19191/107,9173/51] (attained lower, upper only). Exact fixed G140 native 159/164/164 and centered R80-price 2832/17 and 2824/17; two disjoint mandatory bad replies exclude 100 G14020 aliases; stock-preserving dominance. Native and B8 fixed-four unchanged. Independent AI audit, not human peer review.
 
 [Exact four-reply prices and a sharp two-zero graph (R80)](r80-paired-risk-menu/README.md), [independent audit](r80-paired-risk-menu/ROOT-AUDIT.md): expected-floor-one all-opening Z [3037/17,6109/34], S [5547/31,9181/51], both lower and upper endpoints tightened (left attained, right only upper). Exact joint support for G04 at four explicit prices; complete local paid-middle menu 4/183/147. Fixed G04020 hard reply nine-edge graph, sharp expected floors Z 3/4 and S 7/9. Native and B8 fixed-four unchanged. Independent AI audit, not human peer review.
