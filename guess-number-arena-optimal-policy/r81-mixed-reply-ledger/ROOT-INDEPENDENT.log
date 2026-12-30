@@ -1,0 +1,9 @@
+independent full partition replay 1 13 min 1 mass 10375/58
+independent full partition replay 2 12 min 1 mass 19191/107
+independent fixed physical support 2 0 164
+independent fixed physical support 1 9 2832/17
+independent fixed physical support 2 9 2824/17
+independent fixed physical support 1 0 164
+35 RED physical group histogram 231246859 Counter({4: 7, 2: 2, 3: 1})
+35 RED physical group histogram 212468504 Counter({4: 5, 2: 3, 3: 3})
+independent zero-LCS words and 100 physical aliases verified 38854

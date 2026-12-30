@@ -1,0 +1,1 @@
+Author and independent AI root cold runs passed; 13/13 regenerated reference hashes match. Public bundle contains only the verified public R80 source/data/certificate files. Independent root replay and residual checks are in ROOT-AUDIT.md.

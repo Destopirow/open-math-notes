@@ -1,0 +1,29 @@
+G140 native 2 local (strict,soft) [(0, '50', '51'), (1, '48', '53'), (10, '35', '35'), (11, '26', '26')] centered 164
+G140 R80 1 local (strict,soft) [(0, '1745/34', '895/17'), (1, '844/17', '3761/68'), (10, '2687/68', '2687/68'), (11, '26', '26')] centered 2832/17
+G140 R80 2 local (strict,soft) [(0, '2600/51', '892/17'), (1, '841/17', '2803/51'), (10, '672/17', '672/17'), (11, '26', '26')] centered 2824/17
+G140 native 1 local (strict,soft) [(0, '50', '51'), (1, '48', '53'), (10, '35', '35'), (11, '26', '26')] centered 164
+G14020 disjoint 43 prior & 35 newly strictly impossible: 100 excluded physical firsts; stock-preserving simulations G04/G040 & G14/G140 checked.
+mode 1 fixed price rootwise exact checked upper 13289/74 bindings ['246850310', '246858301', '746850381', 'G 02080 2', 'G 14 1', 'R 25046'] classes 46
+246850310 13289/74
+246858301 13289/74
+746850381 13289/74
+G 02080 2 13289/74
+G 14 1 13289/74
+R 25046 13289/74
+G 04 1 382513084463151773118899/2130436398163333796332
+G 04020 1 26433/148
+246858314 26379/148
+R 50462 13141/74
+whole-ticket floor 1 all firsts, 1 legal tickets 13 min expected 1 closed interval of bounds 10375/58 13289/74
+mode 2 fixed price rootwise exact checked upper 9173/51 bindings ['246858301', '746850381', 'G 14 1'] classes 46
+246858301 9173/51
+746850381 9173/51
+G 14 1 9173/51
+246850310 9158/51
+G 02080 2 9148/51
+R 25046 9091/51
+G 04 1 199205/1122
+L 162 9049/51
+L 758 9049/51
+246858314 3004/17
+whole-ticket floor 1 all firsts, 2 legal tickets 12 min expected 1 closed interval of bounds 19191/107 9173/51
