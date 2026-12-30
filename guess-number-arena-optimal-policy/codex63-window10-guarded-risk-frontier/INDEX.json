@@ -1,0 +1,165 @@
+{
+  "archive": "B10-DELTA.tar.xz",
+  "bytes": 1509536,
+  "sha256": "e713112d238cf455dfc2f6a510c698a8ddd1c49c63c7b1971a9900176d1c4a9d",
+  "manifest_sha256": "1c281547d0c28df740fc705ccfe54ffcd1b49a3b5fd56102795d6041a6f6b827",
+  "parent_files": 58,
+  "parts": [
+    {
+      "path": "parts/part-000.b64",
+      "bytes": 60000,
+      "sha256": "bc0661b040d9c217a7cc0c723213f905079d4b6de7a640bc143c124cde8aa357",
+      "encoded_blob": "596644daf8a17bdc193519e6c2d2b0ac8ed3c496"
+    },
+    {
+      "path": "parts/part-001.b64",
+      "bytes": 60000,
+      "sha256": "a41cab48b31788b13e69ff43e4d38e2e883ba802bcdabaad08bc477c48a0990c",
+      "encoded_blob": "e2c5e10ad0b2399343f24311c54eaa9caf245e36"
+    },
+    {
+      "path": "parts/part-002.b64",
+      "bytes": 60000,
+      "sha256": "042f136ca2f672f1e8aa25046aa34f933393918d38f45b780d97085db5d6c6c2",
+      "encoded_blob": "c384138557fe28929773f337872f03bde006fe24"
+    },
+    {
+      "path": "parts/part-003.b64",
+      "bytes": 60000,
+      "sha256": "b77b23a4aa47ee5ac797a2dafebe12c9952f66487a99e1c516a3316a1799fdc9",
+      "encoded_blob": "61a1cb03dba29e9b5d1580aef00872d141c8fc5f"
+    },
+    {
+      "path": "parts/part-004.b64",
+      "bytes": 60000,
+      "sha256": "ef1f3dd01e715c14e4a5cc8b490709e9513ef550f500269f96f2827e988f7345",
+      "encoded_blob": "a2003bc0be9b14f6059f4e42dea03734497de90a"
+    },
+    {
+      "path": "parts/part-005.b64",
+      "bytes": 60000,
+      "sha256": "38e045fad5c8e0430eac932eb9b711dc03b1fdab2ad556bf98bbe1e05be1b217",
+      "encoded_blob": "d7bbaf965a8f35714329e1ab2d546db2f09b08b7"
+    },
+    {
+      "path": "parts/part-006.b64",
+      "bytes": 60000,
+      "sha256": "4cbdedf0b560cb2d6c8cb510c164edda40ea691036cee1954acc626bb9f50768",
+      "encoded_blob": "0d319e32d8e094f3b19d6b32d95c509b0db9321d"
+    },
+    {
+      "path": "parts/part-007.b64",
+      "bytes": 60000,
+      "sha256": "9c4791e5c5572af6cc5a0a9f24c2a87e89937ddc68b87333479399eb70193382",
+      "encoded_blob": "f36c4949771ee8b8f2284f3192cd12b8d7c1ace1"
+    },
+    {
+      "path": "parts/part-008.b64",
+      "bytes": 60000,
+      "sha256": "8168ea313f61f5b6253a12bb6bdecf1248ce0c3793d8cb9ebb9e10d4ba19c95d",
+      "encoded_blob": "85c88d8ae54b7106a77789cca91820ab317615c3"
+    },
+    {
+      "path": "parts/part-009.b64",
+      "bytes": 60000,
+      "sha256": "982aacc1107ffdfa422c8108c638ffedc93dd03faa4554f688b4b82e829e628c",
+      "encoded_blob": "087142008a00cfdbfe6ea79a420ab5eb3d0407f1"
+    },
+    {
+      "path": "parts/part-010.b64",
+      "bytes": 60000,
+      "sha256": "71cbbac8af19cacdd04eef85cd444cd33a85e217cbce2f229248310a09db2392",
+      "encoded_blob": "d68528dffb2bf28b324a1c9891443317dc2297c1"
+    },
+    {
+      "path": "parts/part-011.b64",
+      "bytes": 60000,
+      "sha256": "27832e8410e1ed606844ee574bbbf7e64c2e785a0e20478c9bec87fc4c0e8ec2",
+      "encoded_blob": "d10d8d9ef6001dbf5075033cfacc78949f3ba87b"
+    },
+    {
+      "path": "parts/part-012.b64",
+      "bytes": 60000,
+      "sha256": "a90157a4cbc4cd8da3b442aec1f76adce86c2fed08b06a9b9009f1021f575953",
+      "encoded_blob": "b532c01022c6024fadf8bd4bb53298d670acca6e"
+    },
+    {
+      "path": "parts/part-013.b64",
+      "bytes": 60000,
+      "sha256": "963596afd6a57af2ac18407d41515b66aff587fc6f09b2647531fd62d4abadb3",
+      "encoded_blob": "841a0c54e29d3b47b1eb77ad81925636861c5bf5"
+    },
+    {
+      "path": "parts/part-014.b64",
+      "bytes": 60000,
+      "sha256": "485f1e6ac958108d92d032bbbd832dba475be613df5b228dc9bc010db6fbaaee",
+      "encoded_blob": "540b415a71a9805842d8d01304cdabc6ef8faf9b"
+    },
+    {
+      "path": "parts/part-015.b64",
+      "bytes": 60000,
+      "sha256": "75a66346430933e29aca77b62ffd9df320a3a2431be4d49fe8b9008c8f4777d6",
+      "encoded_blob": "7e1b59177cdfd21a51d8ba4e3ed7c7f2685abdfb"
+    },
+    {
+      "path": "parts/part-016.b64",
+      "bytes": 60000,
+      "sha256": "25b6adc142d74b59fdcb3723d460f89029ae0fdcbb99c8e10abc94508b238740",
+      "encoded_blob": "2a91cabc0773781fb38dae4d394992c4c9e406c1"
+    },
+    {
+      "path": "parts/part-017.b64",
+      "bytes": 60000,
+      "sha256": "3deebbb87fb7a4834144907a238383666e58428499b871b54d82bb61e84e8b50",
+      "encoded_blob": "10fded62afa71dbe507dc9cbd0c74edb6d352008"
+    },
+    {
+      "path": "parts/part-018.b64",
+      "bytes": 60000,
+      "sha256": "83161e4a14e32de2d9dbe866744824364e25e5440c02c503b0479b4a0edaf964",
+      "encoded_blob": "822448eda7f985f50d6cf7d21a5ca15c64db621b"
+    },
+    {
+      "path": "parts/part-019.b64",
+      "bytes": 60000,
+      "sha256": "10ec50f20617208e9ee28de83f4ac33a82b43280afa6f21a341ae115c4223537",
+      "encoded_blob": "6f3e8cc24c3dd38c6b54822fc5d0a3e5a99f8134"
+    },
+    {
+      "path": "parts/part-020.b64",
+      "bytes": 60000,
+      "sha256": "532aa21b67357747ac83dfac3ba2fea70ec618b0f478a293f3e4c2d761c69355",
+      "encoded_blob": "023fa1594eb7d7571e5679d1764bc1846527eb20"
+    },
+    {
+      "path": "parts/part-021.b64",
+      "bytes": 60000,
+      "sha256": "76701a8cfd39c6545dceb948ba1b8d90013c6cca0b952ed89f14bab31abe99a7",
+      "encoded_blob": "0b5ab209b2d3a42659755ac4a9bb000df7c1532b"
+    },
+    {
+      "path": "parts/part-022.b64",
+      "bytes": 60000,
+      "sha256": "a1e3092eb87228a7260bebbd8a0953bdc7508e766b8a4d0385b1643f6b4da4a1",
+      "encoded_blob": "07b68b4bd9cef7d4417dd025062cc865c6b0ef6b"
+    },
+    {
+      "path": "parts/part-023.b64",
+      "bytes": 60000,
+      "sha256": "6abf00101d02062b121b58411f6092e1e13ce4dd90a60bf2a4dab660417bfa18",
+      "encoded_blob": "54abc16746cbbbff660ababc6d53250002b2e291"
+    },
+    {
+      "path": "parts/part-024.b64",
+      "bytes": 60000,
+      "sha256": "c43b26d8c4908e51c68c2a8fca44c81d62efd32a0883eb68581f4a52afd2442f",
+      "encoded_blob": "0b9857cb9853e6f548bb2ceaafba96f32a497f7b"
+    },
+    {
+      "path": "parts/part-025.b64",
+      "bytes": 9536,
+      "sha256": "df4cdc4291e463e9ec26c3683011c5df6cfbfe4d145a3ddbde788e83bde965b1",
+      "encoded_blob": "61d2b821dbadde4688f3a6a24adeac2f8444d07a"
+    }
+  ]
+}
