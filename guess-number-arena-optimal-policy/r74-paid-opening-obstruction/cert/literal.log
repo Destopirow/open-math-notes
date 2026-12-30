@@ -1,0 +1,14 @@
+literal A, base signed/no-loss/guaranteed + new [22063, 7325, 1, 3] [22062, 7326, 0, 3] [21975, 7329, 0, 0] [21983, 7329, 0, 0]
+actual 375 branch before/after [697, 375, 0, 0] [705, 375, 0, 0] bc729b9aec3817fc8a238c303da180fb200da79dd4a0e8bc08f396191b3b729f
+exterior names equal 6954 change counts [(-2, 1), (-1, 5), (0, 357), (1, 12)]
+reply (0, 0) n 63 before 110 after 110
+reply (0, 1) n 18 before 47 after 49
+reply (0, 2) n 117 before 158 after 159
+reply (0, 3) n 39 before 86 after 86
+reply (1, 0) n 20 before 44 after 44
+reply (1, 2) n 78 before 131 after 131
+reply (1, 3) n 18 before 53 after 56
+reply (2, 0) n 4 before 14 after 14
+reply (2, 2) n 18 before 54 after 56
+actual 129 has [186, 126, 0, 3] budget 5 cheap widths [1, 2, 3, 5] name/payoff sha256 6ec80f5c848d9a7956a2416e96224936ceed15dd7c2ab658e8491a24467250ff
+new A payoff digest cdb1b12526c8b4908eff5b8bc54b34398aae08b13d4663df81c1229b9eae4173 signed/other contracts not grafted

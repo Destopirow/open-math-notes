@@ -1,0 +1,23 @@
+HANDOFF.md: OK
+METHOD.md: OK
+PINS.md: OK
+README.md: OK
+cert/A.guaranteed.json: OK
+cert/cells.log: OK
+cert/hard-cells.tsv.gz: OK
+cert/lcs.log: OK
+cert/literal.log: OK
+cert/proof.log: OK
+cold.sh: OK
+inputs/375.new.json: OK
+inputs/A.guaranteed.json: OK
+inputs/A.native.json: OK
+inputs/A.rescue.json: OK
+inputs/names.txt: OK
+src/check-cells.py: OK
+src/entry.py: OK
+src/input.py: OK
+src/lcs.cpp: OK
+src/proof.cpp: OK
+src/verify.py: OK
+Cold OK: physical entry, 3 incumbents, 375/whole-A graft, stock capacity, high paid bank, all four paid channels, all 13,203 literal bad-cell rows, fixed 24/20 witnesses.
