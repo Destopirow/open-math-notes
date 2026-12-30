@@ -1,0 +1,28 @@
+Git object pins 15 all exact
+literal board 986410 3628800 7329 375 129 138 five coins; used widths 4,6,7,8,9
+literal projections: 2600 feasible paid firsts collapse into 10 distinct stock-correct partitions; 1455 cheap filter aliases (not feasibility count)
+all 713 local maximal menu rows: legal physical trees pay exactly their vectors
+mode 1 paid vertices 8 interpolating edges 7 primal physical tickets 79 max floor 35/36 paid last endpoint 1391/8 all-opening first segment [(Fraction(1, 2), Fraction(181, 1)), (Fraction(10, 11), Fraction(1982, 11))]
+mode 1 every-name expected floor one all-first weighted bracket 1249/7 1259/7 width 10/7 primal tickets 5 binding paid ['246850310', '246858301', '746850381'] binding cheap ['G 04 1']
+mode 2 paid vertices 7 interpolating edges 6 primal physical tickets 81 max floor 1 paid last endpoint 703/4 all-opening first segment [(Fraction(3, 5), Fraction(181, 1)), (Fraction(13, 15), Fraction(2711, 15))]
+mode 2 every-name expected floor one all-first weighted bracket 3041/17 721/4 width 93/68 primal tickets 8 binding paid ['246858301', '746850381'] binding cheap ['G 04 1']
+cert/audit.log: OK
+cert/caps.log: OK
+cert/curve-1.json: OK
+cert/curve-2.json: OK
+cert/curve.log: OK
+cert/dual-1-lower.json: OK
+cert/dual-1-upper.json: OK
+cert/dual-2-lower.json: OK
+cert/dual-2-paid.json: OK
+cert/dual-2-upper.json: OK
+cert/lp.log: OK
+cert/menus.log: OK
+cert/menus.tsv: OK
+cert/prices-1.json: OK
+cert/prices-2.json: OK
+cert/pricing.log: OK
+cert/singleton-masks.tsv: OK
+cert/tickets-1-lower.json: OK
+cert/tickets-2-lower.json: OK
+cert/tickets-2-paid.json: OK

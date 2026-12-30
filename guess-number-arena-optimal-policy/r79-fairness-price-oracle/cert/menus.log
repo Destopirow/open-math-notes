@@ -1,0 +1,24 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+GREEN 4 canonical 882 literal 30000 maxarity 6 minLargest 37 pass24 0 literal-pass 0
+RED-high 4 low 5 exceptions 0
+GREEN 6 canonical 10290 literal 5000000 maxarity 9 minLargest 30 pass24 0 literal-pass 0
+RED-high 6 low 10 exceptions 284 max 10 witness 850312
+GREEN 7 canonical 74088 literal 60000000 maxarity 12 minLargest 26 pass24 0 literal-pass 0
+RED-high 7 low 11 exceptions 13555 max 13 witness 0268514
+GREEN 8 canonical 605052 literal 700000000 maxarity 16 minLargest 18 pass24 693 literal-pass 91300
+RED-high 8 low 12 exceptions 418348 max 17 witness 73468512
+GREEN 9 canonical 5531904 literal 8000000000 maxarity 19 minLargest 17 pass24 11512 literal-pass 1962400
+RED-high 9 low 12 exceptions 9884410 max 20 witness 731268573
+opener 246850310 branches 16 Pareto menu rows 93 compulsory defects 1
+opener 246858301 branches 18 Pareto menu rows 83 compulsory defects 1
+opener 246858314 branches 16 Pareto menu rows 80 compulsory defects 1
+opener 346858301 branches 15 Pareto menu rows 68 compulsory defects 1
+opener 446858301 branches 14 Pareto menu rows 44 compulsory defects 1
+opener 746850321 branches 15 Pareto menu rows 77 compulsory defects 1
+opener 746850341 branches 17 Pareto menu rows 75 compulsory defects 1
+opener 746850381 branches 18 Pareto menu rows 78 compulsory defects 1
+opener 746858301 branches 18 Pareto menu rows 68 compulsory defects 1
+opener 946858301 branches 15 Pareto menu rows 47 compulsory defects 1
