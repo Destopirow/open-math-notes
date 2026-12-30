@@ -1,0 +1,10 @@
+all 400 excluded literal firsts: G 02a8b, a,b arbitrary; cuts 2,3 identical whole partition
+fixed board [(0, 38, 38), (1, 25, 28), (10, 37, 40), (11, 17, 19), (20, 9, 10), (21, 3, 3)]
+thresholds [(0, 9, 3), (1, 0, 0), (10, 3, 1), (11, 0, 0), (20, 0, 0), (21, 0, 0)]
+aliases literal width5: 700000 400 200 200 200
+exact physical menu 3, width 3 only: ['G 140 1', 'L 152', 'L 721'] pairs [('036251874', '046351872'), ('146750328', '146750382'), ('246750381', '346251870')]
+wrong cap 0 minimum nonpositive 6 minimum zeros 6 ticket count 1 native range for these tickets only 136 136
+wrong cap 1 minimum nonpositive 5 minimum zeros 4 ticket count 6 native range for these tickets only 136 136
+wrong cap 2 minimum nonpositive 4 minimum zeros 2 ticket count 12 native range for these tickets only 136 136
+wrong cap 3 minimum nonpositive 3 minimum zeros 0 ticket count 8 native range for these tickets only 136 136
+verified 27*129 positive/zero/wrong terminal traces; no root native update

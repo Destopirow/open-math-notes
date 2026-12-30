@@ -1,0 +1,6 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+out 20 0 0 0 [139,"318264583",[]]
+out 20 1 0 0 [137,"1",[["026351478",[139,"318264583",[]]]]]

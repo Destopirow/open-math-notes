@@ -1,0 +1,29 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+forced 10 129 14 9 0 null
+forced 10 129 17 9 0 null
+forced 10 138 038 9 0 null
+forced 10 129 140 9 0 null
+forced 10 129 141 9 0 null
+forced 10 129 142 9 0 null
+forced 10 129 143 9 0 null
+forced 10 129 144 9 0 null
+forced 10 129 145 9 0 null
+forced 10 129 146 9 0 null
+forced 10 129 147 9 0 null
+forced 10 129 148 9 0 null
+forced 10 129 149 9 0 null
+forced 10 129 170 9 0 null
+forced 10 129 171 9 0 null
+forced 10 129 172 9 0 null
+forced 10 129 173 9 0 null
+forced 10 129 174 9 0 null
+forced 10 129 175 9 0 null
+forced 10 129 176 9 0 null
+forced 10 129 177 9 0 null
+forced 10 129 178 9 0 null
+forced 10 129 179 9 0 null
+forced 10 138 721 1 0 [138,"721",[["0469583",[128,"0",[["0469583",[129,"04",[]]]]]],["036451278",[139,"034126738",[]]],["036251478",[134,"046258318",[["036251874",["cluster"]]]]],["046752318",[139,"831076458",[]]]]]
+forced 10 138 830 9 0 null

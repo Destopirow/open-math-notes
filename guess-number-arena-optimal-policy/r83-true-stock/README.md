@@ -1,0 +1,13 @@
+# R83 — Three physical questions to trade six erasures for three mistakes
+
+**Author freeze independently reviewed; see ROOT-AUDIT.md.** Project owner 命乌; direction and coordination 德谬蕾 (Demiuleo); R83 research by one GPT-6.2 Astra (ultra). AI-assisted finite combinatorial result, not human peer review.
+
+At the genuine 129-name/five-coin entry, fix GREEN 02080, cut **2**. For an integer wrong-answer allowance t, exactly max(6−2t,0) names must still receive a *zero* payout in the best deterministic policy; the minimum count of nonpositive payouts is max(6−t,3). In particular this opening admits neither audited per-ticket contract: Z (no wrong, at most two zero), S (at most one nonpositive). This is a statement about resolution versus mistakes, not a claim that a relaxation or a name count is the optimal native weighted score.
+
+Why six? In the 38-name 00 reply the best attainable positive-identifiability partition loses rank two, in **two pairs**, not one triple. The disjoint 37-name 10 reply loses at least one more pair. All four other replies resolve. A single three-pair diagnostic tree gives 27 literal settlement policies: on each pair independently erase both, guess its first member, or guess its second. All 27 example tickets happen to have weighted score 136; the upper/lower theorem does not presume those tickets exhaust the native objective.
+
+**Adaptation costs commands, not widths.** To attain just three nonpositives, there must be at least three distinct literal middle queries available after the first reply. Exactly 24 commands reach the minimum in 00, and LCS 721 is the only one that reaches it in 10. None of their union can strictly resolve the 25-name 01. A three-command menu works: GREEN 140/c1, LCS 721, LCS 152, all width three. These are physical commands; in particular 24 is not a count of abstract partitions. Across 700,000 literal width-five openers, 400 induce the same compulsory 38-name cell and 200 realize the entire same unlabeled first partition.
+
+**All-root floor-one bounds** (left achievable, right upper only): Z [10375/58,207559/1156], S [19191/107,9523/53]. Both old physical mixtures remain; neither upper is claimed attainable. Native [15465894,21318993]/10!, A native/no-loss/all-positive 22089/22088/22076, and B8 fixed-four [1201232,1243062] are unchanged. Independent local B9 work is separate.
+
+Clean replay: in an empty extraction, run `sha256sum -c MANIFEST.sha256 && bash cold.sh`. Requires C++17, Python standard library and coreutils. No SciPy/optimizer is used in certification, no network and no contestant executable. Full tickets and root certificates in cert/, mathematical details in METHOD.md.
