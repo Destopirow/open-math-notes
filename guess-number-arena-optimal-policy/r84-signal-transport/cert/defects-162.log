@@ -1,0 +1,7 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+fresh-bound -100000000 -100000000
+sig 34359738432 2359296 0 132 046250314 20:137:1 19:138:17 45:139:38503 46:139:45730 12:139:04687 14:139:34512 36:128:0 13:139:04683 25:139:68312 42:128:0 16:139:46852 38:139:23145
+count 162 active-middle-partitions 1 envelopes 1

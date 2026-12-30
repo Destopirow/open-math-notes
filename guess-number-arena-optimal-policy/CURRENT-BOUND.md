@@ -2,6 +2,8 @@
 
 **[15,465,894, 21,318,993] / 10!**, approximately [4.26198578, 5.87494296].
 
+[R84 two tied-looking openings with different compulsory mistakes](r84-signal-transport/README.md), [independent audit](r84-signal-transport/ROOT-AUDIT.md): exact fixed-two-opening minimum floors Z 20/23 at mix 11/23, S 14/15 at mix 8/15. All-opening floor-one Z [10375/58,207559/1156], S [19191/107,7365/41] (left attained, right upper only); native and B9 fixed-four unchanged. Directional width-five-preserving signal transport costs 2 versus 232/129. [Clean archive](r84-signal-transport/R84-AUDIT.tar.gz), SHA-256 3e9a166d41e13eae888365d7bea883d6155aba2a9c788694752250b646b4ba39. Independent AI audit, not human peer review.
+
 [R83 three physical middle commands and sharp erasure/mistake tradeoff](r83-true-stock/README.md), [independent audit](r83-true-stock/ROOT-AUDIT.md): fixed GREEN 02080/c2 sharp zero minimum max(6−2t,0) with t mistakes; nonpositive minimum max(6−t,3), requiring three different middle commands at optimum. All-opening floor-one Z [10375/58,207559/1156], S [19191/107,9523/53] (left attained, right upper only). Native unchanged, separate B9 fixed-four [1,201,234,1,243,047]. [Clean archive](r83-true-stock/R83-AUDIT.tar.gz), SHA-256 13c0a2f8b1564c4854a9b0d98b16b9bbe106ca818d39014fe28f646b8789b3a2. Independent AI audit, not human peer review.
 
 [R82 two fairness contracts](r82-fairness-kink/README.md), [independent audit](r82-fairness-kink/ROOT-AUDIT.md): exact G14/c1 F(r)=170−r through Z 3/4 and S 4/5; strict beyond. All-opening expected-floor-one Z [10375/58,1636151/9112], S [19191/107,1978/11] (left attained, right upper only). Native unchanged; separate B9 fixed-four below.

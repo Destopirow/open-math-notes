@@ -1,0 +1,21 @@
+root 162 singletons [18, 50] compulsory pair choices 1 strict other replies native [(60, 60), (37, 37)] R83-price actual/upper [(3250, 3250), (2205, 2205)]
+joint cross support 162 2 2
+root 758 singletons [2, 42, 45, 104, 118] compulsory pair choices 8 strict other replies native [(42, 42), (50, 50)] R83-price actual/upper [(2356, 2356), (2755, 2755)]
+joint cross support 758 1 5
+joint cross support 758 2 4
+fixed native maxima Z/S 153/154 and 149/149
+old price centered exact L162 8284/53 L758 interval 7905/53 7905/53
+exact alpha/floor vertices Z [('0', '2/3'), ('1/3', '5/6'), ('11/23', '20/23'), ('1', '0')] 17 whole tickets
+exact alpha/floor vertices S [('0', '2/3'), ('8/15', '14/15'), ('1', '0')] 14 whole tickets
+mode 2 fixed price rootwise exact checked upper 7365/41 bindings ['246850310', '246858301', '746850381', 'R 25046'] classes 43
+246850310 7365/41
+246858301 7365/41
+746850381 7365/41
+R 25046 7365/41
+L 150 7362/41
+G 04 1 4122628/23001
+L 762 7334/41
+L 267 7325/41
+L 467 7321/41
+L 264 7312/41
+all opening S [19191/107,7365/41], old minus new upper 98/2173 Z/native/fixed-four unchanged

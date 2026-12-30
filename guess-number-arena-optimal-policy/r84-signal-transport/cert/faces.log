@@ -1,0 +1,14 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+summary 162 1 0 0
+summary 162 2 0 0
+summary 162 3 0 0
+summary 758 1 2 1
+face 758 1 0 0 128:1
+summary 758 2 2 1
+face 758 2 0 0 128:1
+summary 758 3 5 3
+face 758 3 1095216660480 8 128:2 91 92 93 94 100 101 102 103
+face 758 3 16496969379843 26 129:12 7 8 49 50 51 52 60 61 62 63 64 65 71 72 73 74 75 76 77 78 79 80 114 115 116 117

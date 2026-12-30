@@ -1,0 +1,35 @@
+G 04 1 cols 1641 residuals 0 <= 4122628/23001
+G 04020 1 cols 429 residuals 0 <= 7249/41
+G 04080 1 cols 452 residuals 0 <= -347/41
+G 07080 1 cols 477 residuals 0 <= 7142/41
+G 12080 2 cols 486 residuals 0 <= 7137/41
+G 14 1 cols 1376 residuals 0 <= 1742477/9840
+G 14080 1 cols 413 residuals 0 <= -347/41
+G 17080 1 cols 448 residuals 0 <= 7153/41
+G 17080 2 cols 496 residuals 0 <= 7059/41
+L 051 cols 1046 residuals 0 <= 6937/41
+L 150 cols 1096 residuals 0 <= 7362/41
+L 154 cols 648 residuals 0 <= 7225/41
+L 251 cols 934 residuals 0 <= 7064/41
+L 261 cols 1258 residuals 0 <= 7250/41
+L 264 cols 1245 residuals 0 <= 7312/41
+L 267 cols 1410 residuals 0 <= 7325/41
+L 462 cols 1217 residuals 0 <= 6857/41
+L 467 cols 1196 residuals 0 <= 7321/41
+L 750 cols 943 residuals 0 <= 7281/41
+L 75031 cols 470 residuals 0 <= 7080/41
+L 762 cols 1051 residuals 0 <= 7334/41
+R 03031 cols 405 residuals 0 <= 6631/41
+R 14687 cols 464 residuals 0 <= 6539/41
+R 25046 cols 464 residuals 0 <= 7365/41
+R 25146 cols 471 residuals 0 <= 6960/41
+R 31462 cols 483 residuals 0 <= 7076/41
+R 31468 cols 480 residuals 0 <= 7156/41
+R 46851 cols 468 residuals 0 <= 7117/41
+R 50462 cols 450 residuals 0 <= 7256/41
+R 51462 cols 449 residuals 0 <= 6837/41
+R 51468 cols 503 residuals 0 <= 6990/41
+R 67685 cols 437 residuals 0 <= 6896/41
+R 85146 cols 492 residuals 0 <= 7154/41
+43 root classes; exact maximum 7365/41 bindings ['246850310', '246858301', '746850381', 'R 25046']
+L162 cap 7008/41 L758 cap 6803/41
