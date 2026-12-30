@@ -4,6 +4,8 @@ Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/
 
 **15,465,856 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197531, 5.87494296]**.
 
+- [Two exact six-coin decisions and a fourteen-point redundant digit (R66, structural)](r66-two-forced-questions-and-the-fourteen-point-digit/README.md), [independent audit](r66-two-forced-questions-and-the-fourteen-point-digit/ROOT-AUDIT.md): two real six-credit replies have unique next reads with exact 171/212, all repeats at most 168/204. Physically identical GREEN replies yield 212 versus 198 from differing width stock; controlled parent 1073/A22047 below incumbent 1077/A22051. Native and fixed-four unchanged. Independent AI audit, not human peer review.
+
 - [A six-digit first beats every repeat (R65, structural)](r65-one-fresh-six-beats-every-paid-first/README.md), [independent audit](r65-one-fresh-six-beats-every-paid-first/ROOT-AUDIT.md): actual 276-name parent, complete width-six GREEN tree scores 1071; every paid opening scores at most 1070 and all YELLOW openings at most 1068, even granting the exact alphabet. Incumbent 1077 remains; no native or fixed-four change. Independent AI audit, not human peer review.
 
 - [Twelve physical questions and the price of the eleventh (R64, structural)](r64-twelve-physical-questions-and-the-price-of-the-eleventh/README.md), [independent audit](r64-twelve-physical-questions-and-the-price-of-the-eleventh/ROOT-AUDIT.md): on three actual seven-credit siblings unrestricted 152/228/131, shared literal second-read menu 12 gives 511, 11 gives exactly 510. A=22,051 and B=22,005 separately; native [15,465,856,21,318,993]/10! and fixed-four [1,200,950,1,248,682] unchanged. Independent AI audit, not human peer review.

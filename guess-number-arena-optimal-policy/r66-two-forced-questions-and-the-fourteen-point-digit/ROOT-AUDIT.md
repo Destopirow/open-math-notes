@@ -1,0 +1,12 @@
+# Independent AI root audit · R66
+
+Audited 2026-12-30. This is independent AI verification, not human peer review or a live game result.
+
+* All 35 payload SHA-256 values and all 37 frozen Git blobs at the immutable revision and current branch matched. The four inputs match the independently audited R65 packet byte for byte.
+* Cold extracted archive, rebuilt C++17, re-enumerated all four paid trace atlases, verified eight generated hashes, replayed 5,322 named guards and their upper histograms, literal winner aliases, 21 exact fixed-question child prices and all three signed trees. Exit 0.
+* Independent root C++ directly classified all 765,440 fresh words/modes/cuts on each board with ordinary substring counts and standard LCS DP. Counts by width match the complete catalogue, and each maximizing named partition has precisely one literal alias at its stock width.
+* Independent literal interpreter from the previous audited round enumerated all 986,410 targets (10! mass), reconstructed both native entry steps and 276-name actual parent, checked stock costs, unchanged siblings, and all 21 witnessed children. Results 171,212,154,198; 4047/c2 and 40470/c2 equal for every actual target, with entire six identical reply sets. Parent 1073, A 22047; old 1077/A22051 unchanged. Zero clamp is feasible under the defined game.
+* Root checked half enumeration multiplicities (RED join only equal pivot with overlapping boundary, edge-run counts determine all substring answers; GREEN subtracting common half minima preserves full paired partitions), high-color projection and width stock equivalence, low-band rank/tail induction, paid pack direction, subset guard recursion and earlier stopping only when the full remaining upper cannot improve. On 2,000 independent seeded repeated-digit questions, direct and trace partitions agree, including every GREEN cut. Neither witness sampler nor equal counts alone establishes completeness.
+* No canonical increment; count no conditional gain twice, and do not mix the separate fixed-four ledger. Native [15465856,21318993]/10!, fixed4 [1200950,1248682]. The remaining controlled-pair target is 255, not a proved improvement.
+
+The accompanying root checks deliberately use different literal primitives; they support the proof but do not substitute sampling for exhaustive exclusions. Run cold.sh before comparing author-generated hashes. Run independent-audit/root_sign.py, root-fresh.cpp, root-traces.py from packet directory for additional checks.

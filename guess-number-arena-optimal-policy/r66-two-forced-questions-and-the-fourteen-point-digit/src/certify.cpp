@@ -1,0 +1,6 @@
+#include "core.hpp"
+int main(int ac,char**av){int grp=atoi(av[1]),goal=atoi(av[2]);Solver s(grp);s.build();s.loadHigh();s.init();map<pair<int,M>,int> vals;int F,t,v,count=0,deep=0;M z;ifstream f(av[3]);assert(f.good());while(f>>F>>z>>t>>v){assert(z&&!(z&~s.all)&&__builtin_popcount(F)==4&&(t==0||t==1));int ub=t?s.localSolve(z,5,F).u:s.sharp(z,5,F);if(ub>v){cerr<<"GUARD MISMATCH "<<F<<" "<<z<<" "<<t<<" "<<v<<" got "<<ub<<endl;return 2;}assert(vals.emplace(make_pair(F,z),v).second);deep+=t;count++;}
+ cout<<"guards "<<count<<" projected-deep "<<deep<<endl;for(int w=1;w<=5;w++){int F=31^s.bit(w),top=-1;map<int,int>hist;for(int i:s.by[w]){auto&a=s.A[i];int u=0;for(M z:a.g){auto it=vals.find({F,z});u+=it==vals.end()?s.base(z,5,F):it->second;}top=max(top,u);hist[u]++;if(u>=goal)cout<<"possible "<<s.grp<<" "<<a.k<<" "<<a.word<<" "<<u<<"\n";}
+ cout<<"width "<<w<<" classes "<<s.by[w].size()<<" max "<<top<<" histogram";for(auto [v,n]:hist)cout<<" "<<v<<":"<<n;cout<<endl;}
+ int low=s.lowpack[0][6][31][s.n]+s.lowpack[1][6][31][cnt(s.heavy)],high=0;int ix=-1;for(int i:s.longs){int u=0;for(M z:s.A[i].g)u+=s.base(z,4,31);if(u>high)high=u,ix=i;}cout<<"permanent-paid low-arity "<<s.K()-1<<" cap "<<low<<" high cap "<<high<<" arg "<<s.A[ix].k<<" "<<s.A[ix].word<<endl;
+}

@@ -1,0 +1,12 @@
+count 0 1 40 10
+count 0 2 400 86
+count 0 3 5000 673
+count 0 4 60000 4536
+alias 0 3 0 58340
+count 0 5 700000 30279
+count 1 1 40 9
+count 1 2 400 152
+count 1 3 5000 1390
+alias 1 0 2 4047
+count 1 4 60000 10020
+count 1 5 700000 59887
