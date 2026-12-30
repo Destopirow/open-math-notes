@@ -1,0 +1,309 @@
+{
+  "name": "codex63-local-B6-20261230-continuation.zip",
+  "size": 5840767,
+  "sha256": "df6427f4feb249e32592652afae4cec1f5721bae88c096f0e4c9a2085849f1ac",
+  "manifestSha256": "d30e0ae7cd7847d172f604b999b007e723278140a0157c4caaed7c604d9105d8",
+  "state": "independently AI audited; original author freeze preserved; not human peer reviewed",
+  "parts": [
+    {
+      "path": "part-000.bin",
+      "sha": "5f153ed09ffa106d86ed6a01f66597b43e03f8c8",
+      "size": 98304
+    },
+    {
+      "path": "part-001.bin",
+      "sha": "04ee45ee56891357f0ecc6c7733607c7ca4ace55",
+      "size": 98304
+    },
+    {
+      "path": "part-002.bin",
+      "sha": "aff7687282d84a0440dcee0c368be84cc52ce4a9",
+      "size": 98304
+    },
+    {
+      "path": "part-003.bin",
+      "sha": "a295ad3dad68e4b373167f6b39a1c202352e4160",
+      "size": 98304
+    },
+    {
+      "path": "part-004.bin",
+      "sha": "fa5080f44b33ccd76232ddbb2b2a575ec2043a7f",
+      "size": 98304
+    },
+    {
+      "path": "part-005.bin",
+      "sha": "34745ea1d32e4a3c993dc72eba8caa35dae3e789",
+      "size": 98304
+    },
+    {
+      "path": "part-006.bin",
+      "sha": "6ff9a7c3248efb01286d47a7242db8ed78c431fc",
+      "size": 98304
+    },
+    {
+      "path": "part-007.bin",
+      "sha": "5582aba51225ade90c3c0307f0ae840b00527b28",
+      "size": 98304
+    },
+    {
+      "path": "part-008.bin",
+      "sha": "19c30efc90e538eedc2f54fce737781e05d033c2",
+      "size": 98304
+    },
+    {
+      "path": "part-009.bin",
+      "sha": "09305de1540d1c4504bab7f52d7557db4af0f84f",
+      "size": 98304
+    },
+    {
+      "path": "part-010.bin",
+      "sha": "27723d1c5ef3771e04e0b9cea68be18a1930745b",
+      "size": 98304
+    },
+    {
+      "path": "part-011.bin",
+      "sha": "7a8d0d0d61ff31abb35c8a88077dbf67666b565d",
+      "size": 98304
+    },
+    {
+      "path": "part-012.bin",
+      "sha": "bea9f0f4b88b2b724623ad8c7f690f9a91ebf96e",
+      "size": 98304
+    },
+    {
+      "path": "part-013.bin",
+      "sha": "6068b18534ace91eabbeaed5fa9a331e90b020e2",
+      "size": 98304
+    },
+    {
+      "path": "part-014.bin",
+      "sha": "b7419e4ae20549fb8bda7ac4d54dc39bd938d7cd",
+      "size": 98304
+    },
+    {
+      "path": "part-015.bin",
+      "sha": "4dcb92c5fe4f2a738d468a57dadfeb960e27f78e",
+      "size": 98304
+    },
+    {
+      "path": "part-016.bin",
+      "sha": "016b4b3f035a203dcb37ee74b7f88eeffb263127",
+      "size": 98304
+    },
+    {
+      "path": "part-017.bin",
+      "sha": "55cfb6662d7e86bb400d907121fdfb5318ed63bd",
+      "size": 98304
+    },
+    {
+      "path": "part-018.bin",
+      "sha": "fdb83954ab64c668375f3098823c16c98d9d766f",
+      "size": 98304
+    },
+    {
+      "path": "part-019.bin",
+      "sha": "ff89ca3c0c332bda1e05f3fb2b53bdee63a79eb9",
+      "size": 98304
+    },
+    {
+      "path": "part-020.bin",
+      "sha": "73694c35a0df6143197e4f96b21c38efe419e97b",
+      "size": 98304
+    },
+    {
+      "path": "part-021.bin",
+      "sha": "44eb59da5989ee7830069b97ca2b17bc122ff922",
+      "size": 98304
+    },
+    {
+      "path": "part-022.bin",
+      "sha": "07aa887481a26b7741b12879182645f58a6c71da",
+      "size": 98304
+    },
+    {
+      "path": "part-023.bin",
+      "sha": "73ed04e4415b9850c47db1540460a4d1786c054d",
+      "size": 98304
+    },
+    {
+      "path": "part-024.bin",
+      "sha": "e512088def3d3442c30229c3f982e75aa7de74f6",
+      "size": 98304
+    },
+    {
+      "path": "part-025.bin",
+      "sha": "3037127e55d7d88054a52cd8a5337ad4a48238b5",
+      "size": 98304
+    },
+    {
+      "path": "part-026.bin",
+      "sha": "93ea6c88965f10626597812e52d887f65cc23796",
+      "size": 98304
+    },
+    {
+      "path": "part-027.bin",
+      "sha": "26e1dcc96d54b3ae5d8cb2a761d10ec552966158",
+      "size": 98304
+    },
+    {
+      "path": "part-028.bin",
+      "sha": "e8925450c8e4153f5f16435841b16fcb16a8ea4b",
+      "size": 98304
+    },
+    {
+      "path": "part-029.bin",
+      "sha": "ae13588da72d49516136d27cf50e16d6b836c345",
+      "size": 98304
+    },
+    {
+      "path": "part-030.bin",
+      "sha": "32e9f3439845b4d42303c436dd08373183860f39",
+      "size": 98304
+    },
+    {
+      "path": "part-031.bin",
+      "sha": "0c4ed2ab54d7232ef5a2d3625a1c1eb6a4b8332c",
+      "size": 98304
+    },
+    {
+      "path": "part-032.bin",
+      "sha": "22ca8208283dbe3f9f978f41587c8e3761c7cbc2",
+      "size": 98304
+    },
+    {
+      "path": "part-033.bin",
+      "sha": "c6bac890ab0842255fa4bf6b0e5c30b6c120f80f",
+      "size": 98304
+    },
+    {
+      "path": "part-034.bin",
+      "sha": "0e4f992b608b3b54c3bf4ce9fbbe34c2b9eb759c",
+      "size": 98304
+    },
+    {
+      "path": "part-035.bin",
+      "sha": "102b66db291ac340a8612a68de4088108b9f2099",
+      "size": 98304
+    },
+    {
+      "path": "part-036.bin",
+      "sha": "e67e3f379b0462f6554932033180f6119480032b",
+      "size": 98304
+    },
+    {
+      "path": "part-037.bin",
+      "sha": "acb0155803ab47cf0d442cff0aec4ffebfa94b9b",
+      "size": 98304
+    },
+    {
+      "path": "part-038.bin",
+      "sha": "b031bf2ebe375f7ad26649780708c8173caccdf8",
+      "size": 98304
+    },
+    {
+      "path": "part-039.bin",
+      "sha": "7a44ce7d1790a60cc83b01297558d4d0aa5b8113",
+      "size": 98304
+    },
+    {
+      "path": "part-040.bin",
+      "sha": "1f75a1bcea961e579d8e7be15620adb50773ebb4",
+      "size": 98304
+    },
+    {
+      "path": "part-041.bin",
+      "sha": "8bb20b708a252213466dfd78864b4189a3e158de",
+      "size": 98304
+    },
+    {
+      "path": "part-042.bin",
+      "sha": "7a78668df9dd415d9d3d28c80d5b4126cee5c6ff",
+      "size": 98304
+    },
+    {
+      "path": "part-043.bin",
+      "sha": "0923d734ed93ee72103f1eb06461b2460713f88f",
+      "size": 98304
+    },
+    {
+      "path": "part-044.bin",
+      "sha": "dd0ee3b998a48a80ac6976810b5b81fb93fca933",
+      "size": 98304
+    },
+    {
+      "path": "part-045.bin",
+      "sha": "a826a4a55b547fcfe7179c9a6a9517a1bad70ce1",
+      "size": 98304
+    },
+    {
+      "path": "part-046.bin",
+      "sha": "b2593435a2cab8d9b69c397280ad50c4d1cc9fa8",
+      "size": 98304
+    },
+    {
+      "path": "part-047.bin",
+      "sha": "8d4d05f0be65991261e0d0c37c6474c86e8a0f47",
+      "size": 98304
+    },
+    {
+      "path": "part-048.bin",
+      "sha": "b2f91ffc5305295cb6f25450c16f461aa4577bcd",
+      "size": 98304
+    },
+    {
+      "path": "part-049.bin",
+      "sha": "248e608873888ef10457321b0c436692027c1809",
+      "size": 98304
+    },
+    {
+      "path": "part-050.bin",
+      "sha": "92e883b1bbc3bd9dd82a3ed746c67944250074a9",
+      "size": 98304
+    },
+    {
+      "path": "part-051.bin",
+      "sha": "6ea164a04c85c8dbef1b45b895cdaf0426cd798b",
+      "size": 98304
+    },
+    {
+      "path": "part-052.bin",
+      "sha": "783585d94c79f175b3f3d715ecebe2cd706f263a",
+      "size": 98304
+    },
+    {
+      "path": "part-053.bin",
+      "sha": "cea525c436085b898082b156125135142be73fb7",
+      "size": 98304
+    },
+    {
+      "path": "part-054.bin",
+      "sha": "d22925303c22aecf0b75cc04836554494d7d7f81",
+      "size": 98304
+    },
+    {
+      "path": "part-055.bin",
+      "sha": "67b1b2d6c84e1e91743a9d5812aeca2e276ac3d8",
+      "size": 98304
+    },
+    {
+      "path": "part-056.bin",
+      "sha": "a41b24502d2583c6ba0b191dcdebf4f9523f6200",
+      "size": 98304
+    },
+    {
+      "path": "part-057.bin",
+      "sha": "6e4b2c0adca52df1fd5fa88b1e299b69a2d882db",
+      "size": 98304
+    },
+    {
+      "path": "part-058.bin",
+      "sha": "0cfbc4577b6b237a785fb6163da6cb16d2783463",
+      "size": 98304
+    },
+    {
+      "path": "part-059.bin",
+      "sha": "2501805bc9bd02727551530ecb6f78b68e3699f3",
+      "size": 40831
+    }
+  ]
+}
