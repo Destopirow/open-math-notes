@@ -1,6 +1,8 @@
 # Current certified offline interval
 
-**[15,465,875, 21,318,993] / 10!**, approximately [4.26198054, 5.87494296].
+**[15,465,894, 21,318,993] / 10!**, approximately [4.26198578, 5.87494296].
+
+[Losing one name is not the same as leaving two blank (R76, +19)](r76-single-defect/README.md), [independent audit](r76-single-defect/ROOT-AUDIT.md): four disjoint true siblings (237 names) give +19; A native 22,089, no-loss 22,088, all-positive 22,076. Fixed G04 on 129 names strict / no-loss with at most two zeros / at most one nonpositive = 174/174/175. G14 two-zero witness 170; separate four-ticket expected-floor-one lottery 175, A expectation 22,077, not per-draw strict positivity. Canonical **[15,465,894,21,318,993]/10!**, B7 fixed-four [1,201,206,1,243,378] unchanged. Independent AI audit, not human peer review.
 
 [Twenty-three winning openings, one best guaranteed score (R75, +7)](r75-four-coin-positive-opening/README.md), [independent audit](r75-four-coin-positive-opening/ROOT-AUDIT.md): actual 129-name five-coin board exactly 23 of 12,098,765,440 literal first questions can guarantee all names positive; exact weighted maximum 174. Full A all 7,329 positive 22,057; native 22,070, no-loss 22,069. Canonical **[15,465,875,21,318,993]/10!**, fixed-four B7 independent [1,201,206,1,243,378]. Independent AI audit, not human peer review.
 

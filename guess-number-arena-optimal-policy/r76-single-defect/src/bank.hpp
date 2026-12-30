@@ -1,0 +1,11 @@
+#ifndef HIGH_THRESHOLD
+#define HIGH_THRESHOLD 13
+#endif
+#include <bits/stdc++.h>
+using namespace std;using V=vector<int>;using Lab=array<uint8_t,129>;using B=array<uint64_t,3>;
+vector<string>T;array<array<int,10>,129>P;array<array<uint8_t,100>,129>adj;int runs[256];int bit(int w){return 1<<(w-1);}
+struct Op{int k;string q;Lab l;int h;};vector<Op>D;vector<int>cheap[10],high;unordered_set<string>seen[10],seenhigh;
+int reply(int k,const string&q,int i){auto&p=P[i];if(k<=136){int a=0,b=0;for(int j=0;j<q.size();j++)if(p[q[j]-48]==j)(j<k-128?a:b)++;return 10*a+b;}if(k==137){int u=0;for(char c:q)u+=p[c-48]>=0;return u;}if(k==138){unsigned z=0;for(char c:q){int j=p[c-48];unsigned u=z|(j>=0?1u<<j:0u);z=u&~(u-(2*z+1));}return __builtin_popcount(z);}int u=0;for(int j=1;j<q.size();j++)u|=adj[i][10*(q[j-1]-48)+q[j]-48]<<(j-1);return runs[u];}
+void init(){ifstream f("work/parent4");int b,u,v;string t;assert(f>>b>>u&&b==5&&u==23);while(f>>t>>v){int i=T.size();assert(i<129);T.push_back(t);P[i].fill(-20);for(int j=0;j<t.size();j++){P[i][t[j]-48]=j;if(j)adj[i][10*(t[j-1]-48)+t[j]-48]=1;}}assert(T.size()==129&&is_sorted(T.begin(),T.end()));map<V,int>d;for(int m=0;m<256;m++){V a;for(int j=0;j<8;){if(m>>j&1){int h=j;while(m>>h&1)h++;a.push_back(h-j);j=h;}else j++;}sort(a.begin(),a.end());runs[m]=d.try_emplace(a,d.size()).first->second;}assert(d.size()==30);}
+void insert(int k,string q,const Lab&raw,bool paid){int back[128]{};int h=0;Lab l;for(int i=0;i<129;i++){int v=raw[i];if(!back[v])back[v]=++h;l[i]=back[v]-1;}if(h<2||paid&&h<HIGH_THRESHOLD)return;string key((char*)l.data(),l.size());auto&s=paid?seenhigh:seen[q.size()];if(!s.insert(key).second)return;int id=D.size();D.push_back({k,q,l,h});(paid?high:cheap[q.size()]).push_back(id);}
+V all;int H[10]{};void bank(){for(int i=0;i<129;i++)all.push_back(i);for(int w:{1,2,3,5}){int N=1;for(int a=0;a<w;a++)N*=10;for(int e=0;e<N;e++){string q=to_string(e);q=string(w-q.size(),'0')+q;V ks;for(int c=w==1?0:1;c<w;c++)ks.push_back(128+c);for(int k:{137,138,139})ks.push_back(k);for(int k:ks){Lab raw;for(int i=0;i<129;i++)raw[i]=reply(k,q,i);insert(k,q,raw,false);}}stable_sort(cheap[w].begin(),cheap[w].end(),[](int a,int b){return D[a].h>D[b].h;});H[w]=D[cheap[w][0]].h;cout<<"stock "<<w<<" partitions "<<cheap[w].size()<<" arity "<<H[w]<<endl;}}

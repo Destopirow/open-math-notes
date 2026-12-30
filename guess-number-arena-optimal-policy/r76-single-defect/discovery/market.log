@@ -1,0 +1,27 @@
+done 5 141 -> 141 inv 16101 cached 110
+board 7 n 59 old 193 new 206 first 129:5860 dict 16819
+done 7 193 -> 206 inv 16819 cached 74
+done 11 183 -> 183 inv 19711 cached 95
+done 13 101 -> 101 inv 11716 cached 241
+done 15 118 -> 118 inv 22679 cached 140
+done 17 114 -> 114 inv 22438 cached 180
+done 23 171 -> 171 inv 21705 cached 56
+board 26 n 49 old 96 new 98 first 139:36458 dict 14326
+done 26 96 -> 98 inv 14326 cached 169
+done 29 110 -> 110 inv 16747 cached 143
+done 33 107 -> 107 inv 12205 cached 103
+done 42 104 -> 104 inv 14861 cached 154
+done 43 102 -> 102 inv 11357 cached 128
+done 44 122 -> 122 inv 23500 cached 126
+done 53 108 -> 108 inv 19365 cached 160
+done 57 161 -> 161 inv 18565 cached 83
+done 68 102 -> 102 inv 16079 cached 152
+done 69 99 -> 99 inv 20134 cached 160
+done 70 96 -> 96 inv 17257 cached 150
+done 71 208 -> 208 inv 14824 cached 91
+done 75 193 -> 193 inv 19655 cached 150
+done 76 149 -> 149 inv 11280 cached 210
+board 77 n 61 old 184 new 187 first 130:8213 dict 20611
+done 77 184 -> 187 inv 20611 cached 135
+done 80 192 -> 192 inv 11897 cached 62
+done 81 228 -> 228 inv 12574 cached 80

@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+G04 reply 0 n 45 W 45 strict 51 raw-floor 54 arity 14 lower-global-arity scan 0 RED-joins 0 LCS-evals 0 rawpost 0 feasible branches 0 best among post-filter -99999 bound 51
+G04 reply 1 n 39 W 42 strict 46 raw-floor 49 arity 9 lower-global-arity scan 1 RED-joins 113395963 LCS-evals 36 rawpost 67 feasible branches 0 best among post-filter -99999 bound 46
+G04 reply 10 n 27 W 29 strict 40 raw-floor 43 arity 14 lower-global-arity scan 0 RED-joins 0 LCS-evals 0 rawpost 0 feasible branches 0 best among post-filter -99999 bound 40
+G04 reply 11 n 18 W 22 strict 37 raw-floor 40 arity 15 lower-global-arity scan 0 RED-joins 0 LCS-evals 0 rawpost 0 feasible branches 0 best among post-filter -99999 bound 37

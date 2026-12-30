@@ -1,0 +1,7 @@
+lot ticket ('046251873', '046257381') 046251873 [175, 128, 1, 0] 277d930526bdc5a8331beb092090ba4da132b3d76851eda10289e90bc6868ca5
+lot ticket ('046251873', '046257381') 046257381 [175, 128, 1, 0] 59ac247a3cb4e06301d57124873c02a57e9352ae33bdd4c0fcb995e2145af5fe
+lot ticket ('046351278', '046351872') 046351278 [175, 128, 1, 0] 2abf60ac4b5189960a45db07ad3521795da2935c5ba8c93e7e1723f41a8d8fba
+lot ticket ('046351278', '046351872') 046351872 [175, 128, 1, 0] 840ef69d722ca104e1369f8f3160558f73759f87199ff5242137304aa923fce3
+129 avg weighted 175, min expected 1, min probability strictly positive 3/4, expected score histogram (scaled four) [(4, 91), (5, 4), (6, 4), (8, 30)]
+A lottery weighted fourfold 88308 per-ticket fails once; sure-positive A not claimed
+A alternate signed near-cover [22077, 7328, 1, 0] 109bc2e8206681774b9f2541e6954e3e9e6b6b0f55c846331b67b705f949da63

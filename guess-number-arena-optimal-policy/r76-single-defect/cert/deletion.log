@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+subset row 0 n 45 done, local 0
+subset row 1 n 39 done, local 0
+subset row 10 n 27 done, local 0
+subset row 11 n 18 done, local 0

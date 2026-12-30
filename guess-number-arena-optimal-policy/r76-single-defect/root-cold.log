@@ -1,0 +1,21 @@
+work/high.tsv: OK
+work/parent4: OK
+work/deletion-bound.tsv: OK
+work/deletion.tsv: OK
+work/lottery-scores.tsv: OK
+work/A.native.new.json: OK
+work/A.onewrong.new.json: OK
+work/A.positive.new.json: OK
+work/A.rescue.new.json: OK
+work/129.G14.twozero.json: OK
+work/129.G140.twozero.json: OK
+work/129.signed-046251873.json: OK
+work/129.signed-046257381.json: OK
+work/129.signed-046351278.json: OK
+work/129.signed-046351872.json: OK
+work/129.signed.json: OK
+work/lottery.json: OK
+abstract root cases 9450 verified: signed-one deletion equality, single zero normalizes away, no-loss two-zero <= signed-one
+129 physical: 5 coins, fresh 1/2/3/5. G04 exact signed at most one nonpositive 175, no-loss with at most two zeros 174; unrestricted no-loss with at most one zero 174 by normalization + R75.
+Four disjoint real siblings 237 names; other 7092 identical. A native/rescue/positive 22089/22088/22076; SHA-256 f92c7cde2e7dfdc2b51fce34192a5ba9a03066b834833702800964773e5843f6 7adbbbc6714eb0a62da37bede8837efa049870626094cb078969035349bac81c c36f53aca1e907cf982503744dfdcab62cefdecbce3db4c48cbe86424d0d093d
+Global native interval update [15465894,21318993]/3628800; no changes to B or the upper endpoint.

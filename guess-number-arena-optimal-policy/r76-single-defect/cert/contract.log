@@ -1,0 +1,10 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+contract 046251873 046257381 cheap-first loose-paid UB 37
+contract 046251873 046351278 cheap-first loose-paid UB 33
+contract 046251873 046351872 cheap-first loose-paid UB 34
+contract 046257381 046351278 cheap-first loose-paid UB 33
+contract 046257381 046351872 cheap-first loose-paid UB 34
+contract 046351278 046351872 cheap-first loose-paid UB 37
