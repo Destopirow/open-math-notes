@@ -1,0 +1,18 @@
+seven collision pairs independently reconstructed
+45 fresh projected counts [8, 114, 729] all-seven literal actions ['L 187', 'L 314', 'L 413', 'R 514']
+L 351 585 369 6 754
+L 170 585 368 7 752
+L 140 585 368 7 752
+L 287 585 366 9 748
+L 781 585 366 9 748
+L 187 585 365 10 746
+L 314 585 360 15 736
+L 413 585 359 16 736
+R 514 585 365 10 746
+base prefix 374 positive, 1 wrong; score 764
+full-seven third L 187 35 35
+full-seven third L 314 30 30
+full-seven third L 413 29 29
+full-seven third R 514 35 35
+all 541 nonempty-edge physical partition rows; 127 exact compressed maxima {39: 15, 38: 80, 36: 20, 35: 12}
+root literal independent 9*375 playback PASS

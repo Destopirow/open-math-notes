@@ -1,0 +1,10 @@
+1 stats 
+least 400
+2 stats 
+least 109 | 129 07 pure 8 lmax 64
+3 stats 
+least 75 | 130 041 pure 18 lmax 66 | 130 046 pure 18 lmax 66
+4 stats (1,129,9,0)=1 
+least 32 | 130 4863 pure 6 lmax 123 | 130 4867 pure 20 lmax 109 | 130 4869 pure 1 lmax 128
+5 stats (1,129,7,2)=6 (1,129,7,3)=1 (1,129,7,4)=2 (1,129,8,3)=1 (1,129,9,0)=16 (1,129,9,1)=1 (1,129,9,2)=2 (1,129,10,1)=1 (1,129,10,2)=1 
+least 24 | 129 08605 pure 45 lmax 84 | 129 18605 pure 40 lmax 89 | 129 28605 pure 21 lmax 108 | 129 38605 pure 8 lmax 121 | 129 78605 pure 14 lmax 115

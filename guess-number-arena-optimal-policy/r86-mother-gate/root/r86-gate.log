@@ -1,0 +1,33 @@
+width 1 count 14
+width 2 count 239
+width 3 count 2297
+width 4 count 24360
+width 5 count 216414
+H raw 0 best 0 count 1
+H raw 1 best 47 count 1
+H raw 2 best 47 count 1
+H raw 4 best 47 count 1
+H raw 8 best 47 count 1
+H raw 16 best 47 count 1
+H raw 32 best 47 count 1
+H raw 64 best 47 count 1
+H raw 127 best 47 count 1
+independent raw 765440 partitions 243324
+0 4 0 4860 2 138 0
+candidates 0 2 survivors 1
+1 4 0 4860 2 138 47
+candidates 1 7 survivors 1
+2 4 0 4860 2 138 47
+candidates 2 7 survivors 1
+4 4 0 4860 2 138 47
+candidates 4 7 survivors 1
+8 4 0 4860 2 138 47
+candidates 8 7 survivors 1
+16 4 0 4860 2 138 47
+candidates 16 7 survivors 1
+32 4 0 4860 2 138 47
+candidates 32 7 survivors 1
+64 4 0 4860 2 138 47
+candidates 64 7 survivors 1
+127 4 0 4860 2 138 47
+candidates 127 7 survivors 1
