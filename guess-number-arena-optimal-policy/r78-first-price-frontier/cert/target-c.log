@@ -1,0 +1,9 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+65 cut 39 bestUpper 39 localPaid 0 unknown 0
+71 cut 32 bestUpper 32 localPaid 2 unknown 0
+84 cut 42 bestUpper 42 localPaid 2 unknown 0
+99 cut 34 bestUpper 34 localPaid 3 unknown 0
+110 cut 47 bestUpper 47 localPaid 3 unknown 0

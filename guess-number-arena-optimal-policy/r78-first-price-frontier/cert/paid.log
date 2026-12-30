@@ -1,0 +1,21 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+conditional cells 6264 451 min 38 45
+GREEN 4 literal 30000 canonical 882 full-after-cut 0 cumulative-quota4 24 129:2764 cumulative-quota7 41 129:0468
+GREEN 6 literal 5000000 canonical 10290 full-after-cut 0 cumulative-quota4 34 130:246850 cumulative-quota7 55 130:046850
+GREEN 7 literal 60000000 canonical 74088 full-after-cut 0 cumulative-quota4 44 130:0264583 cumulative-quota7 68 130:0468503
+GREEN 8 literal 700000000 canonical 605052 full-after-cut 0 cumulative-quota4 50 130:04645831 cumulative-quota7 78 132:24685831
+GREEN 9 literal 8000000000 canonical 5531904 full-after-cut 0 cumulative-quota4 57 132:046858301 cumulative-quota7 85 132:246850381
+RED 4 literal 10000 canonical 5241 full-after-cut 1 cumulative-quota4 57 132:046858301 cumulative-quota7 85 132:246850381
+RED 6 literal 1000000 canonical 467311 full-after-cut 1785 cumulative-quota4 57 132:046858301 cumulative-quota7 85 132:246850381
+RED 7 literal 10000000 canonical 4386099 full-after-cut 44667 cumulative-quota4 57 132:046858301 cumulative-quota7 85 132:246850381
+RED 8 literal 100000000 canonical 41119824 full-after-cut 926915 cumulative-quota4 57 132:046858301 cumulative-quota7 85 132:246850381
+RED 9 literal 1000000000 canonical 385621148 full-after-cut 16728864 cumulative-quota4 58 139:468503146 cumulative-quota7 85 132:246850381
+LCS forced length 7 distinct subsequences 3092
+LCS exceptional width 7 count 3092
+LCS exceptional width 8 count 194963
+LCS exceptional width 9 count 6849906
+quota 4 candidate boards 6264 possible paid middle 0
+quota 7 candidate boards 451 possible paid middle 5

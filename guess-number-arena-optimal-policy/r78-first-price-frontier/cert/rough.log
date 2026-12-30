@@ -1,0 +1,5 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+rows 186 roots 45 unknown pay3 cells 472746 cache2 125470 cache3 577548

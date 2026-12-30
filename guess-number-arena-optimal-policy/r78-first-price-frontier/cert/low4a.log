@@ -1,0 +1,57 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+4 n 47 req 10 joins 118885045 L 0 values 54 54 54 actions 0: 0: 0:
+5 n 42 req 7 joins 88100390 L 3690000 values 48 53 53 actions 0: 0: 0:
+55 n 39 req 11 joins 185898165 L 0 values 42 42 42 actions 0: 0: 0:
+56 n 38 req 10 joins 136574267 L 0 values 38 38 38 actions 0: 0: 0:
+57 n 23 req 11 joins 67810065 L 0 values 35 35 35 actions 0: 0: 0:
+58 n 19 req 10 joins 70920756 L 0 values 31 31 31 actions 0: 0: 0:
+61 n 37 req 12 joins 194923983 L 0 values 44 44 44 actions 0: 0: 0:
+62 n 25 req 9 joins 45646347 L 22 values 32 32 32 actions 0: 0: 0:
+63 n 17 req 10 joins 31166444 L 0 values 28 28 28 actions 0: 0: 0:
+65 n 41 req 11 joins 169458440 L 0 values 41 41 41 actions 0: 0: 0:
+66 n 33 req 10 joins 168341736 L 0 values 39 39 39 actions 0: 0: 0:
+67 n 23 req 12 joins 56365575 L 0 values 34 34 34 actions 0: 0: 0:
+68 n 17 req 10 joins 70840082 L 0 values 30 30 30 actions 0: 0: 0:
+69 n 10 req 9 joins 10265961 L 10 values 18 18 18 actions 0: 0: 0:
+71 n 37 req 10 joins 183656082 L 0 values 37 37 37 actions 0: 0: 0:
+72 n 30 req 8 joins 105629547 L 21060 values 30 30 31 actions 0: 0: 0:
+74 n 19 req 10 joins 70374289 L 0 values 29 29 29 actions 0: 0: 0:
+75 n 17 req 11 joins 17732052 L 0 values 31 31 31 actions 0: 0: 0:
+84 n 41 req 11 joins 129407921 L 0 values 44 44 44 actions 0: 0: 0:
+89 n 35 req 10 joins 145642945 L 0 values 36 36 36 actions 0: 0: 0:
+90 n 26 req 9 joins 34572642 L 22 values 34 35 35 actions 0: 0: 0:
+91 n 16 req 12 joins 27394059 L 0 values 27 27 27 actions 0: 0: 0:
+93 n 43 req 12 joins 100936532 L 0 values 45 45 45 actions 0: 0: 0:
+94 n 35 req 10 joins 140639668 L 0 values 40 40 40 actions 0: 0: 0:
+96 n 15 req 11 joins 29768522 L 0 values 26 26 26 actions 0: 0: 0:
+97 n 11 req 10 joins 8726958 L 0 values 22 22 22 actions 0: 0: 0:
+99 n 39 req 11 joins 133765129 L 0 values 41 41 41 actions 0: 0: 0:
+101 n 18 req 8 joins 15394792 L 10620 values 30 30 30 actions 0: 0: 0:
+103 n 17 req 12 joins 45271743 L 0 values 26 26 26 actions 0: 0: 0:
+110 n 46 req 12 joins 142047975 L 0 values -9999 48 48 actions 0: 0: 0:
+116 n 29 req 8 joins 39754904 L 18810 values 33 35 35 actions 0: 0: 0:
+117 n 28 req 9 joins 88625171 L 28 values 29 29 29 actions 0: 0: 0:
+118 n 12 req 11 joins 9050562 L 0 values 23 23 23 actions 0: 0: 0:
+119 n 10 req 9 joins 10717704 L 0 values 20 20 20 actions 139:452045038 139:452045038 139:452045038
+131 n 40 req 10 joins 176482112 L 0 values -9999 40 40 actions 0: 0: 0:
+132 n 38 req 10 joins 170189195 L 0 values 40 40 40 actions 0: 0: 0:
+133 n 24 req 9 joins 103933574 L 20 values 35 35 35 actions 0: 0: 0:
+134 n 12 req 11 joins 23254233 L 0 values 22 22 22 actions 0: 0: 0:
+135 n 10 req 10 joins 6453305 L 0 values 19 19 19 actions 0: 0: 0:
+136 n 39 req 11 joins 112000549 L 0 values 41 41 41 actions 0: 0: 0:
+137 n 38 req 10 joins 155931026 L 0 values -9999 38 38 actions 0: 0: 0:
+138 n 26 req 10 joins 36128937 L 0 values 37 37 37 actions 0: 0: 0:
+142 n 45 req 12 joins 134745787 L 0 values 47 47 47 actions 0: 0: 0:
+143 n 42 req 11 joins 241035592 L 0 values 42 42 42 actions 0: 0: 0:
+144 n 20 req 9 joins 83468179 L 17 values 30 30 30 actions 0: 0: 0:
+145 n 14 req 11 joins 21765911 L 0 values 29 29 29 actions 0: 0: 0:
+150 n 39 req 10 joins 179324030 L 0 values -9999 39 39 actions 0: 0: 0:
+151 n 37 req 10 joins 102810934 L 0 values 39 39 39 actions 0: 0: 0:
+152 n 26 req 9 joins 108493047 L 22 values 34 34 34 actions 0: 0: 0:
+153 n 14 req 12 joins 34296326 L 0 values 24 24 24 actions 0: 0: 0:
+155 n 25 req 10 joins 62700388 L 0 values 37 37 37 actions 0: 0: 0:
+156 n 15 req 12 joins 51534751 L 0 values 25 25 25 actions 0: 0: 0:
+157 n 9 req 8 joins 8313761 L 0 values 20 20 20 actions 139:510732734 139:510732734 139:510732734

@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+screen width 1 optimistic 0 conditional 1 excluded 9
+screen width 2 optimistic 2 conditional 53 excluded 97
+screen width 3 optimistic 10 conditional 437 excluded 633
+screen width 5 optimistic 28 conditional 6866 excluded 62773

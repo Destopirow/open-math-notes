@@ -1,0 +1,4 @@
+24{}8{}8301 multiplicity 200; vulnerable group sizes ((18, 18), (18, 18, 18, 18, 18))
+74{}8{}0381 multiplicity 200; vulnerable group sizes ((19, 18), (5, 19, 19, 1, 18))
+zero for every lottery E[S] + 2/3 (E[D] - 1/2 ) <= 181; if every name expected >=1, E[S] <= 542/3 (bound, not attainment)
+signed for every lottery E[S] + 5/8 (E[D] - 3/5 ) <= 181; if every name expected >=1, E[S] <= 723/4 (bound, not attainment)

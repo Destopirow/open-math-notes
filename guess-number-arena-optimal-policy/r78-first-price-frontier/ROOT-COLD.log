@@ -1,0 +1,67 @@
+inputs/04.signed.json: OK
+inputs/04.strict.json: OK
+inputs/R75-final.tsv: OK
+inputs/R75-opt-paid.log: OK
+inputs/R75-oracle.log: OK
+inputs/paid.signed1.physical.json: OK
+inputs/paid.zero2.physical.json: OK
+inputs/parent4: OK
+In file included from src/low4.cpp:2:
+src/rough.cpp: In function 'int ROUGH_UNUSED_MAIN()':
+src/rough.cpp:48:261: warning: control reaches end of non-void function [-Wreturn-type]
+   48 |  ofstream u("work/obligations.tsv");for(B gg:unknown){u<<nn(gg);for(auto x:gg)u<<" "<<hex<<x;u<<dec<<"\n";}cout<<"rows "<<R.size()<<" roots "<<roots.size()<<" unknown pay3 cells "<<unknown.size()<<" cache2 "<<twoMemo.size()<<" cache3 "<<threeMemo.size()<<endl;}
+      |                                                                                                                                                                                                                                                                     ^
+In file included from src/target.cpp:2:
+src/deletion.cpp: In function 'int UNUSED_R76_DELETION_MAIN()':
+src/deletion.cpp:26:1: warning: control reaches end of non-void function [-Wreturn-type]
+   26 | }
+      | ^
+In file included from src/witness.cpp:2:
+src/deletion.cpp: In function 'int UNUSED_R76_DELETION_MAIN()':
+src/deletion.cpp:26:1: warning: control reaches end of non-void function [-Wreturn-type]
+   26 | }
+      | ^
+cert/04.signed.physical.json: OK
+cert/04.strict.physical.json: OK
+cert/04020.signed.physical.json: OK
+cert/04020.signed.traces.json: OK
+cert/04020.witness-vectors.json: OK
+cert/04020.zero.physical.json: OK
+cert/04020.zero.traces.json: OK
+cert/aliases.log: OK
+cert/cheap-alias.tsv: OK
+cert/cheap-upper.tsv: OK
+cert/deletion-b.tsv: OK
+cert/deletion-c.tsv: OK
+cert/deletion-d.tsv: OK
+cert/final.log: OK
+cert/front.tsv: OK
+cert/genc.log: OK
+cert/gend.log: OK
+cert/high.log: OK
+cert/large-scratch-hashes.txt: OK
+cert/literal.log: OK
+cert/low4a.log: OK
+cert/low4a.tsv: OK
+cert/low4b.log: OK
+cert/low4b.tsv: OK
+cert/low4c.log: OK
+cert/low4c.tsv: OK
+cert/low4d.log: OK
+cert/low4d.tsv: OK
+cert/need4.log: OK
+cert/paid-cells.tsv.gz: OK
+cert/paid.log: OK
+cert/paid.signed1.alias-replay.json: OK
+cert/paid.zero2.alias-replay.json: OK
+cert/roots.tsv.gz: OK
+cert/rough.log: OK
+cert/rough.tsv: OK
+cert/screen.log: OK
+cert/target-b.log: OK
+cert/target-c.log: OK
+cert/target-d.log: OK
+cert/witness.log: OK
+R78 exhaustive replay complete
+inputs/R77-final-root.tsv: OK
+cert/tradeoff.log: OK

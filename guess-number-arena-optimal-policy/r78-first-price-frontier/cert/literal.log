@@ -1,0 +1,9 @@
+literal world 986410 3628800 A 7329 ancestor 375
+04020 exact full vector replays 18 signed deletions 9 witness zero pairs [('126450387', '126750348'), ('126457308', '126457380'), ('126457308', '126857304'), ('126457380', '126758340'), ('126458307', '126758340'), ('126750348', '126750384'), ('126750348', '126850347')]
+04 strict (174, 129, 0, 0)
+04 signed (175, 128, 1, 0)
+paid zero2 physical optimum firsts replayed 200 vector (181, 127, 0, 2)
+paid signed1 physical optimum firsts replayed 200 vector (181, 128, 1, 0)
+fixed G04020 optimum signed tickets: all/only nine possible wrong names; uniform worst win probability 8/9 and expected coins 7/9 ['126450387', '126457308', '126457380', '126458307', '126750348', '126750384', '126758340', '126850347', '126857304']
+verified width-five alias grafts signed 100
+verified width-five alias grafts zero 100

@@ -1,0 +1,9 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+9 n 39 req 8 joins 113395963 L 27000 values 46 46 46 actions 0: 0: 0:
+11 n 18 req 11 joins 25691456 L 0 values 34 34 34 actions 0: 0: 0:
+65 n 41 req 10 joins 169458440 L 0 values 38 38 38 actions 0: 0: 0:
+71 n 37 req 9 joins 183656082 L 37 values 31 31 31 actions 0: 0: 0:
+99 n 39 req 10 joins 133765129 L 0 values 33 33 33 actions 0: 0: 0:

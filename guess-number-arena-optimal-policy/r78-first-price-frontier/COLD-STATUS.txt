@@ -1,0 +1,4 @@
+Core status: exit 0, separate fresh source/input/checksum-only tree, all 41 output digests verified, elapsed real 4m24.048s.
+Supplement status: exit 0, fresh copy; extra input and generated result digest verified.
+Recorded UTC: 2026-12-30 15:24:30
+Dot Cloud Linux x86_64, hostname a174026d32d8, kernel 6.18.64; g++ 14.2.0, Python 3.12.16. No network used in the computations.

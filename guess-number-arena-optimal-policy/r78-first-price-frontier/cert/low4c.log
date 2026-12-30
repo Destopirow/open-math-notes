@@ -1,0 +1,33 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+65 n 41 req 10 joins 169458440 L 0 values 39 39 39 actions 0: 0: 0:
+71 n 37 req 9 joins 183656082 L 37 values 32 32 32 actions 0: 0: 0:
+83 n 41 req 10 joins 146211854 L 0 values -9999 44 44 actions 0: 0: 0:
+84 n 41 req 10 joins 129407921 L 0 values 42 42 42 actions 0: 0: 0:
+86 n 17 req 11 joins 44730218 L 0 values 27 27 27 actions 0: 0: 0:
+99 n 39 req 10 joins 133765129 L 0 values 34 34 34 actions 0: 0: 0:
+105 n 45 req 11 joins 180929875 L 0 values -9999 45 45 actions 0: 0: 0:
+106 n 39 req 11 joins 121094398 L 0 values 41 41 41 actions 0: 0: 0:
+107 n 27 req 8 joins 86597072 L 17190 values 31 33 33 actions 0: 0: 0:
+108 n 12 req 11 joins 21591768 L 0 values 22 22 22 actions 0: 0: 0:
+110 n 46 req 12 joins 142047975 L 0 values 47 47 47 actions 0: 0: 0:
+111 n 39 req 11 joins 104669219 L 0 values 43 44 45 actions 0: 0: 0:
+112 n 18 req 11 joins 44669607 L 0 values 27 27 27 actions 0: 0: 0:
+120 n 44 req 11 joins 226572475 L 0 values -9999 47 47 actions 0: 0: 0:
+121 n 43 req 12 joins 132319761 L 0 values 45 45 45 actions 0: 0: 0:
+122 n 17 req 12 joins 35610071 L 0 values 28 28 28 actions 0: 0: 0:
+126 n 46 req 12 joins 210029548 L 0 values -9999 46 46 actions 0: 0: 0:
+127 n 40 req 11 joins 236958443 L 0 values 45 45 45 actions 0: 0: 0:
+128 n 23 req 10 joins 80083184 L 0 values 31 31 31 actions 0: 0: 0:
+147 n 24 req 10 joins 94955191 L 0 values 32 32 32 actions 0: 0: 0:
+159 n 42 req 11 joins 169830960 L 0 values -9999 42 42 actions 0: 0: 0:
+160 n 42 req 11 joins 174895789 L 0 values -9999 42 42 actions 0: 0: 0:
+161 n 28 req 8 joins 95352616 L 18000 values 32 32 32 actions 0: 0: 0:
+162 n 12 req 11 joins 21104689 L 0 values 22 22 22 actions 0: 0: 0:
+166 n 38 req 10 joins 107286937 L 0 values -9999 36 36 actions 0: 0: 0:
+167 n 37 req 9 joins 193172550 L 34 values -9999 38 38 actions 0: 0: 0:
+168 n 35 req 9 joins 55241856 L 30 values -9999 -9999 -9999 actions 0: 0: 0:
+169 n 10 req 9 joins 7492956 L 0 values 20 20 20 actions 139:147341414 139:147341414 139:147341414
+170 n 9 req 8 joins 4579754 L 5940 values 18 18 18 actions 0: 0: 0:

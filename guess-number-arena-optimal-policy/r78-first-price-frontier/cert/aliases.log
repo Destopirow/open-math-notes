@@ -1,0 +1,5 @@
+width 1 physical 40 constant 26 canonical nonconstant 10 minimum largest reply 84 surviving physical upper screens 0
+width 2 physical 400 constant 103 canonical nonconstant 152 minimum largest reply 45 surviving physical upper screens 2
+width 3 physical 5000 constant 811 canonical nonconstant 1080 minimum largest reply 44 surviving physical upper screens 35
+width 5 physical 700000 constant 42846 canonical nonconstant 69667 minimum largest reply 37 surviving physical upper screens 1418
+literal cheap universe 705440 twozero optimal physical 101 signed optimal physical 1
