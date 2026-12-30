@@ -1,0 +1,10 @@
+hard 45/42: paid middle impossible, fresh 1 representative per width 2 and 3; 12-cell compulsory pair; graph [(0, 8), (1, 5), (1, 8), (1, 11), (2, 4), (6, 7), (7, 11)] cover [1, 2, 7, 8] matching [(0, 8), (1, 11), (2, 4), (6, 7)]
+R50462 shares 87 hard names and width-five state exactly; not the same first signal
+fixed RED native Z/S=166/166; max per-name floors 3/4 and 7/9; S native-optimal through 3/4, then 172-8*r
+three requested coupons, ordered as 348/384/328: maximal profiles (2,2,1) and (1,3,1); their best 15-cell native 28/20 vs unconstrained 29
+paid + R25046 1 exact largest floor=1; exact F(1) 353/2 R share 1/4 full tickets 4 tilted cell supports divided by 4 [259, 334, 172, 128, 105]
+paid + R25046 2 exact largest floor=1; exact F(1) 14055/79 R share 4/79 full tickets 14 tilted cell supports divided by 79 [5290, 5449, 3208, 2799, 2389]
+mode 1 fixed price rootwise exact checked upper 20740681/115600 bindings ['246850310', '246858301', '746850381', 'G 04 1', 'G 04020 1', 'L 267'] classes 41
+all opening interval 1 10375/58 20740681/115600 R50462 centered cap 12059/68
+mode 2 fixed price rootwise exact checked upper 33591/187 bindings ['246850310', '246858301', '746850381', 'L 150'] classes 41
+all opening interval 2 19191/107 33591/187 R50462 centered cap 32765/187
