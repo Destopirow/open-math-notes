@@ -1,0 +1,21 @@
+work/bank6.bin: OK
+tested 700000 aliases 100
+named partition filter at >=235: Counter({6: 4965, 5: 3633, 3: 153}) actual-reply refinement {5: 47, 6: 204} above 234 after named oracle {(130, '04005'): 237, (130, '840651'): 235}
+fixed older 840651 all-name positive price over lambda >=0: max(1-4lambda,0,lambda-61)
+R69: only one real width/partition class attains 237; runners-up (unrestricted other classes) exactly 234 via older real 840651.
+Proof scope: 66-name subboard, NOT its 276-name parent optimum or a new global upper. Native lower candidate +3 only.
+S [234, 66, 0, 0] -> [237, 66, 0, 0]
+parent [1079, 276, 0, 0] -> [1082, 276, 0, 0]
+A [22053, 7319, 3, 7] -> [22056, 7319, 3, 7]
+response (0, 0) 19 20 [60, 19, 0, 0]
+response (0, 1) 15 15 [49, 15, 0, 0]
+response (0, 2) 10 10 [35, 10, 0, 0]
+response (1, 0) 4 4 [16, 4, 0, 0]
+response (1, 1) 12 14 [47, 12, 0, 0]
+response (1, 2) 6 8 [30, 6, 0, 0]
+named signed subtree 49a69df853eb1d414232b8e540c36f9a8af0e71881bda3ba847944894f879645 boards 22702141608ee9c3c83fd56304e0045afa94f2fb4037bd4003442018a90d5aea f148b9f0a6fd1d62c5594d85f28af975e1cd9e92b0adb52e134244e979732894
+observation 04005 left [1, 2, 3, 6] exact 237 positive 66
+observation 04005 left [1, 2, 3, 5] exact 224 positive 66
+observation 840651 left [1, 2, 3, 6] exact 245 positive 66
+observation 840651 left [1, 2, 3, 5] exact 234 positive 66
+PASS R69

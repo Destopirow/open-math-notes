@@ -1,0 +1,3 @@
+critical 19-name shared mask exact 17581489995301511168
+independent fixed-head signed prior lines [(-31, 21), (128, 21), (189, 20), (196, 19), (202, 15), (203, -4), (203, 11)] positive [(189, 20), (196, 19), (202, 15)]
+PASS root prior mask, all 15 literal weighted policies, no-error endpoint receipts

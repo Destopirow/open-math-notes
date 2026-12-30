@@ -2,7 +2,9 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,465,858 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197586, 5.87494296]**.
+**15,465,861 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197669, 5.87494296]**.
+
+- [Keeping width six is worth more than the first answer (R69, +3)](r69-inventory-gap/README.md), [independent audit](r69-inventory-gap/ROOT-AUDIT.md): real S66 exact 237 vs next class 234, 100 aliases x40y5/c2; 04005/840651 crossed with cheap widths five/six gives 224/237 and 234/245. Actual graft parent 1079→1082/A22053→22056, native [15,465,861,21,318,993]/10!, fixed-four [1,200,950,1,248,682] unchanged. Independent AI audit, not human peer review.
 
 - [Two real grafts and the price of learning two answers (R68, +2)](r68-two-grafts-and-the-cost-of-learning-two-answers/README.md), [independent audit](r68-two-grafts-and-the-cost-of-learning-two-answers/ROOT-AUDIT.md): two disjoint real G4046/c2 reply grafts give parent 1077→1079/A22051→22053; alternative G842452/c3 capped at 1079 (11 exact replies plus [234,245]). Native [15,465,858,21,318,993]/10!, fixed-four [1,200,950,1,248,682] unchanged. Separate two-answer diagnostic: exact 541/296, common-second 559/296, deletion thresholds 24 pre-announced versus 16 post-first. Independent AI audit, not human peer review.
 

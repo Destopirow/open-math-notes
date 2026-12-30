@@ -1,0 +1,16 @@
+13 width 1 4
+13 width 2 109
+13 width 3 913
+13 width 4 6653
+13 width 5 49664
+width 1 boxes 3
+width 2 boxes 18
+width 3 boxes 50
+width 4 boxes 82
+width 5 boxes 132
+width 6 boxes 198
+summary 1 4 223 0 223
+summary 2 109 233 0 233
+summary 3 913 247 153 234
+summary 5 49664 262 3633 234
+summary 6 362778 254 4965 234

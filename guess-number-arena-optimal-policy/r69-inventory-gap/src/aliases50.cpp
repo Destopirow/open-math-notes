@@ -1,0 +1,3 @@
+#include "arena.hpp"
+int main(){Board s(13);int target[66],qcols[66];map<int,int>m;for(int j=0;j<s.n;j++){int a=s.label(130,"04005",s.pos[j]);target[j]=m.emplace(a,m.size()).first->second;}
+ long long tests=0,ok=0;for(int i=0;i<100000;i++){string q=to_string(100000+i).substr(1);for(int k:{129,130,131,132,137,138,139}){++tests;int f[16];fill(f,f+16,-1);bool pass=true;for(int j=0;j<s.n;j++){int v=s.label(k,q,s.pos[j]),r=target[j];if(f[r]<0)f[r]=v;else if(v!=f[r]){pass=false;break;}}if(!pass)continue;sort(f,f+m.size());if(adjacent_find(f,f+m.size())!=f+m.size())continue;cout<<k<<" "<<q<<"\n";++ok;}}cerr<<"tested "<<tests<<" aliases "<<ok<<"\n";}
