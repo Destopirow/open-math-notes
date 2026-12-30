@@ -1,0 +1,100 @@
+{
+  "trees": [
+    {
+      "j": 10420,
+      "score": 135,
+      "names": 40,
+      "delta": 2,
+      "signs": {
+        "3": 2,
+        "2": 8,
+        "1": 23,
+        "0": 7
+      }
+    },
+    {
+      "j": 2005,
+      "score": 48,
+      "names": 42,
+      "delta": 2,
+      "signs": {
+        "2": 8,
+        "1": 32,
+        "0": 2
+      }
+    },
+    {
+      "j": 7622,
+      "score": 87,
+      "names": 38,
+      "delta": 6,
+      "signs": {
+        "3": 2,
+        "2": 2,
+        "1": 27,
+        "0": 7
+      }
+    },
+    {
+      "j": 9419,
+      "score": 50,
+      "names": 46,
+      "delta": 2,
+      "signs": {
+        "2": 4,
+        "1": 36,
+        "0": 4,
+        "3": 2
+      }
+    },
+    {
+      "j": 9476,
+      "score": 55,
+      "names": 38,
+      "delta": 4,
+      "signs": {
+        "1": 19,
+        "2": 17,
+        "3": 1,
+        "-1": 1
+      }
+    },
+    {
+      "j": 9477,
+      "score": 58,
+      "names": 48,
+      "delta": 2,
+      "signs": {
+        "1": 38,
+        "2": 4,
+        "3": 4,
+        "0": 2
+      }
+    },
+    {
+      "j": 9734,
+      "score": 122,
+      "names": 49,
+      "delta": 4,
+      "signs": {
+        "2": 4,
+        "3": 5,
+        "1": 39,
+        "-1": 1
+      }
+    },
+    {
+      "j": 10157,
+      "score": 62,
+      "names": 54,
+      "delta": 4,
+      "signs": {
+        "0": 6,
+        "1": 38,
+        "2": 6,
+        "3": 4
+      }
+    }
+  ],
+  "scope": "literal candidate paths and B7 parent byte pins; not exact upper nor independent role census"
+}

@@ -1,0 +1,125 @@
+{
+  "B3_manifest": [
+    66,
+    "8b9484be0fe05256a39897cd12445a00b208ef570a45b451da2e0b4d89556ca3"
+  ],
+  "B4_manifest": [
+    21,
+    "3afc6ebea8db77512e7766f01d6939dc3719fdf0b142a6f7a9069c5933155160"
+  ],
+  "roles": [
+    {
+      "f": 2954,
+      "j": 1778,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 86,
+      "prior_lower": 104,
+      "current_cap": 177,
+      "edit_records": 0
+    },
+    {
+      "f": 3380,
+      "j": 2005,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 42,
+      "prior_lower": 46,
+      "current_cap": 60,
+      "edit_records": 0
+    },
+    {
+      "f": 11023,
+      "j": 5789,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 70,
+      "prior_lower": 115,
+      "current_cap": 154,
+      "edit_records": 0
+    },
+    {
+      "f": 13769,
+      "j": 7622,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 38,
+      "prior_lower": 81,
+      "current_cap": 128,
+      "edit_records": 0
+    },
+    {
+      "f": 16869,
+      "j": 9419,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 46,
+      "prior_lower": 48,
+      "current_cap": 64,
+      "edit_records": 0
+    },
+    {
+      "f": 17012,
+      "j": 9476,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 38,
+      "prior_lower": 51,
+      "current_cap": 78,
+      "edit_records": 0
+    },
+    {
+      "f": 17013,
+      "j": 9477,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 48,
+      "prior_lower": 56,
+      "current_cap": 88,
+      "edit_records": 0
+    },
+    {
+      "f": 17884,
+      "j": 9734,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 49,
+      "prior_lower": 118,
+      "current_cap": 130,
+      "edit_records": 0
+    },
+    {
+      "f": 17886,
+      "j": 9736,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 56,
+      "prior_lower": 134,
+      "current_cap": 144,
+      "edit_records": 0
+    },
+    {
+      "f": 18887,
+      "j": 10157,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 54,
+      "prior_lower": 58,
+      "current_cap": 96,
+      "edit_records": 0
+    },
+    {
+      "f": 19914,
+      "j": 10420,
+      "roles": 1,
+      "source_rows": 4,
+      "names": 40,
+      "prior_lower": 133,
+      "current_cap": 184,
+      "edit_records": 0
+    }
+  ],
+  "count": 11,
+  "duplicate_previous": false,
+  "total_prior_gap": 359
+}
