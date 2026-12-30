@@ -1,0 +1,11 @@
+universe 986410 3628800 A/B/C 7329 375 129 mass 138
+native A [22089, 7325, 1, 3]
+positive A [22076, 7329, 0, 0]
+rescue A [22088, 7326, 0, 3]
+onewrong A [22077, 7328, 1, 0]
+zero2 [181, 127, 0, 2] [779, 373, 0, 2] [22083, 7327, 0, 2] 129 literal traces match; outside 129 exact 7200
+signed1 [181, 128, 1, 0] [779, 374, 1, 0] [22083, 7328, 1, 0] 129 literal traces match; outside 129 exact 7200
+lottery all-one 129 536/3 A 66242/3 min 1
+lottery all 129 542/3 A 66248/3 min 1
+physical optimal roots 200 partition equal; paid class histogram {162: 800, 166: 200, 168: 200, 173: 400, 175: 400, 179: 200, 180: 200, 181: 200} hardcell 18 20
+PASS independently literal protocol + arithmetic; classification completeness depends on separately replayed source/cert

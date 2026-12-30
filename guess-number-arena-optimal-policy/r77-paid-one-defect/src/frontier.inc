@@ -1,0 +1,25 @@
+const int BAD=-9999;
+struct S{int v=BAD;string p="null";};using Modes=array<S,3>; // Strict, no loss <=2 zeros, signed <=1 nonpositive.
+int WW(int i){return T[i].size()==7?2:1;}int W(const V&v){int n=0;for(int i:v)n+=WW(i);return n;}
+void upd(S&s,int v,string p){if(v>s.v)s={v,p};}
+string node(int k,const string&q,string c=""){return "["+to_string(k)+",\""+q+"\",["+c+"]]";}
+string bet(int i){return "[\"guess\",\""+T[i]+"\"]";}string pass(){return "[\"pass\"]";}
+void add(string&c,int i,const string&p){if(p=="null")return;if(!c.empty())c+=",";c+="[\""+T[i]+"\","+p+"]";}
+Modes stops(const V&C,int b){Modes s{};int n=C.size();if(n==1)for(auto&a:s)a={b*W(C),"null"};if(n==2){s[1]={0,pass()};int i=C[0],j=C[1];if(WW(j)>WW(i))swap(i,j);s[2]={b*WW(i)-WW(j),bet(i)};}return s;}
+map<pair<V,int>,Modes>memo2;
+Modes last(const V&C,int f){
+ if(C.size()==1)return stops(C,2);auto key=make_pair(C,f);if(memo2.count(key))return memo2[key];Modes ans=stops(C,2);int n=C.size(),ww=W(C),maxh=0;for(int w:{1,2,3,5})if(f&bit(w))maxh=max(maxh,H[w]);if(n>maxh+1)return memo2[key]=ans;
+ auto [v,win]=maximum(C,f);if(v==n){for(auto&s:ans)upd(s,ww,node(D[win].k,D[win].q));return memo2[key]=ans;}
+ if(v==n-1){for(int w:{1,2,3,5})if(f&bit(w))for(int j:cheap[w]){auto&o=D[j];if(o.h<n-1)break;int old[8]={},a=-1,b=-1;bool fail=false;for(int i:C){int&z=old[o.l[i]];if(z){if(a>=0){fail=true;break;}a=z-1;b=i;}else z=i+1;}if(fail)continue;assert(a>=0);if(WW(a)<WW(b))swap(a,b);string e;int nv=ww-WW(a)-WW(b);if(nv>ans[1].v){add(e,a,pass());upd(ans[1],nv,node(o.k,o.q,e));}nv=ww-2*WW(b);if(nv>ans[2].v){e.clear();add(e,a,bet(a));upd(ans[2],nv,node(o.k,o.q,e));}if(ans[1].v>=ww-2&&ans[2].v>=ww-2)return memo2[key]=ans;}}
+ return memo2[key]=ans;}
+struct Result{Modes low;array<int,3>up;};map<V,Result>memo3;
+Result three(const V&C){if(memo3.count(C))return memo3[C];int n=C.size(),ww=W(C);Modes ans=stops(C,3);
+ if(n>=2){for(int j:high){auto&o=D[j];if(o.h<n-1)break;int old[32]{},a=-1,b=-1;bool fail=false;for(int i:C){int&z=old[o.l[i]];if(z){if(a>=0){fail=true;break;}a=z-1;b=i;}else z=i+1;}if(fail)continue;if(a<0){for(auto&s:ans)upd(s,ww,node(o.k,o.q));break;}if(WW(a)<WW(b))swap(a,b);string e;int nv=ww-WW(a)-WW(b);if(nv>ans[1].v){add(e,a,pass());upd(ans[1],nv,node(o.k,o.q,e));}nv=ww-2*WW(b);if(nv>ans[2].v){e.clear();add(e,a,bet(a));upd(ans[2],nv,node(o.k,o.q,e));}}
+ for(int w:{1,2,3,5}){int f=23&~bit(w),cap=0;for(int t:{1,2,3,5})if(f&bit(t))cap=max(cap,H[t]);unordered_set<string>seenlocal;for(int j:cheap[w]){auto&o=D[j];if(o.h*cap<n-1)break;int cnt[8]{},ind[8]{},h=0,ov=0,single=0;string key;for(int i:C){int v=o.l[i];if(!cnt[v])ind[v]=++h;if(++cnt[v]>cap&&++ov>1)break;key+=char(ind[v]);}if(ov>1||h*cap<n-1)continue;for(int i:C)if(cnt[o.l[i]]==1)single+=WW(i);if(ww+single<=min({ans[0].v,ans[1].v,ans[2].v}))continue;if(!seenlocal.insert(key).second)continue;
+ auto gg=groups(C,o.l);vector<Modes>ls;int bad=0,sv=0;for(auto&g:gg){auto a=last(g,f);ls.push_back(a);if(a[0].v==BAD){if(++bad>1||(a[1].v==BAD&&a[2].v==BAD))break;}else sv+=a[0].v;}if(bad>1||ls.size()!=gg.size())continue;
+ for(int m=0;m<3;m++){int gain=bad?BAD:0,ix=-1;if(m)for(int i=0;i<gg.size();i++){if(bad&&ls[i][0].v!=BAD)continue;if(ls[i][m].v==BAD)continue;int d=ls[i][m].v-(ls[i][0].v==BAD?0:ls[i][0].v);if(d>gain)gain=d,ix=i;}if(gain==BAD||sv+gain<=ans[m].v)continue;string e;for(int i=0;i<gg.size();i++)add(e,gg[i][0],ls[i][ix==i?m:0].p);upd(ans[m],sv+gain,node(o.k,o.q,e));}
+ }}}
+ Result z;z.low=ans;for(int m=0;m<3;m++)z.up[m]=max(ans[m].v,n>=16+(m!=0)?BAD:ww);return memo3[C]=z;}
+int combine(const vector<array<int,3>>&z,int mode,int&ix){int sv=0,bad=0;for(auto s:z){if(s[0]==BAD)bad++;else sv+=s[0];}ix=-1;if(bad>1)return BAD;int gain=bad?BAD:0;if(mode)for(int i=0;i<z.size();i++){if(bad&&z[i][0]!=BAD||z[i][mode]==BAD)continue;int v=z[i][mode]-(z[i][0]==BAD?0:z[i][0]);if(v>gain){gain=v;ix=i;}}return gain==BAD?BAD:sv+gain;}
+int main(){init();bank();for(int w:{4,6,7,8,9}){green(w);redhigh(w);}stable_sort(high.begin(),high.end(),[](int a,int b){return D[a].h>D[b].h;});assert(high.size()==4287);ifstream in("work/r77-survive.tsv");ofstream os("cert/survivors.tsv"),diff("cert/unknown.tsv");os<<"k word mult maxcell screened strictL strictU zero2L zero2U signed1L signed1U\n";int k,mx,mul,dl;string q;while(in>>k>>q>>mul>>mx>>dl){Lab l;for(int i:all)l[i]=reply(k,q,i);auto gg=groups(all,l);vector<array<int,3>>lo,up;vector<Result>rs;for(auto&g:gg){auto z=three(g);rs.push_back(z);array<int,3>x;for(int m=0;m<3;m++){x[m]=z.low[m].v;if(x[m]!=z.up[m]){diff<<k<<' '<<q<<' '<<m<<' '<<x[m]<<' '<<z.up[m];for(int i:g)diff<<' '<<T[i];diff<<'\n';}}lo.push_back(x);up.push_back(z.up);}
+ os<<k<<' '<<q<<' '<<mul<<' '<<mx<<' '<<dl;for(int m=0;m<3;m++){int i,j;int a=combine(lo,m,i),b=combine(up,m,j);os<<' '<<a<<' '<<b;if(a!=BAD){string e;for(int t=0;t<gg.size();t++)add(e,gg[t][0],rs[t].low[t==i?m:0].p);ofstream("work/F-"+to_string(k)+"-"+q+"-"+to_string(m)+".json")<<node(k,q,e)<<"\n";}}os<<endl;}cout<<"actual three cells "<<memo3.size()<<" last cache "<<memo2.size()<<endl;}

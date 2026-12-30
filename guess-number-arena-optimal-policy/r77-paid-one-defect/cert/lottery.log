@@ -1,0 +1,3 @@
+paid-one infeasible
+all-one menu size 28 weighted expected 536/3 floor 1 support [('129.signed-046351278', '1/3', 175), ('F-132-246858301-1-0', '1/6', 181), ('F-132-246858301-1-1', '1/6', 181), ('F-132-246858301-2-1', '1/6', 179), ('F-132-fair-1-0', '1/6', 181)]
+all menu size 42 weighted expected 542/3 floor 1 support [('186-native', '2/7', 186), ('r76-positive', '1/21', 174), ('129.signed-046351278', '5/21', 175), ('F-132-fair-1-0', '2/7', 181), ('F-132-fair-1-3', '1/7', 181)]

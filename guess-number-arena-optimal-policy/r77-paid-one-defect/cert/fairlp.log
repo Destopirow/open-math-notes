@@ -1,0 +1,2 @@
+zero2 2 attained worst-name expected score at paid weighted optimum 181 = 1/2 primal {0: Fraction(1, 2), 1: Fraction(1, 2)} dual [('046258317', '1/2'), ('276450381', '1/2')]
+signed1 5 attained worst-name expected score at paid weighted optimum 181 = 3/5 primal {0: Fraction(1, 5), 1: Fraction(1, 5), 2: Fraction(1, 5), 3: Fraction(1, 5), 4: Fraction(1, 5)} dual [('046257381', '1/5'), ('046258317', '1/5'), ('046758312', '1/5'), ('276450381', '1/5'), ('276458310', '1/5')]

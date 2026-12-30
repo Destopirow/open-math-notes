@@ -1,0 +1,1 @@
+Isolated cold: seed-only cert dir, regenerated all other certificates, GNU g++14.2/Python3.12.16; cold completed and rechecked at 2026-12-30T14:27:32Z.
