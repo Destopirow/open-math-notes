@@ -1,0 +1,6 @@
+all 23 literal viable roots, width/weighted-optimum/multiplicity [((2, 165), 1), ((2, 174), 1), ((3, 159), 10), ((3, 160), 1), ((3, 170), 10)]
+native [22070, 7325, 1, 3] 7bb2cecd107cab22c414e029277865dd0d7870682c49fddfd0ae1e26f6621e21
+rescue [22069, 7326, 0, 3] f245e799f469a2e378687547198f2871948f09c14674b656b2223999406b3de2
+guaranteed [22003, 7329, 0, 0] 7520ab3f162a80d9f77a33ba061ad94e90efaec48c5e118c592a37f45a81362b
+positive [22057, 7329, 0, 0] 96160ccfef9d7dbf416f04236c549a90e9b373e17ac31c9cbd79cf26b0f11dc2
+7200 results exterior to the installed 129 equal the no-loss base individually

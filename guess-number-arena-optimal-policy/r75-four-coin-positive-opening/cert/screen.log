@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+width 1 cheap-viable-on-each-or-small 0 to-paid-test 1 universal-cap-excluded 9
+width 2 cheap-viable-on-each-or-small 2 to-paid-test 52 universal-cap-excluded 98
+width 3 cheap-viable-on-each-or-small 10 to-paid-test 415 universal-cap-excluded 655
+width 5 cheap-viable-on-each-or-small 9 to-paid-test 5647 universal-cap-excluded 64011

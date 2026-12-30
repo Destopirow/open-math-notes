@@ -1,0 +1,28 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+2 129:04 FOUND witnessed 129 exact last calls 7 unknown 0
+2 129:14 unresolved witnessed 87 exact last calls 11 unknown 0
+3 129:040 FOUND witnessed 129 exact last calls 12 unknown 0
+3 129:140 unresolved witnessed 87 exact last calls 12 unknown 0
+3 138:051 unresolved witnessed 87 exact last calls 23 unknown 0
+3 138:154 blocked witnessed 0 exact last calls 23 unknown 0
+3 138:251 unresolved witnessed 81 exact last calls 27 unknown 0
+3 138:261 FOUND witnessed 129 exact last calls 36 unknown 0
+3 138:264 blocked witnessed 0 exact last calls 36 unknown 0
+3 138:267 blocked witnessed 0 exact last calls 37 unknown 0
+3 138:462 unresolved witnessed 87 exact last calls 47 unknown 0
+3 138:467 blocked witnessed 0 exact last calls 49 unknown 0
+3 138:750 blocked witnessed 0 exact last calls 50 unknown 0
+3 138:762 blocked witnessed 0 exact last calls 51 unknown 0
+5 129:02080 blocked witnessed 0 exact last calls 51 unknown 0
+5 130:02080 blocked witnessed 0 exact last calls 51 unknown 0
+5 129:04020 blocked witnessed 0 exact last calls 51 unknown 0
+5 129:04080 blocked witnessed 0 exact last calls 51 unknown 0
+5 130:12080 blocked witnessed 0 exact last calls 51 unknown 0
+5 129:14020 blocked witnessed 0 exact last calls 52 unknown 0
+5 129:14080 blocked witnessed 0 exact last calls 52 unknown 0
+5 139:50462 blocked witnessed 0 exact last calls 52 unknown 0
+5 139:25046 blocked witnessed 0 exact last calls 52 unknown 0
+local new paid exact cases 0 0 3 0 49 unknown 0

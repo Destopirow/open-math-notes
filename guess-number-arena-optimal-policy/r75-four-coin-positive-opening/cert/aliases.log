@@ -1,0 +1,9 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+width 1 literal 40 constant 26 strictly-positive openings 0
+width 2 literal 400 constant 103 strictly-positive openings 2
+width 3 literal 5000 constant 811 strictly-positive openings 21
+width 5 literal 700000 constant 42846 strictly-positive openings 0
+cheap physical 705440 success 23 nonviable 705417

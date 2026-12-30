@@ -2,7 +2,11 @@
 
 Under the [pinned contest rules](https://github.com/Yuritnos/guess-number-arena/tree/c017a0d7f6a4fbc340f41c781b0493842b762b58), let OPT be the best expected score of a legal deterministic history-based policy when runtime is unrestricted. Independent exact replay and a recursive census bound give
 
-**15,465,868 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26197862, 5.87494296]**.
+**15,465,875 / 3,628,800 ≤ OPT ≤ 21,318,993 / 3,628,800**, approximately **[4.26198054, 5.87494296]**.
+
+- [Twenty-three winning openings, one best guaranteed score (R75, +7)](r75-four-coin-positive-opening/README.md), [independent audit](r75-four-coin-positive-opening/ROOT-AUDIT.md): actual 129-name five-coin board exactly 23 of 12,098,765,440 literal first questions can guarantee all names positive; exact weighted maximum 174. Full A all 7,329 positive 22,057; native 22,070, no-loss 22,069. Canonical **[15,465,875,21,318,993]/10!**, fixed-four B7 independent [1,201,206,1,243,378]. Independent AI audit, not human peer review.
+
+- [B7 exact conditional fixed-four closure](codex63-window7-fixed-four-exact-closure/README.md), [independent audit](codex63-window7-fixed-four-exact-closure/INDEPENDENT-AUDIT.md): fixed-four **[1,201,206,1,243,378]**, +102/−1,111 from B6, all 86 classes/87 roles exact; J10403=57, J5794=57, J1562=47; 32 new policies/1,725 names. Native interval independent. Independent AI audit, not human peer review.
 
 - [The first read has to be cheap (R74, structural)](r74-paid-opening-obstruction/README.md), [independent audit](r74-paid-opening-obstruction/ROOT-AUDIT.md): all 12,098,060,000 paid first questions fail a deterministic all-positive guarantee on the actual 129-name five-coin board; three-coin capacity 24, one paid read at most 20, paid-first mixed worst-name success at most 128/129 (not expected payoff). Separate guaranteed all 7,329 positive A score 21,983 (+8); native 22,063 and no-loss 22,062 unchanged. Canonical [15,465,868,21,318,993]/10!, B6 fixed-four [1,201,104,1,244,489] unchanged. Independent AI audit, not human peer review.
 

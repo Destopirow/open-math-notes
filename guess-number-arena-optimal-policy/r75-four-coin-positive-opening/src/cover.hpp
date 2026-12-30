@@ -1,0 +1,4 @@
+using ll=unsigned long long;int pc(ll x){return __builtin_popcountll(x);}int nn(B x){return pc(x[0])+pc(x[1])+pc(x[2]);}B meet(B a,B b){return {a[0]&b[0],a[1]&b[1],a[2]&b[2]};}
+vector<vector<B>>parts;map<pair<B,int>,int> singleMemo;V list_ids(B g){V ids;for(int j=0;j<3;j++){auto m=g[j];while(m){int i=__builtin_ctzll(m);ids.push_back(j*64+i);m&=m-1;}}return ids;}
+int one(B g,int F){int n=nn(g);if(n<2)return -2;auto key=make_pair(g,F);if(auto it=singleMemo.find(key);it!=singleMemo.end())return it->second;auto ids=list_ids(g);for(int w:{1,2,3,5})if(F&bit(w))for(int a:cheap[w]){if(D[a].h<n)break;unsigned mask=0;bool ok=true;for(int i:ids){auto b=1u<<D[a].l[i];if(mask&b){ok=false;break;}mask|=b;}if(ok)return singleMemo[key]=a;}return singleMemo[key]=-1;}
+void prepParts(){for(auto&o:D){vector<B> pp(o.h);for(int i:all)pp[o.l[i]][i/64]|=1ull<<(i%64);sort(pp.begin(),pp.end(),[](B a,B b){return nn(a)>nn(b)||nn(a)==nn(b)&&a<b;});parts.push_back(pp);}}
