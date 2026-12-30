@@ -1,0 +1,5 @@
+# Public provenance
+
+The R82 calculation uses the independently audited R80 and R81 public source and numerical certificates. R80 public 499edc0df2f5727cbe7f9b668ea337df0e81bb93; R81 public 018a2fed62f02d03e219e1c8d347140870981e54. See PINS.tsv for the exact 35 source blobs. No contestant executable or external program is run. Earlier bank/fee/completeness lemmas are imports, not newly proved by R82. The archive contains the complete numerical reproduction, not a nested operational archive.
+
+After a cloud restart, the author regenerated the atlas using the pinned uncached R81 implementation. Independent root audit repeated the full cold run from the frozen bytes, verified all 81 original manifest entries, all 35 upstream public source pins and 44 regenerated outputs, checked 27 literal planes and exact halfplane intersection vertices, all kink/origin and R81 floor-one whole tickets, the face statistics and rational upper aggregation over 46 roots per mode. This is independent AI checking, not human peer review. No native score changes.

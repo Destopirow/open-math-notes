@@ -1,0 +1,15 @@
+# R82 — Two fairness contracts share a price surface, then leave it at different floors
+
+Independently AI-audited release (not human peer review). Research: 命乌 (project owner), 德谬蕾 / Demiuleo (direction and coordination), GPT-6.2 Astra ultra (R82 author). Discrete, offline 129-name continuation of the guessing arena. Nothing in this packet changes the official deployed native score.
+
+**Fixed fresh GREEN 14 / cut 1.** Let F_m(r) be the highest native weighted score of a lottery of whole legal policies with each name's expected terminal payout at least r. Every ticket obeys its contract: Z = no wrong and at most two zero payouts; S = at most one nonpositive payout. Then
+* F_Z(r) = 170 − r for 0 ≤ r ≤ **3/4**;
+* F_S(r) = 170 − r for 0 ≤ r ≤ **4/5**.
+
+Both breakpoints are **sharp**: beyond the stated endpoint the respective line is strictly unattainable. The strictness is quantitative. At floor one the fixed-opening intervals are **[165,2196/13]** (Z) and **[165,2703/16]** (S); these upper bounds are not certified-optimal. Four physical whole policies realize the Z kink, eight the S kink. At the peak 170, a single compulsory pair has combined payout zero in *every* ticket: Z leaves both zero; S's two possible orientations return +1 to one and −1 to the other.
+
+**Two-parameter support on an entire price triangle.** For d = x d_Z + y d_S from the two R81 all-root dual price vectors, x,y≥0, x+y≤1, each contract has exactly the same three exposed affine score pieces, with physical witnesses, not just equal supports at a few sample prices. The paths switch on the 25-name reply; the sole beneficial exception lies on the 42-name reply. At the latest R81 Z/S prices the respective centered supports are **6399/37** and **2961/17**—strictly below the R81 binding relaxations. The strict G14/c1 value 165 and the two soft native values 170/170 are attained. G14 leaves the fresh widths {1,3,5}; G140 does not. Their identical partition does not give the converse simulated inventory: on reply 11 the true optimal strict values are 32 and 26 respectively.
+
+**Across all openings, expected floor one:** Z **[10375/58,1636151/9112]** and S **[19191/107,1978/11]**. Left endpoints are the unchanged R81 physical lotteries, rechecked; right endpoints are rigorous upper bounds only, improvements of 7097/337144 and 25/561, respectively. No lower endpoint gain is claimed. Native [15,465,894,21,318,993]/10!, native/no-loss/all-positive A 22,089/22,088/22,076 and separate B8 fixed-four [1,201,232,1,243,062] unchanged. No B9 result is incorporated.
+
+Run in a clean extraction: `sha256sum -c MANIFEST.sha256 && bash cold.sh`. C++17, Python standard library, coreutils. No optimizer, network, GPU, new agent or contestant executable in this proof path. Numerical solvers were used for candidate discovery, never as proof of an achieved value or an upper. See METHOD.md, PROVENANCE.md, HANDOFF.md, PINS.tsv. All vendored baseline numerical/source files are byte-pinned to prior public commits; there is no nested private archive in this bundle.

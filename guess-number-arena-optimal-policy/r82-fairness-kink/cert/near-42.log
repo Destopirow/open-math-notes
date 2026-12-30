@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+score >=51 normalized 0 0
+score >=51 normalized 1 13
+score >=51 normalized 2 12
+candidates 1474 cache 2059
