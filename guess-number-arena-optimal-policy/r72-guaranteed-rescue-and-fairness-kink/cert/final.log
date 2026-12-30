@@ -1,0 +1,4 @@
+start root [130, '04645'] initial 655 repairs [(3, 20, 26), (4, 16, 17), (6, 16, 20), (34, 20, 22), (35, 24, 28), (55, 18, 23), (60, 13, 14)] local [678, 375, 0, 0] cda40addb5100df4717b971cd50f2dc7fb5c2e332075e08d290f1461dc88d7d0 original rescue outside 6954
+R72 guaranteed [21956, 7329, 0, 0] dbf54d2e26bf345b9a514fd42b9457de9a437edd4547d4e986e83e4e821f40ed R71 native [22063, 7325, 1, 3] R71 rescue [22062, 7326, 0, 3]
+face 1 pure 10 cap 19 priced names 1 endpoint 2/3 score 55/3 whole fixed exterior 66184/3 mixture 3
+face 2 pure 57 cap 21 priced names 4 endpoint 3/4 score 18 whole fixed exterior 22061 mixture 5

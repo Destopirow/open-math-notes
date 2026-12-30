@@ -1,0 +1,15 @@
+#include "large_base.hpp"
+struct O:S{
+map<pair<int,C>,pair<int,string>> m4;
+vector<int>ranked(const C&c,int mask,int mode,int lim){vector<pair<int,int>>v;int count[256]{};for(int w=1;w<=9;w++)if(mask&(1<<(w-1)))for(int it=0;it<min(mode==1?8500:2000,int(I[w].size()));it++){int i=I[w][it],mx=0,sq=0,one=0;auto&l=Qb[i].l;for(auto j:c){int q=++count[l[j]];mx=max(mx,q);sq+=2*q-1;if(q==1)one++;if(q==2)one--;}for(auto j:c)count[l[j]]=0;v.emplace_back(mx*120+sq-6*one,i);}
+sort(v.begin(),v.end());vector<int>ans;unordered_set<string>seen;for(auto [_,i]:v){auto&q=Qb[i];unsigned char b[256]{};string key(1,'A'+q.w);unsigned char n=1;for(auto j:c){auto l=q.l[j];if(!b[l])b[l]=n++;key+=(char)b[l];}if(seen.insert(key).second){ans.push_back(i);if(ans.size()==lim)break;}}return ans;}
+pair<int,string>four(const C&c,int f){if(c.size()==1)return {4*mass(c),"null"};auto key=make_pair(f,c);if(auto it=m4.find(key);it!=m4.end())return it->second;auto get2=[&](int i)->pair<int,string>{auto&q=Qb[i];auto g=groups(c,q);int s=mass(c);vector<pair<int,string>>ss;for(auto&v:g){if(v.size()==1){s+=mass(v);continue;}int j=inject(v,f);if(j<0)return {-1,""};ss.push_back({v[0],jQ(Qb[j],{})});}return {s,jQ(q,ss)};};
+ auto get3=[&](int i)->pair<int,string>{auto&q=Qb[i];int ff=f&~(1<<(q.w-1));auto g=groups(c,q);stable_sort(g.begin(),g.end(),[](auto&a,auto&b){return a.size()>b.size();});int s=0;vector<pair<int,string>>ss;for(auto&v:g){auto h=three(v,ff);if(h.v<0)return {-1,""};s+=h.v;ss.push_back({v[0],tr(v,ff,h)});}return {s,jQ(q,ss)};};
+ int i=inject(c,f);if(i>=0)return m4[key]={3*mass(c),jQ(Qb[i],{})};pair<int,string>ans{-1,""};auto p=ranked(c,511^f,1,160);for(int i:p){auto h=get2(i);if(h.first>ans.first)ans=h;if(ans.first>=0)break;}
+ auto fr=ranked(c,f,0,42);for(int i:fr){auto h=get3(i);if(h.first>ans.first)ans=h;if(ans.first>=0)break;}return m4[key]=ans;}
+map<pair<int,C>,pair<int,string>>m5;
+pair<int,string>five(const C&c,int f){if(c.size()==1)return {5*mass(c),"null"};auto key=make_pair(f,c);if(auto it=m5.find(key);it!=m5.end())return it->second;int i=inject(c,f);if(i>=0)return m5[key]={4*mass(c),jQ(Qb[i],{})};
+ for(int paid:{0,1}){auto R=ranked(c,paid?511^f:f,paid?1:0,paid?40:5);for(int i:R){auto&q=Qb[i];auto g=groups(c,q);stable_sort(g.begin(),g.end(),[](auto&a,auto&b){return a.size()>b.size();});vector<pair<int,string>>ss;int s=0;for(auto&v:g){if(paid){auto h=three(v,f);if(h.v<0){s=-1;break;}s+=h.v;ss.push_back({v[0],tr(v,f,h)});}else{auto h=four(v,f&~(1<<(q.w-1)));if(h.first<0){s=-1;break;}s+=h.first;ss.push_back({v[0],h.second});}}if(s>=0)return m5[key]={s,jQ(q,ss)};}}
+return m5[key]={-1,""};}
+void run0(){init();C all(T.size());iota(all.begin(),all.end(),0);auto R=ranked(all,F,0,30);int n=0;for(int i:R){auto&q=Qb[i];auto g=groups(all,q);stable_sort(g.begin(),g.end(),[](auto&a,auto&b){return a.size()>b.size();});vector<pair<int,string>>ss;int s=0;for(auto&v:g){auto h=five(v,F&~(1<<(q.w-1)));if(h.first<0){s=-1;break;}s+=h.first;ss.push_back({v[0],h.second});}n++;if(s>=0)cout<<n<<" "<<s<<" "<<jQ(q,ss)<<endl;cerr<<n<<" "<<s<<" "<<m5.size()<<endl;}}
+};int main(){O s;s.run0();}

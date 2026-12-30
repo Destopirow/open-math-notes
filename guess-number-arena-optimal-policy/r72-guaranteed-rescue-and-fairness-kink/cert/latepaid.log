@@ -1,0 +1,26 @@
+G 202 4 single 2 exact 12
+R 202 4 half 48 48 single 2 exact 9
+G 202 5 single 2 exact 12
+R 202 5 half 48 406 single 4 exact 13
+G 202 6 single 2 exact 14
+R 202 6 half 406 406 single 6 exact 18
+G 202 7 single 7 exact 19
+R 202 7 half 406 3052 single 7 exact 19
+G 202 8 single 7 exact 19
+R 202 8 half 3057 3052 single 9 exact 22
+G 202 9 single 9 exact 25
+R 202 9 half 3057 23052 single 11 exact 25
+winner 202 25 [134,"430002408",[["036152874",[128,"0",[]]],["126358074",[138,"072",[]]],["146058273",[128,"1",[]]]]]
+G 205 4 single 1 exact 9
+R 205 4 half 39 39 single 2 exact 11
+G 205 5 single 4 exact 14
+R 205 5 half 39 294 single 4 exact 13
+G 205 6 single 4 exact 14
+R 205 6 half 297 294 single 5 exact 16
+G 205 7 single 4 exact 14
+R 205 7 half 297 1915 single 6 exact 18
+G 205 8 single 6 exact 18
+R 205 8 half 1933 1915 single 7 exact 20
+G 205 9 single 7 exact 20
+R 205 9 half 1933 12620 single 9 exact 21
+winner 205 21 [139,"043243671",[["021574368",[129,"02",[]]],["721504368",[129,"02",[]]]]]

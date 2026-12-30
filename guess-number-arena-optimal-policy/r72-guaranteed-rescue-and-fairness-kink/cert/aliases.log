@@ -1,0 +1,11 @@
+pad 0 literal-equal 361 out of 375
+pad 1 literal-equal 347 out of 375
+pad 2 literal-equal 356 out of 375
+pad 3 literal-equal 375 out of 375
+pad 4 literal-equal 353 out of 375
+pad 5 literal-equal 105 out of 375
+pad 6 literal-equal 375 out of 375
+pad 7 literal-equal 375 out of 375
+pad 8 literal-equal 353 out of 375
+pad 9 literal-equal 375 out of 375
+fixed second answer sizes [((1, 1), 9), ((1, 2), 18), ((1, 3), 10), ((1, 4), 6), ((1, 5), 1), ((2, 1), 12), ((2, 2), 19), ((2, 3), 14), ((2, 4), 5), ((2, 5), 2), ((3, 1), 7), ((3, 2), 9), ((3, 3), 9), ((3, 4), 2), ((3, 5), 1), ((4, 1), 1), ((4, 2), 1), ((4, 3), 3)]

@@ -2,6 +2,8 @@
 
 **[15,465,868, 21,318,993] / 10!**, approximately [4.26197862, 5.87494296].
 
+[Guaranteed rescue and fairness kink (R72, structural)](r72-guaranteed-rescue-and-fairness-kink/README.md), [independent audit](r72-guaranteed-rescue-and-fairness-kink/ROOT-AUDIT.md): deterministic A all 7,329 positive, score 21,956; native 22,063 and no-loss 22,062 unchanged. True 375 ancestor repair; fixed 129-name stock 186/168/195; late 16/13 exact 25/21; 19-name no-loss lottery exact 19−p through 2/3, then 21−4p through 3/4. Canonical [15,465,868,21,318,993]/10!, B6 fixed-four [1,201,104,1,244,489] unchanged. Independent AI audit, not human peer review.
+
 [Late rescue, winner vetoes and fair lottery (R71, +3)](r71-native-rescue-and-fair-lottery/README.md), [independent audit](r71-native-rescue-and-fair-lottery/ROOT-AUDIT.md): real 16-name GREEN 430002408/c6 improves 22→25; A22060→22063, native **[15,465,868,21,318,993]/10!**, B6 fixed-four [1,201,104,1,244,489] unchanged. Separate no-loss A22062; fixed late 19-name board maximum 16 positive, signed 19; twin collateral/score (5,20)/(4,21)/(3,22)/(1,23); distinct fair lottery exact 19−p for 0≤p≤1/2. Independent AI audit, not human peer review.
 
 [Closed eight-answer opener and late information (R70, +4)](r70-closed-opener-and-late-information/README.md), [independent audit](r70-closed-opener-and-late-information/ROOT-AUDIT.md): real 4046/c2 parent exact 1086 (fixed first); A22056→22060; native **[15,465,865,21,318,993]/10!**, B6 fixed-four [1,201,104,1,244,489] unchanged. Same-answer width-five/six stock ceilings 1073/1061; twin-board advance/late/never 170/160/149; selective-access frontier 0/149, 6/151, 9/153, 14/157, 24/160 (separate counterfactual). Independent AI audit, not human peer review.
