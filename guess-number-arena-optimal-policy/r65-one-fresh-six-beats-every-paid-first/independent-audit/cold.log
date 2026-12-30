@@ -1,0 +1,24 @@
+5 [130, '40462'] [1027, 276, 0, 0] [22001, 7319, 3, 7] 153 b8a7c6a643711ebd1ff7a98de9a6e857fba38e3618d26fe0f36b441179d75b3e 676280a13933f7d52d5a3ff1200e68d1181ab4992ae9b52dc355054570ee0d16
+6 [131, '841457'] [1071, 276, 0, 0] [22045, 7319, 3, 7] 178 27a0d6bcea7e19b5f0791d7574ac8ce08d4b7f3f34322e2c21a9525af2db090b 11d5c025340dcf3dd41ecd4e909d9111072ea05b6790b636e6723f653bd629c7
+1 40
+2 400
+3 5000
+4 60000
+5 700000
+6 8000000
+5 700000
+6 8000000
+cut 1 short 10 kept 2
+cut 2 short 100 kept 30
+cut 3 short 900 kept 359
+cut 4 short 6300 kept 3110
+cut 5 short 5400 kept 2656
+cut 6 short 540 kept 212
+cut 7 short 90 kept 47
+cut 8 short 10 kept 3
+7 candidates 146555
+8 candidates 2270279
+9 candidates 35964297
+cut {5069: 6, 436: 10, 5086: 6, 5082: 5, 316: 9, 4960: 11, 1463: 9, 5068: 9, 556: 12, 3753: 6, 3729: 9, 3796: 5, 880: 13, 3772: 6} left 0 best 1070
+All frozen fresh profiles, raw mode histograms, paid exception lists, staged exact physical projections, survivor arithmetic, oracle ledger: PASS
+Independent literal GREEN padding (negative RED example), all 256 run types, random real sorted projection/tail checks: PASS

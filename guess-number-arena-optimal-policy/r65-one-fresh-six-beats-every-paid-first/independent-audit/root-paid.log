@@ -1,0 +1,7 @@
+PASS independent literal physical GREEN groups: 798, 6802 sets, 14 guards, all <=1070
+fresh 5 700000 208804
+fresh 6 8000000 2906423
+PASS all 256 masks; 30 types, 12/11 low classes, physical 122 four responses
+literal RED maximizing witness 6573465 12 1007
+literal RED maximizing witness 34657346 13 1018
+literal RED maximizing witness 465734652 14 1042
