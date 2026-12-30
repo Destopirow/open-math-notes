@@ -2,6 +2,8 @@
 
 **[15,465,856, 21,318,993] / 10!**, approximately [4.26197531, 5.87494296].
 
+[Thirteen replies, thirteen different next questions (R67, structural)](r67-thirteen-replies-thirteen-different-next-questions/README.md), [independent audit](r67-thirteen-replies-thirteen-different-next-questions/ROOT-AUDIT.md): genuine GREEN841457/c3 has exact parent 1073/A22047, below installed 1077/A22051; all 13 reply optima require different literal next questions. Retained-head menu 6–13 exact 1054/1059/1063/1065/1067/1069/1071/1073; released-head 12 only [1071,1072]. Native and fixed-four unchanged. Independent AI audit, not human peer review.
+
 [Two exact six-coin decisions and a fourteen-point redundant digit (R66, structural)](r66-two-forced-questions-and-the-fourteen-point-digit/README.md), [independent audit](r66-two-forced-questions-and-the-fourteen-point-digit/ROOT-AUDIT.md): two real six-credit replies have unique next reads with exact 171/212, all repeats at most 168/204. Physically identical GREEN replies yield 212 versus 198 from differing width stock; controlled parent 1073/A22047 below incumbent 1077/A22051. Native and fixed-four unchanged. Independent AI audit, not human peer review.
 
 [A six-digit first beats every repeat (R65, structural)](r65-one-fresh-six-beats-every-paid-first/README.md), [independent audit](r65-one-fresh-six-beats-every-paid-first/ROOT-AUDIT.md): actual 276-name parent, complete width-six GREEN tree scores 1071; every paid opening scores at most 1070 and all YELLOW openings at most 1068, even granting the exact alphabet. Incumbent 1077 remains; no native or fixed-four change. Independent AI audit, not human peer review.

@@ -1,0 +1,26 @@
+board 1 width 6 GREEN cut 1 tracePairs 2526 raw 1000000 maxSingletonMass 2 witness 200456 histogram 0:961500 1:36500 2:2000
+board 1 width 6 GREEN cut 2 tracePairs 2645 raw 1000000 maxSingletonMass 2 witness 200456 histogram 0:961690 1:36410 2:1900
+board 1 width 6 GREEN cut 3 tracePairs 2568 raw 1000000 maxSingletonMass 2 witness 200456 histogram 0:958670 1:39330 2:2000
+board 1 width 6 GREEN cut 4 tracePairs 2440 raw 1000000 maxSingletonMass 2 witness 200456 histogram 0:949050 1:49050 2:1900
+board 1 width 6 GREEN cut 5 tracePairs 2440 raw 1000000 maxSingletonMass 2 witness 200456 histogram 0:949050 1:49050 2:1900
+board 1 width 7 GREEN cut 1 tracePairs 2526 raw 10000000 maxSingletonMass 2 witness 2004563 histogram 0:9615000 1:365000 2:20000
+board 1 width 7 GREEN cut 2 tracePairs 2645 raw 10000000 maxSingletonMass 2 witness 2004563 histogram 0:9616900 1:364100 2:19000
+board 1 width 7 GREEN cut 3 tracePairs 2568 raw 10000000 maxSingletonMass 2 witness 2004563 histogram 0:9586700 1:393300 2:20000
+board 1 width 7 GREEN cut 4 tracePairs 2440 raw 10000000 maxSingletonMass 2 witness 2004563 histogram 0:9490500 1:490500 2:19000
+board 1 width 7 GREEN cut 5 tracePairs 2440 raw 10000000 maxSingletonMass 2 witness 2004563 histogram 0:9490500 1:490500 2:19000
+board 1 width 7 GREEN cut 6 tracePairs 2333 raw 10000000 maxSingletonMass 1 witness 2002563 histogram 0:9761700 1:238300
+board 1 width 8 GREEN cut 1 tracePairs 17682 raw 100000000 maxSingletonMass 5 witness 20085736 histogram 0:83529100 1:13798000 2:2051400 3:589500 4:22500 5:9500
+board 1 width 8 GREEN cut 2 tracePairs 18515 raw 100000000 maxSingletonMass 5 witness 20085736 histogram 0:82336000 1:14249300 2:2590800 3:784500 4:31200 5:8200
+board 1 width 8 GREEN cut 3 tracePairs 17976 raw 100000000 maxSingletonMass 6 witness 61045832 histogram 0:81801200 1:12435800 2:4411200 3:1118600 4:224500 5:8500 6:200
+board 1 width 8 GREEN cut 4 tracePairs 17080 raw 100000000 maxSingletonMass 6 witness 60045832 histogram 0:81059500 1:12766300 2:4706100 3:1177100 4:250900 5:37700 6:2400
+board 1 width 8 GREEN cut 5 tracePairs 17080 raw 100000000 maxSingletonMass 6 witness 60045832 histogram 0:81059500 1:12766300 2:4706100 3:1177100 4:250900 5:37700 6:2400
+board 1 width 8 GREEN cut 6 tracePairs 16331 raw 100000000 maxSingletonMass 5 witness 41065732 histogram 0:81592700 1:12357100 2:4670100 3:1088400 4:288800 5:2900
+board 1 width 8 GREEN cut 7 tracePairs 16331 raw 100000000 maxSingletonMass 5 witness 41065732 histogram 0:81592700 1:12357100 2:4670100 3:1088400 4:288800 5:2900
+board 1 width 9 GREEN cut 1 tracePairs 140148 raw 1000000000 maxSingletonMass 6 witness 200857362 histogram 0:685963000 1:244811300 2:54114300 3:13718900 4:1318100 5:66900 6:7500
+board 1 width 9 GREEN cut 2 tracePairs 147982 raw 1000000000 maxSingletonMass 7 witness 200857362 histogram 0:661092900 1:253469600 2:66367500 3:17267700 4:1685000 5:106900 6:10200 7:200
+board 1 width 9 GREEN cut 3 tracePairs 143808 raw 1000000000 maxSingletonMass 7 witness 200857362 histogram 0:635038700 1:242209700 2:89330400 3:27154500 4:5313100 5:822100 6:112700 7:18800
+board 1 width 9 GREEN cut 4 tracePairs 136640 raw 1000000000 maxSingletonMass 7 witness 210658327 histogram 0:614896300 1:249933900 2:94453300 3:31348700 4:7330600 5:1769700 6:232700 7:34800
+board 1 width 9 GREEN cut 5 tracePairs 136640 raw 1000000000 maxSingletonMass 7 witness 210658327 histogram 0:614896300 1:249933900 2:94453300 3:31348700 4:7330600 5:1769700 6:232700 7:34800
+board 1 width 9 GREEN cut 6 tracePairs 130648 raw 1000000000 maxSingletonMass 8 witness 714657324 histogram 0:611069300 1:241313800 2:99800800 3:36205300 4:8951600 5:2319100 6:291600 7:48100 8:400
+board 1 width 9 GREEN cut 7 tracePairs 130648 raw 1000000000 maxSingletonMass 8 witness 714657324 histogram 0:611069300 1:241313800 2:99800800 3:36205300 4:8951600 5:2319100 6:291600 7:48100 8:400
+board 1 width 9 GREEN cut 8 tracePairs 130648 raw 1000000000 maxSingletonMass 8 witness 814657324 histogram 0:633096200 1:227809800 2:97323000 3:35438000 4:5741800 5:572400 6:17100 7:1600 8:100

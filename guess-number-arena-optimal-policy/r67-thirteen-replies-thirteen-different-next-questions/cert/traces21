@@ -1,0 +1,4 @@
+board 2 width 6 RED cut 0 tracePairs 55867 raw 1000000 maxSingletonMass 5 witness 102638 histogram 0:791836 1:197362 2:9442 3:1298 4:60 5:2
+board 2 width 7 RED cut 0 tracePairs 365326 raw 10000000 maxSingletonMass 6 witness 3810265 histogram 0:7640210 1:2179840 2:153398 3:24288 4:2112 5:150 6:2
+board 2 width 8 RED cut 0 tracePairs 2364154 raw 100000000 maxSingletonMass 7 witness 38102604 histogram 0:73678436 1:23650860 2:2227272 3:392356 4:46144 5:4614 6:306 7:12
+board 2 width 9 RED cut 0 tracePairs 15280588 raw 1000000000 maxSingletonMass 8 witness 738102486 histogram 0:710104684 1:253129726 2:30020624 3:5795040 4:836690 5:101978 6:10642 7:580 8:36

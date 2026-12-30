@@ -1,0 +1,26 @@
+board 2 width 6 GREEN cut 1 tracePairs 16 raw 1000000 maxSingletonMass 0 witness 102657 histogram 0:1000000
+board 2 width 6 GREEN cut 2 tracePairs 16 raw 1000000 maxSingletonMass 0 witness 102657 histogram 0:1000000
+board 2 width 6 GREEN cut 3 tracePairs 16 raw 1000000 maxSingletonMass 0 witness 102657 histogram 0:1000000
+board 2 width 6 GREEN cut 4 tracePairs 16 raw 1000000 maxSingletonMass 0 witness 102657 histogram 0:1000000
+board 2 width 6 GREEN cut 5 tracePairs 16 raw 1000000 maxSingletonMass 0 witness 102657 histogram 0:1000000
+board 2 width 7 GREEN cut 1 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 7 GREEN cut 2 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 7 GREEN cut 3 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 7 GREEN cut 4 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 7 GREEN cut 5 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 7 GREEN cut 6 tracePairs 16 raw 10000000 maxSingletonMass 0 witness 1026573 histogram 0:10000000
+board 2 width 8 GREEN cut 1 tracePairs 80 raw 100000000 maxSingletonMass 3 witness 20465738 histogram 0:90200000 1:8400000 2:800000 3:600000
+board 2 width 8 GREEN cut 2 tracePairs 80 raw 100000000 maxSingletonMass 3 witness 20465738 histogram 0:90200000 1:8400000 2:800000 3:600000
+board 2 width 8 GREEN cut 3 tracePairs 80 raw 100000000 maxSingletonMass 4 witness 10265734 histogram 0:88400000 1:10200000 2:200000 3:800000 4:400000
+board 2 width 8 GREEN cut 4 tracePairs 80 raw 100000000 maxSingletonMass 4 witness 10265734 histogram 0:88400000 1:10200000 2:200000 3:800000 4:400000
+board 2 width 8 GREEN cut 5 tracePairs 80 raw 100000000 maxSingletonMass 4 witness 10265734 histogram 0:88400000 1:10200000 2:200000 3:800000 4:400000
+board 2 width 8 GREEN cut 6 tracePairs 80 raw 100000000 maxSingletonMass 4 witness 10265734 histogram 0:88400000 1:10200000 2:200000 3:800000 4:400000
+board 2 width 8 GREEN cut 7 tracePairs 80 raw 100000000 maxSingletonMass 4 witness 10265734 histogram 0:88400000 1:10200000 2:200000 3:800000 4:400000
+board 2 width 9 GREEN cut 1 tracePairs 396 raw 1000000000 maxSingletonMass 4 witness 202657318 histogram 0:790400000 1:172400000 2:24800000 3:11200000 4:1200000
+board 2 width 9 GREEN cut 2 tracePairs 396 raw 1000000000 maxSingletonMass 4 witness 202657318 histogram 0:790400000 1:172400000 2:24800000 3:11200000 4:1200000
+board 2 width 9 GREEN cut 3 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657318 histogram 0:754000000 1:199800000 2:20200000 3:19600000 4:5600000 5:800000
+board 2 width 9 GREEN cut 4 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657318 histogram 0:754000000 1:199800000 2:20200000 3:19600000 4:5600000 5:800000
+board 2 width 9 GREEN cut 5 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657318 histogram 0:754000000 1:199800000 2:20200000 3:19600000 4:5600000 5:800000
+board 2 width 9 GREEN cut 6 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657318 histogram 0:754000000 1:199800000 2:20200000 3:19600000 4:5600000 5:800000
+board 2 width 9 GREEN cut 7 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657318 histogram 0:754000000 1:199800000 2:20200000 3:19600000 4:5600000 5:800000
+board 2 width 9 GREEN cut 8 tracePairs 400 raw 1000000000 maxSingletonMass 5 witness 102657342 histogram 0:776600000 1:174400000 2:25800000 3:13600000 4:8800000 5:800000

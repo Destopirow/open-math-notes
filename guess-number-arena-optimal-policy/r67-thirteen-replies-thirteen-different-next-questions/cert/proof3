@@ -1,0 +1,52 @@
+guards 331 deep 12
+width 1 classes 5 maximum 82 histogram 76:1 79:2 82:2
+width 2 classes 59 maximum 84 histogram 76:11 77:8 79:9 81:11 82:19 84:1
+possible 138 235 86
+possible 138 238 86
+possible 138 245 86
+possible 138 832 86
+possible 138 837 86
+width 3 classes 336 maximum 86 histogram 76:17 77:18 78:10 79:39 80:14 81:58 82:84 83:22 84:24 85:45 86:5
+possible 138 2374 86
+possible 138 2378 86
+possible 139 2435 86
+possible 138 2485 86
+possible 138 2735 86
+possible 138 2738 86
+possible 139 2743 86
+possible 138 2837 87
+possible 139 3750 86
+possible 139 4320 86
+possible 139 4350 88
+possible 139 6237 86
+possible 139 6837 88
+possible 138 7245 86
+possible 138 7285 86
+possible 138 7325 87
+possible 138 7352 86
+possible 138 7382 87
+possible 139 7432 87
+possible 138 0432 86
+possible 138 0837 86
+possible 138 2235 86
+possible 138 2238 86
+possible 138 2245 86
+possible 138 2805 87
+possible 138 4705 86
+width 4 classes 2050 maximum 88 histogram 74:1 76:28 77:36 78:119 79:251 80:543 81:129 82:233 83:350 84:127 85:207 86:19 87:5 88:2
+possible 139 23740 87
+possible 139 24350 90
+possible 139 28374 87
+possible 139 53740 86
+possible 139 68372 87
+possible 139 68375 86
+possible 139 74320 86
+possible 139 74350 90
+possible 139 83740 88
+possible 139 84350 88
+possible 139 85374 86
+possible 139 16850 86
+possible 139 74384 86
+possible 139 75374 86
+possible 139 78374 86
+width 5 classes 11033 maximum 90 histogram 73:2 74:424 75:741 76:917 77:1806 78:1539 79:1750 80:1742 81:928 82:595 83:337 84:140 85:97 86:8 87:3 88:2 90:2
