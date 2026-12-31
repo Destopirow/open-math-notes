@@ -1,0 +1,38 @@
+{
+  "format": "B11 delta from exact B10 source directory",
+  "parent": "https://github.com/Destopirow/open-math-notes/tree/7635bd4e160d7152633e860a5e1c64c2d264e497/guess-number-arena-optimal-policy/codex63-window10-guarded-risk-frontier",
+  "parent_manifest_sha256": "1c281547d0c28df740fc705ccfe54ffcd1b49a3b5fd56102795d6041a6f6b827",
+  "parent_files": 33,
+  "delta_files": 60,
+  "final_manifest_entries": 92,
+  "final_manifest_sha256": "14176d853d1a4d79d9ab52c8cd20e7ecb4f1fdadf84219e81458fb3363f9b996",
+  "delta_size_bytes": 522892,
+  "delta_sha256": "b287cb840359da1b0092d79f5e560e6db0c4a8f957309cb977bf5e259d98c9e1",
+  "parts": [
+    {
+      "path": "parts/part-000.b64",
+      "raw_sha256": "738cf1b784384a287ca25dec22b72527637b86d70ce2756df1310367d0f8d16d",
+      "size_bytes": 120000
+    },
+    {
+      "path": "parts/part-001.b64",
+      "raw_sha256": "b78fdc2dfe26a12188ca83f78aaf2474f62bd5a7255fd76cb30dffc68dd5cd01",
+      "size_bytes": 120000
+    },
+    {
+      "path": "parts/part-002.b64",
+      "raw_sha256": "0425e658868fc3ddeafba176e1af3aee5ba0522029ccad00ba2aa42b5de5d7bd",
+      "size_bytes": 120000
+    },
+    {
+      "path": "parts/part-003.b64",
+      "raw_sha256": "d36804cc8ac5e631f1db31b0ab21c7168f2e160fe0025e5f6ffd4e3272cf5e6f",
+      "size_bytes": 120000
+    },
+    {
+      "path": "parts/part-004.b64",
+      "raw_sha256": "0dda95dd61a69211800f43ac2742115e60a4933053543cc2e1d23a4cc790d88b",
+      "size_bytes": 42892
+    }
+  ]
+}
