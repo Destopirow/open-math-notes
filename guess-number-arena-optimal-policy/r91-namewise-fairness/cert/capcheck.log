@@ -1,0 +1,100 @@
+cap610 129:02 hard_cardinality_cap 37 weighted_positive_upper 115 child_weight_uppers 17 33 33 32
+cap610 138:071 hard_cardinality_cap 38 weighted_positive_upper 115 child_weight_uppers 33 37 45
+cap610 138:357 hard_cardinality_cap 37 weighted_positive_upper 115 child_weight_uppers 31 41 43
+cap610 138:781 hard_cardinality_cap 36 weighted_positive_upper 115 child_weight_uppers 29 51 35
+cap610 139:514 hard_cardinality_cap 35 weighted_positive_upper 115 child_weight_uppers 42 20 53
+cap610 138:187 hard_cardinality_cap 35 weighted_positive_upper 113 child_weight_uppers 23 51 39
+cap610 129:020 hard_cardinality_cap 35 weighted_positive_upper 108 child_weight_uppers 10 33 33 32
+cap610 138:172 hard_cardinality_cap 33 weighted_positive_upper 106 child_weight_uppers 3 22 25 56
+cap610 138:271 hard_cardinality_cap 33 weighted_positive_upper 106 child_weight_uppers 3 25 22 56
+cap610 138:753 hard_cardinality_cap 31 weighted_positive_upper 104 child_weight_uppers 18 41 45
+cap610 129:12 hard_cardinality_cap 30 weighted_positive_upper 100 child_weight_uppers 15 15 43 27
+cap610 138:140 hard_cardinality_cap 29 weighted_positive_upper 98 child_weight_uppers 14 34 50
+cap610 138:170 hard_cardinality_cap 29 weighted_positive_upper 98 child_weight_uppers 11 37 50
+cap610 129:07 hard_cardinality_cap 30 weighted_positive_upper 97 child_weight_uppers 17 19 21 40
+cap610 138:314 hard_cardinality_cap 30 weighted_positive_upper 97 child_weight_uppers 10 35 52
+cap610 138:176 hard_cardinality_cap 29 weighted_positive_upper 94 child_weight_uppers 22 15 57
+cap610 138:413 hard_cardinality_cap 29 weighted_positive_upper 94 child_weight_uppers 4 35 55
+cap610 138:671 hard_cardinality_cap 29 weighted_positive_upper 94 child_weight_uppers 16 21 57
+cap610 139:026 hard_cardinality_cap 30 weighted_positive_upper 94 child_weight_uppers 10 49 35
+cap610 138:180 hard_cardinality_cap 28 weighted_positive_upper 93 child_weight_uppers 13 30 50
+cap610 138:750 hard_cardinality_cap 28 weighted_positive_upper 93 child_weight_uppers 19 44 30
+cap610 138:783 hard_cardinality_cap 27 weighted_positive_upper 92 child_weight_uppers 20 33 39
+cap610 138:257 hard_cardinality_cap 27 weighted_positive_upper 91 child_weight_uppers 35 19 37
+cap610 138:351 hard_cardinality_cap 27 weighted_positive_upper 90 child_weight_uppers 36 41 13
+cap610 138:752 hard_cardinality_cap 27 weighted_positive_upper 90 child_weight_uppers 32 22 36
+cap610 138:387 hard_cardinality_cap 26 weighted_positive_upper 89 child_weight_uppers 17 33 39
+cap610 138:758 hard_cardinality_cap 27 weighted_positive_upper 89 child_weight_uppers 20 30 39
+cap610 138:857 hard_cardinality_cap 27 weighted_positive_upper 89 child_weight_uppers 17 30 42
+cap610 129:32 hard_cardinality_cap 26 weighted_positive_upper 88 child_weight_uppers 49 12 27
+cap610 138:053 hard_cardinality_cap 26 weighted_positive_upper 88 child_weight_uppers 13 24 51
+cap610 138:058 hard_cardinality_cap 26 weighted_positive_upper 88 child_weight_uppers 18 18 52
+cap610 138:083 hard_cardinality_cap 26 weighted_positive_upper 88 child_weight_uppers 13 24 51
+cap610 138:153 hard_cardinality_cap 26 weighted_positive_upper 88 child_weight_uppers 30 41 17
+cap610 129:03 hard_cardinality_cap 26 weighted_positive_upper 87 child_weight_uppers 13 19 12 43
+cap610 130:020 hard_cardinality_cap 27 weighted_positive_upper 87 child_weight_uppers 10 33 44
+cap610 138:057 hard_cardinality_cap 27 weighted_positive_upper 87 child_weight_uppers 10 47 30
+cap610 138:130 hard_cardinality_cap 26 weighted_positive_upper 86 child_weight_uppers 14 30 42
+cap610 138:142 hard_cardinality_cap 25 weighted_positive_upper 86 child_weight_uppers 16 50 20
+cap610 139:875 hard_cardinality_cap 25 weighted_positive_upper 86 child_weight_uppers 30 56
+cap610 129:22 hard_cardinality_cap 25 weighted_positive_upper 85 child_weight_uppers 40 18 27
+cap610 138:031 hard_cardinality_cap 26 weighted_positive_upper 85 child_weight_uppers 10 30 45
+cap610 138:741 hard_cardinality_cap 25 weighted_positive_upper 84 child_weight_uppers 17 34 33
+cap610 139:457 hard_cardinality_cap 25 weighted_positive_upper 84 child_weight_uppers 11 27 46
+cap610 138:283 hard_cardinality_cap 24 weighted_positive_upper 83 child_weight_uppers 10 52 21
+cap610 139:267 hard_cardinality_cap 24 weighted_positive_upper 83 child_weight_uppers 12 49 22
+cap610 138:147 hard_cardinality_cap 24 weighted_positive_upper 82 child_weight_uppers 17 28 37
+cap610 138:253 hard_cardinality_cap 24 weighted_positive_upper 82 child_weight_uppers 13 52 17
+cap610 138:352 hard_cardinality_cap 24 weighted_positive_upper 82 child_weight_uppers 13 52 17
+cap610 138:852 hard_cardinality_cap 24 weighted_positive_upper 82 child_weight_uppers 15 41 26
+cap610 129:72 hard_cardinality_cap 24 weighted_positive_upper 81 child_weight_uppers 49 27 5
+cap610 138:14 hard_cardinality_cap 23 weighted_positive_upper 80 child_weight_uppers 57 23
+cap610 138:17 hard_cardinality_cap 23 weighted_positive_upper 80 child_weight_uppers 6 57 17
+cap610 138:182 hard_cardinality_cap 23 weighted_positive_upper 80 child_weight_uppers 12 52 16
+cap610 138:851 hard_cardinality_cap 25 weighted_positive_upper 80 child_weight_uppers 30 32 18
+cap610 138:382 hard_cardinality_cap 23 weighted_positive_upper 79 child_weight_uppers 10 52 17
+cap610 138:731 hard_cardinality_cap 23 weighted_positive_upper 79 child_weight_uppers 8 57 14
+cap610 138:814 hard_cardinality_cap 24 weighted_positive_upper 79 child_weight_uppers 31 30 18
+cap610 139:768 hard_cardinality_cap 23 weighted_positive_upper 79 child_weight_uppers 8 45 26
+cap610 138:258 hard_cardinality_cap 23 weighted_positive_upper 78 child_weight_uppers 15 41 22
+cap610 138:384 hard_cardinality_cap 23 weighted_positive_upper 78 child_weight_uppers 18 24 36
+cap610 128:0 hard_cardinality_cap 22 weighted_positive_upper 77 child_weight_uppers 31 46
+cap610 138:114 hard_cardinality_cap 22 weighted_positive_upper 77 child_weight_uppers 57 20
+cap610 138:117 hard_cardinality_cap 22 weighted_positive_upper 77 child_weight_uppers 6 57 14
+cap610 138:231 hard_cardinality_cap 22 weighted_positive_upper 77 child_weight_uppers 9 50 18
+cap610 138:370 hard_cardinality_cap 22 weighted_positive_upper 76 child_weight_uppers 13 12 51
+cap610 138:372 hard_cardinality_cap 22 weighted_positive_upper 76 child_weight_uppers 7 17 52
+cap610 139:26 hard_cardinality_cap 22 weighted_positive_upper 76 child_weight_uppers 49 27
+cap610 139:263 hard_cardinality_cap 22 weighted_positive_upper 76 child_weight_uppers 10 49 17
+cap610 139:268 hard_cardinality_cap 23 weighted_positive_upper 75 child_weight_uppers 36 17 22
+cap610 138:132 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 6 50 18
+cap610 138:179 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 3 57 14
+cap610 138:194 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 57 17
+cap610 138:719 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 3 57 14
+cap610 139:183 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 50 24
+cap610 139:587 hard_cardinality_cap 21 weighted_positive_upper 74 child_weight_uppers 50 24
+cap610 138:137 hard_cardinality_cap 21 weighted_positive_upper 73 child_weight_uppers 2 57 14
+cap610 139:02 hard_cardinality_cap 21 weighted_positive_upper 73 child_weight_uppers 23 50
+cap610 138:025 hard_cardinality_cap 22 weighted_positive_upper 72 child_weight_uppers 10 12 50
+cap610 138:027 hard_cardinality_cap 23 weighted_positive_upper 72 child_weight_uppers 5 47 20
+cap610 138:38 hard_cardinality_cap 20 weighted_positive_upper 71 child_weight_uppers 47 24
+cap610 138:57 hard_cardinality_cap 20 weighted_positive_upper 71 child_weight_uppers 26 45
+cap610 139:512 hard_cardinality_cap 20 weighted_positive_upper 71 child_weight_uppers 6 51 14
+cap610 138:376 hard_cardinality_cap 20 weighted_positive_upper 70 child_weight_uppers 17 53
+cap610 138:02 hard_cardinality_cap 20 weighted_positive_upper 69 child_weight_uppers 23 46
+cap610 129:09 hard_cardinality_cap 20 weighted_positive_upper 68 child_weight_uppers 19 3 46
+cap610 138:01 hard_cardinality_cap 20 weighted_positive_upper 68 child_weight_uppers 19 49
+cap610 138:135 hard_cardinality_cap 19 weighted_positive_upper 68 child_weight_uppers 54 14
+cap610 138:198 hard_cardinality_cap 19 weighted_positive_upper 68 child_weight_uppers 51 17
+cap610 138:631 hard_cardinality_cap 19 weighted_positive_upper 67 child_weight_uppers 53 14
+cap610 138:983 hard_cardinality_cap 19 weighted_positive_upper 67 child_weight_uppers 3 47 17
+cap610 139:751 hard_cardinality_cap 20 weighted_positive_upper 67 child_weight_uppers 19 48
+cap610 129:00 hard_cardinality_cap 19 weighted_positive_upper 65 child_weight_uppers 19 46
+cap610 139:517 hard_cardinality_cap 18 weighted_positive_upper 65 child_weight_uppers 50 15
+cap610 138:136 hard_cardinality_cap 18 weighted_positive_upper 64 child_weight_uppers 50 14
+cap610 138:338 hard_cardinality_cap 18 weighted_positive_upper 64 child_weight_uppers 47 17
+cap610 138:398 hard_cardinality_cap 18 weighted_positive_upper 64 child_weight_uppers 47 17
+cap610 138:557 hard_cardinality_cap 18 weighted_positive_upper 64 child_weight_uppers 19 45
+nonnegative root upper rows 97 support sets by cell [(4095, 292), (5592009670688, 437), (8375186288643, 74), (29592358285895, 595), (26808992858528, 3302)]
+cap610 common positive probability <= 115/139 < 5/6; cap611 suffices by six physical matching tickets
+cap585..590 positive-fair lotteries can use only the minimum-price root family
