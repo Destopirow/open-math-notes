@@ -1,0 +1,3 @@
+#include "exact3.hpp"
+int main(){loadHi();map<int,B> sig;for(int i:all){if(T[i].size()==7)heavy[i/64]|=1ull<<(i%64);sig[reply(139,"25046",i)][i/64]|=1ull<<(i%64);}for(auto p:sig)colorClasses.push_back(p.second);
+ refin.open("work/last-refinements.tsv");ifstream in("inputs/r77.tsv");string line,q;getline(in,line);int k,m,s,e;ofstream cert("work/paid.jsonl");while(in>>k>>q>>m>>s>>e){if(e<0)continue;map<int,B>cells;for(int i:all)cells[reply(k,q,i)][i/64]|=1ull<<(i%64);vector<B> gs;for(auto [u,b]:cells)if(nn(b)>1)gs.push_back(b);auto v=combine(gs,1,676,INF,{k,q},[&](B b,int t){return s3(b,23,t);});cout<<"paid "<<k<<" "<<q<<" "<<m<<" => "<<v.c<<endl;if(v.c<INF)cert<<k<<" "<<q<<" "<<v.c<<" "<<v.tr<<endl;}}

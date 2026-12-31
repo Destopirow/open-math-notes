@@ -1,0 +1,17 @@
+paid feasible 2000/2600; min 855 (200), second 868; cheapest gated 374: 796, opening aliases [('129', '04'), ('129', '040'), ('129', '041'), ('129', '042'), ('129', '043'), ('129', '044'), ('129', '045'), ('129', '046'), ('129', '047'), ('129', '048'), ('129', '049')]
+deterministic staircase: [(585, 365), (598, 367), (609, 368), (611, 373), (796, 374), (813, 375)] ; mean-cost faces 4/13,1/101,0; at mean 796 37858/101
+identical ./assemblies.json
+identical ./cell-dirty.tsv
+identical ./high.log
+identical ./last-refinements.tsv
+identical ./literal.log
+identical ./low.log
+identical ./paid.jsonl
+identical ./paid.log
+identical ./portfolio.log
+identical ./selected-refinements.tsv
+identical ./selected.jsonl
+identical ./selected.log
+identical ./summary.log
+identical ./tickets.json
+identical ./tickets.log

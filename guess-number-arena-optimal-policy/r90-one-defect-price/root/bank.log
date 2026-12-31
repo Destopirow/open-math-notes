@@ -1,0 +1,6 @@
+width 1 canonical partitions 11
+width 2 canonical partitions 153
+width 3 canonical partitions 1081
+width 4 canonical partitions 9068
+width 5 canonical partitions 69668
+Independent fresh H partition census PASS (includes constant)
