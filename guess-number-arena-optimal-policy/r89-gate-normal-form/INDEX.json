@@ -1,0 +1,14 @@
+{
+  "milestone": "R89 canonical gate and paid opening obstruction",
+  "status": "independent AI root audit complete; not human peer review",
+  "board": {"names":375,"prior_mass":400,"initial_coins":6,"initial_paid_widths":[6,7,8,9]},
+  "objective": "each name eventually diagnosed; C=400*expected paid coins up to first clean cell; positive final payoff indicator per name",
+  "unrestricted_deterministic": {"exact_perfect_threshold":813,"exact_374_interval_inclusive":[796,812],"first_374_lower_upper":[671,796],"previous_exact_373_interval":[611,670]},
+  "normal_form": {"opening":"G 4860 2","dominance":"mean cost weakly decreases, all 375 positivity indicators weakly increase","covers_preplay_lotteries":true,"does_not_claim_signed_score_dominance":true},
+  "screens": {"fresh_literal_words":765440,"partition_by_width":[14,239,2297,24360,216414],"constant_H_projected_width4_5":[718,5595],"coarse_survivors":2869,"two_ply_survivors":40,"three_ply_survivors":3,"unprojected_survivors_below_813":0},
+  "constructive": {"costs":[796,799,803],"tickets_per_cost":2,"distinct_failure_names":6,"uniform_cost_rational":[2398,3],"uniform_minimum_name_positive_probability":[5,6]},
+  "restricted_portfolio": {"allowed":"six actual tickets and one R88 perfect","p_breakpoints":["0","1/2","3/4","5/6","1"],"minimal_mean_C_piecewise":["796","793+6p","781+22p","731+82p"]},
+  "native": {"numerators":[15465894,21318993],"denominator":"10!","change":0},
+  "independent_B10_fixed_four_unchanged":[1201234,1243047],
+  "human_peer_review":false
+}

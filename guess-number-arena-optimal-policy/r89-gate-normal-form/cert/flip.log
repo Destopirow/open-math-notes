@@ -1,0 +1,14 @@
+45 0 796 374 755 1 726458301 52ca0c798c33a84d41f52464d356e3584b62109b06dfa24019c8ada200debf5f
+45 1 796 374 755 1 126458307 228f5623cfbc5e116bf9ceb7efdc481c68158c0a9abeb5d87994bfb61dfcfc0b
+39 0 799 374 759 1 746852301 25c0e0ba6576c1f451856525c2caf06675def96fded3b39d1d3244ac31f8a0ec
+39 1 799 374 759 1 346851270 eab7c4a4fa3e0ae8cee324b256eb37664b4e4cb618c8c2674d6d3d546f3f7cd3
+27 0 803 374 757 1 0264583 462c8dcb1d7563b167eaf4336577e9f46bffb682c1b3ccd18922b38d1941a3b8
+27 1 803 374 759 1 026457318 6ee6c3a8b90eb77f37268088af450e16fa3ab99f25bbf800fb8087d1a088456a
+portfolio 0 min-price 796 literal 1 0 0 0 0 0 perfect 0
+portfolio 1/2 min-price 796 literal 1/2 1/2 0 0 0 0 perfect 0
+portfolio 5/8 min-price 3187/4 literal 3/8 3/8 1/4 0 0 0 perfect 0
+portfolio 3/4 min-price 1595/2 literal 1/4 1/4 1/4 1/4 0 0 perfect 0
+portfolio 4/5 min-price 3993/5 literal 1/5 1/5 1/5 1/5 1/5 0 perfect 0
+portfolio 5/6 min-price 2398/3 literal 1/6 1/6 1/6 1/6 1/6 1/6 perfect 0
+portfolio 11/12 min-price 4837/6 literal 1/12 1/12 1/12 1/12 1/12 1/12 perfect 1/2
+portfolio 1 min-price 813 literal 0 0 0 0 0 0 perfect 1

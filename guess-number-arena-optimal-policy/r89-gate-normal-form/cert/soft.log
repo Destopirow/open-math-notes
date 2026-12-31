@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+cell 04 0 45 91
+cell 04 1 39 84
+cell 04 2 27 37
+cell 04 3 18 22

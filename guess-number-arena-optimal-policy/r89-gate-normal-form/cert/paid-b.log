@@ -1,0 +1,12 @@
+local 48685 2 rows 116 threshold 8 edges 5
+GREEN 0 halves 270/1667 canonical-survivors 63 cumwords 14500 contaminated(min-refined) 92 small 0
+RED 0 halves 3945/3925 canonical-survivors 7538 cumwords 20709 contaminated(min-refined) 45 small 0
+RED 1 halves 3788/3595 canonical-survivors 1301 cumwords 22703 contaminated(min-refined) 45 small 0
+RED 2 halves 4051/4043 canonical-survivors 4498 cumwords 31401 contaminated(min-refined) 45 small 0
+RED 3 halves 3510/3829 canonical-survivors 2148 cumwords 34610 contaminated(min-refined) 45 small 0
+RED 4 halves 3982/3871 canonical-survivors 7065 cumwords 53587 contaminated(min-refined) 45 small 0
+RED 5 halves 3512/3522 canonical-survivors 5829 cumwords 67578 contaminated(min-refined) 45 small 0
+RED 6 halves 3662/3528 canonical-survivors 7422 cumwords 83890 contaminated(min-refined) 34 small 0
+RED 7 halves 3896/3935 canonical-survivors 1637 cumwords 86341 contaminated(min-refined) 34 small 0
+RED 8 halves 3892/3738 canonical-survivors 889 cumwords 87538 contaminated(min-refined) 34 small 0
+RED 9 halves 3253/3409 canonical-survivors 581 cumwords 88558 contaminated(min-refined) 34 small 0

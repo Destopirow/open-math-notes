@@ -1,0 +1,14 @@
+width 1 canonical partitions 14
+width 2 canonical partitions 239
+width 3 canonical partitions 2297
+width 4 canonical partitions 24360
+width 5 canonical partitions 216414
+constant H width 1 4
+constant H width 2 31
+constant H width 3 184
+constant H width 4 718
+constant H width 5 5595
+critical 48645 2 n 127 mass 137 exact-two 98
+critical 48685 2 n 116 mass 123 exact-two 86
+critical 48685 3 n 118 mass 125 exact-two 86
+independent width-specific partition and constant H census PASS
