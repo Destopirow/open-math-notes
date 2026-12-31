@@ -1,0 +1,8 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+4 21 47 49 in 129 out 129 newaction -1: redjoins 118885045 lcs-evals 4248000
+5 21 42 48 in 129 out 129 newaction -1: redjoins 88100390 lcs-evals 484275611
+12 19 47 49 in 129 out 129 newaction -1: redjoins 118885045 lcs-evals 4248000
+13 19 42 48 in 129 out 129 newaction -1: redjoins 88100390 lcs-evals 484275611

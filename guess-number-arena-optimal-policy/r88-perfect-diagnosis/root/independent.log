@@ -1,0 +1,26 @@
+target lengths [(7, 25), (9, 350)]
+Twenty physical G04d/G14d spellings independently match the two partitions; width differs.
+literal root partitions equal; red hard cell equal, size 45 mass 47; seven pairs retained; identical stock 1/2/3
+0 cheap 04 813 375 750 152
+1 cheap 14 837 375 742 144
+2 cheap 040 813 375 744 146
+3 cheap 140 837 375 742 144
+4 cheap 261 868 375 743 145
+5 lexC 04 813 375 761 163
+Independent local paired clock ledger [(18, (22, 55)), (27, (47, 81)), (39, (98, 124)), (45, (108, 129))]
+6 lexC 040 813 375 758 160
+Independent local paired clock ledger [(18, (22, 58)), (27, (47, 81)), (39, (98, 124)), (45, (108, 129))]
+7 lexS 04 850 375 772 174
+Independent local paired clock ledger [(18, (33, 51)), (27, (67, 76)), (39, (104, 122)), (45, (108, 129))]
+8 mix-branches-1 04 824 375 765 167
+9 mix-branches-2 04 819 375 763 165
+10 mix-branches-3 04 830 375 767 169
+11 mix-branches-4 04 833 375 766 168
+12 mix-branches-5 04 844 375 770 172
+13 mix-branches-6 04 839 375 768 170
+R87 lower replay 585 365
+R87 lower replay 598 367
+R87 lower replay 609 368
+R87 lower replay 611 373
+Exact arithmetic and feasible lottery/graft chords PASS; neither gap nor unrestricted lottery optimum closed.
+Independent target-set replay, literal DP feedback, 14 R88 + 4 R87 trees 6750 name paths PASS.

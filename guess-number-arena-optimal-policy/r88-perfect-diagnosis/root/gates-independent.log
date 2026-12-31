@@ -1,0 +1,13 @@
+width 1 canonical partitions 14
+width 2 canonical partitions 239
+width 3 canonical partitions 2297
+width 4 canonical partitions 24360
+width 5 canonical partitions 216414
+pass 0 G 4860 2 cost-extra 185
+pass 0 G 48005 2 cost-extra 254
+root first 18 survivors 2
+pass 16 R 25046 cost-extra 47
+pass 16 R 50462 cost-extra 87
+H width4 first 1748 survivors 2
+H width5 first 170 survivors 0
+R88 independent exhaustive opening filter PASS

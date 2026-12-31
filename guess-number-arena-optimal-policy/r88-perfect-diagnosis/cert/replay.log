@@ -1,0 +1,10 @@
+cheap 04 H 413 129 152 whole 813 375 750 prefix/terminal 650459566a922f91d3d45dd51fede2b9665b685c54b97fd422f064c58288f6b5
+cheap 14 H 437 129 144 whole 837 375 742 prefix/terminal 0e6cd11932e275ed94aedc727e7dc3978d74eefaa91f9382e28a1bd544a5789e
+cheap 040 H 413 129 146 whole 813 375 744 prefix/terminal 20ab85ff1267607e28d0632856691e4941519238e619215e26b9a44e7c44d476
+cheap 140 H 437 129 144 whole 837 375 742 prefix/terminal 0e6cd11932e275ed94aedc727e7dc3978d74eefaa91f9382e28a1bd544a5789e
+cheap 261 H 468 129 145 whole 868 375 743 prefix/terminal e2f9e0df3e646712a321f449f06292f0971b7638ad937bc1b0c6f8e2b8374d83
+lexC 04 H 413 129 163 whole 813 375 761 prefix/terminal fbafad07ffea6ef74416fa38999c15db0e592c9b8cc1c34ddbf309e6e7e81455
+lexC 040 H 413 129 160 whole 813 375 758 prefix/terminal f8428b0d4d28c36aaba927d075fb16e2fbe5df129773683a7ffd0664889c3e19
+lexS 04 H 450 129 174 whole 850 375 772 prefix/terminal 2e5f1a02123ecbd14558cd88c709559783a3f0343cb0fe9c302e1b5fe94b3aa4
+R88 reference H score/cost [('G 04 1', (456, 129, 174)), ('G 040 1', (476, 129, 170)), ('G 14 1', (485, 129, 165)), ('G 140 1', (494, 129, 159)), ('L 261', (504, 129, 160))]
+R88 hard45-transfer YES, exact unrestricted 373 through 670, global 375 from 813; gate-first min 813; strict H score 163 at floor, minimum 850 whole to recover 174.

@@ -1,0 +1,23 @@
+stock 1 partitions 10 arity 2
+stock 2 partitions 152 arity 4
+stock 3 partitions 1080 arity 4
+stock 5 partitions 69667 arity 7
+root 04 cell 45 paid-high 108 actual 108 local 1
+root 04 cell 39 paid-high 98 actual 98 local 4
+root 04 cell 27 paid-high 58 actual 47 local 5
+root 04 cell 18 paid-high 44 actual 22 local 6
+root 14 cell 47 paid-high 129 actual 129 local 7
+root 14 cell 42 paid-high 129 actual 129 local 10
+root 14 cell 25 paid-high 50 actual 25 local 10
+root 14 cell 15 paid-high 32 actual 16 local 10
+root 040 cell 45 paid-high 108 actual 108 local 10
+root 040 cell 39 paid-high 98 actual 98 local 10
+root 040 cell 27 paid-high 58 actual 47 local 10
+root 040 cell 18 paid-high 44 actual 22 local 12
+root 140 cell 47 paid-high 129 actual 129 local 12
+root 140 cell 42 paid-high 129 actual 129 local 12
+root 140 cell 25 paid-high 50 actual 25 local 12
+root 140 cell 15 paid-high 32 actual 16 local 12
+root 261 cell 53 paid-high 150 actual 150 local 12
+root 261 cell 41 paid-high 89 actual 87 local 12
+root 261 cell 35 paid-high 93 actual 93 local 12
