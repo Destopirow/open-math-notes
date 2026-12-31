@@ -1,0 +1,5 @@
+claim	check files	proof dependency
+physical-12,13 at 611	inputs/{twelve,thirteen611}.json; cert/{dag,checks,ticket-map}.json; cert/paths.jsonl.gz	two complete game replays; inherited upper on plateaus
+support-free packing spectrum	cert/spectrum.json; src/spectrum.cpp; src/verify.py	METHOD §§1–3; exact primal/dual; determinant and small-core bound
+integer-support frontier, entropy and conditional rigidity	cert/frontier.json; src/frontier.py; cert/checks.json	METHOD §4; parent cap ceilings and R97 lower floors
+perfect-high conditioning and additive minimum support/Shannon	cert/frontier.json; inherited R96 exhibited lotteries and tight-A classification	METHOD §5; Shannon chain law; no assumption about other tickets' exterior play

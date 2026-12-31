@@ -1,0 +1,3 @@
+twelve 26/29 physical 12 tickets, cap 611
+thirteen611 44/49 physical 13 tickets, cap 611
+Root independent: 19 named roots, 547 nodes, 7125 exact traces; full partitions, balances, stock, diagnostic fees, hard-mask losses exact.

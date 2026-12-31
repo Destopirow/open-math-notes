@@ -1,0 +1,27 @@
+19 policies, 7125 audited paths; 547 DAG nodes, [('twelve', '26/29'), ('thirteen611', '44/49')]
+independent paths 7125
+(12, 19, 2, 89, 9, 0) vectors/rank/balanced [1, 1, 1] values [Fraction(29, 3)]
+(13, 19, 2, 89, 9, 0) vectors/rank/balanced [349, 9, 9] values [Fraction(48, 5), Fraction(29, 3), Fraction(39, 4), Fraction(49, 5)]
+(12, 10, 1, 83, 8, 0) vectors/rank/balanced [0, 0, 0] values []
+(13, 10, 1, 83, 8, 0) vectors/rank/balanced [11, 3, 3] values [Fraction(41, 4), Fraction(31, 3)]
+(14, 10, 1, 83, 8, 0) vectors/rank/balanced [22492, 33, 32] values [Fraction(81, 8), Fraction(71, 7), Fraction(61, 6), Fraction(51, 5), Fraction(41, 4), Fraction(72, 7), Fraction(31, 3)]
+(14, 89, 9, 89, 9, 1) vectors/rank/balanced [17627, 1, 1] values [Fraction(89, 9)]
+(14, 283, 28, 283, 28, 1) vectors/rank/balanced [0, 0, 0] values []
+(14, 91, 9, 91, 9, 1) vectors/rank/balanced [207, 0, 0] values []
+(14, 83, 8, 83, 8, 1) vectors/rank/balanced [136, 0, 0] values []
+four caps, three rigid signatures and falling-face algebra checked
+Frozen R97 lineage and all R98 files byte-identical.
+19 policies, 7125 audited paths; 547 DAG nodes, [('twelve', '26/29'), ('thirteen611', '44/49')]
+independent paths 7125
+(12, 19, 2, 89, 9, 0) vectors/rank/balanced [1, 1, 1] values [Fraction(29, 3)]
+(13, 19, 2, 89, 9, 0) vectors/rank/balanced [349, 9, 9] values [Fraction(48, 5), Fraction(29, 3), Fraction(39, 4), Fraction(49, 5)]
+(12, 10, 1, 83, 8, 0) vectors/rank/balanced [0, 0, 0] values []
+(13, 10, 1, 83, 8, 0) vectors/rank/balanced [11, 3, 3] values [Fraction(41, 4), Fraction(31, 3)]
+(14, 10, 1, 83, 8, 0) vectors/rank/balanced [22492, 33, 32] values [Fraction(81, 8), Fraction(71, 7), Fraction(61, 6), Fraction(51, 5), Fraction(41, 4), Fraction(72, 7), Fraction(31, 3)]
+(14, 89, 9, 89, 9, 1) vectors/rank/balanced [17627, 1, 1] values [Fraction(89, 9)]
+(14, 283, 28, 283, 28, 1) vectors/rank/balanced [0, 0, 0] values []
+(14, 91, 9, 91, 9, 1) vectors/rank/balanced [207, 0, 0] values []
+(14, 83, 8, 83, 8, 1) vectors/rank/balanced [136, 0, 0] values []
+four caps, three rigid signatures and falling-face algebra checked
+Frozen R97 lineage and all R98 files byte-identical.
+R98 two clean runs agree byte-for-byte.

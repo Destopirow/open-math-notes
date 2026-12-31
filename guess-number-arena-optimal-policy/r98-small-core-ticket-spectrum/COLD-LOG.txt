@@ -1,0 +1,39 @@
+# First fresh fixed-R97 parent
+9 17/19 11 half 3.40582225
+R96 all 19 and R97 all 5 outputs match byte-for-byte.
+# First R98 construction
+19 policies, 7125 audited paths; 547 DAG nodes, [('twelve', '26/29'), ('thirteen611', '44/49')]
+independent paths 7125
+(12, 19, 2, 89, 9, 0) vectors/rank/balanced [1, 1, 1] values [Fraction(29, 3)]
+(13, 19, 2, 89, 9, 0) vectors/rank/balanced [349, 9, 9] values [Fraction(48, 5), Fraction(29, 3), Fraction(39, 4), Fraction(49, 5)]
+(12, 10, 1, 83, 8, 0) vectors/rank/balanced [0, 0, 0] values []
+(13, 10, 1, 83, 8, 0) vectors/rank/balanced [11, 3, 3] values [Fraction(41, 4), Fraction(31, 3)]
+(14, 10, 1, 83, 8, 0) vectors/rank/balanced [22492, 33, 32] values [Fraction(81, 8), Fraction(71, 7), Fraction(61, 6), Fraction(51, 5), Fraction(41, 4), Fraction(72, 7), Fraction(31, 3)]
+(14, 89, 9, 89, 9, 1) vectors/rank/balanced [17627, 1, 1] values [Fraction(89, 9)]
+(14, 283, 28, 283, 28, 1) vectors/rank/balanced [0, 0, 0] values []
+(14, 91, 9, 91, 9, 1) vectors/rank/balanced [207, 0, 0] values []
+(14, 83, 8, 83, 8, 1) vectors/rank/balanced [136, 0, 0] values []
+four caps, three rigid signatures and falling-face algebra checked
+# Second fresh R97 parent and R98 construction
+9 17/19 11 half 3.40582225
+R96 all 19 and R97 all 5 outputs match byte-for-byte.
+19 policies, 7125 audited paths; 547 DAG nodes, [('twelve', '26/29'), ('thirteen611', '44/49')]
+independent paths 7125
+(12, 19, 2, 89, 9, 0) vectors/rank/balanced [1, 1, 1] values [Fraction(29, 3)]
+(13, 19, 2, 89, 9, 0) vectors/rank/balanced [349, 9, 9] values [Fraction(48, 5), Fraction(29, 3), Fraction(39, 4), Fraction(49, 5)]
+(12, 10, 1, 83, 8, 0) vectors/rank/balanced [0, 0, 0] values []
+(13, 10, 1, 83, 8, 0) vectors/rank/balanced [11, 3, 3] values [Fraction(41, 4), Fraction(31, 3)]
+(14, 10, 1, 83, 8, 0) vectors/rank/balanced [22492, 33, 32] values [Fraction(81, 8), Fraction(71, 7), Fraction(61, 6), Fraction(51, 5), Fraction(41, 4), Fraction(72, 7), Fraction(31, 3)]
+(14, 89, 9, 89, 9, 1) vectors/rank/balanced [17627, 1, 1] values [Fraction(89, 9)]
+(14, 283, 28, 283, 28, 1) vectors/rank/balanced [0, 0, 0] values []
+(14, 91, 9, 91, 9, 1) vectors/rank/balanced [207, 0, 0] values []
+(14, 83, 8, 83, 8, 1) vectors/rank/balanced [136, 0, 0] values []
+four caps, three rigid signatures and falling-face algebra checked
+Frozen R97 lineage and all R98 files byte-identical.
+# Both run products compared
+54aca3b3e33df058702282789ef539dc08f3216c59ec7ff1ef4a23f4b2ba9983  checks.json
+807ff5a75b375094711a1c067df9eb13187dda29b571ecd1d8676f32cf74fdb2  dag.json
+530f5072acf3dd740976fceed7b939323dc1b47924eeb57565442ac3a7288060  frontier.json
+ed6eaa410d40dde794518b9b700d82d6406945a803856b2044284ba446f714cc  paths.jsonl.gz
+7279ae60d7ded2c239449f48fc5e6a22276ca49f4b62e36deeea5b3fb37f2191  spectrum.json
+5690804d4d5625334c6bb03c2b418b3ad79d86fb6c0f65056081378086630cc8  ticket-map.json
