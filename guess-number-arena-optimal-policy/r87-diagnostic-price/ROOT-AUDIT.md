@@ -1,0 +1,7 @@
+# Independent AI review
+
+The author archive was restored afresh and its complete manifest, SHA-256, and six pinned repository blobs checked. The public parent is the previously published R86 archive; its source, certificates and pinned inputs match the private parent byte for byte. This review inspected the complete fresh-root search, conditional gate, the cost-indexed upper/lower recurrence and exact small-board refinement; inherited R86 coverage and R85 conditional collision obstruction remain prerequisites.
+
+An independently implemented literal replay enumerates the 375 targets by choosing digit sets then permuting them, calculates feedback directly (LCS via subsequences and greedy matching, RED via substring tests), checks branch coverage, actual width inventory, actual payouts, earliest diagnosis stopping, every compulsory pair, and prior-weighted cost. It reproduces all four complete policies: (585,365,746), (598,367,750), (609,368,752), (611,373,762), where the last coordinate is signed payout, not a global native optimum. It also checks the supporting-line inequality at all 36 integer prices and beyond via the cardinality ceiling.
+
+Exact deterministic upper/lower equality is only for numerator caps through 620. The lottery line is exact only through 611 and applies to an expected *count* and expected price, not a per-name guarantee. Fixed-gate obstruction does not establish globally optimal behavior at larger budgets. No native or fixed-four score update. No human peer review.

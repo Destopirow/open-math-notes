@@ -1,0 +1,5 @@
+585 365 Counter({2: 178, 1: 115, 3: 58, 4: 14, -1: 10}) 746
+598 367 Counter({2: 178, 1: 117, 3: 58, 4: 14, -1: 8}) 750
+609 368 Counter({2: 178, 1: 118, 3: 58, 4: 14, -1: 7}) 752
+611 373 Counter({2: 178, 1: 123, 3: 58, 4: 14, -1: 2}) 762
+Independent literal replay and global supporting-line arithmetic PASS
