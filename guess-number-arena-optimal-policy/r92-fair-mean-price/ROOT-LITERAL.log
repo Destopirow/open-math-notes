@@ -1,0 +1,5 @@
+independent full physical literal 15750 floor 5/6 mean 148408/249 tight 43 weights {585: Fraction(287, 498), 611: Fraction(211, 498)}
+fresh independent width 1 bank 8 valid 1
+fresh independent width 2 bank 114 valid 53
+fresh independent width 3 bank 729 valid 342
+independent 396 third partitions, 853 stock cells, 263 finite support sums, exact dual 148408/249

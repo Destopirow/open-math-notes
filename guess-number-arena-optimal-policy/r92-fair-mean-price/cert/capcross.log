@@ -1,0 +1,34 @@
+C 585 success test upper 7644 slack 0 representative 138:187
+C 586 success test upper 7644 slack 83 representative 138:187
+C 587 success test upper 7644 slack 166 representative 138:187
+C 588 success test upper 7644 slack 249 representative 138:187
+C 589 success test upper 7644 slack 332 representative 138:187
+C 590 success test upper 7644 slack 415 representative 138:187
+C 591 success test upper 7644 slack 498 representative 138:187
+C 592 success test upper 7644 slack 581 representative 138:187
+C 593 success test upper 7904 slack 404 representative 138:271
+C 594 success test upper 7904 slack 487 representative 138:271
+C 595 success test upper 7904 slack 570 representative 138:271
+C 596 success test upper 8554 slack 3 representative 138:781
+C 597 success test upper 8554 slack 86 representative 138:781
+C 598 success test upper 8554 slack 169 representative 138:781
+C 599 success test upper 8554 slack 252 representative 138:781
+C 600 success test upper 8554 slack 335 representative 138:781
+C 601 success test upper 8840 slack 132 representative 138:271
+C 602 success test upper 8840 slack 215 representative 138:271
+C 603 success test upper 8840 slack 298 representative 138:271
+C 604 success test upper 8840 slack 381 representative 138:271
+C 605 success test upper 8840 slack 464 representative 138:172
+C 606 success test upper 8840 slack 547 representative 138:172
+C 607 success test upper 9204 slack 266 representative 138:357
+C 608 success test upper 9204 slack 349 representative 138:357
+C 609 success test upper 9568 slack 68 representative 138:071
+C 610 success test upper 9568 slack 151 representative 138:071
+C 611 success test upper 9802 slack 0 representative 129:02
+C 612 success test upper 9802 slack 83 representative 129:02
+C 613 success test upper 9802 slack 166 representative 129:02
+C 614 success test upper 9802 slack 249 representative 129:02
+C 615 success test upper 9802 slack 332 representative 129:02
+C 616 success test upper 9802 slack 415 representative 129:02
+off-anchor slack at least 3 (relaxed, not necessarily attained); at >=617 the price-alone slack is 30
+therefore if mean C exceeds the optimum by epsilon while preserving 5/6, non-anchor mixing mass is <= 83/3 * epsilon

@@ -1,0 +1,23 @@
+{
+  "round": 92,
+  "objective": "global minimum mean diagnostic price with per-name positive probability at least 5/6",
+  "native_changed": false,
+  "prior_interval": [
+    "2379/4",
+    "8944/15"
+  ],
+  "exact": "148408/249",
+  "mean_coins": "18551/12450",
+  "cost_class_585_mass": "287/498",
+  "cost_class_611_mass": "211/498",
+  "physical_tickets": 42,
+  "literal_paths": 15750,
+  "finite_thirds": 396,
+  "unique_stock_cells": 853,
+  "cost_plane_coefficient": 83,
+  "weighted_loss_plus_price_lower": 51181,
+  "weight_mass": 10270,
+  "off_anchor_slack_lower": 3,
+  "cap610_fairness_exact": null,
+  "publication_status": "independently AI-audited; not human peer reviewed"
+}

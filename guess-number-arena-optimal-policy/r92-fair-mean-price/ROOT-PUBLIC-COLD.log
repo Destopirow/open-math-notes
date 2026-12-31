@@ -1,0 +1,7 @@
+roots 396 cells 853 finite 263 two false competitors (before,after) slack [('138:057', (-52, 546)), ('138:071', (-218, 68))]
+83 C + weighted misses >= 51181; total weight 10270 mean lower 148408/249 possible equality roots [('129:02', [611]), ('129:020', [611]), ('138:187', [585]), ('138:314', [585]), ('139:514', [585])]
+forced probability at 611 211/498 at 585 287/498
+off-anchor slack at least 3 (relaxed, not necessarily attained); at >=617 the price-alone slack is 30
+therefore if mean C exceeds the optimum by epsilon while preserving 5/6, non-anchor mixing mass is <= 83/3 * epsilon
+literal paths 15750 support [(585, 36), (611, 6)] mass [(585, Fraction(287, 498)), (611, Fraction(211, 498))] mean price 148408/249 mean coins 18551/12450 minimum success 5/6 tight names 43
+complete cold replay: 11 certificates byte-identical
