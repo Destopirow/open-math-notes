@@ -1,0 +1,92 @@
+[
+  {
+    "eligible_roots": {
+      "138:271": 13344
+    },
+    "first_cap": 593,
+    "new_support_ceiling": 13344,
+    "old_support": 12682,
+    "old_total": 17563,
+    "required_joint_mass": "151981/2369298",
+    "witness_joint_mass": "425/3579"
+  },
+  {
+    "eligible_roots": {
+      "138:357": 2739,
+      "138:781": 2751
+    },
+    "first_cap": 596,
+    "new_support_ceiling": 2751,
+    "old_support": 2593,
+    "old_total": 3579,
+    "required_joint_mass": "911140/4377943",
+    "witness_joint_mass": "15038/55417"
+  },
+  {
+    "eligible_roots": {
+      "138:671": 41813
+    },
+    "first_cap": 597,
+    "new_support_ceiling": 41813,
+    "old_support": 40659,
+    "old_total": 55417,
+    "required_joint_mass": "646587/12872870",
+    "witness_joint_mass": "821/11155"
+  },
+  {
+    "eligible_roots": {
+      "129:02": 19585
+    },
+    "first_cap": 598,
+    "new_support_ceiling": 19585,
+    "old_support": 16392,
+    "old_total": 22310,
+    "required_joint_mass": "733994/4320129",
+    "witness_joint_mass": "1972/6765"
+  },
+  {
+    "eligible_roots": {
+      "138:271": 7753
+    },
+    "first_cap": 601,
+    "new_support_ceiling": 7753,
+    "old_support": 7189,
+    "old_total": 9471,
+    "required_joint_mass": "185381/2440428",
+    "witness_joint_mass": "665/4327"
+  },
+  {
+    "eligible_roots": {
+      "138:781": 26611
+    },
+    "first_cap": 603,
+    "new_support_ceiling": 26611,
+    "old_support": 26432,
+    "old_total": 34616,
+    "required_joint_mass": "348536/4247491",
+    "witness_joint_mass": "2056/23729"
+  },
+  {
+    "eligible_roots": {
+      "138:357": 21231,
+      "138:781": 18940
+    },
+    "first_cap": 607,
+    "new_support_ceiling": 21231,
+    "old_support": 18129,
+    "old_total": 23729,
+    "required_joint_mass": "649720/1937199",
+    "witness_joint_mass": "959/1249"
+  },
+  {
+    "eligible_roots": {
+      "138:071": 1123
+    },
+    "first_cap": 609,
+    "new_support_ceiling": 1123,
+    "old_support": 1009,
+    "old_total": 1249,
+    "required_joint_mass": "564/2641",
+    "witness_joint_mass": "589811/1456025"
+  }
+]

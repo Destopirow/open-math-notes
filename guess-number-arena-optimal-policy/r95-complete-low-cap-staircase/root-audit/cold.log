@@ -1,0 +1,20 @@
+validated 108375 individual physical paths; 289 distinct physical trees
+585 592 12682/17563 tickets 39 coarse exceptions 138:671
+593 595 2593/3579 tickets 40 coarse exceptions 138:271 138:671
+596 596 40659/55417 tickets 43 coarse exceptions 138:357 138:781
+597 597 8196/11155 tickets 41 coarse exceptions 138:357 138:671 138:781
+598 600 1027/1353 tickets 42 coarse exceptions 138:671 138:753 138:781
+601 602 3304/4327 tickets 42 coarse exceptions 138:671 138:781
+603 606 18129/23729 tickets 44 coarse exceptions 138:176 138:671 138:781
+607 608 1009/1249 tickets 42 coarse exceptions
+609 610 115/139 tickets 38 coarse exceptions
+transition 593 mass >= 151981/2369298 on exact price and types 138:271 observed 425/3579
+transition 596 mass >= 911140/4377943 on exact price and types 138:357 138:781 observed 15038/55417
+transition 597 mass >= 646587/12872870 on exact price and types 138:671 observed 821/11155
+transition 598 mass >= 733994/4320129 on exact price and types 129:02 observed 1972/6765
+transition 601 mass >= 185381/2440428 on exact price and types 138:271 observed 665/4327
+transition 603 mass >= 348536/4247491 on exact price and types 138:781 observed 2056/23729
+transition 607 mass >= 649720/1937199 on exact price and types 138:357 138:781 observed 959/1249
+transition 609 mass >= 564/2641 on exact price and types 138:071 observed 589811/1456025
+independent primitive feedback / cumulative slack DP: all 90 root-direction rows x 26 budgets match
+Verified 44 byte-identical products.

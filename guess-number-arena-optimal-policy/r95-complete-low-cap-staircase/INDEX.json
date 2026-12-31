@@ -1,0 +1,45 @@
+{
+  "round": 95,
+  "status": "independently AI-audited; public research note, not human peer-reviewed",
+  "scope": "R86 conditional full physical individual ticket cap, per-name positive-award maximin",
+  "board_names": 375,
+  "board_mass": 400,
+  "hard_names": 45,
+  "index": {
+    "585..592": "12682/17563",
+    "593..595": "2593/3579",
+    "596..596": "40659/55417",
+    "597..597": "8196/11155",
+    "598..600": "1027/1353",
+    "601..602": "3304/4327",
+    "603..606": "18129/23729",
+    "607..608": "1009/1249",
+    "609..610": "115/139"
+  },
+  "forced_type_mass": {
+    "caps": [
+      603,
+      604,
+      605,
+      606
+    ],
+    "third": "L781",
+    "probability": "2056/23729"
+  },
+  "policy_trees": 289,
+  "dag_nodes": 1705,
+  "named_paths": 108375,
+  "cold_products": 44,
+  "parents": [
+    "Destopirow/open-math-notes",
+    "9325dbbf31fe6c638f512f0bf9144070ccae946f",
+    "guess-number-arena-optimal-policy/r94-individual-fair-staircase/R94-AUDIT.tar.gz",
+    "ab72905d7715f06ca2a48fb37fb3510fb5eb9a2c",
+    "inputs/R94-AUDIT.tar.gz"
+  ],
+  "unchanged": [
+    "native signed score",
+    "fixed-four",
+    "R93 mean cap"
+  ]
+}

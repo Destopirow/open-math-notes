@@ -1,0 +1,20 @@
+............................
+primal-592.json cap 585 floor 12682/17563 tight 41 outside 1 all-hard-equal False
+hard average 7782815/10748556
+primal-595.json cap 593 floor 2593/3579 tight 41 outside 1 all-hard-equal False
+hard average 1872341/2576880
+primal-596.json cap 596 floor 40659/55417 tight 44 outside 1 all-hard-equal False
+hard average 14701763/19950120
+primal-597.json cap 597 floor 8196/11155 tight 44 outside 1 all-hard-equal False
+hard average 369562/501975
+primal-600.json cap 598 floor 1027/1353 tight 44 outside 1 all-hard-equal False
+hard average 21043/27675
+primal-602.json cap 601 floor 3304/4327 tight 44 outside 1 all-hard-equal False
+hard average 2825779/3699585
+primal-606.json cap 603 floor 18129/23729 tight 44 outside 1 all-hard-equal False
+hard average 90677/118645
+primal-608.json cap 607 floor 1009/1249 tight 43 outside 1 all-hard-equal False
+hard average 45829/56205
+primal-610.json cap 609 floor 115/139 tight 45 outside 1 all-hard-equal True
+hard average 115/139
+independent traces 108375 distinct tickets 289 all validated

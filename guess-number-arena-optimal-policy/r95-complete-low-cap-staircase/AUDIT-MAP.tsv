@@ -1,0 +1,9 @@
+question	primary evidence	replay
+Physical initial board, inventory, forced first and second reads, baseline	price/word-independent ancestor R86–R94 in inputs/R94-AUDIT.tar.gz	src/prep.sh
+396 first-toll root types, 853 indexed cells, 97 feasible optimistic roots through 610	cert/d*-base.tsv; parent work/joint.tsv	src/upper.py; parent src/global.py
+All named success probabilities and real cost	cert/dag.json; cert/ticket-map.json; cert/trajectories.jsonl.gz; cert/r95-literal.log	src/build.py; src/literal.py
+Coherent remaining inventory and sibling budget	cert/r95-weighted.tsv; cert/r95-independent.tsv	src/weighted.cpp; src/audit-independent.cpp
+Every cap 585..610 exact	cert/r95-staircase.json; cert/r95-profiles.json	src/upper.py
+Eight quantitative bridge constraints	cert/r95-bridges.json	src/upper.py
+L781 forced at exact probability at caps 603..606	cert/face603.json; cert/face0-base.tsv; cert/face1-base.tsv; cert/face-independent.tsv	src/face603.py; face603.sh
+Cold evidence	manifests/author-cold.sha256; cert/	cold.sh
