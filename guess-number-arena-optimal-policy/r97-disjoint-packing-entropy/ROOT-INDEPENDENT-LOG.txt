@@ -1,0 +1,1 @@
+root independently traversed 15 trees 541 DAG nodes 5625 paths; exact cost and trace agreement; packing ten, triangle 17/19, support lower >=12 confirmed

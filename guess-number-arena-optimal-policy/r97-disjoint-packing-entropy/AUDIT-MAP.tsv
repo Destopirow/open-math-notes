@@ -1,0 +1,7 @@
+claim	method	evidence
+all literal prices, losses, diagnoses, balances and exterior wins	recursive board partition versus independent secret-wise direct LCS and reconstructed histories	src/check.py; src/independent.py; cert/checks.json; cert/paths.jsonl.gz
+ten packing exactly at C615 and maximum through C620	15 word-complete physical policies + prior weighted floor bounds on 45 hard names	inputs/ten.json; cert/dag.json; inputs/R96-AUDIT.tar.gz; METHOD.md sections 1–2
+eleven-ticket 17/19 cutoff	physical eight-isolate triangle + top K+1 overlap inequality	inputs/triangle.json; cert/checks.json; METHOD.md sections 2–3
+partition cannot be upgraded with two extra policies	ten-point hitting set on certified hard universe	METHOD.md section 3
+Shannon quantitative obstruction	exact abstract construction, finite breakpoint proof, integer ranking	METHOD.md section 4; src/entropy.py; cert/entropy.json
+sharp actual entropy interval 25/28..17/19	triangle marginals and monotonicity theorem	METHOD.md section 4

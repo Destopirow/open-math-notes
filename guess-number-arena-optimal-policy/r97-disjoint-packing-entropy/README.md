@@ -1,0 +1,10 @@
+# R97 — Packing full physical tickets and measuring their randomness
+
+This note concerns only the finite 375-name physical guessing game and the per-ticket diagnostic cap from R96. It does not concern a different desktop game, native signed reward, fixed-read policy, or an average-cost budget.
+
+* The first ten mutually disjoint, nonempty physical loss sets occur at **cap 615**. The ten exhaust all 45 hard names in blocks of sizes 2×6,9,8,9,7. K=10 through 620. At any cap 615–812, 0≤p≤9/10, the concentrated capped-probability vector gives the exact minimum entropy and support.
+* At caps 611–614, with at most ten tickets the ceiling is **8/9**, with at most eleven it is **17/19**. The new eleven are eight isolates and one pairwise-intersecting triangle with no shared triple. Minimum support is exactly 11 on (8/9,17/19]. On [25/28,17/19] the exact physical Shannon minimum is attained by the eleven weights d×(eight ones,1−ρ,ρ,ρ), where d=1−p and ρ=1/d−9.
+* At caps 615–620, allowing eleven tickets cannot improve on the ten-ticket 9/10. Even two extra policies cannot improve this *particular* ten-bank: one can always find ten hard names hitting every loss in the augmented bank.
+* A general inequality links the packing number K to support and Shannon entropy. At all four prior unrestricted optimal fairness levels a minimum of **at least twelve** tickets is proved; the actual optimum support may be higher. The general entropy lower bounds (bits) are 3.511078039, 3.410257526, 3.412723823, 3.518179004; the exact rational vectors are stored. They are sharp among abstract loss systems with those packing numbers, not claimed achievable in this particular game at its top floors.
+
+The original 15 distinct complete policies are replayed on 5,625 physical trajectories in each of two implementations; the parent certifies the upper bound on all competing physical roots. Begin with METHOD.md for the proof, then REPRODUCE.md. No heuristic, floating entropy ranking, or limit of a sampled query dictionary is used as a global upper.

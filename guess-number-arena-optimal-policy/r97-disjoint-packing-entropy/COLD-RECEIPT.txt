@@ -1,0 +1,3 @@
+First and second full, sequential empty-directory parent deliveries both exited zero.
+19 predecessor files + 5 R97 files compare to corresponding frozen hashes and to one another.
+Additional exact root-profile/packing bridge cross-check agreed on both outputs.

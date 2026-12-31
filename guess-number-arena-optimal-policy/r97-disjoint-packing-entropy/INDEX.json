@@ -1,0 +1,54 @@
+{
+ "actual_entropy_interval": {
+  "caps": "611..614",
+  "target": "[25/28,17/19]",
+  "weights": "(1-p) times eight ones, 1-rho, rho, rho; rho=1/(1-p)-9"
+ },
+ "at_most_11_floors": {
+  "611..614": "17/19",
+  "615..620": "9/10"
+ },
+ "atom_cap_envelope_exact": {
+  "caps": "615..812",
+  "target": "[0,9/10]"
+ },
+ "board": 375,
+ "dag_nodes": 541,
+ "distinct_paths": 5625,
+ "exact_min_support_11": {
+  "caps": "611..614",
+  "target": "(8/9,17/19]"
+ },
+ "hard": 45,
+ "literal_trees": 15,
+ "lower_bound_at_four_R96_fairness_optima": [
+  {
+   "abstract_entropy_bits_rounded": 3.511078039,
+   "n": 12,
+   "p": "80/89"
+  },
+  {
+   "abstract_entropy_bits_rounded": 3.410257526,
+   "n": 12,
+   "p": "255/283"
+  },
+  {
+   "abstract_entropy_bits_rounded": 3.412723823,
+   "n": 12,
+   "p": "82/91"
+  },
+  {
+   "abstract_entropy_bits_rounded": 3.518179004,
+   "n": 12,
+   "p": "75/83"
+  }
+ ],
+ "pack10_first_cap": 615,
+ "packing": {
+  "611..614": 9,
+  "615..620": 10
+ },
+ "predecessor": 96,
+ "public_state": "independently AI root-audited",
+ "round": 97
+}
