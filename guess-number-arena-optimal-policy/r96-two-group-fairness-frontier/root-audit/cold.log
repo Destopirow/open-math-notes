@@ -1,0 +1,15 @@
+validated 43875 individual physical paths; 117 distinct physical trees
+611 614 fairness 80/89 support 160 178 low at high=1 26/35 slope 54/35 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:357': 12, '138:781': 12}
+615 616 fairness 255/283 support 255 283 low at high=1 87/115 slope 168/115 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:357': 12, '138:753': 12}
+617 618 fairness 82/91 support 492 546 low at high=1 28/37 slope 54/37 equality profile {'129:02': 10, '129:020': 10, '138:057': 12, '138:071': 12, '138:170': 12, '138:357': 12, '138:753': 12}
+619 620 fairness 75/83 support 75 83 low at high=1 27/35 slope 48/35 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:140': 12, '138:170': 12, '138:357': 12, '138:367': 12, '138:750': 12, '138:753': 12}
+independent response/DP agreement 88 root-directions x 36; complete root/cell sets 396 853
+packing 9 exactly at 611..614; first cap for k=6,7,8,9 disjoint =611; all budget floors 0..8/9 attain universal entropy lower at 611..812.
+validated 43875 individual physical paths; 117 distinct physical trees
+611 614 fairness 80/89 support 160 178 low at high=1 26/35 slope 54/35 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:357': 12, '138:781': 12}
+615 616 fairness 255/283 support 255 283 low at high=1 87/115 slope 168/115 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:357': 12, '138:753': 12}
+617 618 fairness 82/91 support 492 546 low at high=1 28/37 slope 54/37 equality profile {'129:02': 10, '129:020': 10, '138:057': 12, '138:071': 12, '138:170': 12, '138:357': 12, '138:753': 12}
+619 620 fairness 75/83 support 75 83 low at high=1 27/35 slope 48/35 equality profile {'129:02': 10, '129:020': 10, '138:071': 12, '138:140': 12, '138:170': 12, '138:357': 12, '138:367': 12, '138:750': 12, '138:753': 12}
+independent response/DP agreement 88 root-directions x 36; complete root/cell sets 396 853
+packing 9 exactly at 611..614; first cap for k=6,7,8,9 disjoint =611; all budget floors 0..8/9 attain universal entropy lower at 611..812.
+R96 two cold replays agree byte-for-byte with frozen files.

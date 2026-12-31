@@ -1,0 +1,3 @@
+# Reproducible public archive
+
+[R96-AUDIT.tar.gz](R96-AUDIT.tar.gz), 2,435,908 bytes, SHA-256 `265fdc872777a5b5fa0ccc8348aa37974bc1a9c69fc73c7b37987a08538ece82`, Git blob `2c3d4909ddfc8c50545301b2f920afd75d1a1c6e`. Four raw recovery pieces under `recovery-parts/` can be concatenated in order, after separately decoding each GitHub Contents base64 response. Check size and digest. Original and public double cold replays passed 19 output checks each; output manifest digest `e0ac8ce28cc7e2164746c836ba4fdb05975a8716e4db98f68efd9030df5d8ebd`. The archive contains all input and output artifacts, including the public R95 lineage. See REPRODUCE.md.

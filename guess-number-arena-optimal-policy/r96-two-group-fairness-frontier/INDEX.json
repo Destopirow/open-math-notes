@@ -1,0 +1,98 @@
+{
+  "all_third_roots": 396,
+  "board_names": 375,
+  "budgets_per_row": 36,
+  "dag_nodes": 993,
+  "detailed_roots": 11,
+  "distinguished_A": 12,
+  "dual_and_perturbed_directions": 8,
+  "entropy_envelope": {
+    "cap_range": [
+      611,
+      812
+    ],
+    "floor_range": [
+      "0",
+      "8/9"
+    ]
+  },
+  "hard_names": 45,
+  "independent_profile_rows": 88,
+  "literal_paths": 43875,
+  "packing": 9,
+  "packing_exact_cap": [
+    611,
+    614
+  ],
+  "parent_public_audit": "9d44df0c5f6032150810d6a25c8b9d79888128c6",
+  "physical_trees": 117,
+  "prices": {
+    "611": {
+      "U": 160,
+      "alpha": 9,
+      "beta": 70,
+      "canonical_high_loss_mass": "54/89",
+      "cap": [
+        611,
+        614
+      ],
+      "dual": 178,
+      "low_at_full_high": "26/35",
+      "p": "80/89",
+      "pareto_slope": "54/35",
+      "ticket_count": 38
+    },
+    "615": {
+      "U": 255,
+      "alpha": 14,
+      "beta": 115,
+      "canonical_high_loss_mass": "168/283",
+      "cap": [
+        615,
+        616
+      ],
+      "dual": 283,
+      "low_at_full_high": "87/115",
+      "p": "255/283",
+      "pareto_slope": "168/115",
+      "ticket_count": 38
+    },
+    "617": {
+      "U": 492,
+      "alpha": 27,
+      "beta": 222,
+      "canonical_high_loss_mass": "54/91",
+      "cap": [
+        617,
+        618
+      ],
+      "dual": 546,
+      "low_at_full_high": "28/37",
+      "p": "82/91",
+      "pareto_slope": "54/37",
+      "ticket_count": 38
+    },
+    "619": {
+      "U": 75,
+      "alpha": 4,
+      "beta": 35,
+      "canonical_high_loss_mass": "48/83",
+      "cap": [
+        619,
+        620
+      ],
+      "dual": 83,
+      "low_at_full_high": "27/35",
+      "p": "75/83",
+      "pareto_slope": "48/35",
+      "ticket_count": 39
+    }
+  },
+  "prior_native_signed_or_fixed_four_changed": false,
+  "remaining_B": 363,
+  "reproducible_frozen_outputs": 19,
+  "round": "R96",
+  "status": "private research freeze; root independent review pending",
+  "stock_cells": 853,
+  "title": "Two-population fairness frontier and scarce randomness at caps 611..620"
+}

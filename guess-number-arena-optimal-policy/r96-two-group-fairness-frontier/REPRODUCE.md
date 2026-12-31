@@ -1,0 +1,15 @@
+# Reproduce
+
+On Linux with C++17 (g++), Python 3.10+, bash, coreutils, tar and gzip, extract the archive and run:
+
+    bash cold.sh /tmp/r96-new-cold-audit
+
+Use a new scratch path. Two *separate* empty work trees are created and compared to each other and the frozen outputs. To perform one independent pass: `bash replay.sh /path/to/empty`; compare `out.sha256` with `cert/OUTPUTS.sha256`. Output dirs are left intact. No network, SciPy, solver, root access or external secrets are required. The slow stages regenerate the 146,700-row physical arity bank, the two clean-cell bounds, 853 stock-dependent cells over 396 roots, and eight selected local partition catalogs. Successful comparisons include exact per-target action/answer trajectories, not just a shared headline.
+
+**Pins and evidence.** `inputs/R95-AUDIT.tar.gz` is the exact 1,972,380-byte archived parent, SHA-256 3e3b7bb767d2ffccf66952fce7f58e32c76f90fa788c0bcdaab473dd169ca4e5. Nested SHA manifests through R86 are verified. The established early-root reduction and the pre-611/813 thresholds are pinned inherited results; their original implementations, independent checks and reconstruction instructions are included inside the archives. The default run newly rebuilds the parts needed for the 611–620 separation, not every obsolete parent optimization.
+
+**Files.** `inputs/dual*.txt` and `inputs/primal-*.json` are directions and complete reproducible policy instructions. `inputs/banks.tsv` lists projected mask and inclusive rank cutoff. `src/proof.py` runs two support oracles and joins capacity envelopes independently while verifying every supported root on the equality face. `src/build.py` and `src/literal.py` instantiate and replay physical trees independently of pricing. `cert/outputs/r96-results.json` is the human-readable primary table and face certificate. `allprofiles96.tsv` has exact-price named cell results and cumulative root results; `allind96.tsv` uses independently computed primitive returns and cumulative convolution. `catalog.sha256` identifies the deterministically regenerated catalogs. `cert/outputs/trajectories.jsonl.gz` records every name's action/response/stock trace on each distinct explicit tree. Trace records display remaining coins before a read; spent widths follow from the fixed initial inventory and the preceding read sequence. The compressed DAG is lossless.
+
+**Discovery is optional.** `discovery/` contains non-authoritative candidate-pricing / search scripts. A finite physical palette and HiGHS pricing guided candidates; a symbolic/rational solve repaired constants. No one should treat optimality of that palette, floating duals, solver stopping criteria or an unsuccessful packing search as a global theorem. Replay does not call that software. No new model API calls or paid services are needed.
+
+Frozen witness inventory: 117 distinct full physical trees (993 DAG nodes), 43,875 individual name paths, five lotteries including the reusable nine-ticket pack. Each empty-directory rebuild produces the same 19 checked outputs, plus regeneration hashes for the large intermediate catalogs.

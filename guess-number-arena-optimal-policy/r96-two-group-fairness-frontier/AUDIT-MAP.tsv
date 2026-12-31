@@ -1,0 +1,7 @@
+claim	evidence	scope
+four exact per-ticket plateaus	src/proof.py; inputs/dual*.txt; inputs/primal-{611,615,617,619}.json; cert/outputs/r96-results.json	unrestricted physical tickets; 611..620 only
+two-class Pareto line and forced third-root mass	METHOD sections 2-3; main directions and indicator perturbations; cert/outputs/allprofiles96.tsv	12 distinguished vs 363 remaining; probabilities per name
+full-stock paths	src/build.py; src/literal.py; cert/outputs/dag.json; cert/outputs/trajectories.jsonl.gz	all 375 per tree; 117 trees
+nine disjoint losses and initial entropy	METHOD section 4; inputs/primal-nine.json; literal certificates; R90 deterministic threshold	all 611..812 for lower entropy envelope up to 8/9; largest pack exactly 9 only 611..614
+raw mathematical prerequisites	inputs/R95-AUDIT.tar.gz with R94...R86 inside; PINS.tsv; INPUTS.sha256	first two physical gate reductions, early fairness and first perfect threshold
+rank tails and independent check	src/prepare-bank.py; inputs/banks.tsv; src/weighted.cpp; src/independent.cpp; cert/outputs/catalog.sha256	pooled and local catalogues, no global template restriction
