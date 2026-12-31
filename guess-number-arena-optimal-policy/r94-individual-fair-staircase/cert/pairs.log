@@ -1,0 +1,9 @@
+129:02 138:071 support 18 18 mass 23 upper 18/23
+129:02 138:357 support 37 37 mass 45 upper 37/45
+129:02 138:781 support 37 36 mass 45 upper 37/45
+138:071 138:357 support 37 37 mass 45 upper 37/45
+138:071 138:781 support 31 29 mass 38 upper 31/38
+138:357 138:781 support 37 36 mass 45 upper 37/45
+strictly positive total-278 supporting measure: exact equalization of every hard name in every optimum
+optimizer uses >=3 distinct third measurements modulo same-width reply-to-reply relabeling; 3 attained
+any optimum uses >= 32/139 mass on 38-positive hard tickets; only L071 at C >=609 can have 38

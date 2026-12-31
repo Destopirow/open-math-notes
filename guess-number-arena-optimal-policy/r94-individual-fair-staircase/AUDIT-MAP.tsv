@@ -1,0 +1,7 @@
+claim	input	check	expected
+ancestor	R93 public to R86	replay.sh	source pin, eight manifests
+legal paid bank	p86/inherited and local catalogs	replay.sh	146700, global high SHA, three pinned targeted catalogs
+global support	joint and four vector directions	src/{global.py,cell.cpp},p91/oracle	396 types / 853 cells / 97 feasible
+other support	six pair directions, dual sum	src/paircheck.py	<115/139 on all pairs; every hard coordinate positive
+cost anchors	all three feasible portfolios	src/{build,literal}.py	120 trees; 45,000 paths; 603/607/609 max costs
+hard capacity	new common-budget convolution	src/card.py	only surviving L071 can pay 38 at C>=609

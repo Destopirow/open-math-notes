@@ -1,0 +1,8 @@
+............
+primal-606.json cap 603 floor 18129/23729 tight 44 outside 1 all-hard-equal False
+hard average 90677/118645
+primal-608.json cap 607 floor 1009/1249 tight 43 outside 1 all-hard-equal False
+hard average 45829/56205
+primal-609.json cap 609 floor 115/139 tight 45 outside 1 all-hard-equal True
+hard average 115/139
+independent traces 45000 distinct tickets 120 all validated

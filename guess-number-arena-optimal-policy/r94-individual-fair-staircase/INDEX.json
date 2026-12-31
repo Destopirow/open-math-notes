@@ -1,0 +1,73 @@
+{
+  "round": 94,
+  "status": "independently AI-audited; not human peer reviewed",
+  "pin": [
+    "Destopirow/open-math-notes",
+    "d5fbdc40e0c3024042b0af7fc30dc87d027d245f",
+    "guess-number-arena-optimal-policy/r93-maximal-fair-face/R93-AUDIT.tar.gz",
+    "e594f8b0f629ac438c0f108e7f998ad6f98f5eb0",
+    "inputs/R93-AUDIT.tar.gz"
+  ],
+  "population": 375,
+  "prior_mass": 400,
+  "hard": 45,
+  "scope": "R86 conditional positive-name maximin; every ticket capped separately",
+  "values": {
+    "603..606": [
+      "18129/23729",
+      "18866/23729"
+    ],
+    "607..608": "1009/1249",
+    "609..610": "115/139"
+  },
+  "every_optimum_609_610": {
+    "hard_p": "115/139",
+    "min_third_inventory_types": 3,
+    "min_mass_on_38_hard_positive": "32/139",
+    "necessary_possible_types": [
+      "129:02",
+      "138:071",
+      "138:357",
+      "138:781"
+    ]
+  },
+  "trajectories": 45000,
+  "physical_trees": 120,
+  "fresh_search_quotient_preserves_width": true,
+  "global_input_cells": 853,
+  "considered_root_profiles": 396,
+  "jointly_nonempty_at_610": 97,
+  "tickets": {
+    "606": {
+      "max_actual_cost": 603,
+      "floor": "18129/23729",
+      "count": 44,
+      "costs": {
+        "585": "11624/23729",
+        "598": "6465/23729",
+        "601": "3584/23729",
+        "603": "2056/23729"
+      }
+    },
+    "608": {
+      "max_actual_cost": 607,
+      "floor": "1009/1249",
+      "count": 42,
+      "costs": {
+        "598": "262/1249",
+        "601": "28/1249",
+        "607": "959/1249"
+      }
+    },
+    "609": {
+      "max_actual_cost": 609,
+      "floor": "115/139",
+      "count": 38,
+      "costs": {
+        "598": "24/139",
+        "607": "614814/1456025",
+        "609": "589811/1456025"
+      }
+    }
+  }
+}
