@@ -1,0 +1,10 @@
+maxmiss a 747 B 460189 weight sum 89811 tilt 9 positive weights 41 finite root scalar supports 263
+maxmiss joint equality possible by price {585: ['138:187', '139:514'], 611: ['129:02', '129:020']} tail slack at 621 or higher 3698
+lower price difference to R92 at wrong side = ( -440 - -2619 s )/ 747
+minmiss a 249 B 153607 weight sum 31200 tilt 3 positive weights 40 finite root scalar supports 263
+minmiss joint equality possible by price {585: ['138:187', '138:314', '139:514'], 611: ['129:02', '129:020']} tail slack at 621 or higher 1022
+lower price difference to R92 at wrong side = ( 64 - 390 s )/ 249
+exact face 2179/2619 minimum mean C 1560533/2619 forced expensive mass 1093/2619
+exact face 5/6 minimum mean C 148408/249 forced expensive mass 211/498
+exact face 163/195 minimum mean C 1789/3 forced expensive mass 17/39
+Left of the face, strict additional price at least (291/83)*(2179/2619-p); right at least (130/83)*(p-163/195). Not asserted sharp outside.

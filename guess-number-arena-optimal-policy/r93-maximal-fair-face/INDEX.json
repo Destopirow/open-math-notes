@@ -1,0 +1,43 @@
+{
+  "round": 93,
+  "scope": "375-name R86 diagnostic board",
+  "success_segment": [
+    "2179/2619",
+    "163/195"
+  ],
+  "price_endpoints": [
+    "1560533/2619",
+    "1789/3"
+  ],
+  "mean_price": "(40911+10270*p)/83",
+  "expensive_masses": [
+    "1093/2619",
+    "17/39"
+  ],
+  "endpoint_tickets": [
+    42,
+    39
+  ],
+  "unique": 51,
+  "shared": 30,
+  "full_path_count": 24375,
+  "root_inventory_cells": 853,
+  "expensive_pair_edges": 25,
+  "expensive_missing_edges": [
+    [
+      2,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "cap610_exact": null,
+  "native_changed": false,
+  "certification": "independent AI audit, not human peer review"
+}

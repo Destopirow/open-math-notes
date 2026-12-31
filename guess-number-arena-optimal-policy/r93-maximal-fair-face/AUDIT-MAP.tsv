@@ -1,0 +1,7 @@
+assertion	certificate	source
+whole endpoint lotteries	inputs/endpoints.json, cert/dag.json, cert/literal.log	src/build.py, src/literal.py
+joint-budget support for 585..620	cert/minmiss-joint.tsv, cert/maxmiss-joint.tsv	src/prove.py
+all finite third-root support	cert/minmiss-planes.tsv, cert/maxmiss-planes.tsv	src/prove.py
+weighted clean/gap oracle	cert/{minmiss,maxmiss}-{clean,cells}.tsv	public R91 oracle.cpp, R92 paid.cpp
+paid catalogs and expensive graph	cert/c611.log, cert/c585a.log, cert/cap071.log, cert/exchange.log	public R91 catalog.cpp, src/exchange.py
+price rigidity at all interpolation points	inputs/R92-AUDIT.tar.gz	public R92 equality locus plus mean price

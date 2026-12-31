@@ -1,0 +1,6 @@
+minmiss 163/195 1789/3 17/39 39 41
+maxmiss 2179/2619 1560533/2619 1093/2619 42 44
+physical trajectories 24375 51 endpoint trees; 54 distinct catalog misses; 25 vulnerable edges
+minmiss full integer plane 249 153607 31200 263 roots; 36 cap prices tail 1022
+maxmiss full integer plane 747 460189 89811 263 roots; 36 cap prices tail 3698
+exact endpoints, separating global tilts and conditional compensation verified

@@ -1,0 +1,4 @@
+basis-exchange fails for the projection of 611-price R92 equality tickets onto their two misses: [0, 10] [2, 11] remove 0 allowed replacements from B: none.
+p 2179/2619 individual cheap-ticket success on all 32 other active names 543/763 mean cheap-ticket success on eight vulnerable 5437/6104 difference 1093/6104
+p 5/6 individual cheap-ticket success on all 32 other active names 204/287 mean cheap-ticket success on eight vulnerable 1027/1148 difference 211/1148
+p 163/195 individual cheap-ticket success on all 32 other active names 39/55 mean cheap-ticket success on eight vulnerable 397/440 difference 17/88
