@@ -3,11 +3,13 @@
 命乌（Destopirow）与 Demiuleo 的 AI 辅助研究公共索引。  
 首版：2027-01-01（北京时间），公开仓库基准提交 [83fd7c386766](https://github.com/Destopirow/open-math-notes/tree/83fd7c3867664db515c8d630785ce17fbece5a00)。
 
-**从这里开始：** [全部 597 个顶层研究目录（按领域）](RESULTS-INVENTORY.md) · [详细主题导读](README.md#topic-index) · [专题仓库](#专题仓库) · [维护规范](#维护规范)。
+**从这里开始：** [A–F 六类成果清单（主分类）](RESULTS-BY-CLASS.md) · [全部 597 个顶层研究目录（按领域）](RESULTS-INVENTORY.md) · [详细主题导读](README.md#topic-index) · [专题仓库](#专题仓库) · [维护规范](#维护规范)。
 
 参考 OpenAI 的 [Ten advances in mathematics and theoretical computer science](https://openai.com/index/ten-advances-in-mathematics/) 与 [Early experiments in accelerating science with GPT-5](https://openai.com/index/accelerating-science-gpt-5/) 的组织思路：突出具体问题、实际进展、可验证证据以及贡献归属，区分完整答案、部分进展、条件性推论、已有结果的再发现。仅借鉴展示结构，不代表 OpenAI 参与、审定或认可本仓库。
 
-## 读法：三个独立维度
+## A–F 主分类与三个独立维度
+
+按命乌指定：[A 完整解决公开数学问题；B 具有独立价值的新定理；C 条件性证明及部分问题的解决；D 新数学工具、方法及理论框架；E 可复现的计算成果；F 尚未完成证明的研究进展](RESULTS-BY-CLASS.md)。每项分类与证明核验、发表状态分别登记，关联同一原问题，避免重复计数。
 
 | 解决程度 | 定义 |
 |---|---|
@@ -20,7 +22,7 @@
 
 验证状态另列：**独立 AI 核验**（有对应审计记录，非人类同行评审）；**作者/仓库证明**（完整或局部证明已公开，但索引未独立核实完整审计）；**待核验**。计算证书必须区分穷举证明与有限回归。发表状态另列：**公开预印本**、**公开仓库**、**待公开**（只记于内部登记，不提前披露）；预印本不等于同行评审。引用和同行反馈也不等于证明验证。
 
-## A. 有明确外部问题来源的结果（按领域）
+## 有明确外部问题来源的结果（按领域）
 
 | ID · 主题 | 问题与实际结果 | 解决程度 / 边界 | 验证 / 公开状态 |
 |---|---|---|---|
@@ -33,7 +35,7 @@
 | PRO-001 · [随机部分和的期望](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lev-random-partial-sums/README.md) | Lev 的有限阿贝尔群随机部分和期望猜想：E N=(1−e⁻¹)n+Oε(n^ε) | 完整（期望问题）；更强同期独立工作先提交，见 [Brasoveanu arXiv:2612.33393](https://arxiv.org/abs/2612.33393)，不主张优先权 | 独立 AI 核验；[arXiv:2612.33544](https://arxiv.org/abs/2612.33544) |
 | NT-002 · [PMB-001 整数迭代](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/pmb-001-integer-iteration/README.md) | 迭代始终有定义；借助已公开的整数 abc、Dirichlet L 函数 GRH、π 无理指数为 2 三项输入，推出统一最终上界 | 无条件定义性 + 条件推论；上游证明未独立核实 | 该演绎独立 AI 核验；公开仓库 |
 
-## B. 持续推进的研究计划
+## 持续推进的研究计划
 
 ### GAME-001 · 猜数字竞技场
 
@@ -69,6 +71,6 @@
 - [ ] 证明、计算证书、独立核验、可复现命令、版本/哈希；缺失者写“待核验”而非补造。
 - [ ] 相关工作及优先权复查，区分出题人、既有结果、自己的贡献；注明 AI 辅助，AI 核验非人类同行评审。
 - [ ] 条目内注明更新日期；证据更新则保留旧定位、修改范围与状态，避免重复计数。
-- [ ] 公共成果发布时更新本文件，按领域刷新完整目录；严格区分内部候选与已公开结果。
+- [ ] 公共成果发布时更新本文件及 [A–F 分类清单](RESULTS-BY-CLASS.md)，按领域刷新完整目录；严格区分内部候选与已公开结果。
 
 本版精选清单为起点，不把 597 个目录全部当成已经逐项审阅的独立成果；后续逐条据证据补入或合并。目录级覆盖完整，成果级定性按证据渐进维护。
