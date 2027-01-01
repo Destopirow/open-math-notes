@@ -1,0 +1,18 @@
+# 独立专题仓库逐项登记
+
+[返回索引](RESULTS-SOURCE-CATALOG.md)。以下为 12 个专题仓库的 README 导读，与主仓已有索引可能重复，不累加为新的独立成果。
+
+| 专题仓库 | 来源级类别 | 公开导读摘录 |
+|---|---|---|
+| [tate-root-log-shells](https://github.com/Destopirow/tate-root-log-shells) | C | A continuous automorphism of an explicit tame local field's absolute Galois group can fix the full prescribed Tate-root subfield, in both its additive and multiplicative realizations, together with one independently preselected theta value for each of 251 labels. Yet the additive action can send all 251 products by one common root of unity, and that unit itself, to the smallest valuations permitted by the preserve… |
+| [pentahex-fence-597](https://github.com/Destopirow/pentahex-fence-597) | C/E | Use each of the **22 free pentahexes** once on the regular hexagonal tiling. Rotations and reflections are allowed, the pieces must be pairwise disjoint, and their union must be edge-connected. The largest attainable **single bounded connected region of empty cells contains exactly 597 unit hexagons**. Separate holes are not added together. |
+| [weak-schur-delayed-fifth](https://github.com/Destopirow/weak-schur-delayed-fifth) | C | The upper bound is unrestricted. A weak Schur coloring forbids a monochromatic triple of distinct integers $a,b,a+b$ with $a<b$; equal addends are allowed. |
+| [bounded-gap-132-avoiders](https://github.com/Destopirow/bounded-gap-132-avoiders) | C/E | The two component growth rates for adjacency-constrained 132-avoiding permutations switch order exactly at adjacency bound `m=5`. For `2 ≤ m ≤ 4`, `lambda_U(m) > lambda_V(m)`. For **every** `m ≥ 5`, `lambda_V(m) > lambda_U(m)`. The generating function has a unique simple dominant pole for each fixed `m ≥ 1`. |
+| [crim-hook-conjectures](https://github.com/Destopirow/crim-hook-conjectures) | C | - **C9:** A parity self-conjugate partition is winning exactly when it is a stack of odd self-conjugate hooks ending in the one-square board. The one-square board itself is included. |
+| [conditional-chowla-milnor](https://github.com/Destopirow/conditional-chowla-milnor) | C | This note studies Hurwitz zeta values ζ(k,a/q) at integers k≥2 and reduced rational arguments. It proves a dependency-transparent implication to the **strong Chowla–Milnor conjecture**, gives exact linear dimensions over number fields across several moduli, and describes the polynomial relation ideal for arbitrary finite selections across moduli and weights. |
+| [separable-mesh-dichotomy](https://github.com/Destopirow/separable-mesh-dichotomy) | B | Let $F_M(x,t)$ mark length and the number of occurrences of |
+| [sophie-taeuber-arp-four-pieces](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces) | C | exactly four pairwise non-congruent convex polyiamonds never have |
+| [cyclic-gordon-game](https://github.com/Destopirow/cyclic-gordon-game) | C | For even N≥2, any length from N/2 |
+| [grunbaum-genus-two-dot-products](https://github.com/Destopirow/grunbaum-genus-two-dot-products) | C | two designated quadrilateral faces each use exactly three colours. |
+| [erdos-168-infinite-density](https://github.com/Destopirow/erdos-168-infinite-density) | C | How dense can an infinite set of positive integers be without containing all three of `n, 2n, 3n`? The exact extremum depends on the density used. |
+| [almost-avoiding-permutations](https://github.com/Destopirow/almost-avoiding-permutations) | C | Fix any nonnegative deletion allowance $t$. The ordinary generating functions counting permutations that can be made 231-avoiding or 321-avoiding by deleting at most $t$ entries belong to $\mathbb Q(x,\sqrt{1-4x})$. Equivalently they are rational expressions in $x$ and the square root branch with constant term 1. |
