@@ -35,11 +35,9 @@
 | QI-001 · [量子测试分组最优性反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-partition-counterexample/README.md) | Arunachalam–Molina–Russo §5：五轮联合策略保两胜，但任何独立真分组失败 | 独审与 32 种测量结果复算；原秩一量子比特模型，另证五轮最小性 |
 | ALG-002 · [任意拓扑可实现单个谱角](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/spectral-angle-phase-closure/README.md) | Michel–O’Donncha–Basu §6 的谱角问题，在允许边权取任意实值、包括零的模型中给出多项式分类 | 独审；精确非零权及多特征值分配不属于此答案 |
 | PRO-001 · [有限阿贝尔群随机部分和期望](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lev-random-partial-sums/README.md) | Lev 期望猜想：E N=(1−e⁻¹)n+Oε(n^ε) | 独审，[arXiv:2612.33544](https://arxiv.org/abs/2612.33544)；**独立再证**，[Brasoveanu 2612.33393](https://arxiv.org/abs/2612.33393) 更强且更早提交，不计作优先发现 |
-
 | GEO-011 · [四维精确有理投影面积反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/d4-exact-rational-projection-area-counterexample/README.md) | Huang–Huh–Michałek–Wang–Wang arXiv:2505.08881v2 p.3 精确有理多面体猜想：给出 (3,2,1,1,2,3) 不可精确有理实现 | 独审；不否定实实现或共同正比例有理实现 |
 | COM-006 · [三元 Hamming 图忠实单位距交叉数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/ternary-hamming-unit-crossing-order/README.md) | Costa Silva Filho–Pegg Problem P1：严格忠实单位距离平面绘图交叉数 Θ(n² log n) | 独审；上界归原作者，保留严格绘图计数模型，非任意图的交叉数 |
 | PRO-004 · [有限 Markov 链一次充分长平稳访问](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-general-finite-upper/README.md) | Pemmasani arXiv:2611.14587v1 §5 的有限访问问题：任意不可约 n 状态链的精确访问计数律，在 N−1 > 40 n^4 n^(2n) + 2n 时决定全部主子式 | 独审；只解决充分固定长度存在性，界未最优，非单次随机样本 |
-
 | COM-007 · [近 231/321 避免的二次生成函数域](https://github.com/Destopirow/almost-avoiding-permutations/blob/main/README.md) | Brignall–Ekhad–Smith–Vatter Conjecture 11：任意固定删除额度下两类计数生成函数均属于 Q(x,√(1−4x)) | 独立数学核查；内禀组合注入 Problem 10 仍未解决 |
 | COM-008 · [有界间隔 132 的谱块切换](https://github.com/Destopirow/bounded-gap-132-avoiders/blob/main/README.md) | Mayama–Akita Problem P3：m=2,3,4 为 U 主导，所有 m≥5 为 V 主导 | 两种独立精确有限证书结合无限参数证明；严格增长的先前结果不重领 |
 | GAME-002 · [CRIM 的三个 hook 猜想](https://github.com/Destopirow/crim-hook-conjectures/blob/main/README.md) | Bašić–Gottlieb–Krnc §5.1 Conjectures 7–9：厚 hook meld、普通 hook stack 保败及 parity 自共轭胜态判定 | 独审；一般 boundary-word 判据归 Denyven，此处为三个推论，非全部 nimber |
@@ -60,7 +58,6 @@
 | PRO-002 · [Gaussian 配对能量的有限球壳极小化](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gaussian-pair-energy-shells/README.md) | 固定二阶矩的唯一极小分布由有限球壳组成，无需预设有界支撑；一维第一壳转变阈值精确 | 独审；高维一般锐转变仍开放 |
 | PRO-003 · [局部 Malliavin 下界反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/malliavin-terminal-covariance-counterexample/README.md) | 平滑有界漂移、单位扩散的标量方程有全部有限负矩，但局部协方差本质下确界为零 | 独审；只反驳 Banek v1 定理的必要性方向，不是充分性失效 |
 | GEO-009 · [带容差的局部序数简单形解码](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/robust-local-ordinal-simplex-coloring/README.md) | 明确正归一化容差下，所述局部平方距离比较可解当且仅当图可合法着色，并可舍入恢复着色 | 文档；一般精确 NP-hard 性已有来源，创新只在给出的稳健模板 |
-
 | ALG-004 · [Tate 根域与局部对数壳边界](https://github.com/Destopirow/tate-root-log-shells/blob/main/README.md) | 显式局部域中保持全根域及每个预选 theta 的 Galois 自同构同时达到 251 标签及公共单位根最小赋值；≥218 个单位可选 | 文档、有限算术校验；非 IUT 原比较的可容许性结论，不证明/反驳 abc |
 | COM-010 · [可分排列 mesh 代数/非 D-finite 二分](https://github.com/Destopirow/separable-mesh-dichotomy/blob/main/README.md) | 512 掩码有 396 代数、116 非 D-finite 的精确判据与每尺度最大值 | 独审；S105 已知，不声称剩余 11 帧简单标量闭式 |
 | GAME-003 · [Gordon 循环博弈终局谱](https://github.com/Destopirow/cyclic-gordon-game/blob/main/README.md) | 偶 N 的终局长度 N/2 至 N−1；奇 N≥9 为 (N−1)/2 至 N−2，其余小 N 例外；固定剩余尺寸的抽象终局计数另有公式 | 文档；不是最优胜者或素数阶 Isbell 猜想 |
@@ -79,7 +76,6 @@
 | GAME-001b · [R95 公平性阶梯](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/guess-number-arena-optimal-policy/r95-complete-low-cap-staircase/README.md) | 个体成本 cap 585–610 的最优共同成功概率九段全部精确 | 更广泛成本/原始全局目标另论 |
 | GAME-001c · [B17 无错彩票前沿](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/guess-number-arena-optimal-policy/codex63-window17-unrestricted-frontier/README.md) | 固定 86 名称四币后验，精确 U=min(δ,(38+13δ)/89)，0≤δ≤63/37 | 超出范围只有新上界；原博弈全局最优值仍未知 |
 | NT-005 · [Chowla–Milnor 条件性结果](https://github.com/Destopirow/conditional-chowla-milnor) | 指定假设下得到推论 | 按专题库明确假设，不当作无条件解决 |
-
 | NT-006 · [Erdős 168 的无限密度与刚性](https://github.com/Destopirow/erdos-168-infinite-density/blob/main/README.md) | 自然/下自然/上对数密度最优为 3/4，上自然最优 ρ 可与对数 3/4 同时达到；刚性与二尺度损失 | 独审；上自然最优本身先前已知；Erdős 168 主问题 ρ 无理性未证 |
 | COM-011 · [弱 Schur 第五色](https://github.com/Destopirow/weak-schur-delayed-fifth/blob/main/README.md) | 207≤WS(5)≤641；首 62 点至多四色限定下最大196；208 特定结构排除 | 全局精确值仍未知 |
 | GEO-013 · [Sophie Taeuber–Arp 四片最小缺陷](https://github.com/Destopirow/sophie-taeuber-arp-four-pieces/blob/main/README.md) | 缺陷一不可能，缺陷二 iff n=2m 且 x²−10m²=1；有一般下界 | 构造家族来源原论文/Claude Fable 5.2，新增必要性；其他边长最小差未全分类 |
@@ -117,7 +113,6 @@
 | COMP-008 · 五连六边形围栏 | [597 格构造 JSON](https://github.com/Destopirow/pentahex-fence-597/blob/main/layout597.json) 与 [排除 598 的独立论证入口](https://github.com/Destopirow/pentahex-fence-597/blob/main/proof-zh/exclude598_zh.md) | 本索引先登记可复现构造；最优性的完整核验另查论证，不以见证替代上界 |
 | COMP-009 · Puiseux 分解诊断 | [Node.js 精确有限诊断](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/exponential-puiseux-bf-atomicity/README.md)；辅助回归，不等同一般证明 | ALG-001 |
 | COMP-010 · 谱角分类复算 | [两份 Node.js 精确比较脚本](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/spectral-angle-phase-closure/README.md)；独立测试算法，有限回归不是全称证明 | ALG-002 |
-
 | COMP-011 · 近避免排列复算 | [独立枚举及原证明](https://github.com/Destopirow/almost-avoiding-permutations/blob/main/README.md)：字面三元模式到长度8，钩长计数、规范插入与 20 万以上标记输入核验 | COM-007；有限检查不代替一般证明 |
 | COMP-012 · 有界 132 有限谱证书 | [两份独立程序与 SHA256](https://github.com/Destopirow/bounded-gap-132-avoiders/blob/main/README.md)：m=2–49 有理分离及正整数向量，m≥50 另有解析证明 | COM-008 |
 | COMP-013 · 512 mesh 掩码复算 | [C++ 与独立 Python 枚举](https://github.com/Destopirow/separable-mesh-dichotomy/blob/main/README.md)：到长度10分布回归、独立字面枚举至7、极值验证 | COM-010 |
@@ -135,7 +130,6 @@
 | OPEN-005 · 根格完美码的完整素数幂猜想 | [密度零与相关障碍](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/root-lattice-anticodes/PRIMARY-DENSITY.md) | 尚不能对各具体非素数幂参数给出一般排除 |
 | OPEN-006 · Gaussian 球壳转变 | [有限壳及一维首次转变](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gaussian-pair-energy-shells/README.md) | 一般高维首次锐门槛、后续转变和精确壳数渐近未完成 |
 | OPEN-007 · 4-block 对应的一般公开问题 | [k=4 已证](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/minimum-degree-four-block/README.md) | k≥5 一般问题仍不由该论文解决 |
-
 | OPEN-008 · WS(5) 精确值 | [207≤WS(5)≤641](https://github.com/Destopirow/weak-schur-delayed-fifth/blob/main/README.md)；延迟第五色特例已闭合 | 全局 208–641 的可能值未消除 |
 | OPEN-009 · Erdős 168 极限无理性 | [无限密度与有限极限已知](https://github.com/Destopirow/erdos-168-infinite-density/blob/main/README.md) | ρ 是否无理仍未知 |
 | OPEN-010 · 双环面 Grünbaum | [两个分支排除](https://github.com/Destopirow/grunbaum-genus-two-dot-products/blob/main/README.md) | 双环面交替分支及一般简单双环面问题尚未解决 |
