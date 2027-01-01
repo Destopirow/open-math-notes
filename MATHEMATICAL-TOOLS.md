@@ -1,8 +1,8 @@
 # D 类：数学工具、方法及理论框架 / Mathematical toolkit
 
-命乌（Destopirow）· 德谬蕾（Demiuleo） · 2027-01-01 第二轮盘点。 [六类成果总表](RESULTS-BY-CLASS.md) · [历史工具来源 T01–T256](TOOLS-HISTORY.md) · [全部成果目录](RESULTS-INVENTORY.md)
+命乌（Destopirow）· 德谬蕾（Demiuleo） · 2027-01-01 第三轮盘点。 [六类成果总表](RESULTS-BY-CLASS.md) · [历史工具来源 T01–T256](TOOLS-HISTORY.md) · [全部成果目录](RESULTS-INVENTORY.md)
 
-**91 项已定位公开证据的可复用机制／模块，包含首版的 8 项和本轮新增的 83 项。** 本轮扫读公开基准提交 `83fd7c3867664db515c8d630785ce17fbece5a00` 的 597 个顶层研究目录（595 份 README、2 个没有标准 README 的目录），并回溯历史工具条目及 12 个独立公开数学专题仓库的导读。此处为经过机制与适用范围筛选的扩充清单，不表示已完整证明、查重或独立复核全部仓库，更不是 91 项经外部同行认证的首创。具有独立机制的同一框架扩展可以分项，但这不是互斥基本工具数量；已知技术的复用、新增机制及应用边界须分别说明。各来源保留自身的独立 AI 核查声明（非人类同行评议）和先例。未有充分依据者继续留在历史来源索引。
+**101 项已定位公开证据的可复用机制／模块，包含首版的 8 项、第二轮 83 项与第三轮 10 项。** 本轮扫读公开基准提交 `83fd7c3867664db515c8d630785ce17fbece5a00` 的 597 个顶层研究目录（595 份 README、2 个没有标准 README 的目录），并回溯历史工具条目及 12 个独立公开数学专题仓库的导读。此处为经过机制与适用范围筛选的扩充清单，不表示已完整证明、查重或独立复核全部仓库，更不是 101 项经外部同行认证的首创。具有独立机制的同一框架扩展可以分项，但这不是互斥基本工具数量；已知技术的复用、新增机制及应用边界须分别说明。各来源保留自身的独立 AI 核查声明（非人类同行评议）和先例。未有充分依据者继续留在历史来源索引。
 
 ## 首批登记（保留稳定编号）
 
@@ -124,6 +124,21 @@
 | TOOL-087 · [历史张量 ζ 的首返首极点修正](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/tensor-zeta-directional-first-pole-displacement/README.md) | 以 Schur/Feshbach 消元和首返指数差分离最邻极点趋近1的方向依赖首项。 | 分别针对互易、严格首返差、共同非负基等模型；非一般受限 JSR 算法。 |
 | TOOL-088 · [顶点倾斜森林谱的模块替换](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/vertex-tilted-forest-spectral-module-replacement/README.md) | 把非零 Laplacian 谱因子与统一邻居连接转换成可替换多项式模块，放大非识别族。 | 对称非负带权图与实际顶点倾斜；不声称一般图谱唯一性。 |
 | TOOL-089 · [Catalan 加权首返矩阵谱分离](https://github.com/Destopirow/bounded-gap-132-avoiders/blob/main/README.md) | 高维状态块化为低维首返矩阵，用统一 Catalan 权证书把无限参数谱比较和有限证书衔接。 | 指定 132 避免块、固定 adjacency m；一般谱归约非自动。 |
+
+## 第三轮补登记：图论、代数、概率与逆谱
+
+| ID / 工具 | 可复用机制 | 已证适用范围与边界 |
+|---|---|---|
+| TOOL-092 · [中心环面相位修复](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/centered-toroidal-core-four/README.md) | 把椭圆体复相关矩阵的秩/相位条件组合成全局中心半径约束，并跟踪 SIC 等号轨道 | 四阶复相关矩阵；非一般维数的 Grothendieck 常数 |
+| TOOL-093 · [切点所有权与局部可扰动证据](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/block-graph-property-p/README.md) | 借块树与切点所有权实现边/三角形分解判据，构造能用对角变量调节的逆零对角证据 | 有限简单块图；因子判据本身已有 |
+| TOOL-094 · [对称双随机凹变换矩阵](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/entropy-vector-majorization/README.md) | 从凹函数的割线差商显式构造对称双随机矩阵实现归一化主序 | 有限概率向量、f 非负凹且 f(0)=0 |
+| TOOL-095 · [Laplace 迅变时间窗判据](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/graphon-laplace-connectivity-window/README.md) | 以度 Laplace 变换的迅变、倾斜弹性与低度质量等价刻画随机图过程的乘法时间窗 | 规定图核连通、低度尾 o(t)；非其它性质的普适窗口 |
+| TOOL-096 · [Artin–Gorenstein 退化分支抬升](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gvd-degenerate-condition-redundancy/README.md) | 用局部 Artin–Gorenstein 自内射性结合逐分支平坦退化推出等根分支重合及递归条件冗余 | GVD 规定替换条件；非任意 CM 理想 |
+| TOOL-097 · [Radon 联合投影矩阻碍](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/square-magnitude-first-variation/README.md) | 方向逐点最优的有符号投影测度必须共享由原测度二阶矩给出的二次型，从不兼容性推出严格联合能量差 | 欧氏平方 magnitude 初始斜率；不是任意凸体完整 magnitude 公式 |
+| TOOL-098 · [行列式活跃边界分块的直接铅笔下界](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/absolute-ppt-minimum-direct-pencil/README.md) | 构造各不同行列式类独立活跃的光滑代数边界片，迫使任意直接矩阵铅笔具有必要因子与最小阶数 | 绝对 PPT 谱直接仿射 Hermitian 判定；不推 SDP lift 下界 |
+| TOOL-099 · [成对谱域高度消去](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-polynomial-visit-upper/README.md) | 完整 resolvent 部分分式处理重特征值，成对比较置于子域而非全分裂域控制高度，用消去证明多项式观测门槛 | 全体有限不可约链精确一次计数；区分 TOOL-067 高阶局部接触方法 |
+| TOOL-100 · [有色压缩有限模板优化](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/transversal-factor-templates/README.md) | 保持禁止彩色同态与密度的 Zykov 克隆、孪生类压缩，把渐近横截因子问题压到有限代数模板 | 固定有限 F；经典克隆原理归前作，非高效算法 |
+| TOOL-101 · [有序需求 Hall 转移](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/split-double-star-domatic/README.md) | 将有序行差控制变成未获指定颜色的点对需求，每个未用种子限制需求度，通过 Hall 匹配一次补齐 | 分裂图 clique/independent 结构；非一般支配分解 |
 
 ## 维护
 
