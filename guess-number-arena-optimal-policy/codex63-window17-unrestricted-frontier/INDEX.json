@@ -1,0 +1,72 @@
+{
+  "archive": "B17-PUBLIC-REPLAY.zip",
+  "bytes": 231465,
+  "sha256": "eb07d6edd7e711ed4cced6480f2f50094e696a268aef0a590590c2e388c8f0a4",
+  "parts": [
+    {
+      "file": "B17.recovery.01.b64",
+      "sha256_text": "26e35988cb442524074c959979424f02bf5409b25fd4f9840502c101e0f5dc5b",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.02.b64",
+      "sha256_text": "e22f96a72d064f5598307e240fe845d19554c43704c09c171fe0c9df277fde8b",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.03.b64",
+      "sha256_text": "e546f5d9fb2b7aab83ccfc050264b389c76eed9a9d9a36753c9b5d619c276bd1",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.04.b64",
+      "sha256_text": "0361934fb18487c2320eba2a80dacd0a07f89c657017291e06829e36e8c757f3",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.05.b64",
+      "sha256_text": "178faa6c08b9815711d64cd24c4c94841d17f6bdefa38d4ee9e8d754f62b2ad8",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.06.b64",
+      "sha256_text": "f57076678456c2e764e03f3fd9de74598f13c22ec7e962a65e611089c319f81d",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.07.b64",
+      "sha256_text": "ce7ea08e9873da3f3e581eb58221a4351084ebc8a54c69ea95be5dc3e8977c02",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.08.b64",
+      "sha256_text": "fe5475cf94367aac7fd2e5562db413a8b555da5e4c9660aa0ed85b41df195407",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.09.b64",
+      "sha256_text": "6e2b52d3b79d7cd124970916316ccdc10a3a9a7cc967ad8e72199a54898fbd9e",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.10.b64",
+      "sha256_text": "b119f481d3d086151f88f31251488344d88da7acd7a973dc1611503a450f28df",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.11.b64",
+      "sha256_text": "71cde468bae0b02788e024f7e3732078c9a958941ee0abb5b40be358357544b2",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.12.b64",
+      "sha256_text": "d6e432b5191ae552a7c4a4de1eaef3c048f043654921ab7cec2118f6c16d4214",
+      "length": 24000
+    },
+    {
+      "file": "B17.recovery.13.b64",
+      "sha256_text": "5b29bedd9d942b6413184e77e193e05f83c0309e3ccd48d10d2e703e0dd6050c",
+      "length": 20620
+    }
+  ]
+}
