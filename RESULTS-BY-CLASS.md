@@ -3,6 +3,8 @@
 命乌（Destopirow）· 德谬蕾（Demiuleo）。2027-01-01 首版，依据已公开的证明、审计、计算证书和问题来源整理。  
 [研究成果总览](RESULTS.md) · [按学科的全部 597 个顶层目录](RESULTS-INVENTORY.md) · [基准提交](https://github.com/Destopirow/open-math-notes/tree/83fd7c3867664db515c8d630785ce17fbece5a00)。
 
+本轮登记数量：A 14 条（其中独立再证 1 条），B 8 条，C 10 条，D 68 条，E 10 条，F 7 条；类别可交叉，其他类别仍是阶段性登记，不可直接相加当作定理数。
+
 ## 分类标准
 
 | 类别 | 定义 | 入类条件 |
@@ -16,7 +18,7 @@
 
 主分类按**具体贡献**而非仓库目录决定。A/B/C 分别描述证明结果，D/E 可记录同一问题另有独立价值的工具或计算证书，F 是未闭合的目标。后面表中若有关联，列出主问题 ID；不将同一定理、证明附件、复算以及 F→C→A 的状态迁移重复累计为独立数学问题或新发现。已有/更早结果的再发现只作独立复核标记，不冒充新定理。
 
-证据标识：**独审**＝独立 AI 审核（非人类同行评议）；**文档**＝公开证明或结论已定位，本轮未逐项检查完整审计；**证书**＝有公开可复现计算材料。新颖性以所列来源及文献比较为限，不等于全面优先权认证。此为首批成果级登记，不是对 597 个目录逐一做完的定理论文审计。
+证据标识：**独审**＝独立 AI 审核（非人类同行评议）；**文档**＝公开证明或结论已定位，本轮未逐项检查完整审计；**证书**＝有公开可复现计算材料。新颖性以所列来源及文献比较为限，不等于全面优先权认证。2027-01-01 第二轮已完成 597 个顶层目录的来源扫读和 D 类扩编；仍不是对全部目录逐项完成的数学证明审计。
 
 ## A 类：完整解决公开数学问题
 
@@ -33,6 +35,10 @@
 | QI-001 · [量子测试分组最优性反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-partition-counterexample/README.md) | Arunachalam–Molina–Russo §5：五轮联合策略保两胜，但任何独立真分组失败 | 独审与 32 种测量结果复算；原秩一量子比特模型，另证五轮最小性 |
 | ALG-002 · [任意拓扑可实现单个谱角](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/spectral-angle-phase-closure/README.md) | Michel–O’Donncha–Basu §6 的谱角问题，在允许边权取任意实值、包括零的模型中给出多项式分类 | 独审；精确非零权及多特征值分配不属于此答案 |
 | PRO-001 · [有限阿贝尔群随机部分和期望](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lev-random-partial-sums/README.md) | Lev 期望猜想：E N=(1−e⁻¹)n+Oε(n^ε) | 独审，[arXiv:2612.33544](https://arxiv.org/abs/2612.33544)；**独立再证**，[Brasoveanu 2612.33393](https://arxiv.org/abs/2612.33393) 更强且更早提交，不计作优先发现 |
+
+| GEO-011 · [四维精确有理投影面积反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/d4-exact-rational-projection-area-counterexample/README.md) | Huang–Huh–Michałek–Wang–Wang arXiv:2505.08881v2 p.3 精确有理多面体猜想：给出 (3,2,1,1,2,3) 不可精确有理实现 | 独审；不否定实实现或共同正比例有理实现 |
+| COM-006 · [三元 Hamming 图忠实单位距交叉数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/ternary-hamming-unit-crossing-order/README.md) | Costa Silva Filho–Pegg Problem P1：严格忠实单位距离平面绘图交叉数 Θ(n² log n) | 独审；上界归原作者，保留严格绘图计数模型，非任意图的交叉数 |
+| PRO-004 · [有限 Markov 链一次充分长平稳访问](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-general-finite-upper/README.md) | Pemmasani arXiv:2611.14587v1 §5 的有限访问问题：任意不可约 n 状态链的精确访问计数律，在 N−1>40n⁴n²ⁿ+2n 时决定全部主子式 | 独审；只解决充分固定长度存在性，界未最优，非单次随机样本 |
 
 ## B 类：具有独立价值的新定理
 
@@ -66,16 +72,19 @@
 
 ## D 类：新数学工具、方法及理论框架
 
-| ID / 工具 | 可复用方法 | 适用范围与关联 |
-|---|---|---|
-| TOOL-001 · [原始法向格多面体支架](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/convex-ehrhart-periods/primitive-normal-lattice-scaffold.md) | 用长原始整法向和局部格坐标将有限有理帽组合进凸支架，Ehrhart 准多项式可按模多项式相加 | 有明确帽条件；GEO-001 的几何构造工具 |
-| TOOL-002 · [相位等式强制传播](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/spectral-angle-phase-closure/README.md) | 饱和之后对自由相位作通用选择，实现可行行的光谱约束 | 任意拓扑实权及指定支持；ALG-002/003 |
-| TOOL-003 · [线性 Frobenius 核判据](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/blind-paired-ray-normal-calibration/README.md) | 用真实成对方向的微分场和恒定度量合同把盲标定转化为线性核 | 光滑正曲率及规定框架；GEO-006，不是有限样本形状定理 |
-| TOOL-004 · [指数标签合成](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/integer-box-optimum-multiplicity/README.md) | 用素数指数标签迫使参数分组，独立最优解重数相乘 | 整数盒目标及特定缩放假设；GEO-007 |
-| TOOL-005 · [纯素数幂阶掩码零点](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/root-lattice-anticodes/PRIMARY-DENSITY.md) | 对有限平移瓷砖体积的每个素因子分别构造对应纯素数幂阶零点，无需补集周期性 | 平移瓷砖阻碍问题；NT-004 |
-| TOOL-006 · [corner-flow 角流泛函](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/corner-flow-fineness/README.md) | 将有理填充和转角/边关联起来，获得 fineness 及 ℓₚ 边界反例 | COM-005，保留已知角 fineness 理论与格流构造的归属 |
-| TOOL-007 · [物理策略逐名称支配的门规范形](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/guess-number-arena-optimal-policy/r89-gate-normal-form/README.md) | 把全部可行首次提问约化到一个 GREEN 4860/c2，不增加诊断成本，也不损失任何正收益名称 | 规定物理诊断模型；不适用于带符号收益的一般策略；GAME-001a |
-| TOOL-008 · [凸体支持观测与 Waring 秩门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/convex-support-packets-waring-rank/README.md) | 将指定有限维先验的识别问题转化为复 Waring 秩、将实稳定问题转化为实典型秩 | 真实注册方向片段与特定先验；不声称新的 Waring 秩分类 |
+**[完整工具主目录（68 个可复用机制／模块）](MATHEMATICAL-TOOLS.md)** · [历史 T01–T256 来源索引](TOOLS-HISTORY.md)。首版 8 项保留原 TOOL 编号，新增 TOOL-009–068；独立机制、可复用的扩展模块及具体应用区别登记。历史 256 条来源均已定位，但不当成 256 个独立新工具。
+
+| 分组 | 当前登记项 |
+|---|---:|
+| 首批工具（保留编号，未按领域拆分） | 8 |
+| 代数、组合与算术转移 | 15 |
+| 有限决策、动态规划与量子信息 | 13 |
+| 凸几何、实代数与体积算法 | 11 |
+| 概率、解析与逆问题 | 15 |
+| 谱理论、图与随机过程 | 6 |
+| 合计 | 68 |
+
+[逐项查看机制、数学适用域与公开证明来源 →](MATHEMATICAL-TOOLS.md)
 
 ## E 类：可复现的计算成果
 
