@@ -38,7 +38,7 @@
 
 | GEO-011 · [四维精确有理投影面积反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/d4-exact-rational-projection-area-counterexample/README.md) | Huang–Huh–Michałek–Wang–Wang arXiv:2505.08881v2 p.3 精确有理多面体猜想：给出 (3,2,1,1,2,3) 不可精确有理实现 | 独审；不否定实实现或共同正比例有理实现 |
 | COM-006 · [三元 Hamming 图忠实单位距交叉数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/ternary-hamming-unit-crossing-order/README.md) | Costa Silva Filho–Pegg Problem P1：严格忠实单位距离平面绘图交叉数 Θ(n² log n) | 独审；上界归原作者，保留严格绘图计数模型，非任意图的交叉数 |
-| PRO-004 · [有限 Markov 链一次充分长平稳访问](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-general-finite-upper/README.md) | Pemmasani arXiv:2611.14587v1 §5 的有限访问问题：任意不可约 n 状态链的精确访问计数律，在 N−1>40n⁴n²ⁿ+2n 时决定全部主子式 | 独审；只解决充分固定长度存在性，界未最优，非单次随机样本 |
+| PRO-004 · [有限 Markov 链一次充分长平稳访问](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-general-finite-upper/README.md) | Pemmasani arXiv:2611.14587v1 §5 的有限访问问题：任意不可约 n 状态链的精确访问计数律，在 N−1 > 40 n^4 n^(2n) + 2n 时决定全部主子式 | 独审；只解决充分固定长度存在性，界未最优，非单次随机样本 |
 
 ## B 类：具有独立价值的新定理
 
