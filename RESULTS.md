@@ -3,7 +3,7 @@
 命乌（Destopirow）与 Demiuleo 的 AI 辅助研究公共索引。  
 首版：2027-01-01（北京时间），公开仓库基准提交 [83fd7c386766](https://github.com/Destopirow/open-math-notes/tree/83fd7c3867664db515c8d630785ce17fbece5a00)。
 
-**从这里开始：** [A–F 六类成果清单（主分类）](RESULTS-BY-CLASS.md) · [全部 597 个顶层研究目录（按领域）](RESULTS-INVENTORY.md) · [D 类数学工具（68 项）](MATHEMATICAL-TOOLS.md) · [历史 T01–T256](TOOLS-HISTORY.md) · [详细主题导读](README.md#topic-index) · [专题仓库](#专题仓库) · [维护规范](#维护规范)。
+**从这里开始：** [A–F 六类成果清单（主分类）](RESULTS-BY-CLASS.md) · [全部 597 个顶层研究目录（按领域）](RESULTS-INVENTORY.md) · [D 类数学工具（91 项）](MATHEMATICAL-TOOLS.md) · [历史 T01–T256](TOOLS-HISTORY.md) · [详细主题导读](README.md#topic-index) · [专题仓库](#专题仓库) · [维护规范](#维护规范)。
 
 参考 OpenAI 的 [Ten advances in mathematics and theoretical computer science](https://openai.com/index/ten-advances-in-mathematics/) 与 [Early experiments in accelerating science with GPT-5](https://openai.com/index/accelerating-science-gpt-5/) 的组织思路：突出具体问题、实际进展、可验证证据以及贡献归属，区分完整答案、部分进展、条件性推论、已有结果的再发现。仅借鉴展示结构，不代表 OpenAI 参与、审定或认可本仓库。
 
