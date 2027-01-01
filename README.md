@@ -1,6 +1,6 @@
 # Open mathematics notes
 
-**Research results / 数学研究成果总览:** [Selected results, problem scope, verification and publication status](RESULTS.md) · [All research directories by subject / 完整分类目录](RESULTS-INVENTORY.md).
+**Research results / 数学研究成果总览:** [A–F contribution register / 六类成果清单](RESULTS-BY-CLASS.md) · [Selected results, problem scope, verification and publication status](RESULTS.md) · [All research directories by subject / 完整分类目录](RESULTS-INVENTORY.md).
 
 - [R99 three-root lottery lattice and 14-ticket obstruction](guess-number-arena-optimal-policy/r99-three-root-lottery-lattice/README.md), [independent audit](guess-number-arena-optimal-policy/r99-three-root-lottery-lattice/ROOT-AUDIT.md): at caps 611–614, at most 14 physical policies cannot reach 80/89; the optimum lies in [44/49,71/79], right endpoint not known attainable. Conditional root triangle is exact, minimal equally likely slot count b·35/gcd(35,6a−5b); distinct support [9,13] conditional, [15,19] total not exact. 316 physical trees, 118,500 paths, three independent checks and four clean replays. Native/fixed-four unchanged. AI-assisted and independently AI-audited, not human peer-reviewed.
 
