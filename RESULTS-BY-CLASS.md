@@ -3,7 +3,7 @@
 命乌（Destopirow）· 德谬蕾（Demiuleo）。2027-01-01 首版，依据已公开的证明、审计、计算证书和问题来源整理。  
 [研究成果总览](RESULTS.md) · [按学科的全部 597 个顶层目录](RESULTS-INVENTORY.md) · [基准提交](https://github.com/Destopirow/open-math-notes/tree/83fd7c3867664db515c8d630785ce17fbece5a00)。
 
-本轮登记数量：A 37 条（含先前同阶/独立再证条目；CRIM 一条含三个猜想），B 16 条，C 20 条，D 101 条，E 18 条，F 14 条；类别可交叉，其他类别仍是阶段性登记，不可直接相加当作定理数。
+全仓盘点正式登记数量：A 48 条（含明确标注的独立再证及同阶结果），B 61 条，C 61 条，D 154 条，E 27 条，F 23 条。类别可以交叉，不可直接相加当作独立定理数。[全部来源逐项登记](RESULTS-SOURCE-CATALOG.md)及[六类全来源检索](RESULTS-SOURCE-BY-CLASS.md)覆盖基准全部研究目录，候选证据不计入上述正式编号。
 
 ## 分类标准
 
@@ -62,6 +62,17 @@
 | QI-005 · [量子图最短边不可由谱确定](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/quantum-graph-finite-zeta/SIMPLE-SHORTEST-EDGE.md) | Kurasov Problem 36：同一无自环、无平行边简单组合图，两种标准 Kirchhoff 度量完全同谱而最短边为 1 与 2 | 文档；即便给组合图和圈周长也不够，不称全部同谱图分类 |
 | COM-017 · [任意固定图 F 的渐近横截因子阈值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/transversal-factor-templates/README.md) | McGuigan Q7.2：将任意有限 F 渐近 F-factor traversal 阈值化为有限显式代数优化；另有 C₅ 精确极限 1/2 | 文档；[C₅ 独审特例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/transversal-c5-factors/README.md) 归同原问题，不双计；不声称通用闭式或有限 r 精确阈值 |
 | GEO-017 · [非全等多三角形分割亚线性缺陷](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/taeuber-arp-sublinear-defect/README.md) | Roldán Q10.3：n≥4096³ 的构造给缺陷≤238n^(5/6)，故 o(n) | 独审；同阶结论 He 更早，登记显式常数与独立构造，不计首解优先权 |
+| COM-024 · [插入覆盖序列的确定性寻址](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/addressable-insertion-covering-sequences/README.md) | Pham–Ta–Vu §6：固定 q,R，最优长度阶 qⁿ/nᴿ 的循环字有多项式描述、确定性多项式位时间定位目标和读取任意窗口 | 独审；领先常数仍开，非打印整条指数长字 |
+| QI-008 · [完美秩一量子对冲的最大纠缠规范形](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-pure-rank-one-normal-form/README.md) | AMR §5 确定性模型：纯态准备、秩一成功测量可替成最大纠缠准备而保留上闭胜事件；支持匹配时仅需广义特征值两个端点 | 独审；可改变测量，非固定测量或非完美概率 |
+| PRO-009 · [均衡着色随机游走的精确可达域](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/balanced-transit-polytope/README.md) | Williams §3 长步问题：固定度与步长，可达红蓝留存概率恰为有效有理多边形的有理点；连通宿主给出内部及原点 | 独审；普通随机游走，非简单路径；附四步三度精确证书 |
+| PRO-010 · [Occil 双指数 Bernoulli factory](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/bernoulli-factory-double-exponential/README.md) | PD：对 p∈[0,1]、m≥0、0<k<e 有理，精确模拟 exp(−[exp(m+p)−k(m+p)])，期望少于8次偏币及1000公平位 | 独审；允许公平辅助位，不声称无辅助或最坏时间 |
+| ALG-007 · [Gaussian 主子式不等式锥非半代数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gaussian-minor-cone-real-nonsemialgebraic/README.md) | Boege–Bouthat Theorem D 后系数域问题：n≥4 实正定矩阵对数主子式有效线性不等式锥，即使用任意实系数多项式也非半代数 | 独审；有理系数情形归前作，非离散熵锥 |
+| QI-009 · [XS 稳定子态全切割反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/xs-entanglement-21/README.md) | Ni–Buerschaper–Van den Nest 式119后问题：21量子位 XS 态不存在一个 Pauli 态匹配全部二分 Schmidt 秩 | 独审；外层四能级态及 Fano 障碍归 Song–Cao，不宣称最小量子位 |
+| PRO-011 · [森林 hard-core 谱隙的精确门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/tree-hardcore-threshold/README.md) | Chen–Yang–Yin–Zhang 谱隙阈值：λ*=(1/√5)/(1−1/√5)^6，低于时一致谱独立及 Θ(1/n)，达到或超过时均失效 | 独审；单点 heat-bath，非总变差混合或一般图 |
+| NT-008 · [一维非负多格共同铺砌的线性阻碍](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/multi-lattice-tilings/QUESTION-6.md) | Kolountzakis–Papageorgiou Q6 否定：N 个不同周期的非负共同铺砌函数支撑直径 ≥ N min aⱼ/2 | 文档；既有 Logan 零点定理作为输入，非支撑测度或 Q3 |
+| NT-009 · [有限域首一多项式 primitive-set 不等式](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/primitive-polynomials-over-finite-fields/README.md) | Gómez-Colunga–Kavaler–McNew–Zhu Conj.7.2：所有首一不可约多项式唯一最大化 Erdős 和；对任意指定不可约因子子集亦成立 | 公开自含证明；不主张优先发现，既有相关工作/未公开证明报告注明 |
+| COM-033 · [平面图覆盖时间三个常数的反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/planar-cover-time-degree-counterexamples/README.md) | Dembo–Peres–Rosen–Zeitouni §9(3)：最大度3、4、6各有反例，极限分别 5√5/(9π)、9√3/(16π)、2/(3π) | 独审；不否定正的普适下界或指定规则格点 |
+| GEO-033 · [三点多重集的精确投影门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/three-point-projection-threshold/README.md) | 实 k 维 2k 个泛型方向识别全部三点多集（含重数） | 独审；2k−1 下界及 k≤4 先例归 Lester–Sørensen；非稳定性 |
 
 ## B 类：具有独立价值的新定理
 
@@ -86,6 +97,51 @@
 | COM-018 · [弱无和集的奇偶渐近常数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/weak-sum-free-parity/README.md) | W(2n+δ)=Cδ·2^n+O(2^(N/2−N/1000))，给指数收敛常数级数与 C₁>C₀+2 | 文档；计所有弱无和子集，非极大集或五色问题 |
 | COM-019 · [块图 property (P) 分类](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/block-graph-property-p/README.md) | 块图有逆矩阵对角为零的规定支持对称可逆证据 iff 顶点可分解成边与三角形，线性算法和可扰动见证 | 独审；原因子判据为已知；Raickwade 猜想仅块图子类，另见 C |
 | COM-020 · [分裂图 property (P) 分类](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/split-graph-property-p/README.md) | 反复删除叶及邻点后余图空或无孤点 iff 有规定支持的逆零对角见证；适格分裂种子加边保 (P) | 独审；加边结论不覆盖一般种子 |
+| COM-025 · [变秩 Turán 系统的可寻址构造](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/addressable-growing-rank-turan/README.md) | 3≤r<n 时确定性描述比既有存在系数至多大 e^(1/n)，计数、rank/unrank 与覆盖寻址关于 n 的值为统一多项式 | 独审；非二进制输入长度多项式，既有模板归前作 |
+| ALG-008 · [互易张量转移的最近极点前因子](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/adjoint-reversal-zeta-polar-prefactor/README.md) | 反向边矩阵互为转置、最大范数边顶奇异值简单时，偶阶对称幂最近极点前因子由奇异方向匹配图控制并指数收敛 | 独审；两正三态同容量异前因子，非任意矩阵元或奇阶 |
+| COM-026 · [交替色 Hamilton 路径窗口和识别](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/alternating-colour-path-sum-tomography/README.md) | 平衡双色 k 个名称，ℓ=k−m+1 时，所有交替路窗口和精确识别 iff ℓ 奇且 ℓ=1 或 ℓ 不整除 k | 独审；p>2 一般分类开放 |
+| GEO-019 · [各向异性 Brownian 单球壳二阶矩反演](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/anisotropic-brownian-single-shell-exit-tensor/README.md) | 固定已知单位球、无漂移常 SPD：首退出时一阶均值只见 trace，二阶矩单壳可恢复整个张量 | 独审；注册起点与固定球，非随机时钟 |
+| PRO-012 · [匿名 Grassmann 行列式谱反演](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/anonymous-grassmann-determinant-spectral-inverse/README.md) | Haar Grassmann 压缩行列式的分布奇点用于恢复 SPD 谱：一般对数谱属显式泛型集合（n=2k 有对偶倒数歧义），n=4,k=2 去除泛型假设 | 独审；见原文重根与观测假设，无优先权保证 |
+| COM-027 · [四通道二值层析最小歧义](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/binary-carry-tomography/README.md) | 有限阿贝尔群阶 N、最小素因子 h，四个非零中心脊分量的差支撑最少 N³(1−h⁻²)/3，极值由单个 h 阶商的平衡进位刻画 | 独审；已指定数字代表的素数情形归 Alon，不允许省掉通道 |
+| ALG-009 · [二元惯性覆盖 Kodaira 门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/binary-inertia-kodaira-threshold/README.md) | 初始一般型分支数 M=2d+3，交平坦权及权一平坦张成确定 Kodaira 维数 | 独审；分支图固定时可因惯性标签置换而不同 |
+| PRO-013 · [固定多重碰撞概率的生日极值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/birthday-fixed-multicollision/README.md) | k≥3，抽 n 次至少 k 重碰撞概率最小为 Bin(n,q^(1/k)) 尾；极值为一原子与无原子余量 | 公开证明；纯离散时相同下确界，通常不可达；不是首个二重碰撞结果 |
+| GEO-020 · [三偏置盲单调支持校准](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/blind-support-calibration-offset-overlap/README.md) | 已知偏移 0<a<b、a/b 无理，支撑值域宽 ≥b 则精确确定至常数；低于有别名，解析校准任意正宽可行 | 独审；Fine–Wilf 机制归前作，无噪声或离散方向保证 |
+| PRO-014 · [Boolean 圆盘随机模型的半径运输锐率](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/boolean-disk-void-radius-stability/README.md) | 固定正半径和强度区间，两点空洞概率稳定地给强度误差 O(δ) 及半径 W₁ 误差 Θ(δ^(2/5)) | 独审；精确总体概率，非有限样本估计或一般颗粒 |
+| GEO-021 · [均匀正曲率中心对称亮度锐估计](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/brightness-uniform-nonperturbative-symmetric-sharp-two-thirds/README.md) | 固定 C^{2,1} 上界及正曲率下界，无需近球，Hausdorff ≤ C 亮度 L² 误差^(2/3)，指数锐 | 独审；中心对称注册模型，先前一般稳定性归 Campi 等 |
+| GEO-022 · [平移并的中心对称悬挂构造](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/centrally-symmetric-translate-suspension/README.md) | 固定凸体、有限平移族的悬挂可由高一维固定中心对称体的平移并实现至同伦 | 文档；附加平移数固定，非任意空间嵌入 |
+| GEO-023 · [手征随机点云联合锚的维数门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/chiral-dependent-point-cloud-anchors/README.md) | d−1 个联合锚可完全混淆，d 个锚名单的恢复有匹配上界 | 独审；以正文的真实随机有限点云和远锚模型为限 |
+| ALG-010 · [交换正对角多 Gram 的有理 SDP 普适性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/commuting-diagonal-multi-gram-sdp-universality/README.md) | 多个共同向量的二次 Gram 约束即使各度量正对角且交换，也能编码任意有界有理 SDP 可行性 | 独审；非单一 Gram 问题 |
+| PRO-015 · [复 bispectrum 切片的紧支撑概率识别](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/compact-probability-bispectrum-slice-inverse/README.md) | 一维单个已注册非零复 bispectrum 切片且方向支撑宽×|t|<2π 可恢复至平移；d 维 d 个独立标记 | 文档及原审计；严格宽度条件，完整复值非功率谱 |
+| PRO-016 · [交叉距离表共同偏移的最小维数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/cross-distance-dimension/README.md) | 双中心秩 r 时最小 Euclidean 维数为 r、r+1 或 r+2，用正定可行测试判定 | 文档；有限标记点集、平方交叉距离及单一公共偏移 |
+| ALG-011 · [循环信号相位拼接](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/cyclic-phase-gluing/README.md) | 各通道轨道、选定对和轨道与互相关在各素数幂活动图连通时决定联合轨道 | 独审；允许稀疏频谱/抵消，非无互相关信息 |
+| PRO-017 · [有效电阻补全的精确噪声半径](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/exact-resistance-noise-radius/README.md) | 连通标号简单图在任意已知候选缺边列表，误差严格小于 1/[n(n−2)] 可识别，等号即有二图混淆 | 独审；有限 n 最优来自独立审计，非最优阈值高效解码 |
+| PRO-018 · [三维 Gaussian 二次型对至多双纤维](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gaussian-quadratic-pair-3d-fiber/README.md) | 两实对称 3×3 二次型完整联合律至多两个同时正交等价类，A 重谱唯一，附加 tr(A²B²) 总能分离 | 独审；光滑三次表示计数归前作 |
+| COM-028 · [加权生成树度律非同构别名](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/weighted-spanning-tree-all-n-nonisomorphic-aliases/README.md) | 每 n≥4 均有全正整数权完整图相同标记度律而不经置换或统一比例同构；n=3 唯一至比例 | 独审；非全部纤维分类 |
+| GEO-024 · [等距完整经线轮廓的尖锐噪声相变](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/analytic-silhouette-meridian-exact-noise-transition/README.md) | 固定经线布局、解析管先验和 Hausdorff 噪声给条件 minimax 相变 | 独审；非任意视角或适应性策略 |
+| NT-012 · [秩四指数六 Davenport 常数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/davenport-rank-four-exponent-six/README.md) | D(C₂^(4−h)⊕C₆^h)=4h+5，h=1,2,3,4 | 独立精确复算；h=1经典，非更高秩 |
+| NT-013 · [秩四 Davenport 三进下降](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/davenport-ternary-descent/README.md) | 0≤a≤b≤c，D(C₂⊕C_(2·3^a)⊕C_(2·3^b)⊕C_(2·3^c))=2(3^a+3^b+3^c)−1 | 计算辅助；有限输入不随指数增长，既有覆盖转移归前作 |
+| PRO-020 · [对数度谱的点故障临界窗](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/degree-profile-site-fault-window/README.md) | 固定度谱均匀简单图独立删点后连通概率近 exp(−θ)，θ=(1−q)Σq^deg；典型固定图同样成立 | 指定度矩与最大度条件，幂律 γ>5 子类；非任意图 |
+| PRO-021 · [密图一次性换位洗牌的奇偶余类混合](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/dense-edge-once-transposition-shuffle/README.md) | 任三点共同邻居≥ηn，随机执行各边换位一次，偏离奇偶余类均匀律至多 exp(−c√n) | 独审；非锐率或任意固定块序列 |
+| COM-035 · [无限无四共圆集合的确定性前缀](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/extensible-circle-deterministic-prefix/README.md) | 统一算法数值 n 多项式时间列出同一无限集合在 [n]² 的限制、密度≥cn | 独审；存在性及密度归 Ghosal–Goenka；常数输入未数值化 |
+| ALG-012 · [PSD 相位松弛首阶锐隙](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/first-psd-phase-gaps/README.md) | 实、复、四元数首次不精确阶数 3、4、6；最坏比 8/9、(2+√3)/4、(11+2√10)/18 | 独审；实情形经典；不是一般 Grothendieck 最优常数 |
+| PRO-022 · [低秩 Gaussian 混合的分组识别门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/gaussian-mixing-affine-carrier/README.md) | 任意均值和秩≤r协方差混合需且足 r+1 条件 iid 观测，固定已知均值 r | 独审；总体分布，不是有限样本估计 |
+| ALG-013 · [图群类计数首项系数复杂性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/graph-class-counting-fixed-excess-leading-hardness/README.md) | 给定分裂划分与完美匹配的连通 split graph，Rossmann 类计数多项式次数 m+1；首项系数 #P 完全 | 独审；固定超额1，非固定次数或全多项式 |
+| ALG-014 · [图群类大小双轴 jet 盲性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/graph-group-zeta-two-axis-jets/README.md) | 任 j≥1 有 n≤12j+9 的非同构 subcubic 树，实际规范化 C 差被 (X−1)^(j+1)(Y−1)^(j+1) 整除而全 C 不同 | 独审；实际 F 的第二轴为 Y=X，非 Y=1 |
+| PRO-023 · [graphon 宿主条件连通方差](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/graphon-quenched-connectivity-variance/README.md) | 临界 nL(C)→θ 时方差 exp(−2θ)[exp(nL(2C))−1]+o(1)；rapid variation 恰是自平均条件 | 独审；固定连通 graphon、低度尾 o(t)；同一宿主两个独立边序 |
+| GEO-034 · [临界 Jordan 曲线全边界密度谱](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/green-boundary-density-spectrum/README.md) | 存在 1/2-Hölder Jordan 环，其所有细化有序简单内接多边形内部指标弱星极限恰为 1Ω+θ1Γ，θ 任意可测0至1 | 独审；特定正面积边界曲线，不是任意 Jordan 环 |
+| PRO-024 · [硬核树广播重构精确门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/hardcore-tree-reconstruction/README.md) | 2≤d≤5 的平稳 hard-core broadcast，恰 dp²>1 可重构，等号不可 | 独审；与谱隙、Gibbs 唯一性不同，d≥6未解 |
+| PRO-025 · [Linial–Meshulam 临界窗的对抗删面韧性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/homological-hitting-adversarial-resilience/README.md) | 固定 d≥2、完备低骨架，局部删面预算≤⌊log n/1600⌋，有理上同调消失恰无孤立面 | 独审；无删除定理是前作，非整数同调或一般复形 |
+| PRO-026 · [同调命中时间独立擦除极限](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/homological-hitting-erasure/README.md) | 命中时独立擦除概率 q，若 q log binom(n,d)→c，仍消失概率→e^(−c)，另有耦合延迟律 | 独审；固定 d、指定系数，非对抗删面 |
+| ALG-015 · [整数矩阵跨阶对称幂 zeta 有理性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/integer-matrix-cross-order-zeta/README.md) | F(s,t) 为各对称幂 log-derivative 和；联合谱半径≤1 iff 有理，>1 时无非零线性 t 微分方程 | 文档；不是单个无限行列式 |
+| COM-036 · [单四染色特化恢复膨胀带权树](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/inflated-four-color-load-decoding/README.md) | 不同正整数权、足够大共同叶膨胀，单次 t=1 四色幂和特化恢复核与权 | 独审；不包括任意重复权/单倍膨胀 |
+| COM-037 · [异模差分码与四状态硬度](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/layered-difference-codes/README.md) | 循环相位精确 Hamming 距离为活跃精度层最小割；二位状态加 XOR 边的距离判定 NP 完全 | 文档；仅共同相位商，非任意群 |
+| COM-038 · [极大弱无和集的指数计数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/maximal-weak-sum-free/README.md) | M_w(N)=3^(N/6+o(N))，典型低区锚及高区三角形结构 | 文档；不主张精确模六系数或最大基数 |
+| COM-039 · [无积集平方根边界计数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/product-free-square-boundary/README.md) | 重复因子规则 Θ(2^(N−⌊√N⌋))，归一化子序列存在无穷多个极限 | 文档；区别全异因子和仅异对规则 |
+| PRO-027 · [非阿贝尔随机前缀乘积占据](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/nonabelian-random-prefix-products/README.md) | 任意有限群阶 n，期望不同前缀积数 (1−e⁻¹)n+O(n^ε)，另有终态混合与条件占据 | 独审；终态交换子余类支持属前作 |
+| COM-040 · [八色限制的四列表总染色 NP 完全](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/prescribed-total-list-coloring-eight-color-hardness/README.md) | 指定 cubic bipartite R₃(B) 的单个4-list实例二套互斥 palette，八颜色仍 NP 完全 | 文档；普通总色数4、普适列表总色数5归前作 |
+| PHY-002 · [完全图量子 interchange 的有限尺寸共存窗](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/quantum-interchange-critical-window/README.md) | 固定 d≥3，热力学转变点下移 (d−1)log(n)/(κn)，窗口 1/n，临界点有序井占优 | 独审；静态完全图交换 Hamiltonian，非局域格点或动力学 |
+| PHY-003 · [排斥 delta 度量图长度最优化](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/repulsive-delta-graph-length-optimization/README.md) | 遍历收缩 H 解 Lk_H=Σd_v arctan(α_v/(k_Hd_v))，谱底上确界为 max k_H²；正长度最优存在当且仅当 G 取最大 | 文档；正 α，无磁场或势，枚举可能指数 |
+| COM-034 · [零迫多项式单峰性的精确补图度门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/zero-forcing-complement-degree/README.md) | n≥75 每阶构造最大补图度4反例，配合 Kishore 度≤3定理确立门槛 | 独审；不声称最小阶 |
 
 ## C 类：条件性证明及部分问题的解决
 
@@ -112,10 +168,51 @@
 | GEO-018 · [耗散外面积台球三周期](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/dissipative-outer-area-billiards-period-three/README.md) | Baracco 等 Conj.7.7 在圆/椭圆三周期：正有限可测参数下固定点集零面积，C² 下 Hausdorff 维数≤1 且锐 | 文档；其他周期及一般凸曲线未解 |
 | COM-022 · [逆零对角见证的保加边猜想](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/block-graph-property-p/README.md) | Raickwade Conj.2 在块图与分裂图种子成立，构造正规见证；[分裂图版本](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/split-graph-property-p/README.md) | 独审；一般图仍开放；与 COM-019/020 分类定理区分 |
 | COM-023 · [被动乘法表交换性检验](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/passive-group-commutativity/README.md) | Balister 等 Problem 25 固定误差最坏样本复杂度 Θ(n)，超线性样本使最坏误差消失 | 独审；固定线性常数是否使误差消失及同构识别未决 |
+| QI-010 · [AMR 偶数半胜门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-even-half-win-threshold/README.md) | n=2k，larger normalized loss amplitude ≤1/√2 当且仅当保证 k 胜 | 独审；n≥6 新范围；更高阈值仍开 |
+| QI-011 · [AMR 两胜精确阈值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-exact-two-win-threshold/README.md) | n≥4、较小归一化损失幅 b 时 n b[1+2(1−b)^(n−1)]≥2 当且仅当至少两胜 | 独审；仅 k=2，不推广任意 k |
+| QI-012 · [AMR 一胜分组的全参数分类](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-one-win-grouping-classification/README.md) | k=1 或 2k≥n 一胜每组可行域等于联合通道；2≤k<n/2 存在严格失败区间 | 独审；一般多胜分组及中间精确阈值不在此；关联 QI-001 |
+| QI-013 · [AMR 阈值的可认证近似](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-rational-harmonic-sdp/README.md) | 1≤k≤n/2 的有理多项式规模 SDP 和加性多项式位精度近似 | 独审；不精确判定边界或闭式阈值 |
+| GEO-025 · [BP5 有限球面谱刚性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/bp5-complex-polarity-rigidity/README.md) | 中心截面体积（等价径向幂）有有限球面谱时 BP5 解必为球；线性归一化后为椭球 | 独审；一般 BP5 未解 |
+| GEO-026 · [BP5 全局 C¹,¹ 正则性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/busemann-petty-fifth-dimension-three-regularity/README.md) | n=3 及 [n≥4](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/busemann-petty-fifth-polar-regularity/README.md)：C¹,¹ 解光滑且正曲率；[单异常赤道](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/busemann-petty-fifth-single-exceptional-equator/README.md) 亦进入该类 | 独审；非一般椭球分类 |
+| GEO-027 · [BP5 正交分裂 gauge 分类](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/busemann-petty-fifth-split-gauge/README.md) | 正交 p-和满足 BP5 当且仅当 p=2 且两因子椭球，附无因子光滑性增强 | 文档；限精确分裂类 |
+| GEO-028 · [BP5 赤道—极点接触阶必要条件](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/busemann-petty-fifth-contact-orders/README.md) | 唯一支撑接触的真实局部边界与赤道接触阶受恒定乘积方程约束 | 文档；必要条件非普遍分类 |
+| PHY-001 · [Bopp 晶格临界窗低能谱](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/bopp-lattice-critical-window/README.md) | 固定低指标 rescaled eigenvalues 收敛到磁交叉模型两份并保留临界电项 | 独审；只答非微扰问题的低能部分，不含精确有限简并 |
+| COM-029 · [互补加权 join 极值小权重区](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/complementary-weighted-joins-small-block-rigidity/README.md) | 块比例避开端点、小内部正权下，极值系数与单块精确归约 | 文档；大块精确最优未定 |
+| GEO-029 · [凸多边形射线—支撑重建 NP-hard](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/convex-polygon-ray-support-hardness/README.md) | Baumann §4.8 二进制有理输入的 SUBSET-SUM 多对一归约 | 独审；不证明 NP 成员性、强 NP-hard 或短字 WordRAM |
+| GEO-030 · [成对边数据的凸多边形重建 NP-hard](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/convex-polygon-side-support-hardness/README.md) | Baumann §4.9，哪怕相邻边测量成对相同，闭链转角仍编码 SUBSET-SUM | 独审；与上一问题不同，不证明 NP 成员性 |
+| GEO-031 · [不同顶点公平 n-fan 的存在与任意有限多](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/fair-fans-prescribed-apices/README.md) | Nandakumar MO：n≥3 任意有限 m 个近共同中心的指定 apices，在解析正曲率凸体中实现公平 fan | 独审；不涉及无限多或三 fan 唯一性 |
+| GEO-032 · [固定维旗向量仿射可行性的复杂度](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/fixed-dimensional-flag-feasibility/README.md) | Nevo Problem 6.6：任意固定 D 的 simplicial 多面体普通 flag 数问题在 NP，D≤5 在 P | 独审；D≥6 与变量维数未定；已有 Macaulay 结构归前作 |
+| COM-030 · [可逆 Critical Set 核下界](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/reversible-critical-set-kernel-lower-bound/README.md) | Marcilon–da Costa Silva §5：除非 NP⊆coNP/poly，仅 seed budget 参数无多项式核或确定性压缩 | 独审；标准复杂性假设，非否定 FPT |
+| QI-014 · [奇异态二元 Shannon 投影严格上升](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/singular-projective-information/README.md) | Salazar Q12.2 的二元 Shannon 子类，非全局环境驻点有同零模式严格二阶上升 | 独审；不及一般 f 散度/分层驻点 |
+| QI-015 · [奇异 qutrit 局部极大反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/singular-qutrit-projective-trap/README.md) | Salazar Q12.2 分层/单侧解读：完整复投影旗局部极大非全局，精确有理证书 | 独审；目标非 Fréchet 可微，不否定 faithful-state 定理 |
+| COM-031 · [非平凡树×偶环彩虹三项式](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/tree-even-cycle-rainbow-progressions/README.md) | Miller–Warnberg Conj.5.2 非单点树版本：偶直径则 anti-van der Waerden 数3 | 独审；字面单点 C₁₂ 为已知例外 |
+| COM-032 · [三角形自由非对称双星的 domatic 界](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/triangle-free-asymmetric-double-star-domatic/README.md) | δ≥c²+1 的结构定理，δ≥2c(c−1)+1 有 ⌊δ/2⌋ total domatic partition | 文档；一般双星自由图原猜想未解 |
+| PRO-019 · [独立 pure-power 先验的对数链后验尾](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/product-prior-log-chain-posterior-tails/README.md) | Karakuş–Eyüpoğlu §7.1 在指定独立双边纯幂与轻尾链接假设下精确 Ct^(−κ)(log t)^(m−1) | 独审；非慢变因子或依赖先验，另有 PRO-008 椭圆 Student 子类 |
+| NT-010 · [有符号多格铺砌卷积反例](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/multi-lattice-tilings/QUESTION-2.md) | Kolountzakis–Papageorgiou Q2 字面 L¹ 非紧因子模型反例，卷积可返回单位立方 | 文档；可能意指紧支撑因子版本仍开 |
+| NT-011 · [稀疏非负多格共同铺砌](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/multi-lattice-tilings/QUESTION-3.md) | Q3 任意满秩格非零集测度 ≤ 余体积和，闭支撑任意 ε 放宽；d≥2 给 O(N)=o(Nᵈ) | 文档；d=1 一般次线性未解 |
+| NT-014 · [同循环 Davenport 下界改进](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/davenport-homocyclic/README.md) | n=PQ、P,Q互素，k=n−min(P,Q)+1，有 D(C_n^r)≥r(n−1)+1+⌊(r−1)/(6k)⌋ | 全部非素数幂反例归 Gao 等；更强特殊界仍保留 |
+| COM-041 · [直径亏损控制短奇环覆盖](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/diameter-deficit-mixed-odd-cycle-coverage/README.md) | 连通简单无桥 m 边图直径 D，长≤奇数 s 的奇环覆盖边数≤(2s−1)(m−2D) | 独审；非 Marey–Hilaire 一般极值 |
+| COM-042 · [有向弧 girth 序列极值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/directed-arc-girth-sequences/README.md) | 同弧 girth g≥3 可实现 m 时最大有向直径⌊(g−1)m/g⌋，混合给界及递推 | 独审；混合最大值未普遍计算 |
+| GEO-035 · [泛型椭圆内部阻点可见性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/generic-conic-blockers-pseudoforest/README.md) | 固定阻点数几乎所有配置，对所有有限边界集不可见图为 pseudoforest，至多三团，最大团最坏渐近一半 | 独审；非任意阻点或一般三次曲线 |
+| GEO-036 · [泛型 ℓp 环面的等距子群](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/generic-p-torus-equilateral-subgroups/README.md) | 可数例外外有限等距子群为初等阿贝尔；最大阶为≤2n+1奇素数幂或≤n+1二幂的最大值 | 独审；不解决任意等距点集 |
+| COM-043 · [假设 pg(6,10,5) 的小阶自同构](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/hyperfactorization-small-automorphisms/README.md) | 对2阶/3阶自同构固定匹配的必要条件 | 文档；不证明存在或排除这些自同构 |
+| GEO-037 · [十二顶点多面体七方向照明](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/illumination-twelve-vertex-polytope/README.md) | 最大互反点集≤4 的三维12顶点多面体7方向足够，结合 Wu 五反足情形覆盖全12顶点 | 独审；借助前作，不声称一般照明猜想 |
+| GEO-038 · [标准斜线构型的有限群刚性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/large-standard-skew-line-rigidity/README.md) | n≥15 同 smooth quadric 同 ruling 的单位根参数是保持有限群的唯一扩展 | 文档；定性大 n 已知，15不主张最优 |
+| ALG-016 · [Lee 阴影范数不等式三阶两精确常数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lee-three/README.md) | 二矩阵3×3 p=4/3、3/2 的全局代数最优分别约1.0183342、1.0364251 | 独审；其余 p 仅驻点系统，非维数无关 |
+| COM-044 · [MDS 停止冗余的 Turán 修补](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/mds-stopping-redundancy-turan-repair/README.md) | 补秩增长时单排除数与 Turán 数渐近相等；实际 MDS 码序列维数增长时同停止冗余 | 独审；非有限精确等式、非固定域 MDS 存在 |
+| COM-045 · [单色盒 trace 着色二阶项](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/monochromatic-box-trace-second-order/README.md) | q=2^m 密度 1/128−19/(128(q−1))+O(q⁻²)，确定性删标签给所有大 n 上界 | 独审；非最优二阶系数，领先项归前作 |
+| COM-046 · [154 符号邻接边缘非半代数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/nearest-neighbor-marginals-154/README.md) | 方格平移不变律左右与上下有向邻接边缘集合，在字母≥154时非实多面体及非半代数 | 独审；改进2947符号先例，非最小或不可判定性 |
+| QI-016 · [奇量子位 EJM 余弦家族](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/odd-cosine-elegant-joint-measurements/README.md) | 每奇 n≥5 显式正交基连续族，局部四面体方向固定、半径乘 cos θ | 独审；原 EJM 与偶数家族归 Pauwels–Gisin；n=3非此结果 |
+| COM-047 · [平面有向四连通 Euler 圈线性差距](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/planar-oriented-euler-deficiency/README.md) | 每偶 N≥60 构造 μ≥2+4⌊(N−60)/278⌋，任一 Euler 圈 interlacement 图有完美匹配但无正交对 | 文档；多重图反例归 Wang–Yan，不称最优 |
+| GEO-039 · [有限强 2-变差的矩形钉](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/rectangular-pegs-finite-2-variation/README.md) | 具有有限强2变差参数的 Jordan 曲线内接任意指定长宽比矩形 | 独审；非一般 Jordan，使用 Asano–Ike 既有定理 |
+| COM-048 · [四种 separable mesh pattern 显式公式](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/separable-mesh-formulas/README.md) | S3/S6 显式和，S4 小型函数系统，S7 压缩递推；10880个排列到8阶复算 | 独审；通用系数递推为 trureturing Lean 先例，S7不是闭式 |
+| ALG-017 · [signed circulant 周期八全局最小](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/signed-circulant-unrestricted-period-eight/README.md) | n≥32且8整除及偶8≤n≤30 精确任意 signings，其他大同余严格分离 | 文档；其他大同余精确最小未解 |
+| COM-049 · [三端口 p-power 星网络锐稀疏化](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/three-terminal-power-star-sparsification/README.md) | 原星正比例重权近似用 O_p(ε^−1/3)，p≠2 最坏必要，p=2三颗精确 | 独审；限并联三端星；任意替代图下界未闭 |
+| PRO-028 · [七输入 Hilbert Tomaszewski 精确常数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/vector-tomaszewski-n7/README.md) | Σ∥v_i∥²=1，七公平符号，随机和平方范数≤1与≥1概率各至少3/16，均锐 | 54份整数证书；Eriksson 六输入与上例归前作，非一般 n |
 
 ## D 类：新数学工具、方法及理论框架
 
-**[完整工具主目录（101 个可复用机制／模块）](MATHEMATICAL-TOOLS.md)** · [历史 T01–T256 来源索引](TOOLS-HISTORY.md)。首版 8 项保留原 TOOL 编号，新增 TOOL-009–101；独立机制、可复用的扩展模块及具体应用区别登记。历史 256 条来源均已定位，但不当成 256 个独立新工具。
+**[完整工具主目录（154 个可复用机制／模块）](MATHEMATICAL-TOOLS.md)** · [历史 T01–T256 来源索引](TOOLS-HISTORY.md)。首版 8 项保留原 TOOL 编号，新增 TOOL-009–154；独立机制、可复用的扩展模块及具体应用区别登记。历史 256 条来源均已定位，但不当成 256 个独立新工具。
 
 | 分组 | 当前登记项 |
 |---|---:|
@@ -126,7 +223,9 @@
 | 概率、解析与逆问题 | 19 |
 | 谱理论、图与随机过程 | 9 |
 | 第三轮补登记：图论、代数、概率与逆谱 | 10 |
-| 合计 | 101 |
+| 第四轮补登记：关系码、可寻址构造、量子、逆问题及几何 | 32 |
+| 第五轮补登记：精确编码、几何探针、复杂性及逆问题 | 21 |
+| 合计 | 154 |
 
 [逐项查看机制、数学适用域与公开证明来源 →](MATHEMATICAL-TOOLS.md)
 
@@ -155,6 +254,15 @@
 | COMP-016 · [特征三卵形复算](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/thas-kantor-ovoid-characteristic-three/README.md) | 有限域最小适用域 q=9 的精确诊断脚本 | GEO-015；非穷举所有卵形 |
 | COMP-017 · [四阶环面半径符号检查](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/centered-toroidal-core-four/README.md) | 两份 Node.js 检查与 AIRR v3 作者独立符号复算记载 | QI-002；全称证明另见公开文稿 |
 | COMP-018 · [Skip-free 有理概率证书](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/skip-free-return-and-banded-trace-counterexamples/README.md) | (711,124,30,135)/1000 概率及幂多项式常数项的 8 个精确整数 | PRO-007；完整有限反例 |
+| COMP-019 · [F11/T3 真接触旗 37 轨道](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/actual-f11-thirty-seven-contact-flag-orbits/README.md) | 8 主形状进一步完整商去合法基与坐标变化，恰 37 个实际 (A,L) 轨道 | 独立解析与精确有限枚举；非完整 D9 解的数目 |
+| COMP-020 · [三度四步随机游走域精确证书](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/balanced-transit-polytope/README.md) | 全部 10 个下边界顶点的 exact primal/dual 证书 | 独审；关联 PRO-009 |
+| COMP-021 · [三条 barcode 分量计数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/barcode-signature-bridge-components/README.md) | 60 有标记 strict endpoint chambers 对应 42 二阶不可约分量 | 独审；指定 continuous cumulative naive path；非排序 barcodes |
+| COMP-022 · [奇异 qutrit 两测量比较](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/singular-qutrit-projective-trap/README.md) | 有理精确证书显示第二个三结局秩一投影测量严格更高散度 | 独审；关联 QI-015 |
+| COMP-023 · [电阻补全边界的精确矩阵树复算](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/exact-resistance-noise-radius/README.md) | n 有限下界见证与矩阵树 exact replay | 证书；关联 PRO-017 |
+| COMP-024 · [18点距离余谱反双分性证书](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/distance-cospectral-bipartiteness-order18/README.md) | 一二部图与一个含三角形的连通图距离谱一致，整数行列式可重放 | 独审；此前61点改进，最小阶未知 |
+| COMP-025 · [qutrit AVN 39-context 显式证书](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/qutrit-avn-39-contexts/README.md) | 39 contexts、57 edges 连通图精确实现 Hossain 模型 AVN | 独审；存在性归 Voráček–Navara，无最小性 |
+| COMP-026 · [Hilbert 七输入整数排除证书](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/vector-tomaszewski-n7/README.md) | 64符号型归并，以54整数证书排除两侧反例 | 关联上列七输入定理，不重复计独立公开问题 |
+| COMP-027 · [指数六 Davenport 有限枚举](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/davenport-rank-four-exponent-six/README.md) | tensors.cpp 与独立 verify-independent.cpp 复算 h=2..4 | 关联秩四定理；独立整数复算 |
 
 ## F 类：尚未完成证明的研究进展
 
@@ -178,9 +286,19 @@
 | OPEN-013 · [耗散外面积台球一般周期](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/dissipative-outer-area-billiards-period-three/README.md) | 三周期圆/椭圆零面积 | 其他周期与一般曲线 |
 | OPEN-014 · [范围外的 HZ 变换分类](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/three-braid-hz-classification/README.md) | 三股辫结完全分类 | 一般链环及更高股辫结 |
 
+| OPEN-015 · [AMR 全部胜数门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/amr-rational-harmonic-sdp/README.md) | 半胜、两胜及一胜分组分类已解决；一般低半数阈值可认证近似 | 一般精确阈值、边界判定与多胜分组未完成 |
+| OPEN-016 · [普通旗向量可行性复杂度](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/fixed-dimensional-flag-feasibility/README.md) | 固定维 NP、D≤5 P | D≥6 P 与否及变量维复杂度未解 |
+| OPEN-017 · [一般非对称双星自由的 DOM 有界](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/triangle-free-asymmetric-double-star-domatic/README.md) | 三角形自由高最小度切片及分裂图部分成立 | 一般 forbidden-induced 类未解 |
+| OPEN-018 · [多格铺砌剩余问题](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/multi-lattice-tilings/QUESTION-3.md) | d≥2 非负稀疏共同铺砌、Q6 一维非负直径障碍已证 | Q3 一维支撑测度至 o(N)、Q2 紧因子版本未解决 |
+| OPEN-019 · [多色交替路径和层析](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/alternating-colour-path-sum-tomography/README.md) | 双色精确判据、部分 p 色 gate | p>2 一般分类未完成 |
+| OPEN-020 · [混合有向弧 girth 一般最优](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/directed-arc-girth-sequences/README.md) | 同弧长精确、混合上界及递推 | 任意混合序列全局极值未计算 |
+| OPEN-021 · [Lee 不等式其他指数和维数](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lee-three/README.md) | 3×3 p=4/3、3/2 已得锐常数 | 其余 1<p<2、更多 summands 及维数无关未闭 |
+| OPEN-022 · [任意替代图的 p-power 稀疏下界](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/three-terminal-power-star-sparsification/README.md) | 并联三端星固定字典已得锐立方律 | 任意替代网络仍有对数缺口 |
+| OPEN-023 · [pg(6,10,5) 存在性](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/hyperfactorization-small-automorphisms/README.md) | 小阶自同构必要条件 | 未构造或排除 |
+
 ## 后续维护
 
 - 每次新公开研究成果都补充主 ID、A–F 分类、学科、来源/版本、精确陈述、验证、发表及归属。先审证据再升级；F 关闭时移动对应目标，不新增重复问题。
 - A 要求真正覆盖公开原题；原题的指定参数或限定子模型优先 C。证明否定公开全称命题的反例可以是 A；反驳已有定理的必要性、独立反例与一般新定理宜 B。
 - D/E 严格区分独立方法或可复现计算与附带材料；同一结果通过多方法验证仍是同一结果。统计类别条目不直接相加。
-- 未覆盖的目录按 [学科完整目录](RESULTS-INVENTORY.md) 逐项补齐，未审阅的目录不能硬归 F；F 必须有实际研究证据和明确未完成的目标。
+- 其余来源见 [逐项目录](RESULTS-SOURCE-CATALOG.md) 与 [学科完整目录](RESULTS-INVENTORY.md)，仍需依据实际具体贡献判定是否升级为正式编号，未审阅的目录不能硬归 F；F 必须有实际研究证据和明确未完成的目标。
