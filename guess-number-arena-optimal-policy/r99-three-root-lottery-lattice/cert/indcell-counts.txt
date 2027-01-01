@@ -1,0 +1,5 @@
+5592009670688 canonical-qualified-partitions 18 edge-vector-joins 27359331 compatible-target-sets 46
+29592358285895 canonical-qualified-partitions 373 edge-vector-joins 26376094 compatible-target-sets 181
+8375186288643 canonical-qualified-partitions 26 edge-vector-joins 7490141 compatible-target-sets 37
+26808992858528 canonical-qualified-partitions 71 edge-vector-joins 41858257 compatible-target-sets 133
+7266908626505 canonical-qualified-partitions 6 edge-vector-joins 80384113 compatible-target-sets 54

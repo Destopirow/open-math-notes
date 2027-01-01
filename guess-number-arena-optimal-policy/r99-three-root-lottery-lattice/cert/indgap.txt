@@ -1,0 +1,2 @@
+ranked 8 6 9 17 1 2 2 3 4 5
+candidate vectors 348890 full rank 1

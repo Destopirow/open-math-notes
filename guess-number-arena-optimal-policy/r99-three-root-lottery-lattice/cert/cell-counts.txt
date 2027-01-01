@@ -1,0 +1,5 @@
+5592009670688 n=15 min-rank=12 loss=3 distinct=46 trials G/R/catalog=1536000/27359331/0 rank-qualified=44/20/0
+29592358285895 n=18 min-rank=12 loss=6 distinct=181 trials G/R/catalog=1769472/26376094/0 rank-qualified=584/471/0
+8375186288643 n=14 min-rank=12 loss=2 distinct=37 trials G/R/catalog=153600/7490141/0 rank-qualified=0/40/0
+26808992858528 n=20 min-rank=13 loss=7 distinct=133 trials G/R/catalog=0/0/146700 rank-qualified=0/0/103
+7266908626505 n=24 min-rank=15 loss=9 distinct=54 trials G/R/catalog=0/0/146700 rank-qualified=0/0/6

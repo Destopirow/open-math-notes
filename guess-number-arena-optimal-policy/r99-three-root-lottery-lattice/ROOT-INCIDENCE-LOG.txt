@@ -1,0 +1,1 @@
+independent residual parity: masks 13300 complements 1629697 eligible unions 5740 oriented 5/4 47070 parity-valid 3/1 620 2-column checks 25 solutions 0

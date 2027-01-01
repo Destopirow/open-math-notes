@@ -1,0 +1,31 @@
+{
+  "release": "R99",
+  "cap": [
+    611,
+    614
+  ],
+  "common_floor_at_most_14": [
+    "44/49",
+    "71/79"
+  ],
+  "unrestricted_floor": "80/89",
+  "total_support": [
+    15,
+    19
+  ],
+  "conditional_support": [
+    9,
+    13
+  ],
+  "archive": "R99-AUDIT.tar.gz",
+  "bytes": 3749933,
+  "sha256": "9df6a9c1fd1743fa5079ac9a98950a00ab1d53f54af83e2a668035a2674a3d97",
+  "original_and_public_independent_replays": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "native_unchanged": true,
+  "peer_reviewed": false
+}

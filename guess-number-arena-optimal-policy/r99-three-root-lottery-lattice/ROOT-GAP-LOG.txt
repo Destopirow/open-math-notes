@@ -1,0 +1,1 @@
+Independent exact rational rank gap: 348890 primitive candidates, one rank-full endpoint 89/9 (1, 2, 2, 3, 4, 5) row masses [Fraction(4, 1), Fraction(2, 1), Fraction(2, 1), Fraction(3, 1), Fraction(5, 1), Fraction(1, 1)]

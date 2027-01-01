@@ -1,0 +1,22 @@
+# R99 author cold receipt; author cold runs
+Fresh parent and child output directories a and b completed, with zero exit status.
+cmp R98 hash lists == fixed parent; cmp R99 hash lists, raw files, visible stdout == identical.
+2027-01-01T00:16:48Z
+db4f958e355a61d69b40272974234382c01e03005196f42850d6ce8d8c2c866b  cold-a/p98/out.sha256
+db4f958e355a61d69b40272974234382c01e03005196f42850d6ce8d8c2c866b  cold-b/p98/out.sha256
+d5888e3dccfa3085a14f14e201d4887b11bcecdd1cc6384fc4a162af62623043  run-a/out.sha256
+d5888e3dccfa3085a14f14e201d4887b11bcecdd1cc6384fc4a162af62623043  run-b/out.sha256
+e4ded77f17a886630a20b1a36acb01ae60d35c8fcfabcd989c1277a54c526915  cold-a/parent.log
+e4ded77f17a886630a20b1a36acb01ae60d35c8fcfabcd989c1277a54c526915  cold-b/parent.log
+834ecb9699414aa6dc4808ff75b23f89933f6071a8da3f5da659eafd6deefe9f  run-a.log
+834ecb9699414aa6dc4808ff75b23f89933f6071a8da3f5da659eafd6deefe9f  run-b.log
+Target positions 1..9 contain no symbol from the following complement sets (zero-based targets input lengths allowed):
+1 45689
+2 014568
+3 012345789
+4 012569
+5 012346789
+6 034569
+7 15679
+8 3569
+9 569

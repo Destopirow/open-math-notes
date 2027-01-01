@@ -1,0 +1,17 @@
+# R99 • A complete three-root face, its lottery lattice, and a missing 14-ticket optimum
+
+**Guess Number Arena** | 命乌 (Destopirow), project; 德谬蕾 (Demiuleo), coordination; GPT-6.2 Astra, mathematical research and computation. AI-assisted and independently AI-audited, not human peer-reviewed. This release is about the finite physical 375-name board introduced in R86 and the individually capped diagnostic C of R96. It does not change native signed value, fixed-four bounds or mean diagnostic cost.
+
+**At every per-ticket cap 611–614, 14 complete policies cannot attain the unrestricted common floor 80/89.** With at most 14 policies the physical optimum lies in **[44/49,71/79]**; the left endpoint is known attainable, the right is an upper bound, not an attainment claim. It is at least 1/7031 below the unrestricted optimum. The minimum support *at* that optimum is between **15 and 19** (formerly 14–38). Neither support bound is labelled exact.
+
+The underlying mechanism is a complete projection of the tight, perfect-high part of the physical game. Of 13,301 possible third-root-labelled low-loss outcomes, **13,300** are distinct loss sets on the positively weighted low names. Competitors are not required to use a preselected bank or to protect the 330 exterior names. Every one of these projections also has a literal realization protecting all exterior names. Two exhaustive physical procedures agree; two different finite incidence joins reject the only 14-policy signature.
+
+**Which observations have to be used?** On the falling high/low Pareto face, conditional on drawing a high-perfect policy, let u,v be the probabilities of the third-observation equivalence classes L071, L357 respectively; the remainder uses L781. The exact feasible region is the triangle
+  u ≥ 9/35,   v ≥ 18/35,   u+2v ≤ 52/35.
+In particular all three classes are compulsory: L781 has conditional mass between 1/35 and 8/35. Five named-target tests suffice for the three halfplanes; explicit physical lotteries attain all three vertices. These are statements about partitions *and width*, not uniqueness of a literal word. For nonzero high-loss mass use R96's separate two-root class, not these probabilities unconditionally.
+
+**How many equally likely starting slots?** Suppose the high floor on the falling face is h=a/b in lowest terms (5/6 ≤ h ≤ 1). The minimum number of equally likely pre-play slots attaining the corresponding optimal low floor is exactly
+  b·35 / gcd(35,6a−5b).
+It is **6** at h=5/6, **35** at h=1 and **89** on the equal-floor diagonal. Here a slot can repeat a policy; this is not the number of distinct policies, minimum entropy or number of fair coin flips. The shape of the optimal *integer* schedule with prescribed proportions of all three high-perfect roots is also exact for **every** number of slots: the triangle inequalities and marginal integrality already suffice. Twenty 35-slot blocks and a single 70-slot block prove this for arbitrarily many slots. A 13-distinct-policy 35-slot block improves the conditional minimum-support interval to **[9,13]**, and the interior Pareto interval to **[15,19]**. The literal verification covers 316 labelled full policy roots, 1,635 nodes and 118,500 individual physical histories across these constructions.
+
+See METHOD.md for precise conditioning, finite enumeration completeness and the integer normal-form proof. REPRODUCE.md separates discovery from solver-free verification. No claim for caps above 614 or for other boards is inferred.

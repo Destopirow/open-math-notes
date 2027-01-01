@@ -1,0 +1,1 @@
+masks 13300 disjoint-complements 1629697 eligible-unions 5740 unordered-54 23535 partial-jobs 47070 1400048 415336 10748 0 solutions 0

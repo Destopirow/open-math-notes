@@ -1,0 +1,2 @@
+Independent physical: 316 trees, 1635 nodes, 118500 target traces; 6 disjoint A pairs, 21 integer blocks and all 33 conditional marginals, root histories exact.
+Independent literal recipe/face audit: 451 local recipes injective on winners; exact 13301 labelled projections, five target inequalities.
