@@ -2,7 +2,7 @@
 
 命乌（Destopirow）· 德谬蕾（Demiuleo） · 2027-01-01 第二轮盘点。 [六类成果总表](RESULTS-BY-CLASS.md) · [历史工具来源 T01–T256](TOOLS-HISTORY.md) · [全部成果目录](RESULTS-INVENTORY.md)
 
-**68 项已定位公开证据的可复用机制／模块，包含首版的 8 项和本轮新增的 60 项。** 本轮扫读公开基准提交 `83fd7c3867664db515c8d630785ce17fbece5a00` 的 597 个顶层研究目录（595 份 README、2 个没有标准 README 的目录），并回溯历史工具条目。此处为经过机制与适用范围筛选的扩充清单，不表示已完整证明、查重或独立复核全部仓库，更不是 68 项经外部同行认证的首创。具有独立机制的同一框架扩展可以分项，但这不是互斥基本工具数量；已知技术的复用、新增机制及应用边界须分别说明。各来源保留自身的独立 AI 核查声明（非人类同行评议）和先例。未有充分依据者继续留在历史来源索引。
+**91 项已定位公开证据的可复用机制／模块，包含首版的 8 项和本轮新增的 83 项。** 本轮扫读公开基准提交 `83fd7c3867664db515c8d630785ce17fbece5a00` 的 597 个顶层研究目录（595 份 README、2 个没有标准 README 的目录），并回溯历史工具条目及 12 个独立公开数学专题仓库的导读。此处为经过机制与适用范围筛选的扩充清单，不表示已完整证明、查重或独立复核全部仓库，更不是 91 项经外部同行认证的首创。具有独立机制的同一框架扩展可以分项，但这不是互斥基本工具数量；已知技术的复用、新增机制及应用边界须分别说明。各来源保留自身的独立 AI 核查声明（非人类同行评议）和先例。未有充分依据者继续留在历史来源索引。
 
 ## 首批登记（保留稳定编号）
 
@@ -36,6 +36,17 @@
 | TOOL-021 · [Gaussian 图码割积分](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/arithmetic-gaussian-cut-decoders/README.md) | 规定几何坐标的原始 Gaussian 割积分解码二端网络可靠性。 | 指定 binary graphic tensor 与高维简洁描述；ATG 原操作及一般低维近似不归此文。 |
 | TOOL-022 · [图逆对角的 Schur 延拓](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/split-graph-property-p/README.md) | 叶—邻点删减与 Schur 补构造规则见证，用逆对角微分满射扩展边。 | split seed 的性质 P，非所有图。 |
 | TOOL-023 · [局部反转的辛奇偶账本](https://github.com/Destopirow/open-math-notes/blob/0e2b38e7ef33bab554dbf52781b4e388f44b7b97/local-inversion-p4-counterexample/SYMPLECTIC-CORONA-PARITY.md) | 通过固定图状态的辛矩阵及标记袋奇偶记账把局部反转变成组合计费。 | 特定局部反转模型；不认领一般稳定子形式主义。 |
+| TOOL-069 · [低秩有限 L1 割字典](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/rank-parametric-l1-cut-dictionary-rigidity-uniqueness/README.md) | 从中心化二值割 Gram 的行空间抽取有限割字典，得到秩层扰动与满火花唯一性条件。 | 有限已标号 L1 度量；经典割锥/PSD/Welch 归前人。 |
+| TOOL-070 · [Frattini 拟阵共用色打包](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/frattini-matroid-pinning/README.md) | 把各素数分量的 Frattini 秩差合并为统一拟阵打包，获得真正共享且互不交色的生成树。 | 有限幂零群正则右作用；不解决一般匹配问题。 |
+| TOOL-071 · [射影无周期唯一和因子构造](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/projective-tilings/README.md) | 在有限域六维空间结合两个整线因子构造满秩无周期唯一和铺砌。 | q>2，六维；循环因子归 Krotov，不声称最小维数。 |
+| TOOL-072 · [prime-local 多项式插值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/cofinite-rational-equal-weight-polynomial-moments/README.md) | 逐素数用 Z_(p) 有理插值与实正性组合，确保开放域内有理矩的所有充分大等权基数。 | 开放域和指定有限多项式；重复点允许；与整数格周期互补。 |
+| TOOL-073 · [紧算术群分量局部矩格](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/compact-arithmetic-group-moment-lattice-components/README.md) | 利用实连通与 p-adic 开子群，把每个非空局部开集的整数评价跨度扩展到整个分量。 | 指定兼容群嵌入、解析/连续评价及紧 p-adic 闭包；分量间周期可异。 |
+| TOOL-074 · [算术部分割的局部—实不提升](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/arithmetic-multicut-local-real-nonlift/README.md) | 限制实际子集割秩测试而非完整拟阵，编译射影关联以分离 2-adic 可行与实可行。 | 固定模2、整数张量、选定16割、零 Euclidean 误差；不推论所有割。 |
+| TOOL-075 · [带标记 Catalan 树删除 transversal](https://github.com/Destopirow/almost-avoiding-permutations/blob/main/README.md) | 规范删除见证把固定删除额度的计数编译成有限标签树方程，分离未标记 Catalan 状态。 | 231 近避免及所证子类；321 采用另一套 RSK 机制。 |
+| TOOL-076 · [RSK 固定尾部的加权 Vandermonde 消零](https://github.com/Destopirow/almost-avoiding-permutations/blob/main/README.md) | Greene 界把删除距离化成固定形状尾；钩长和加权 Vandermonde 双零消除确定生成函数所在域。 | 固定额度的 321 近避免；RSK/Greene/钩长公式均为前人。 |
+| TOOL-077 · [边界保持 Galois transvection](https://github.com/Destopirow/tate-root-log-shells/blob/main/README.md) | 保留指定根域及预选 theta 值，通过共轭根域关联计数与 transvection 同时到达局部壳边界。 | 显式 tame 局部域及有限标签；不是 IUT admissibility 或 abc 证明/反驳。 |
+| TOOL-090 · [多重比率禁形的互易权覆盖](https://github.com/Destopirow/erdos-168-infinite-density/blob/main/README.md) | 将乘法禁形化为光滑数格点覆盖和互易权证书，分离自然/对数/上自然密度。 | 规定乘法比率族；有限极限先例归原作者，ρ 的无理性未证。 |
+| TOOL-091 · [ATG 路径割积分的周长容斥](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/atg-path-graph-state-gaussian-cut/README.md) | 由二元横割秩及连续子路径的交替凸包差，将原始 Gaussian 割积分化为周长交替和。 | 平面路径图状态；原 ATG 定义归 OpenAI，此处为特定转移公式。 |
 
 ## 有限决策、动态规划与量子信息
 
@@ -70,6 +81,11 @@
 | TOOL-045 · [饱和截面的混合张量转移](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/rogers-shephard-saturated-section-mixed-tensor-transfer/README.md) | 把达到 Rogers–Shephard 等式的截面结构变成全部混合系数转移及有理锚恢复。 | 饱和设置；不声称新 Rogers–Shephard 不等式。 |
 | TOOL-046 · [偶锥体积的固定维 bit 重建](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/even-cone-volume-bit-algorithm/README.md) | 量化支持比后得到多项式 bit 复杂度的有理多面体残差认证。 | 固定维、偶离散有理数据；高维依赖已公开 OpenAI 091，上游未自行重跑（C/D）。 |
 | TOOL-047 · [真实连接骨架观测容量](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/connected-gate-observation-capacity/README.md) | 以曲桥与直线读数的不同极限分离连接成本和新增体积，得到固定骨架容量。 | 数学测度与指定连通开集模型；非一般工程模型。 |
+| TOOL-078 · [多体独立法向补片插值](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/full-multibody-mixed-volume-tensor-rational-fibres/README.md) | 跨不同未知凸体安排全局不交法向补片与曲率 jet，给全混合体积 tensor 微分泛型满秩及有理精确纤维。 | 固定 n,r 的光滑正曲率元组开稠密点；不覆盖所有边界/Lorentzian 多项式。 |
+| TOOL-079 · [嵌入维数稳定的余子式提升](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/subspace-mixed-surface-arithmetic-stabilization-cofactor-lift/README.md) | 额外自由互补行的面积向量变换消除行列式开根算术障碍，匹配给定有理体积与混合面数据。 | 跨度 k 的有理子空间探针；n≥2k+r−1 且 n>k，不覆盖满跨度。 |
+| TOOL-080 · [有限平移铺砌的中心秩产品分解](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/finite-translative-tiling-product-classification/README.md) | 真实中心集的仿射秩决定非平凡一维平移因素，以单侧面迹引导产品分类。 | 凸目标、正体积 regular-closed 探针、有限平移且内点不交。 |
+| TOOL-081 · [体积等号剥离与原子矩运输](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/homothetic-finite-tiling-rigidity-and-stability/README.md) | 积分体积上界的等号迫使真实有限平移铺砌，剥离确定均匀原子律；固定对的缺口控制 W₂。 | 指定紧凸目标/探针或零边界正则探针；变动形状只得紧性，无统一形状率。 |
+| TOOL-082 · [六扇区围栏面积亏量](https://github.com/Destopirow/pentahex-fence-597/blob/main/README.md) | 联系人中点多边形加 Pick 定理、六扇区整数负载动态规划与临界内部占据排除。 | 22 自由五连六边形、单个有界连通孔；不自动推广其他拼块。 |
 
 ## 概率、解析与逆问题
 
@@ -90,6 +106,10 @@
 | TOOL-060 · [解析剪影的圆截面乘积理想](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/analytic-silhouette-exact-tube-exponent-adaptive-kernel/README.md) | 确定多个大圆截面限制的精确分次核，据此预算自适应观测及尖锐指数。 | 注册三维固定体积、指定复球管解析先验。 |
 | TOOL-061 · [两叶椭圆符号与 Fredholm 路径](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/projection-area-centroid-generic-minkowski-path-fredholm/README.md) | 投影面积与未归一化一阶矩的联合线性化，以双叶符号和解析 Fredholm 路径给局部泛型反演。 | 全方向同一注册框架，光滑正曲率参考；局部而非全局或有限采样。 |
 | TOOL-062 · [注册方向通量与子式直化](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/registered-directional-flux-packets/README.md) | 旋转不变冲击半径得到 Haar 正端点；真实交叉的剪切标定用方向矩与子式条件。 | 共同内球横截裕量与规定图射线；不能把有号、正通量混同。 |
+| TOOL-083 · [匿名 rank-3 谱的局部特征读出](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/local-rank-three-spectral-measure-reconstruction/README.md) | 用秩3余弦核的三个谱值恢复特征函数反射数据，并求精确弱距离模数。 | 完整局部频谱、紧支撑或有限指数矩；只到平移和中心反射。 |
+| TOOL-084 · [单热快照的 Sidon 幂轨设计](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/one-snapshot-heat-sidon-tensor/README.md) | 沿整数幂轨道将真实热扩散的二次指数编码成不同和频，控制未知紧支撑源项。 | 常 SPD 扩散率、固定已知正时间、非负紧支撑初值、2m₁>m_d，成对和互异。 |
+| TOOL-085 · [随机行的体积 pivot 低谱尾](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/random-row-spectral-tail-volume-pivot/README.md) | 用古典体积 pivot 选择把随机角秩损失化为标量投影乘积及补集的有限优化。 | 固定维、独立 Gaussian/球方向、独立或单项式相关尺度；主常数仅严格尺度支配情形。 |
+| TOOL-086 · [有限混合的指数符号预算](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/lognormal-mixture-sharp-real-moments/README.md) | 用相消指数和的符号预算与对称指数构造识别至多 k 个 lognormal 的全局最少普通矩。 | 4k−2 正整数矩，给定有限混合族；不解决不受限矩问题或稳定性。 |
 
 ## 谱理论、图与随机过程
 
@@ -101,6 +121,9 @@
 | TOOL-066 · [两谱秩一校准](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/two-spectrum-rank-one-calibration-real-inverse/README.md) | 已知 rank-one 校准跨基准每个特征方向即可从两份秩一加载谱恢复 xxᵀ。 | 已知简单实对称基准；非一般相位恢复。 |
 | TOOL-067 · [高阶代数谱支接触与 Wronskian 门槛](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/discrete-markov-single-count-general-finite-upper/README.md) | 用代数 eigenbranch 高阶接触、Wronskian 重数预算和常比组，恢复一次充分长平稳计数的主子式。 | 所有有限不可约链的完整概率律；极大的充分上界，不是最优或采样算法。 |
 | TOOL-068 · [匿名标签、双锚 holonomy 谱逆](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/directed-vertex-tilted-spectral-inverse/README.md) | 以顶点倾斜谱匿名标签、双锚 holonomy 和 active-factor 排除反演正有向矩阵族。 | 指定正非对角率、固定损失和真实倾斜矩阵；非任意有向矩阵。 |
+| TOOL-087 · [历史张量 ζ 的首返首极点修正](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/tensor-zeta-directional-first-pole-displacement/README.md) | 以 Schur/Feshbach 消元和首返指数差分离最邻极点趋近1的方向依赖首项。 | 分别针对互易、严格首返差、共同非负基等模型；非一般受限 JSR 算法。 |
+| TOOL-088 · [顶点倾斜森林谱的模块替换](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/vertex-tilted-forest-spectral-module-replacement/README.md) | 把非零 Laplacian 谱因子与统一邻居连接转换成可替换多项式模块，放大非识别族。 | 对称非负带权图与实际顶点倾斜；不声称一般图谱唯一性。 |
+| TOOL-089 · [Catalan 加权首返矩阵谱分离](https://github.com/Destopirow/bounded-gap-132-avoiders/blob/main/README.md) | 高维状态块化为低维首返矩阵，用统一 Catalan 权证书把无限参数谱比较和有限证书衔接。 | 指定 132 避免块、固定 adjacency m；一般谱归约非自动。 |
 
 ## 维护
 
