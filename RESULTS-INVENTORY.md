@@ -1,7 +1,7 @@
 # 数学研究成果：完整目录 / Research directory inventory
 
 基准提交：[83fd7c386766](https://github.com/Destopirow/open-math-notes/tree/83fd7c3867664db515c8d630785ce17fbece5a00)。2027-01-01（北京时间）快照。  
-入口：[精选成果与状态清单](RESULTS.md) · [原有主题导读](README.md#topic-index) · [历史目录](CATALOG.md) · [历史增量](CATALOG-DELTA.md)。
+入口：[A–F 六类成果清单](RESULTS-BY-CLASS.md) · [精选成果与状态清单](RESULTS.md) · [原有主题导读](README.md#topic-index) · [历史目录](CATALOG.md) · [历史增量](CATALOG-DELTA.md)。
 
 **覆盖：597 个顶层目录，恰好各列一次，不是 597 个独立定理。** 不展开猜数字各轮的子目录，不重复计算同一问题的证明变体。领域来自旧导读 (185 个目录有主题链接)、明确系列名和标题初筛；交叉领域仅保留一个主导航，部分是暂定归类，不能据目录名判断论文新颖性、证明正确性或是否完整解决。原有资料与链接保留。
 
