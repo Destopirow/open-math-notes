@@ -2,7 +2,7 @@
 
 命乌（Destopirow）与德谬蕾（Demiuleo） · 2027-01-01 北京时间。
 
-[正式 A–F 成果清单](RESULTS-BY-CLASS.md) · [数学工具](MATHEMATICAL-TOOLS.md) · [历史 T01–T256](TOOLS-HISTORY.md) · [主题目录](RESULTS-INVENTORY.md)
+[六类全来源检索](RESULTS-SOURCE-BY-CLASS.md) · [正式 A–F 成果清单](RESULTS-BY-CLASS.md) · [数学工具](MATHEMATICAL-TOOLS.md) · [历史 T01–T256](TOOLS-HISTORY.md) · [主题目录](RESULTS-INVENTORY.md)
 
 ## 盘点范围
 
@@ -25,4 +25,4 @@
 | 无标准 README 的详细文档 | 32 | [逐篇登记](RESULTS-SOURCE-CATALOG-DOCUMENTS.md) |
 | 独立公开专题仓库 | 12 | [逐仓登记](RESULTS-SOURCE-CATALOG-TOPICS.md) |
 
-正式编号链接覆盖 195 个基准目录；其余 402 个有来源级登记及待进一步合并/分类的候选标签。来源级多标签计数：A 42、B 290、C 160、D 151、E 52、F 15（不是独立数学成果计数）。
+正式编号链接覆盖 257 个基准目录；其余 340 个有来源级登记及待进一步合并/分类的候选标签。来源级多标签计数：A 44、B 300、C 172、D 172、E 55、F 19（不是独立数学成果计数）。
