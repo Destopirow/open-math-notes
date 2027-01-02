@@ -42,7 +42,7 @@
 - [全局当前界](https://github.com/Destopirow/open-math-notes/blob/6b3e9f1f67859d282c7bbef1f2b22e25a7c434e4/guess-number-arena-optimal-policy/CURRENT-BOUND.md)：原离线博弈的全局认证区间为 **[15,465,894, 21,318,993]/10! ≈ [4.26198578, 5.87494296]**。这是上下界，不是已经确定最优值。
 - R99：[三根彩票结构及 14 票障碍](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/guess-number-arena-optimal-policy/r99-three-root-lottery-lattice/README.md)；仅针对所述 611–614 成本约束的物理策略，最优公平值界 [44/49,71/79]，14 票达 80/89 被排除。
 - B17：[固定初始角色的无限制前沿](https://github.com/Destopirow/open-math-notes/blob/83fd7c3867664db515c8d630785ce17fbece5a00/guess-number-arena-optimal-policy/codex63-window17-unrestricted-frontier/README.md)；86 名称、108 权重的固定四币后验，无错且目标无关彩票，E[S]≥106−δ 时，0≤δ≤63/37 的前沿 U=min(δ,(38+13δ)/89)，δ=1 对应 51/89；超出所证区间不声称可达。
-- B19/B20：B19 精确延至 δ=150/73；[B20 有限菜单延伸与物理彩票](https://github.com/Destopirow/open-math-notes/blob/48b321cb1abc1368b4280b27f78b592b0f47406c/guess-number-arena-optimal-policy/codex63-window20-finite-menu-frontier/README.md)，δ=5/2 的共同保障界 [1489/1984,4199/5556]，有限 86 列内五段精确但全域未闭。原游戏整体界未变。
+- B19/B20：B19 精确延至 δ=150/73；[B20 有限菜单延伸与物理彩票](https://github.com/Destopirow/open-math-notes/blob/48b321cb1abc1368b4280b27f78b592b0f47406c/guess-number-arena-optimal-policy/codex63-window20-finite-menu-frontier/README.md)，δ=5/2 的物理下界 1489/1984，有限 86 列内五段精确；[B21](guess-number-arena-optimal-policy/codex63-window21-joint-price-upper/README.md) 全域条件上界降为1599/2116，尚未闭合。原游戏整体界未变。
 - 两条线均为独立 AI 核验的公开结果；R/B 特定分支、固定四与原生全局值不可混为一谈。各轮是同一研究计划的检查点，不逐轮增加“已解决原问题”统计。
 
 ### GEO-003 · 凸几何测量与逆问题
